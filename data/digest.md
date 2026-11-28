@@ -1,7 +1,7 @@
-# Radar digest - 2026-11-28 21:04 UTC
+# Radar digest - 2026-11-28 21:36 UTC
 
 ## Market
-- BTC scenario **C** | price 59334 | wk close 60890 vs 82800 | 50W 74486 (-20.34%) | 1h old
+- BTC scenario **C** | price 59230 | wk close 60890 vs 82800 | 50W 74486 (-20.48%) | 1m old
 - Alts: **BTC_LED** [-] | BTC.D 56.09% | ETH/BTC 0.02770 | breadth7d 61% | stables 30d -5.45%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.01pt | 7d -0.08pt | n=121
 - Gold: PAXG 1m -11.34% | real10y 2.73 (9bp 1m) | USD 1m 1.85% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 22
@@ -9,27 +9,25 @@
 - 10y 1m: -14bp = real 9 + breakeven -23 -> **INFLATION_EXPECTATIONS_DRIVEN**
 
 ## Coins in correction (entry_ready first)
-- none
+- NIGHT: **ONGOING** | +57% impulse, retr 0.17 | OI dd 14% | fund 0.0040 | hold False | inval 0.04786 | OB 0.03912-0.04112
+- VVV: **RESET_DONE** | +83% impulse, retr 0.32 | OI dd 5% | fund 0.0005 | hold False | inval 25.06000 | OB 16.76000-17.93000
 
 ## Pre-pump candidates
-- WLFI: [B+D] 7d -61.1%
+- WLFI: [B+D] 7d -60.9%
 
 ## ETF pipeline (new this run)
-- ripple NEW: other - Bitcoin ETF outflows hit $5.78B as XRP funds draw buyers - Crypto News
-- ripple NEW: other - XRP ETF Loses Nearly $5 Million as Token’s Slide Deepens - TipRanks
-- chainlink: filing - Chainlink ETF News: Fidelity Files for Spot LINK Fund on Nasdaq - Coinpaper
-- chainlink: filing - Fidelity Files for Spot Chainlink ETF as LINK Gains 7% - www.tokenpost.com
-- chainlink: filing - Chainlink ETF News: Fidelity Files for Spot LINK Fund on Nasdaq - Coinpaper
+- chainlink: filing - Chainlink price: Fidelity files for proposed spot LINK ETF - ad-hoc-news.de
+- chainlink: filing - Fidelity Files for Chainlink ETF With Proposed Nasdaq Listing - Coinpedia
 
 ## Derivatives flags (OKX)
+- BTC: LONG_FLUSH_24H | OI/mc 0.24% | topPos 0.90 | taker 0.96
+- ETH: LONG_FLUSH_24H | OI/mc 0.72% | topPos 0.83 | taker 0.96
 - SOL: LONG_FLUSH_24H | OI/mc -% | topPos 0.85 | taker 0.95
-- NEAR: LONG_FLUSH_24H | OI/mc 1.14% | topPos 1.00 | taker 0.97
-- AVAX: LONG_FLUSH_24H | OI/mc 0.38% | topPos 0.90 | taker 1.04
+- NEAR: LONG_FLUSH_24H | OI/mc 1.14% | topPos 1.01 | taker 0.98
+- AVAX: LONG_FLUSH_24H | OI/mc 0.39% | topPos 0.90 | taker 1.01
 - XRP: LONG_FLUSH_24H | OI/mc 0.13% | topPos 0.86 | taker 0.94
-- SUI: LONG_FLUSH_24H | OI/mc 0.78% | topPos 0.79 | taker 1.00
-- TAO: LONG_FLUSH_24H | OI/mc -% | topPos 0.94 | taker 0.94
-- ZEC: LONG_FLUSH_24H | OI/mc 1.06% | topPos 0.96 | taker 0.96
-- WLD: LONG_FLUSH_24H | OI/mc -% | topPos 0.77 | taker 0.95
+- SUI: LONG_FLUSH_24H | OI/mc 0.78% | topPos 0.79 | taker 0.98
+- TAO: LONG_FLUSH_24H | OI/mc -% | topPos 0.94 | taker 0.91
 
 ## Revenue / buyback flags
 - world-liberty-financial: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -38,12 +36,12 @@
 - (9 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 6 | mean 8.1% (0.38R) | in profit 2 | older than 7d 3
-- worst: LUNC -0.60R, KITE -0.25R, JUP -0.13R | best: FF -0.11R, SENT 1.16R, NIGHT 2.22R
+- open 6 | mean 8.0% (0.39R) | in profit 2 | older than 7d 3
+- worst: LUNC -0.47R, KITE -0.28R, JUP -0.15R | best: FF -0.14R, SENT 1.20R, NIGHT 2.17R
 
 ## System
-- CoinGecko 9284/10000 used, month-end projection 9992 (100%), throttle level 1 | by script {'scan': 2932, 'check_liquidity': 458, 'breakout_check': 5794, 'counterfactual_check': 100}
+- CoinGecko 9286/10000 used, month-end projection 9994 (100%), throttle level 1 | by script {'scan': 2934, 'check_liquidity': 458, 'breakout_check': 5794, 'counterfactual_check': 100}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=59), H2 SUPPORTED (n=287)
-- radar-flags.json scan age: 3m
+- radar-flags.json scan age: 6m
 - excluded from radar (pegged/tokenized equity): 49
