@@ -1,4 +1,4 @@
-# Radar digest - 2026-11-29 20:35 UTC
+# Radar digest - 2026-11-29 21:03 UTC
 
 ## Market
 - BTC scenario **C** | price 60419 | wk close 59983 vs 82800 | 50W 73905 (-18.25%) | 1h old
@@ -12,7 +12,7 @@
 - none
 
 ## Pre-pump candidates
-- WLFI: [B+D] 7d -63.6%
+- WLFI: [B+D] 7d -63.9%
 
 ## ETF pipeline (new this run)
 - hyperliquid NEW: other - Hyperliquid Price Prediction: HYPE Bounce Risks a 6% Drop to $60 as ETF Entry Nears - Cryp
@@ -37,12 +37,12 @@
 - (4 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 6 | mean 9.5% (0.47R) | in profit 3 | older than 7d 3
-- worst: KITE -0.56R, FF -0.55R, LUNC -0.13R | best: JUP 0.10R, SENT 1.28R, NIGHT 2.65R
+- open 6 | mean 10.0% (0.50R) | in profit 3 | older than 7d 3
+- worst: KITE -0.58R, FF -0.56R, LUNC -0.08R | best: JUP 0.17R, SENT 1.33R, NIGHT 2.71R
 
 ## System
-- CoinGecko 9614/10000 used, month-end projection 10003 (100%), throttle level 2 | by script {'scan': 3034, 'check_liquidity': 479, 'breakout_check': 5998, 'counterfactual_check': 103}
+- CoinGecko 9617/10000 used, month-end projection 9992 (100%), throttle level 1 | by script {'scan': 3036, 'check_liquidity': 480, 'breakout_check': 5998, 'counterfactual_check': 103}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=59), H2 SUPPORTED (n=289)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 49
