@@ -1,4 +1,4 @@
-# Radar digest - 2026-11-29 04:35 UTC
+# Radar digest - 2026-11-29 05:03 UTC
 
 ## Market
 - BTC scenario **C** | price 59286 | wk close 60890 vs 82800 | 50W 74486 (-20.41%) | 1h old
@@ -12,7 +12,8 @@
 - NIGHT: **ONGOING** | +62% impulse, retr 0.04 | OI dd 14% | fund -0.0002 | hold False | inval 0.04786 | OB 0.03912-0.04112
 
 ## Pre-pump candidates
-- WLFI: [B+D] 7d -61.5%
+- WLFI: [B+D] 7d -60.9%
+- HYPE: [A+E] 7d 3.4%
 
 ## ETF pipeline (new this run)
 - solana NEW: other - Solana Staking ETF Feels the Chill as $4.7 Million Exits - TipRanks
@@ -34,12 +35,12 @@
 - (9 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 6 | mean 10.1% (0.53R) | in profit 2 | older than 7d 3
-- worst: KITE -0.34R, LUNC -0.28R, FF -0.27R | best: JUP -0.16R, SENT 1.22R, NIGHT 3.01R
+- open 6 | mean 10.4% (0.55R) | in profit 2 | older than 7d 3
+- worst: KITE -0.33R, FF -0.26R, LUNC -0.25R | best: JUP -0.15R, SENT 1.28R, NIGHT 3.00R
 
 ## System
-- CoinGecko 9380/10000 used, month-end projection 9991 (100%), throttle level 1 | by script {'scan': 2970, 'check_liquidity': 463, 'breakout_check': 5846, 'counterfactual_check': 101}
+- CoinGecko 9382/10000 used, month-end projection 9978 (100%), throttle level 1 | by script {'scan': 2972, 'check_liquidity': 463, 'breakout_check': 5846, 'counterfactual_check': 101}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=59), H2 SUPPORTED (n=288)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 49
