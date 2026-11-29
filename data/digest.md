@@ -1,4 +1,4 @@
-# Radar digest - 2026-11-29 02:36 UTC
+# Radar digest - 2026-11-29 03:03 UTC
 
 ## Market
 - BTC scenario **C** | price 59215 | wk close 60890 vs 82800 | 50W 74486 (-20.50%) | 1h old
@@ -13,7 +13,6 @@
 
 ## Pre-pump candidates
 - WLFI: [B+D] 7d -58.0%
-- NES: [B+C] 7d 9.2%
 
 ## ETF pipeline (new this run)
 - solana NEW: other - Solana Holds Near $71 as ETF Inflows Provide Limited Support - www.tokenpost.com
@@ -42,12 +41,12 @@
 - (9 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 6 | mean 9.2% (0.49R) | in profit 2 | older than 7d 3
-- worst: KITE -0.31R, FF -0.26R, LUNC -0.22R | best: JUP -0.11R, SENT 1.17R, NIGHT 2.65R
+- open 6 | mean 9.9% (0.53R) | in profit 2 | older than 7d 3
+- worst: KITE -0.33R, FF -0.25R, LUNC -0.16R | best: JUP -0.12R, SENT 1.19R, NIGHT 2.88R
 
 ## System
-- CoinGecko 9362/10000 used, month-end projection 10001 (100%), throttle level 2 | by script {'scan': 2954, 'check_liquidity': 461, 'breakout_check': 5846, 'counterfactual_check': 101}
+- CoinGecko 9373/10000 used, month-end projection 9998 (100%), throttle level 1 | by script {'scan': 2964, 'check_liquidity': 462, 'breakout_check': 5846, 'counterfactual_check': 101}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=59), H2 SUPPORTED (n=287)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 49
