@@ -1,7 +1,7 @@
-# Radar digest - 2026-11-29 09:03 UTC
+# Radar digest - 2026-11-29 09:36 UTC
 
 ## Market
-- BTC scenario **C** | price 59567 | wk close 60890 vs 82800 | 50W 74486 (-20.03%) | 1h old
+- BTC scenario **C** | price 58696 | wk close 60890 vs 82800 | 50W 74486 (-21.20%) | 1m old
 - Alts: **BTC_LED** [-] | BTC.D 56.18% | ETH/BTC 0.02777 | breadth7d 50% | stables 30d -5.53%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.04pt | 7d 0.26pt | n=121
 - Gold: PAXG 1m -11.19% | real10y 2.73 (9bp 1m) | USD 1m 1.85% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 22
@@ -9,40 +9,41 @@
 - 10y 1m: -14bp = real 9 + breakeven -23 -> **INFLATION_EXPECTATIONS_DRIVEN**
 
 ## Coins in correction (entry_ready first)
-- SENT: **ONGOING** | +69% impulse, retr 0.01 | OI dd 37% | fund -0.0025 | hold False | inval 0.01901 | OB 0.01886-0.01970
-- NIGHT: **ONGOING** | +63% impulse, retr 0.04 | OI dd 14% | fund 0.0050 | hold False | inval 0.04786 | OB 0.03912-0.04112
+- none
 
 ## Pre-pump candidates
-- WLFI: [B+D] 7d -59.5%
-- HYPE: [A+E] 7d 4.5%
+- HYPE: [A+E] 7d 3.2%
+- PUMP: [D+E] 7d 7.7%
 
 ## ETF pipeline (new this run)
-- litecoin NEW: other - Litecoin Surges 7.4% on ETF News, Derivatives Squeeze - CoinMarketCap
-- chainlink: filing - Fidelity Files for Chainlink ETF With Proposed Nasdaq Listing - Coinpedia
+- hyperliquid NEW: other - Franklin Crypto Index ETF to Add HYPE on December 1, Expanding Constituent Tokens to 8 - B
+- hyperliquid NEW: other - Hyperliquid Price Prediction as Franklin Templeton Eyes HYPE Addition to Crypto Index ETF 
+- kucoin-shares NEW: other - Switzerland's First Spot Bitcoin ETF Opens Flat, Up 0.6% - KuCoin
+- hyperliquid NEW: other - Franklin Templeton to Add Hyperliquid to Crypto Index ETF in December - Crypto Economy
 
 ## Derivatives flags (OKX)
-- BTC: LONG_FLUSH_24H | OI/mc 0.24% | topPos 0.89 | taker 1.03
-- ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.84 | taker 1.01
-- SOL: LONG_FLUSH_24H | OI/mc 0.60% | topPos 0.85 | taker 1.02
-- NEAR: LONG_FLUSH_24H | OI/mc 1.14% | topPos 1.00 | taker 0.97
-- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.88 | taker 1.05
-- XRP: LONG_FLUSH_24H | OI/mc 0.13% | topPos 0.87 | taker 0.91
-- SUI: LONG_FLUSH_24H | OI/mc 0.78% | topPos 0.80 | taker 0.93
-- SEI: LONG_FLUSH_24H | OI/mc 0.87% | topPos 0.88 | taker 0.91
+- BTC: LONG_FLUSH_24H | OI/mc 0.24% | topPos 0.89 | taker 0.96
+- ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.83 | taker 0.92
+- SOL: LONG_FLUSH_24H | OI/mc 0.59% | topPos 0.85 | taker 0.95
+- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 1.01 | taker 0.94
+- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.89 | taker 0.96
+- XRP: LONG_FLUSH_24H | OI/mc 0.13% | topPos 0.87 | taker 0.87
+- SUI: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.78% | topPos 0.80 | taker 0.85
+- SEI: LONG_FLUSH_24H | OI/mc 0.87% | topPos 0.87 | taker 0.95
 
 ## Revenue / buyback flags
+- pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
 - world-liberty-financial: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
 - thorchain: REVENUE_ACCELERATING
-- peapods-finance: REVENUE_ACCELERATING
-- (9 flagged protocol(s) without a tradeable token hidden)
+- (4 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 6 | mean 11.1% (0.63R) | in profit 3 | older than 7d 3
-- worst: KITE -0.30R, JUP -0.19R, FF -0.13R | best: LUNC 0.00R, SENT 1.47R, NIGHT 2.92R
+- open 6 | mean 10.4% (0.57R) | in profit 2 | older than 7d 3
+- worst: KITE -0.22R, LUNC -0.20R, JUP -0.18R | best: FF -0.16R, SENT 1.33R, NIGHT 2.83R
 
 ## System
-- CoinGecko 9448/10000 used, month-end projection 9989 (100%), throttle level 1 | by script {'scan': 2988, 'check_liquidity': 466, 'breakout_check': 5893, 'counterfactual_check': 101}
+- CoinGecko 9450/10000 used, month-end projection 9991 (100%), throttle level 1 | by script {'scan': 2990, 'check_liquidity': 466, 'breakout_check': 5893, 'counterfactual_check': 101}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=59), H2 SUPPORTED (n=288)
-- radar-flags.json scan age: 3m
+- radar-flags.json scan age: 6m
 - excluded from radar (pegged/tokenized equity): 50
