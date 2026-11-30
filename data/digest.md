@@ -1,7 +1,7 @@
-# Radar digest - 2026-11-30 18:03 UTC
+# Radar digest - 2026-11-30 18:35 UTC
 
 ## Market
-- BTC scenario **C** | price 58989 | wk close 59983 vs 82800 | 50W 73905 (-20.18%) | 28m old
+- BTC scenario **C** | price 58989 | wk close 59983 vs 82800 | 50W 73905 (-20.18%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_FALLING_BELOW_60] | BTC.D 55.91% | ETH/BTC 0.02778 | breadth7d 66% | stables 30d -5.18%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.16pt | 7d -0.44pt | n=121
 - Gold: PAXG 1m -9.42% | real10y 2.73 (9bp 1m) | USD 1m 1.85% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 22
@@ -12,21 +12,21 @@
 - none
 
 ## Pre-pump candidates
-- ZEC: [A+C] 7d -8.1%
+- WLFI: [B+D] 7d -69.6%
 
 ## ETF pipeline (new this run)
 - cap-4 NEW: other - XRP price prediction as ETF outflows rise, RLUSD market cap falls - Invezz
 - chainlink: filing - Fidelity Files S-1 for Spot Chainlink ETF, Entering Third US LINK Fund - KuCoin
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.88 | taker 0.95
-- ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.83 | taker 0.94
-- SOL: LONG_FLUSH_24H | OI/mc -% | topPos 0.83 | taker 0.97
-- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.99 | taker 0.98
-- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 1.00
-- XRP: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.99
-- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.78 | taker 0.96
-- TAO: LONG_FLUSH_24H | OI/mc -% | topPos 0.94 | taker 0.92
+- BTC: LONG_FLUSH_24H | OI/mc -% | topPos 0.88 | taker 0.95
+- SOL: LONG_FLUSH_24H | OI/mc -% | topPos 0.83 | taker 0.98
+- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.99 | taker 0.95
+- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.87 | taker 1.05
+- XRP: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 1.00
+- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.79 | taker 0.98
+- TAO: LONG_FLUSH_24H | OI/mc -% | topPos 0.95 | taker 0.92
+- ZEC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 1.05 | taker 1.04
 
 ## Revenue / buyback flags
 - world-liberty-financial: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -34,12 +34,12 @@
 - (6 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 14.0% (0.81R) | in profit 3 | older than 7d 2
-- worst: LUNC -0.07R, JUP 0.01R, SENT 1.18R | best: JUP 0.01R, SENT 1.18R, NIGHT 2.13R
+- open 4 | mean 13.3% (0.73R) | in profit 3 | older than 7d 2
+- worst: LUNC -0.29R, JUP 0.02R, SENT 1.12R | best: JUP 0.02R, SENT 1.12R, NIGHT 2.08R
 
 ## System
-- CoinGecko 9822/10000 used, month-end projection 9905 (99%), throttle level 2 | by script {'scan': 3128, 'check_liquidity': 492, 'breakout_check': 6096, 'counterfactual_check': 106}
+- CoinGecko 9824/10000 used, month-end projection 9907 (99%), throttle level 2 | by script {'scan': 3130, 'check_liquidity': 492, 'breakout_check': 6096, 'counterfactual_check': 106}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=59), H2 SUPPORTED (n=291)
-- radar-flags.json scan age: 3m
-- excluded from radar (pegged/tokenized equity): 49
+- radar-flags.json scan age: 5m
+- excluded from radar (pegged/tokenized equity): 48
