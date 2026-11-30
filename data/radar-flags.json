@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-30T09:00:47.859602+00:00",
+  "updated_at": "2026-11-30T09:30:42.406153+00:00",
   "count": 89,
-  "market_breadth_pct_green": 65.9,
+  "market_breadth_pct_green": 63.0,
   "category_clusters": {
     "privacy-coins": [
       "ZEC",
@@ -87,7 +87,6 @@
       "ICP",
       "PIEVERSE",
       "SENT",
-      "GRT",
       "EIGEN",
       "AWE",
       "GLM"
@@ -106,28 +105,96 @@
   "excluded_count": 50,
   "coins": [
     {
+      "id": "monero",
+      "symbol": "XMR",
+      "name": "Monero",
+      "price_usd": 382.88,
+      "high_24h_usd": 439.08,
+      "low_24h_usd": 379.32,
+      "change_24h_pct": -9.0067,
+      "change_7d_pct": -21.6314,
+      "volume_24h_usd": 58150423,
+      "market_cap_usd": 7212522727,
+      "market_cap_rank": 14,
+      "flags": [
+        "حركة سعرية حادة خلال 24 ساعة (-9.0%)",
+        "حركة سعرية حادة خلال 7 أيام (-21.6%)",
+        "تباعد RSI صاعد — زخم الهبوط بيضعف قبل انعكاس السعر"
+      ],
+      "excess_return_24h_vs_btc_pct": -9.99,
+      "indicators": {
+        "rsi14": 24.06,
+        "ema9": 400.46357027,
+        "ema21": 405.76405953,
+        "volume_baseline_avg": 135737795.178,
+        "n_points": 500,
+        "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
+      },
+      "data_quality": {
+        "price": {
+          "tier": 1,
+          "source": "coingecko_simple_price",
+          "confidence": "real"
+        },
+        "rsi14": {
+          "tier": 0,
+          "source": "scan_synthetic_15m_samples",
+          "confidence": "approximate"
+        },
+        "structure_layer2": {
+          "tier": 0,
+          "source": "scan_synthetic_15m_samples",
+          "confidence": "approximate"
+        }
+      },
+      "early_signals": {
+        "structure": {
+          "structure": "downtrend",
+          "signal": "BOS_bearish",
+          "last_swing_high": 434.04,
+          "last_swing_low": 402.03
+        },
+        "volatility_squeeze": false,
+        "bullish_rsi_divergence": true,
+        "cluster_rotation_lag": null,
+        "relative_strength_consolidation": false,
+        "flag_pattern": null,
+        "double_bottom": null,
+        "triangle": null
+      },
+      "priority_review": true,
+      "opportunity_lifecycle": {
+        "first_flagged_at": "2026-11-29T12:00:43.300755+00:00",
+        "price_at_first_flag": 422.13,
+        "move_since_flag_pct": -9.3,
+        "hours_since_flag": 21.5,
+        "decay_state": "decayed"
+      },
+      "binance_listed": false
+    },
+    {
       "id": "bitway",
       "symbol": "BTW",
       "name": "Bitway",
-      "price_usd": 1.67,
+      "price_usd": 1.7,
       "high_24h_usd": 1.71,
-      "low_24h_usd": 1.27,
-      "change_24h_pct": 26.93377,
-      "change_7d_pct": 144.4972,
-      "volume_24h_usd": 25383611,
-      "market_cap_usd": 2508097755,
+      "low_24h_usd": 1.28,
+      "change_24h_pct": 29.63458,
+      "change_7d_pct": 151.5592,
+      "volume_24h_usd": 25766516,
+      "market_cap_usd": 2559131331,
       "market_cap_rank": 33,
       "flags": [
-        "حركة سعرية حادة خلال 24 ساعة (26.9%)",
-        "حركة سعرية حادة خلال 7 أيام (144.5%)",
-        "تفوق واضح على BTC خلال 24 ساعة (26.9% مقابل BTC 1.5%) — حركة مش مجرد بيتا عام للسوق"
+        "حركة سعرية حادة خلال 24 ساعة (29.6%)",
+        "حركة سعرية حادة خلال 7 أيام (151.6%)",
+        "تفوق واضح على BTC خلال 24 ساعة (29.6% مقابل BTC 1.0%) — حركة مش مجرد بيتا عام للسوق"
       ],
-      "excess_return_24h_vs_btc_pct": 25.48,
+      "excess_return_24h_vs_btc_pct": 28.65,
       "indicators": {
-        "rsi14": 61.76,
-        "ema9": 1.66415007,
-        "ema21": 1.62145714,
-        "volume_baseline_avg": 11825428.208,
+        "rsi14": 53.57,
+        "ema9": 1.67132006,
+        "ema21": 1.6285974,
+        "volume_baseline_avg": 11856299.516,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -167,35 +234,35 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-22T15:00:45.101608+00:00",
         "price_at_first_flag": 0.710789,
-        "move_since_flag_pct": 134.95,
-        "hours_since_flag": 186.0,
+        "move_since_flag_pct": 139.17,
+        "hours_since_flag": 186.5,
         "decay_state": "decayed"
       },
       "binance_listed": false
     },
     {
-      "id": "pieverse",
-      "symbol": "PIEVERSE",
-      "name": "Pieverse",
-      "price_usd": 4.07,
-      "high_24h_usd": 4.39,
-      "low_24h_usd": 3.71,
-      "change_24h_pct": 6.60777,
-      "change_7d_pct": 10.4395,
-      "volume_24h_usd": 36464113,
-      "market_cap_usd": 1117825903,
-      "market_cap_rank": 63,
+      "id": "beldex",
+      "symbol": "BDX",
+      "name": "Beldex",
+      "price_usd": 0.062455,
+      "high_24h_usd": 0.064,
+      "low_24h_usd": 0.057995,
+      "change_24h_pct": 7.28666,
+      "change_7d_pct": -12.7887,
+      "volume_24h_usd": 8652992,
+      "market_cap_usd": 491658836,
+      "market_cap_rank": 96,
       "flags": [
+        "انعكاس صاعد محتمل (7.3% خلال 24 ساعة بعد أسبوع -12.8%)",
         "قوة نسبية خفية أثناء التماسك — بتتفوق على BTC وهي ساكنة ظاهريًا",
-        "قاع مزدوج مؤكد بعد كسر خط الرقبة — خط الرقبة 3.94، الهدف 4.17",
-        "مثلث متماثل — مقاومة 4.25، الهدف بعد الاختراق 4.85"
+        "مثلث صاعد — مقاومة 0.064381، الهدف بعد الاختراق 0.075669"
       ],
-      "excess_return_24h_vs_btc_pct": 5.15,
+      "excess_return_24h_vs_btc_pct": 6.3,
       "indicators": {
-        "rsi14": 64.89,
-        "ema9": 4.029849,
-        "ema21": 3.93934295,
-        "volume_baseline_avg": 89255827.486,
+        "rsi14": 47.26,
+        "ema9": 0.06226864,
+        "ema21": 0.0620429,
+        "volume_baseline_avg": 7692776.58,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -220,33 +287,28 @@
         "structure": {
           "structure": "unclear",
           "signal": null,
-          "last_swing_high": 3.94,
-          "last_swing_low": 3.72
+          "last_swing_high": 0.063808,
+          "last_swing_low": 0.059009
         },
         "volatility_squeeze": false,
         "bullish_rsi_divergence": false,
         "cluster_rotation_lag": null,
         "relative_strength_consolidation": true,
         "flag_pattern": null,
-        "double_bottom": {
-          "lower_low": 3.71,
-          "neckline": 3.94,
-          "target_price": 4.17,
-          "confirmed": true
-        },
+        "double_bottom": null,
         "triangle": {
-          "pattern": "symmetrical_triangle",
-          "resistance_level": 4.25,
-          "target_price": 4.85
+          "pattern": "ascending_triangle",
+          "resistance_level": 0.064381,
+          "target_price": 0.075669
         }
       },
       "priority_review": true,
       "opportunity_lifecycle": {
-        "first_flagged_at": "2026-11-29T14:00:42.925594+00:00",
-        "price_at_first_flag": 3.86,
-        "move_since_flag_pct": 5.44,
-        "hours_since_flag": 19.0,
-        "decay_state": "developing"
+        "first_flagged_at": "2026-11-30T01:00:50.058406+00:00",
+        "price_at_first_flag": 0.061149,
+        "move_since_flag_pct": 2.14,
+        "hours_since_flag": 8.5,
+        "decay_state": "fresh"
       },
       "binance_listed": false
     },
@@ -254,25 +316,25 @@
       "id": "world-liberty-financial",
       "symbol": "WLFI",
       "name": "World Liberty Financial",
-      "price_usd": 0.01348244,
+      "price_usd": 0.0133117,
       "high_24h_usd": 0.01722237,
       "low_24h_usd": 0.01308105,
-      "change_24h_pct": -21.66858,
-      "change_7d_pct": -67.7545,
-      "volume_24h_usd": 169404259,
-      "market_cap_usd": 426894511,
+      "change_24h_pct": -21.29512,
+      "change_7d_pct": -68.8062,
+      "volume_24h_usd": 169683007,
+      "market_cap_usd": 421488281,
       "market_cap_rank": 105,
       "flags": [
-        "حركة سعرية حادة خلال 24 ساعة (-21.7%)",
-        "حركة سعرية حادة خلال 7 أيام (-67.8%)",
+        "حركة سعرية حادة خلال 24 ساعة (-21.3%)",
+        "حركة سعرية حادة خلال 7 أيام (-68.8%)",
         "تباعد RSI صاعد — زخم الهبوط بيضعف قبل انعكاس السعر"
       ],
-      "excess_return_24h_vs_btc_pct": -23.12,
+      "excess_return_24h_vs_btc_pct": -22.28,
       "indicators": {
-        "rsi14": 57.56,
-        "ema9": 0.01377254,
-        "ema21": 0.01414599,
-        "volume_baseline_avg": 106290899.154,
+        "rsi14": 50.09,
+        "ema9": 0.01368038,
+        "ema21": 0.01407014,
+        "volume_baseline_avg": 106586875.72,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -312,8 +374,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-27T16:00:51.357586+00:00",
         "price_at_first_flag": 0.03851715,
-        "move_since_flag_pct": -65.0,
-        "hours_since_flag": 65.0,
+        "move_since_flag_pct": -65.44,
+        "hours_since_flag": 65.5,
         "decay_state": "decayed"
       },
       "last_deep_eval": {
@@ -338,25 +400,25 @@
       "id": "hash-2",
       "symbol": "HASH",
       "name": "Provenance Blockchain",
-      "price_usd": 0.00628954,
+      "price_usd": 0.00631261,
       "high_24h_usd": 0.00656713,
       "low_24h_usd": 0.00589181,
-      "change_24h_pct": 1.54841,
-      "change_7d_pct": 4.0781,
-      "volume_24h_usd": 1154.51,
-      "market_cap_usd": 382329496,
+      "change_24h_pct": 2.56587,
+      "change_7d_pct": 3.9722,
+      "volume_24h_usd": 1159.21,
+      "market_cap_usd": 383737496,
       "market_cap_rank": 110,
       "flags": [
         "تباعد RSI صاعد — زخم الهبوط بيضعف قبل انعكاس السعر",
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة",
-        "قاع مزدوج قيد التكوّن (لسه محدش كسر خط الرقبة) — خط الرقبة 0.00629132، الهدف 0.00661763"
+        "قاع مزدوج مؤكد بعد كسر خط الرقبة — خط الرقبة 0.00629132، الهدف 0.00661763"
       ],
-      "excess_return_24h_vs_btc_pct": 0.1,
+      "excess_return_24h_vs_btc_pct": 1.58,
       "indicators": {
-        "rsi14": 80.74,
-        "ema9": 0.00629273,
-        "ema21": 0.00624277,
-        "volume_baseline_avg": 6793.690319999999,
+        "rsi14": 58.08,
+        "ema9": 0.00629671,
+        "ema21": 0.00624911,
+        "volume_baseline_avg": 6791.942259999999,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -393,7 +455,7 @@
           "lower_low": 0.00596501,
           "neckline": 0.00629132,
           "target_price": 0.00661763,
-          "confirmed": false
+          "confirmed": true
         },
         "triangle": null
       },
@@ -401,8 +463,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 0.00628822,
-        "move_since_flag_pct": 0.02,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": 0.39,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": false
@@ -411,25 +473,25 @@
       "id": "falcon-finance-ff",
       "symbol": "FF",
       "name": "Falcon Finance",
-      "price_usd": 0.086302,
+      "price_usd": 0.087194,
       "high_24h_usd": 0.098224,
       "low_24h_usd": 0.084722,
-      "change_24h_pct": -11.18933,
-      "change_7d_pct": -15.8489,
-      "volume_24h_usd": 4802515,
-      "market_cap_usd": 306037041,
+      "change_24h_pct": -9.85638,
+      "change_7d_pct": -15.6948,
+      "volume_24h_usd": 4256955,
+      "market_cap_usd": 309198568,
       "market_cap_rank": 120,
       "flags": [
-        "حركة سعرية حادة خلال 24 ساعة (-11.2%)",
+        "حركة سعرية حادة خلال 24 ساعة (-9.9%)",
         "قاع مزدوج قيد التكوّن (لسه محدش كسر خط الرقبة) — خط الرقبة 0.098561، الهدف 0.102367",
         "مثلث متماثل — مقاومة 0.100933، الهدف بعد الاختراق 0.107139"
       ],
-      "excess_return_24h_vs_btc_pct": -12.64,
+      "excess_return_24h_vs_btc_pct": -10.84,
       "indicators": {
-        "rsi14": 36.59,
-        "ema9": 0.08751068,
-        "ema21": 0.08894741,
-        "volume_baseline_avg": 4215015.73,
+        "rsi14": 39.95,
+        "ema9": 0.08744734,
+        "ema21": 0.08878801,
+        "volume_baseline_avg": 4214615.306,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -478,8 +540,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-29T12:00:43.300755+00:00",
         "price_at_first_flag": 0.097565,
-        "move_since_flag_pct": -11.54,
-        "hours_since_flag": 21.0,
+        "move_since_flag_pct": -10.63,
+        "hours_since_flag": 21.5,
         "decay_state": "decayed"
       },
       "last_deep_eval": {
@@ -501,28 +563,28 @@
       "binance_liquidity_ok": false
     },
     {
-      "id": "bittorrent",
-      "symbol": "BTT",
-      "name": "BitTorrent",
-      "price_usd": 3.04857e-07,
-      "high_24h_usd": 3.04918e-07,
-      "low_24h_usd": 3.02756e-07,
-      "change_24h_pct": 0.17747,
-      "change_7d_pct": 1.0404,
-      "volume_24h_usd": 12374605,
-      "market_cap_usd": 295214060,
-      "market_cap_rank": 122,
+      "id": "gnosis",
+      "symbol": "GNO",
+      "name": "Gnosis",
+      "price_usd": 89.73,
+      "high_24h_usd": 92.53,
+      "low_24h_usd": 80.4,
+      "change_24h_pct": 11.36314,
+      "change_7d_pct": 0.4373,
+      "volume_24h_usd": 1793114,
+      "market_cap_usd": 236850349,
+      "market_cap_rank": 141,
       "flags": [
-        "انضغاط تقلب (Squeeze) — مدى الحركة بيضيق قبل احتمال انفجار",
-        "قاع مزدوج قيد التكوّن (لسه محدش كسر خط الرقبة) — خط الرقبة 3.1e-07، الهدف 3.2e-07",
-        "مثلث صاعد — مقاومة 3.1e-07، الهدف بعد الاختراق 3.2e-07"
+        "حركة سعرية حادة خلال 24 ساعة (11.4%)",
+        "تفوق واضح على BTC خلال 24 ساعة (11.4% مقابل BTC 1.0%) — حركة مش مجرد بيتا عام للسوق",
+        "CHoCH صاعد مبكر — تغيّر هيكلي محتمل قبل أي اختراق مؤكد"
       ],
-      "excess_return_24h_vs_btc_pct": -1.28,
+      "excess_return_24h_vs_btc_pct": 10.38,
       "indicators": {
-        "rsi14": 82.16,
-        "ema9": 3e-07,
-        "ema21": 3e-07,
-        "volume_baseline_avg": 15567704.73,
+        "rsi14": 53.79,
+        "ema9": 89.35743255,
+        "ema21": 88.84051967,
+        "volume_baseline_avg": 746772.212,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -545,38 +607,29 @@
       },
       "early_signals": {
         "structure": {
-          "structure": "unclear",
-          "signal": null,
-          "last_swing_high": 3.04932e-07,
-          "last_swing_low": 3.03094e-07
+          "structure": "downtrend",
+          "signal": "CHoCH_bullish",
+          "last_swing_high": 87.86,
+          "last_swing_low": 80.45
         },
-        "volatility_squeeze": true,
+        "volatility_squeeze": false,
         "bullish_rsi_divergence": false,
         "cluster_rotation_lag": null,
         "relative_strength_consolidation": false,
         "flag_pattern": null,
-        "double_bottom": {
-          "lower_low": 2.99929e-07,
-          "neckline": 3.1e-07,
-          "target_price": 3.2e-07,
-          "confirmed": false
-        },
-        "triangle": {
-          "pattern": "ascending_triangle",
-          "resistance_level": 3.1e-07,
-          "target_price": 3.2e-07
-        }
+        "double_bottom": null,
+        "triangle": null
       },
       "priority_review": true,
       "opportunity_lifecycle": {
-        "first_flagged_at": "2026-11-27T16:00:51.357586+00:00",
-        "price_at_first_flag": 3.00879e-07,
-        "move_since_flag_pct": 1.32,
-        "hours_since_flag": 65.0,
-        "decay_state": "decayed"
+        "first_flagged_at": "2026-11-30T00:00:50.599013+00:00",
+        "price_at_first_flag": 88.72,
+        "move_since_flag_pct": 1.14,
+        "hours_since_flag": 9.5,
+        "decay_state": "fresh"
       },
       "last_deep_eval": {
-        "confidence_score": 10,
+        "confidence_score": 20,
         "signal_quality": "beta_driven_or_cluster",
         "funnel_stage": "shortlist_10",
         "breakout_signal": false,
@@ -589,33 +642,33 @@
         "evaluated_at": "2026-11-30T00:01:03.295662+00:00"
       },
       "binance_listed": true,
-      "binance_spread_pct": 3.2258,
-      "binance_quote_volume_24h": 97842,
+      "binance_spread_pct": 0.4961,
+      "binance_quote_volume_24h": 174059,
       "binance_liquidity_ok": false
     },
     {
       "id": "ozone-chain",
       "symbol": "OZO",
       "name": "Ozone Chain",
-      "price_usd": 0.218252,
+      "price_usd": 0.218928,
       "high_24h_usd": 0.22436,
-      "low_24h_usd": 0.216784,
-      "change_24h_pct": -0.07359,
-      "change_7d_pct": -5.3617,
-      "volume_24h_usd": 414212,
-      "market_cap_usd": 209725586,
+      "low_24h_usd": 0.216461,
+      "change_24h_pct": 0.13581,
+      "change_7d_pct": -4.9003,
+      "volume_24h_usd": 414833,
+      "market_cap_usd": 210375369,
       "market_cap_rank": 148,
       "flags": [
         "انضغاط تقلب (Squeeze) — مدى الحركة بيضيق قبل احتمال انفجار",
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة",
         "قاع مزدوج قيد التكوّن (لسه محدش كسر خط الرقبة) — خط الرقبة 0.221951، الهدف 0.228947"
       ],
-      "excess_return_24h_vs_btc_pct": -1.53,
+      "excess_return_24h_vs_btc_pct": -0.85,
       "indicators": {
-        "rsi14": 38.14,
-        "ema9": 0.21883596,
-        "ema21": 0.21892304,
-        "volume_baseline_avg": 441865.1,
+        "rsi14": 46.15,
+        "ema9": 0.21885436,
+        "ema21": 0.21892349,
+        "volume_baseline_avg": 441716.23,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -660,8 +713,144 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-29T20:00:43.367204+00:00",
         "price_at_first_flag": 0.218542,
-        "move_since_flag_pct": -0.13,
-        "hours_since_flag": 13.0,
+        "move_since_flag_pct": 0.18,
+        "hours_since_flag": 13.5,
+        "decay_state": "fresh"
+      },
+      "binance_listed": false
+    },
+    {
+      "id": "instadapp",
+      "symbol": "FLUID",
+      "name": "Fluid",
+      "price_usd": 1.57,
+      "high_24h_usd": 1.57,
+      "low_24h_usd": 1.4,
+      "change_24h_pct": 10.46168,
+      "change_7d_pct": 5.8746,
+      "volume_24h_usd": 2282069,
+      "market_cap_usd": 131491912,
+      "market_cap_rank": 198,
+      "flags": [
+        "حركة سعرية حادة خلال 24 ساعة (10.5%)",
+        "CHoCH صاعد مبكر — تغيّر هيكلي محتمل قبل أي اختراق مؤكد",
+        "قوة نسبية خفية أثناء التماسك — بتتفوق على BTC وهي ساكنة ظاهريًا"
+      ],
+      "excess_return_24h_vs_btc_pct": 9.48,
+      "indicators": {
+        "rsi14": 80.0,
+        "ema9": 1.54727759,
+        "ema21": 1.52093039,
+        "volume_baseline_avg": 1387338.58,
+        "n_points": 500,
+        "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
+      },
+      "data_quality": {
+        "price": {
+          "tier": 1,
+          "source": "coingecko_simple_price",
+          "confidence": "real"
+        },
+        "rsi14": {
+          "tier": 0,
+          "source": "scan_synthetic_15m_samples",
+          "confidence": "approximate"
+        },
+        "structure_layer2": {
+          "tier": 0,
+          "source": "scan_synthetic_15m_samples",
+          "confidence": "approximate"
+        }
+      },
+      "early_signals": {
+        "structure": {
+          "structure": "downtrend",
+          "signal": "CHoCH_bullish",
+          "last_swing_high": 1.47,
+          "last_swing_low": 1.4
+        },
+        "volatility_squeeze": false,
+        "bullish_rsi_divergence": false,
+        "cluster_rotation_lag": null,
+        "relative_strength_consolidation": true,
+        "flag_pattern": null,
+        "double_bottom": null,
+        "triangle": null
+      },
+      "priority_review": true,
+      "opportunity_lifecycle": {
+        "first_flagged_at": "2026-11-30T03:00:42.436418+00:00",
+        "price_at_first_flag": 1.51,
+        "move_since_flag_pct": 3.97,
+        "hours_since_flag": 6.5,
+        "decay_state": "developing"
+      },
+      "binance_listed": false
+    },
+    {
+      "id": "chain-2",
+      "symbol": "XCN",
+      "name": "Onyxcoin",
+      "price_usd": 0.00321046,
+      "high_24h_usd": 0.00318369,
+      "low_24h_usd": 0.00287876,
+      "change_24h_pct": 11.13118,
+      "change_7d_pct": 4.2319,
+      "volume_24h_usd": 7962538,
+      "market_cap_usd": 127078255,
+      "market_cap_rank": 203,
+      "flags": [
+        "حركة سعرية حادة خلال 24 ساعة (11.1%)",
+        "تفوق واضح على BTC خلال 24 ساعة (11.1% مقابل BTC 1.0%) — حركة مش مجرد بيتا عام للسوق",
+        "قوة نسبية خفية أثناء التماسك — بتتفوق على BTC وهي ساكنة ظاهريًا"
+      ],
+      "excess_return_24h_vs_btc_pct": 10.15,
+      "indicators": {
+        "rsi14": 84.62,
+        "ema9": 0.0031332,
+        "ema21": 0.00307946,
+        "volume_baseline_avg": 4053428.048,
+        "n_points": 500,
+        "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
+      },
+      "data_quality": {
+        "price": {
+          "tier": 1,
+          "source": "coingecko_simple_price",
+          "confidence": "real"
+        },
+        "rsi14": {
+          "tier": 0,
+          "source": "scan_synthetic_15m_samples",
+          "confidence": "approximate"
+        },
+        "structure_layer2": {
+          "tier": 0,
+          "source": "scan_synthetic_15m_samples",
+          "confidence": "approximate"
+        }
+      },
+      "early_signals": {
+        "structure": {
+          "structure": "unclear",
+          "signal": null,
+          "last_swing_high": 0.00308789,
+          "last_swing_low": 0.00290525
+        },
+        "volatility_squeeze": false,
+        "bullish_rsi_divergence": false,
+        "cluster_rotation_lag": null,
+        "relative_strength_consolidation": true,
+        "flag_pattern": null,
+        "double_bottom": null,
+        "triangle": null
+      },
+      "priority_review": true,
+      "opportunity_lifecycle": {
+        "first_flagged_at": "2026-11-30T09:30:42.406153+00:00",
+        "price_at_first_flag": 0.00321046,
+        "move_since_flag_pct": 0.0,
+        "hours_since_flag": 0.0,
         "decay_state": "fresh"
       },
       "binance_listed": false
@@ -670,24 +859,24 @@
       "id": "hyperliquid",
       "symbol": "HYPE",
       "name": "Hyperliquid",
-      "price_usd": 66.4,
+      "price_usd": 66.45,
       "high_24h_usd": 67.7,
       "low_24h_usd": 60.98,
-      "change_24h_pct": 7.07841,
-      "change_7d_pct": 6.3355,
-      "volume_24h_usd": 1046483760,
-      "market_cap_usd": 15780247838,
+      "change_24h_pct": 7.50855,
+      "change_7d_pct": 5.6276,
+      "volume_24h_usd": 1036280791,
+      "market_cap_usd": 15791194531,
       "market_cap_rank": 10,
       "flags": [
         "CHoCH صاعد مبكر — تغيّر هيكلي محتمل قبل أي اختراق مؤكد",
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": 5.63,
+      "excess_return_24h_vs_btc_pct": 6.52,
       "indicators": {
-        "rsi14": 65.39,
-        "ema9": 66.6565084,
-        "ema21": 66.23079654,
-        "volume_baseline_avg": 937828388.09,
+        "rsi14": 61.41,
+        "ema9": 66.61520672,
+        "ema21": 66.25072412,
+        "volume_baseline_avg": 938178939.488,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -727,8 +916,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T03:30:45.892309+00:00",
         "price_at_first_flag": 67.08,
-        "move_since_flag_pct": -1.01,
-        "hours_since_flag": 5.5,
+        "move_since_flag_pct": -0.94,
+        "hours_since_flag": 6.0,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -742,22 +931,22 @@
       "name": "LEO Token",
       "price_usd": 9.16,
       "high_24h_usd": 9.18,
-      "low_24h_usd": 9.1,
-      "change_24h_pct": 0.0878,
-      "change_7d_pct": -0.1017,
-      "volume_24h_usd": 668897,
-      "market_cap_usd": 8425158345,
+      "low_24h_usd": 9.11,
+      "change_24h_pct": 0.23012,
+      "change_7d_pct": 0.0947,
+      "volume_24h_usd": 662283,
+      "market_cap_usd": 8429219376,
       "market_cap_rank": 13,
       "flags": [
         "انضغاط تقلب (Squeeze) — مدى الحركة بيضيق قبل احتمال انفجار",
         "مثلث صاعد — مقاومة 9.18، الهدف بعد الاختراق 9.33"
       ],
-      "excess_return_24h_vs_btc_pct": -1.37,
+      "excess_return_24h_vs_btc_pct": -0.76,
       "indicators": {
         "rsi14": 40.0,
-        "ema9": 9.15940017,
-        "ema21": 9.1620945,
-        "volume_baseline_avg": 790990.858,
+        "ema9": 9.15952014,
+        "ema21": 9.16190409,
+        "volume_baseline_avg": 790206.288,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -802,75 +991,8 @@
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 9.16,
         "move_since_flag_pct": 0.0,
-        "hours_since_flag": 1.0,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
-      },
-      "binance_listed": false
-    },
-    {
-      "id": "monero",
-      "symbol": "XMR",
-      "name": "Monero",
-      "price_usd": 388.81,
-      "high_24h_usd": 439.08,
-      "low_24h_usd": 401.42,
-      "change_24h_pct": -6.6339,
-      "change_7d_pct": -17.5957,
-      "volume_24h_usd": 59023042,
-      "market_cap_usd": 7324352352,
-      "market_cap_rank": 14,
-      "flags": [
-        "تباعد RSI صاعد — زخم الهبوط بيضعف قبل انعكاس السعر",
-        "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
-      ],
-      "excess_return_24h_vs_btc_pct": -8.09,
-      "indicators": {
-        "rsi14": 26.01,
-        "ema9": 404.85946284,
-        "ema21": 408.05246548,
-        "volume_baseline_avg": 135894856.932,
-        "n_points": 500,
-        "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
-      },
-      "data_quality": {
-        "price": {
-          "tier": 1,
-          "source": "coingecko_simple_price",
-          "confidence": "real"
-        },
-        "rsi14": {
-          "tier": 0,
-          "source": "scan_synthetic_15m_samples",
-          "confidence": "approximate"
-        },
-        "structure_layer2": {
-          "tier": 0,
-          "source": "scan_synthetic_15m_samples",
-          "confidence": "approximate"
-        }
-      },
-      "early_signals": {
-        "structure": {
-          "structure": "downtrend",
-          "signal": "BOS_bearish",
-          "last_swing_high": 434.04,
-          "last_swing_low": 402.03
-        },
-        "volatility_squeeze": false,
-        "bullish_rsi_divergence": true,
-        "cluster_rotation_lag": "layer-1",
-        "relative_strength_consolidation": false,
-        "flag_pattern": null,
-        "double_bottom": null,
-        "triangle": null
-      },
-      "priority_review": true,
-      "opportunity_lifecycle": {
-        "first_flagged_at": "2026-11-29T12:00:43.300755+00:00",
-        "price_at_first_flag": 422.13,
-        "move_since_flag_pct": -7.89,
-        "hours_since_flag": 21.0,
-        "decay_state": "decayed"
       },
       "binance_listed": false
     },
@@ -878,24 +1000,24 @@
       "id": "bitcoin-cash",
       "symbol": "BCH",
       "name": "Bitcoin Cash",
-      "price_usd": 210.74,
+      "price_usd": 210.16,
       "high_24h_usd": 215.98,
       "low_24h_usd": 203.27,
-      "change_24h_pct": 2.1912,
-      "change_7d_pct": 5.5263,
-      "volume_24h_usd": 131535128,
-      "market_cap_usd": 4240870962,
+      "change_24h_pct": 2.32657,
+      "change_7d_pct": 5.5694,
+      "volume_24h_usd": 128810267,
+      "market_cap_usd": 4229269057,
       "market_cap_rank": 22,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة",
         "قاع مزدوج قيد التكوّن (لسه محدش كسر خط الرقبة) — خط الرقبة 212.53، الهدف 221.3"
       ],
-      "excess_return_24h_vs_btc_pct": 0.74,
+      "excess_return_24h_vs_btc_pct": 1.34,
       "indicators": {
-        "rsi14": 51.6,
-        "ema9": 210.76219465,
-        "ema21": 210.82519407,
-        "volume_baseline_avg": 112950194.148,
+        "rsi14": 46.67,
+        "ema9": 210.64175572,
+        "ema21": 210.76472188,
+        "volume_baseline_avg": 113018942.238,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -940,8 +1062,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-27T20:00:43.620945+00:00",
         "price_at_first_flag": 206.73,
-        "move_since_flag_pct": 1.94,
-        "hours_since_flag": 61.0,
+        "move_since_flag_pct": 1.66,
+        "hours_since_flag": 61.5,
         "decay_state": "decayed"
       },
       "last_deep_eval": {
@@ -966,24 +1088,24 @@
       "id": "hedera-hashgraph",
       "symbol": "HBAR",
       "name": "Hedera",
-      "price_usd": 0.051861,
+      "price_usd": 0.051595,
       "high_24h_usd": 0.053088,
       "low_24h_usd": 0.050672,
-      "change_24h_pct": 1.29464,
-      "change_7d_pct": -0.6782,
-      "volume_24h_usd": 41773519,
-      "market_cap_usd": 2298870947,
-      "market_cap_rank": 36,
+      "change_24h_pct": 0.85035,
+      "change_7d_pct": -0.8177,
+      "volume_24h_usd": 41876360,
+      "market_cap_usd": 2287091398,
+      "market_cap_rank": 37,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة",
         "مثلث متماثل — مقاومة 0.056368، الهدف بعد الاختراق 0.06389877"
       ],
-      "excess_return_24h_vs_btc_pct": -0.16,
+      "excess_return_24h_vs_btc_pct": -0.14,
       "indicators": {
-        "rsi14": 57.62,
-        "ema9": 0.05182303,
-        "ema21": 0.05183371,
-        "volume_baseline_avg": 52457905.43,
+        "rsi14": 50.69,
+        "ema9": 0.05177743,
+        "ema21": 0.05181201,
+        "volume_baseline_avg": 52437901.398,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -1027,8 +1149,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T04:00:47.857336+00:00",
         "price_at_first_flag": 0.051683,
-        "move_since_flag_pct": 0.34,
-        "hours_since_flag": 5.0,
+        "move_since_flag_pct": -0.17,
+        "hours_since_flag": 5.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -1040,24 +1162,24 @@
       "id": "rain",
       "symbol": "RAIN",
       "name": "Rain",
-      "price_usd": 0.00269468,
+      "price_usd": 0.00260634,
       "high_24h_usd": 0.00390225,
       "low_24h_usd": 0.00195695,
-      "change_24h_pct": 35.85427,
-      "change_7d_pct": -14.2311,
-      "volume_24h_usd": 8041864,
-      "market_cap_usd": 1925104854,
+      "change_24h_pct": 30.41784,
+      "change_7d_pct": -14.8118,
+      "volume_24h_usd": 12858993,
+      "market_cap_usd": 1861995914,
       "market_cap_rank": 44,
       "flags": [
-        "انعكاس صاعد محتمل (35.9% خلال 24 ساعة بعد أسبوع -14.2%)",
-        "تفوق واضح على BTC خلال 24 ساعة (35.9% مقابل BTC 1.5%) — حركة مش مجرد بيتا عام للسوق"
+        "انعكاس صاعد محتمل (30.4% خلال 24 ساعة بعد أسبوع -14.8%)",
+        "تفوق واضح على BTC خلال 24 ساعة (30.4% مقابل BTC 1.0%) — حركة مش مجرد بيتا عام للسوق"
       ],
-      "excess_return_24h_vs_btc_pct": 34.4,
+      "excess_return_24h_vs_btc_pct": 29.43,
       "indicators": {
-        "rsi14": 38.01,
-        "ema9": 0.00288402,
-        "ema21": 0.00290821,
-        "volume_baseline_avg": 9682333.094,
+        "rsi14": 43.81,
+        "ema9": 0.00282848,
+        "ema21": 0.00288077,
+        "volume_baseline_avg": 9681190.412,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -1097,8 +1219,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-21T12:30:38.859072+00:00",
         "price_at_first_flag": 0.0035304,
-        "move_since_flag_pct": -23.67,
-        "hours_since_flag": 212.5,
+        "move_since_flag_pct": -26.17,
+        "hours_since_flag": 213.0,
         "decay_state": "decayed"
       },
       "binance_listed": false
@@ -1107,24 +1229,24 @@
       "id": "just",
       "symbol": "JST",
       "name": "JUST",
-      "price_usd": 0.156962,
-      "high_24h_usd": 0.15718,
-      "low_24h_usd": 0.147692,
-      "change_24h_pct": 6.11473,
-      "change_7d_pct": 7.8051,
-      "volume_24h_usd": 30006201,
-      "market_cap_usd": 1258524152,
+      "price_usd": 0.156827,
+      "high_24h_usd": 0.157288,
+      "low_24h_usd": 0.147945,
+      "change_24h_pct": 5.91782,
+      "change_7d_pct": 7.4348,
+      "volume_24h_usd": 30048700,
+      "market_cap_usd": 1257443274,
       "market_cap_rank": 59,
       "flags": [
         "قوة نسبية خفية أثناء التماسك — بتتفوق على BTC وهي ساكنة ظاهريًا",
         "مثلث صاعد — مقاومة 0.149024، الهدف بعد الاختراق 0.156227"
       ],
-      "excess_return_24h_vs_btc_pct": 4.66,
+      "excess_return_24h_vs_btc_pct": 4.93,
       "indicators": {
-        "rsi14": 70.79,
-        "ema9": 0.156155,
-        "ema21": 0.15485136,
-        "volume_baseline_avg": 25580982.924,
+        "rsi14": 67.19,
+        "ema9": 0.1562894,
+        "ema21": 0.15503097,
+        "volume_baseline_avg": 25593923.86,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -1168,8 +1290,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T03:00:42.436418+00:00",
         "price_at_first_flag": 0.154633,
-        "move_since_flag_pct": 1.51,
-        "hours_since_flag": 6.0,
+        "move_since_flag_pct": 1.42,
+        "hours_since_flag": 6.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -1178,27 +1300,103 @@
       "binance_liquidity_ok": true
     },
     {
+      "id": "pieverse",
+      "symbol": "PIEVERSE",
+      "name": "Pieverse",
+      "price_usd": 3.92,
+      "high_24h_usd": 4.39,
+      "low_24h_usd": 3.71,
+      "change_24h_pct": 2.74524,
+      "change_7d_pct": 13.9993,
+      "volume_24h_usd": 36002483,
+      "market_cap_usd": 1075888186,
+      "market_cap_rank": 65,
+      "flags": [
+        "قاع مزدوج قيد التكوّن (لسه محدش كسر خط الرقبة) — خط الرقبة 3.94، الهدف 4.17",
+        "مثلث متماثل — مقاومة 4.25، الهدف بعد الاختراق 4.85"
+      ],
+      "excess_return_24h_vs_btc_pct": 1.76,
+      "indicators": {
+        "rsi14": 57.01,
+        "ema9": 4.0078792,
+        "ema21": 3.9375845,
+        "volume_baseline_avg": 89104523.422,
+        "n_points": 500,
+        "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
+      },
+      "data_quality": {
+        "price": {
+          "tier": 1,
+          "source": "coingecko_simple_price",
+          "confidence": "real"
+        },
+        "rsi14": {
+          "tier": 0,
+          "source": "scan_synthetic_15m_samples",
+          "confidence": "approximate"
+        },
+        "structure_layer2": {
+          "tier": 0,
+          "source": "scan_synthetic_15m_samples",
+          "confidence": "approximate"
+        }
+      },
+      "early_signals": {
+        "structure": {
+          "structure": "unclear",
+          "signal": null,
+          "last_swing_high": 3.94,
+          "last_swing_low": 3.72
+        },
+        "volatility_squeeze": false,
+        "bullish_rsi_divergence": false,
+        "cluster_rotation_lag": null,
+        "relative_strength_consolidation": false,
+        "flag_pattern": null,
+        "double_bottom": {
+          "lower_low": 3.71,
+          "neckline": 3.94,
+          "target_price": 4.17,
+          "confirmed": false
+        },
+        "triangle": {
+          "pattern": "symmetrical_triangle",
+          "resistance_level": 4.25,
+          "target_price": 4.85
+        }
+      },
+      "priority_review": true,
+      "opportunity_lifecycle": {
+        "first_flagged_at": "2026-11-29T14:00:42.925594+00:00",
+        "price_at_first_flag": 3.86,
+        "move_since_flag_pct": 1.55,
+        "hours_since_flag": 19.5,
+        "decay_state": "fresh"
+      },
+      "binance_listed": false
+    },
+    {
       "id": "xdce-crowd-sale",
       "symbol": "XDC",
       "name": "XDC Network",
-      "price_usd": 0.02503731,
+      "price_usd": 0.0249709,
       "high_24h_usd": 0.02549878,
       "low_24h_usd": 0.02469699,
-      "change_24h_pct": -0.26805,
-      "change_7d_pct": -8.2488,
-      "volume_24h_usd": 6120786,
-      "market_cap_usd": 499411397,
+      "change_24h_pct": -0.52019,
+      "change_7d_pct": -7.2273,
+      "volume_24h_usd": 7532524,
+      "market_cap_usd": 498086859,
       "market_cap_rank": 94,
       "flags": [
         "تباعد RSI صاعد — زخم الهبوط بيضعف قبل انعكاس السعر",
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": -1.72,
+      "excess_return_24h_vs_btc_pct": -1.51,
       "indicators": {
-        "rsi14": 50.55,
-        "ema9": 0.02519123,
-        "ema21": 0.02517854,
-        "volume_baseline_avg": 7855866.294,
+        "rsi14": 56.07,
+        "ema9": 0.02514716,
+        "ema21": 0.02515966,
+        "volume_baseline_avg": 7844348.836,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -1238,79 +1436,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-29T16:00:43.395760+00:00",
         "price_at_first_flag": 0.02540185,
-        "move_since_flag_pct": -1.44,
-        "hours_since_flag": 17.0,
-        "decay_state": "fresh"
-      },
-      "binance_listed": false
-    },
-    {
-      "id": "beldex",
-      "symbol": "BDX",
-      "name": "Beldex",
-      "price_usd": 0.062454,
-      "high_24h_usd": 0.064,
-      "low_24h_usd": 0.057509,
-      "change_24h_pct": 7.72221,
-      "change_7d_pct": -13.4463,
-      "volume_24h_usd": 8655560,
-      "market_cap_usd": 491648067,
-      "market_cap_rank": 96,
-      "flags": [
-        "انعكاس صاعد محتمل (7.7% خلال 24 ساعة بعد أسبوع -13.4%)",
-        "مثلث صاعد — مقاومة 0.064381، الهدف بعد الاختراق 0.075669"
-      ],
-      "excess_return_24h_vs_btc_pct": 6.27,
-      "indicators": {
-        "rsi14": 45.5,
-        "ema9": 0.06222205,
-        "ema21": 0.06200169,
-        "volume_baseline_avg": 7689312.99,
-        "n_points": 500,
-        "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
-      },
-      "data_quality": {
-        "price": {
-          "tier": 1,
-          "source": "coingecko_simple_price",
-          "confidence": "real"
-        },
-        "rsi14": {
-          "tier": 0,
-          "source": "scan_synthetic_15m_samples",
-          "confidence": "approximate"
-        },
-        "structure_layer2": {
-          "tier": 0,
-          "source": "scan_synthetic_15m_samples",
-          "confidence": "approximate"
-        }
-      },
-      "early_signals": {
-        "structure": {
-          "structure": "unclear",
-          "signal": null,
-          "last_swing_high": 0.063808,
-          "last_swing_low": 0.059009
-        },
-        "volatility_squeeze": false,
-        "bullish_rsi_divergence": false,
-        "cluster_rotation_lag": null,
-        "relative_strength_consolidation": false,
-        "flag_pattern": null,
-        "double_bottom": null,
-        "triangle": {
-          "pattern": "ascending_triangle",
-          "resistance_level": 0.064381,
-          "target_price": 0.075669
-        }
-      },
-      "priority_review": true,
-      "opportunity_lifecycle": {
-        "first_flagged_at": "2026-11-30T01:00:50.058406+00:00",
-        "price_at_first_flag": 0.061149,
-        "move_since_flag_pct": 2.13,
-        "hours_since_flag": 8.0,
+        "move_since_flag_pct": -1.7,
+        "hours_since_flag": 17.5,
         "decay_state": "fresh"
       },
       "binance_listed": false
@@ -1319,24 +1446,24 @@
       "id": "stable-2",
       "symbol": "STABLE",
       "name": "​​Stable",
-      "price_usd": 0.02403346,
+      "price_usd": 0.0239687,
       "high_24h_usd": 0.02426803,
       "low_24h_usd": 0.02317994,
-      "change_24h_pct": 1.10642,
-      "change_7d_pct": 6.9357,
-      "volume_24h_usd": 3520337,
-      "market_cap_usd": 432575762,
+      "change_24h_pct": 1.01295,
+      "change_7d_pct": 7.448,
+      "volume_24h_usd": 3525294,
+      "market_cap_usd": 431410179,
       "market_cap_rank": 104,
       "flags": [
         "انضغاط تقلب (Squeeze) — مدى الحركة بيضيق قبل احتمال انفجار",
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": -0.35,
+      "excess_return_24h_vs_btc_pct": 0.03,
       "indicators": {
-        "rsi14": 47.51,
-        "ema9": 0.02405881,
-        "ema21": 0.02402445,
-        "volume_baseline_avg": 5642562.572,
+        "rsi14": 46.08,
+        "ema9": 0.02404079,
+        "ema21": 0.02401938,
+        "volume_baseline_avg": 5635595.678,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -1376,8 +1503,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-29T16:00:43.395760+00:00",
         "price_at_first_flag": 0.02378688,
-        "move_since_flag_pct": 1.04,
-        "hours_since_flag": 17.0,
+        "move_since_flag_pct": 0.76,
+        "hours_since_flag": 17.5,
         "decay_state": "fresh"
       },
       "binance_listed": false
@@ -1386,24 +1513,24 @@
       "id": "vechain",
       "symbol": "VET",
       "name": "VeChain",
-      "price_usd": 0.0046131,
+      "price_usd": 0.00459353,
       "high_24h_usd": 0.0047122,
       "low_24h_usd": 0.00453387,
-      "change_24h_pct": 0.1535,
-      "change_7d_pct": -1.4688,
-      "volume_24h_usd": 3837589,
-      "market_cap_usd": 396657399,
+      "change_24h_pct": -0.34021,
+      "change_7d_pct": -1.7136,
+      "volume_24h_usd": 3797454,
+      "market_cap_usd": 394975186,
       "market_cap_rank": 107,
       "flags": [
         "تباعد RSI صاعد — زخم الهبوط بيضعف قبل انعكاس السعر",
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": -1.3,
+      "excess_return_24h_vs_btc_pct": -1.33,
       "indicators": {
-        "rsi14": 44.7,
-        "ema9": 0.00461454,
-        "ema21": 0.00461951,
-        "volume_baseline_avg": 6430461.818,
+        "rsi14": 45.88,
+        "ema9": 0.00461033,
+        "ema21": 0.00461715,
+        "volume_baseline_avg": 6425162.38,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -1443,8 +1570,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T04:00:47.857336+00:00",
         "price_at_first_flag": 0.00464107,
-        "move_since_flag_pct": -0.6,
-        "hours_since_flag": 5.0,
+        "move_since_flag_pct": -1.02,
+        "hours_since_flag": 5.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -1453,110 +1580,27 @@
       "binance_liquidity_ok": false
     },
     {
-      "id": "gnosis",
-      "symbol": "GNO",
-      "name": "Gnosis",
-      "price_usd": 88.92,
-      "high_24h_usd": 92.53,
-      "low_24h_usd": 80.4,
-      "change_24h_pct": 10.57013,
-      "change_7d_pct": 0.4883,
-      "volume_24h_usd": 1767201,
-      "market_cap_usd": 234722752,
-      "market_cap_rank": 141,
-      "flags": [
-        "حركة سعرية حادة خلال 24 ساعة (10.6%)",
-        "CHoCH صاعد مبكر — تغيّر هيكلي محتمل قبل أي اختراق مؤكد"
-      ],
-      "excess_return_24h_vs_btc_pct": 9.12,
-      "indicators": {
-        "rsi14": 49.0,
-        "ema9": 89.26429069,
-        "ema21": 88.75157164,
-        "volume_baseline_avg": 744338.38,
-        "n_points": 500,
-        "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
-      },
-      "data_quality": {
-        "price": {
-          "tier": 1,
-          "source": "coingecko_simple_price",
-          "confidence": "real"
-        },
-        "rsi14": {
-          "tier": 0,
-          "source": "scan_synthetic_15m_samples",
-          "confidence": "approximate"
-        },
-        "structure_layer2": {
-          "tier": 0,
-          "source": "scan_synthetic_15m_samples",
-          "confidence": "approximate"
-        }
-      },
-      "early_signals": {
-        "structure": {
-          "structure": "downtrend",
-          "signal": "CHoCH_bullish",
-          "last_swing_high": 87.86,
-          "last_swing_low": 80.45
-        },
-        "volatility_squeeze": false,
-        "bullish_rsi_divergence": false,
-        "cluster_rotation_lag": null,
-        "relative_strength_consolidation": false,
-        "flag_pattern": null,
-        "double_bottom": null,
-        "triangle": null
-      },
-      "priority_review": true,
-      "opportunity_lifecycle": {
-        "first_flagged_at": "2026-11-30T00:00:50.599013+00:00",
-        "price_at_first_flag": 88.72,
-        "move_since_flag_pct": 0.23,
-        "hours_since_flag": 9.0,
-        "decay_state": "fresh"
-      },
-      "last_deep_eval": {
-        "confidence_score": 20,
-        "signal_quality": "beta_driven_or_cluster",
-        "funnel_stage": "shortlist_10",
-        "breakout_signal": false,
-        "extension_continuation_signal": false,
-        "pullback_entry_signal": false,
-        "trendline_break_confirmed_signal": false,
-        "trend_following_eligible": false,
-        "score_streak": 0,
-        "escalation_strength": null,
-        "evaluated_at": "2026-11-30T00:01:03.295662+00:00"
-      },
-      "binance_listed": true,
-      "binance_spread_pct": 0.4961,
-      "binance_quote_volume_24h": 174059,
-      "binance_liquidity_ok": false
-    },
-    {
       "id": "olympus",
       "symbol": "OHM",
       "name": "Olympus",
-      "price_usd": 14.62,
+      "price_usd": 14.56,
       "high_24h_usd": 14.65,
       "low_24h_usd": 13.5,
-      "change_24h_pct": 3.37934,
-      "change_7d_pct": -4.2613,
-      "volume_24h_usd": 420715,
-      "market_cap_usd": 218140116,
-      "market_cap_rank": 146,
+      "change_24h_pct": 3.52224,
+      "change_7d_pct": -3.6867,
+      "volume_24h_usd": 401243,
+      "market_cap_usd": 217241810,
+      "market_cap_rank": 147,
       "flags": [
-        "نشاط تداول غير عادي مقارنة بمتوسط العملة نفسها (x3.5)",
+        "نشاط تداول غير عادي مقارنة بمتوسط العملة نفسها (x3.3)",
         "CHoCH صاعد مبكر — تغيّر هيكلي محتمل قبل أي اختراق مؤكد"
       ],
-      "excess_return_24h_vs_btc_pct": 1.93,
+      "excess_return_24h_vs_btc_pct": 2.54,
       "indicators": {
-        "rsi14": 68.75,
-        "ema9": 14.51564926,
-        "ema21": 14.40041046,
-        "volume_baseline_avg": 121935.19207999998,
+        "rsi14": 68.04,
+        "ema9": 14.52451941,
+        "ema21": 14.4149186,
+        "volume_baseline_avg": 122602.19807999999,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -1596,8 +1640,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T01:30:43.096713+00:00",
         "price_at_first_flag": 14.34,
-        "move_since_flag_pct": 1.95,
-        "hours_since_flag": 7.5,
+        "move_since_flag_pct": 1.53,
+        "hours_since_flag": 8.0,
         "decay_state": "fresh"
       },
       "binance_listed": false
@@ -1606,24 +1650,24 @@
       "id": "sentient",
       "symbol": "SENT",
       "name": "Sentient",
-      "price_usd": 0.02373589,
+      "price_usd": 0.02378777,
       "high_24h_usd": 0.02628196,
-      "low_24h_usd": 0.0237038,
-      "change_24h_pct": -7.16689,
-      "change_7d_pct": 26.9052,
-      "volume_24h_usd": 17045526,
-      "market_cap_usd": 171797564,
-      "market_cap_rank": 168,
+      "low_24h_usd": 0.02365799,
+      "change_24h_pct": -5.50825,
+      "change_7d_pct": 26.0632,
+      "volume_24h_usd": 16043376,
+      "market_cap_usd": 172173094,
+      "market_cap_rank": 167,
       "flags": [
-        "انعكاس هابط محتمل (-7.2% خلال 24 ساعة بعد أسبوع 26.9%)",
-        "حركة سعرية حادة خلال 7 أيام (26.9%)"
+        "انعكاس هابط محتمل (-5.5% خلال 24 ساعة بعد أسبوع 26.1%)",
+        "حركة سعرية حادة خلال 7 أيام (26.1%)"
       ],
-      "excess_return_24h_vs_btc_pct": -8.62,
+      "excess_return_24h_vs_btc_pct": -6.49,
       "indicators": {
-        "rsi14": 23.04,
-        "ema9": 0.0241927,
-        "ema21": 0.02440301,
-        "volume_baseline_avg": 15154091.04,
+        "rsi14": 26.47,
+        "ema9": 0.02411172,
+        "ema21": 0.02434708,
+        "volume_baseline_avg": 15055417.32,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -1663,8 +1707,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-28T22:30:39.454036+00:00",
         "price_at_first_flag": 0.02487019,
-        "move_since_flag_pct": -4.56,
-        "hours_since_flag": 34.5,
+        "move_since_flag_pct": -4.35,
+        "hours_since_flag": 35.0,
         "decay_state": "developing"
       },
       "binance_listed": true,
@@ -1676,24 +1720,24 @@
       "id": "geodnet",
       "symbol": "GEOD",
       "name": "Geodnet",
-      "price_usd": 0.20761,
+      "price_usd": 0.209828,
       "high_24h_usd": 0.234593,
       "low_24h_usd": 0.173618,
-      "change_24h_pct": 11.15173,
-      "change_7d_pct": 10.3379,
-      "volume_24h_usd": 6344164,
-      "market_cap_usd": 156394302,
-      "market_cap_rank": 178,
+      "change_24h_pct": 10.24276,
+      "change_7d_pct": 15.7032,
+      "volume_24h_usd": 27196866,
+      "market_cap_usd": 158044426,
+      "market_cap_rank": 177,
       "flags": [
-        "حركة سعرية حادة خلال 24 ساعة (11.2%)",
-        "نشاط تداول غير عادي مقارنة بمتوسط العملة نفسها (x2.5)"
+        "حركة سعرية حادة خلال 24 ساعة (10.2%)",
+        "نشاط تداول غير عادي مقارنة بمتوسط العملة نفسها (x10.7)"
       ],
-      "excess_return_24h_vs_btc_pct": 9.7,
+      "excess_return_24h_vs_btc_pct": 9.26,
       "indicators": {
-        "rsi14": 61.99,
-        "ema9": 0.20219072,
-        "ema21": 0.19672641,
-        "volume_baseline_avg": 2487941.508,
+        "rsi14": 66.11,
+        "ema9": 0.20371817,
+        "ema21": 0.19791747,
+        "volume_baseline_avg": 2540502.378,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -1733,9 +1777,9 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T01:00:50.058406+00:00",
         "price_at_first_flag": 0.19601,
-        "move_since_flag_pct": 5.92,
-        "hours_since_flag": 8.0,
-        "decay_state": "developing"
+        "move_since_flag_pct": 7.05,
+        "hours_since_flag": 8.5,
+        "decay_state": "decayed"
       },
       "binance_listed": false
     },
@@ -1743,24 +1787,24 @@
       "id": "iota",
       "symbol": "IOTA",
       "name": "IOTA",
-      "price_usd": 0.03167314,
+      "price_usd": 0.03146691,
       "high_24h_usd": 0.03207721,
       "low_24h_usd": 0.03064938,
-      "change_24h_pct": 0.64175,
-      "change_7d_pct": 3.006,
-      "volume_24h_usd": 3726344,
-      "market_cap_usd": 150992228,
-      "market_cap_rank": 182,
+      "change_24h_pct": 0.57905,
+      "change_7d_pct": 2.697,
+      "volume_24h_usd": 3705319,
+      "market_cap_usd": 150033163,
+      "market_cap_rank": 181,
       "flags": [
         "تباعد RSI صاعد — زخم الهبوط بيضعف قبل انعكاس السعر",
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": -0.81,
+      "excess_return_24h_vs_btc_pct": -0.41,
       "indicators": {
-        "rsi14": 60.61,
-        "ema9": 0.03168911,
-        "ema21": 0.03158743,
-        "volume_baseline_avg": 4044140.544,
+        "rsi14": 56.2,
+        "ema9": 0.03164467,
+        "ema21": 0.03157648,
+        "volume_baseline_avg": 4041428.426,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -1800,8 +1844,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T04:00:47.857336+00:00",
         "price_at_first_flag": 0.03167495,
-        "move_since_flag_pct": -0.01,
-        "hours_since_flag": 5.0,
+        "move_since_flag_pct": -0.66,
+        "hours_since_flag": 5.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -1810,94 +1854,27 @@
       "binance_liquidity_ok": false
     },
     {
-      "id": "instadapp",
-      "symbol": "FLUID",
-      "name": "Fluid",
-      "price_usd": 1.56,
-      "high_24h_usd": 1.57,
-      "low_24h_usd": 1.4,
-      "change_24h_pct": 8.69665,
-      "change_7d_pct": 3.6781,
-      "volume_24h_usd": 2189762,
-      "market_cap_usd": 130175523,
-      "market_cap_rank": 199,
-      "flags": [
-        "حركة سعرية حادة خلال 24 ساعة (8.7%)",
-        "CHoCH صاعد مبكر — تغيّر هيكلي محتمل قبل أي اختراق مؤكد"
-      ],
-      "excess_return_24h_vs_btc_pct": 7.24,
-      "indicators": {
-        "rsi14": 80.0,
-        "ema9": 1.54159699,
-        "ema21": 1.51602342,
-        "volume_baseline_avg": 1385660.034,
-        "n_points": 500,
-        "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
-      },
-      "data_quality": {
-        "price": {
-          "tier": 1,
-          "source": "coingecko_simple_price",
-          "confidence": "real"
-        },
-        "rsi14": {
-          "tier": 0,
-          "source": "scan_synthetic_15m_samples",
-          "confidence": "approximate"
-        },
-        "structure_layer2": {
-          "tier": 0,
-          "source": "scan_synthetic_15m_samples",
-          "confidence": "approximate"
-        }
-      },
-      "early_signals": {
-        "structure": {
-          "structure": "downtrend",
-          "signal": "CHoCH_bullish",
-          "last_swing_high": 1.47,
-          "last_swing_low": 1.4
-        },
-        "volatility_squeeze": false,
-        "bullish_rsi_divergence": false,
-        "cluster_rotation_lag": null,
-        "relative_strength_consolidation": false,
-        "flag_pattern": null,
-        "double_bottom": null,
-        "triangle": null
-      },
-      "priority_review": true,
-      "opportunity_lifecycle": {
-        "first_flagged_at": "2026-11-30T03:00:42.436418+00:00",
-        "price_at_first_flag": 1.51,
-        "move_since_flag_pct": 3.31,
-        "hours_since_flag": 6.0,
-        "decay_state": "developing"
-      },
-      "binance_listed": false
-    },
-    {
       "id": "build-on",
       "symbol": "B",
       "name": "BUILDon",
-      "price_usd": 0.09726,
+      "price_usd": 0.098069,
       "high_24h_usd": 0.101334,
       "low_24h_usd": 0.088096,
-      "change_24h_pct": 8.39651,
-      "change_7d_pct": 8.3934,
-      "volume_24h_usd": 4576140,
-      "market_cap_usd": 97259887,
-      "market_cap_rank": 243,
+      "change_24h_pct": 9.44103,
+      "change_7d_pct": 8.4549,
+      "volume_24h_usd": 4664333,
+      "market_cap_usd": 98069246,
+      "market_cap_rank": 242,
       "flags": [
-        "حركة سعرية حادة خلال 24 ساعة (8.4%)",
+        "حركة سعرية حادة خلال 24 ساعة (9.4%)",
         "CHoCH صاعد مبكر — تغيّر هيكلي محتمل قبل أي اختراق مؤكد"
       ],
-      "excess_return_24h_vs_btc_pct": 6.94,
+      "excess_return_24h_vs_btc_pct": 8.46,
       "indicators": {
-        "rsi14": 59.81,
-        "ema9": 0.09774224,
-        "ema21": 0.09674295,
-        "volume_baseline_avg": 3653875.454,
+        "rsi14": 61.76,
+        "ema9": 0.09780759,
+        "ema21": 0.0968635,
+        "volume_baseline_avg": 3656587.186,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -1937,35 +1914,35 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T03:00:42.436418+00:00",
         "price_at_first_flag": 0.095242,
-        "move_since_flag_pct": 2.12,
-        "hours_since_flag": 6.0,
+        "move_since_flag_pct": 2.97,
+        "hours_since_flag": 6.5,
         "decay_state": "fresh"
       },
       "binance_listed": false
     },
     {
-      "id": "bc-token",
-      "symbol": "BC",
-      "name": "BCGame Coin",
-      "price_usd": 0.02851691,
-      "high_24h_usd": 0.03346448,
-      "low_24h_usd": 0.02943034,
-      "change_24h_pct": -13.30295,
-      "change_7d_pct": -21.4173,
-      "volume_24h_usd": 157528,
-      "market_cap_usd": 91563834,
+      "id": "impossible-cloud-network-token",
+      "symbol": "ICNT",
+      "name": "Impossible Cloud Network Token",
+      "price_usd": 0.362005,
+      "high_24h_usd": 0.353046,
+      "low_24h_usd": 0.290011,
+      "change_24h_pct": 18.38457,
+      "change_7d_pct": -2.1404,
+      "volume_24h_usd": 14624288,
+      "market_cap_usd": 91589362,
       "market_cap_rank": 247,
       "flags": [
-        "حركة سعرية حادة خلال 24 ساعة (-13.3%)",
-        "حركة سعرية حادة خلال 7 أيام (-21.4%)"
+        "حركة سعرية حادة خلال 24 ساعة (18.4%)",
+        "تفوق واضح على BTC خلال 24 ساعة (18.4% مقابل BTC 1.0%) — حركة مش مجرد بيتا عام للسوق"
       ],
-      "excess_return_24h_vs_btc_pct": -14.76,
+      "excess_return_24h_vs_btc_pct": 17.4,
       "indicators": {
-        "rsi14": 16.49,
-        "ema9": 0.03009826,
-        "ema21": 0.03106771,
-        "volume_baseline_avg": 132338.662,
-        "n_points": 500,
+        "rsi14": 48.62,
+        "ema9": 0.36525982,
+        "ema21": 0.36957161,
+        "volume_baseline_avg": 24700059.239583332,
+        "n_points": 96,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
       "data_quality": {
@@ -1986,12 +1963,7 @@
         }
       },
       "early_signals": {
-        "structure": {
-          "structure": "unclear",
-          "signal": null,
-          "last_swing_high": 0.03340455,
-          "last_swing_low": 0.03284815
-        },
+        "structure": null,
         "volatility_squeeze": false,
         "bullish_rsi_divergence": false,
         "cluster_rotation_lag": null,
@@ -2002,10 +1974,10 @@
       },
       "priority_review": false,
       "opportunity_lifecycle": {
-        "first_flagged_at": "2026-11-30T07:30:41.935559+00:00",
-        "price_at_first_flag": 0.03056135,
-        "move_since_flag_pct": -6.69,
-        "hours_since_flag": 1.5,
+        "first_flagged_at": "2026-11-19T10:00:48.731562+00:00",
+        "price_at_first_flag": 0.408667,
+        "move_since_flag_pct": -11.42,
+        "hours_since_flag": 263.5,
         "decay_state": "decayed"
       },
       "binance_listed": false
@@ -2014,23 +1986,23 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price_usd": 59521,
+      "price_usd": 59255,
       "high_24h_usd": 60870,
       "low_24h_usd": 58319,
-      "change_24h_pct": 1.45301,
+      "change_24h_pct": 0.98548,
       "change_7d_pct": -3.0571,
-      "volume_24h_usd": 25814605964,
-      "market_cap_usd": 1197649297935,
+      "volume_24h_usd": 25757941263,
+      "market_cap_usd": 1192091419325,
       "market_cap_rank": 1,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
       "excess_return_24h_vs_btc_pct": 0.0,
       "indicators": {
-        "rsi14": 40.89,
-        "ema9": 59805.53722322,
-        "ema21": 59903.72863964,
-        "volume_baseline_avg": 33589700894.132,
+        "rsi14": 32.46,
+        "ema9": 59695.42977858,
+        "ema21": 59844.75330876,
+        "volume_baseline_avg": 33574865261.236,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -2070,8 +2042,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 59652,
-        "move_since_flag_pct": -0.22,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": -0.67,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -2083,23 +2055,23 @@
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price_usd": 1657.7,
+      "price_usd": 1652.51,
       "high_24h_usd": 1687.71,
       "low_24h_usd": 1605.39,
-      "change_24h_pct": 2.04454,
+      "change_24h_pct": 1.88347,
       "change_7d_pct": -3.6654,
-      "volume_24h_usd": 9197018454,
-      "market_cap_usd": 202750396276,
+      "volume_24h_usd": 9173318582,
+      "market_cap_usd": 202045240772,
       "market_cap_rank": 2,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": 0.59,
+      "excess_return_24h_vs_btc_pct": 0.9,
       "indicators": {
-        "rsi14": 54.54,
-        "ema9": 1664.71080356,
-        "ema21": 1663.37570218,
-        "volume_baseline_avg": 11853336090.424,
+        "rsi14": 46.88,
+        "ema9": 1662.27064284,
+        "ema21": 1662.38791107,
+        "volume_baseline_avg": 11850163429.928,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -2139,8 +2111,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 1663.2,
-        "move_since_flag_pct": -0.33,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": -0.64,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -2152,23 +2124,23 @@
       "id": "binancecoin",
       "symbol": "BNB",
       "name": "BNB",
-      "price_usd": 552.55,
+      "price_usd": 551.24,
       "high_24h_usd": 561.11,
       "low_24h_usd": 540.67,
-      "change_24h_pct": 1.19112,
-      "change_7d_pct": -0.396,
-      "volume_24h_usd": 618265043,
-      "market_cap_usd": 72666105547,
+      "change_24h_pct": 1.05261,
+      "change_7d_pct": -0.7055,
+      "volume_24h_usd": 623693498,
+      "market_cap_usd": 72492819037,
       "market_cap_rank": 4,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": -0.26,
+      "excess_return_24h_vs_btc_pct": 0.07,
       "indicators": {
-        "rsi14": 43.96,
-        "ema9": 554.42890564,
-        "ema21": 554.61979841,
-        "volume_baseline_avg": 638502833.812,
+        "rsi14": 37.59,
+        "ema9": 553.79112451,
+        "ema21": 554.31254401,
+        "volume_baseline_avg": 638635792.392,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -2208,8 +2180,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 554.68,
-        "move_since_flag_pct": -0.38,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": -0.62,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -2221,23 +2193,23 @@
       "id": "ripple",
       "symbol": "XRP",
       "name": "XRP",
-      "price_usd": 0.939928,
+      "price_usd": 0.934093,
       "high_24h_usd": 0.952609,
       "low_24h_usd": 0.914819,
-      "change_24h_pct": 2.09367,
+      "change_24h_pct": 1.63818,
       "change_7d_pct": 0.3802,
-      "volume_24h_usd": 1227554129,
-      "market_cap_usd": 59717201301,
+      "volume_24h_usd": 1222791478,
+      "market_cap_usd": 59330412864,
       "market_cap_rank": 6,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": 0.64,
+      "excess_return_24h_vs_btc_pct": 0.65,
       "indicators": {
-        "rsi14": 60.36,
-        "ema9": 0.94215303,
-        "ema21": 0.94114851,
-        "volume_baseline_avg": 1638066357.366,
+        "rsi14": 45.5,
+        "ema9": 0.94054102,
+        "ema21": 0.9405071,
+        "volume_baseline_avg": 1637175636.296,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -2277,8 +2249,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 0.942835,
-        "move_since_flag_pct": -0.31,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": -0.93,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -2290,23 +2262,23 @@
       "id": "solana",
       "symbol": "SOL",
       "name": "Solana",
-      "price_usd": 71.58,
+      "price_usd": 71.41,
       "high_24h_usd": 72.63,
       "low_24h_usd": 69.18,
-      "change_24h_pct": 2.64111,
+      "change_24h_pct": 2.40369,
       "change_7d_pct": -0.533,
-      "volume_24h_usd": 2173249713,
-      "market_cap_usd": 42431867426,
+      "volume_24h_usd": 2184763087,
+      "market_cap_usd": 42312203232,
       "market_cap_rank": 7,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": 1.19,
+      "excess_return_24h_vs_btc_pct": 1.42,
       "indicators": {
-        "rsi14": 58.67,
-        "ema9": 71.68990618,
-        "ema21": 71.62381537,
-        "volume_baseline_avg": 2651764035.302,
+        "rsi14": 51.96,
+        "ema9": 71.63392494,
+        "ema21": 71.60437761,
+        "volume_baseline_avg": 2651735459.228,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -2346,8 +2318,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 71.67,
-        "move_since_flag_pct": -0.13,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": -0.36,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -2372,9 +2344,9 @@
       ],
       "indicators": {
         "rsi14": 100.0,
-        "ema9": 1.05600124,
-        "ema21": 1.05612726,
-        "volume_baseline_avg": 58452752.874,
+        "ema9": 1.056001,
+        "ema21": 1.05611569,
+        "volume_baseline_avg": 58367003.42,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -2415,7 +2387,7 @@
         "first_flagged_at": "2026-11-29T16:00:43.395760+00:00",
         "price_at_first_flag": 1.056,
         "move_since_flag_pct": 0.0,
-        "hours_since_flag": 17.0,
+        "hours_since_flag": 17.5,
         "decay_state": "fresh"
       },
       "binance_listed": false
@@ -2424,23 +2396,23 @@
       "id": "tron",
       "symbol": "TRX",
       "name": "TRON",
-      "price_usd": 0.296718,
+      "price_usd": 0.297223,
       "high_24h_usd": 0.299933,
-      "low_24h_usd": 0.296735,
-      "change_24h_pct": -1.00118,
-      "change_7d_pct": -2.1644,
-      "volume_24h_usd": 322690272,
-      "market_cap_usd": 28207865596,
+      "low_24h_usd": 0.29663,
+      "change_24h_pct": -0.63351,
+      "change_7d_pct": -2.7557,
+      "volume_24h_usd": 323981937,
+      "market_cap_usd": 28255858968,
       "market_cap_rank": 9,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": -2.45,
+      "excess_return_24h_vs_btc_pct": -1.62,
       "indicators": {
-        "rsi14": 38.73,
-        "ema9": 0.2977959,
-        "ema21": 0.29800093,
-        "volume_baseline_avg": 324174070.336,
+        "rsi14": 44.54,
+        "ema9": 0.29768132,
+        "ema21": 0.29793021,
+        "volume_baseline_avg": 324214794.33,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -2464,7 +2436,7 @@
       "early_signals": {
         "structure": {
           "structure": "downtrend",
-          "signal": "BOS_bearish",
+          "signal": null,
           "last_swing_high": 0.300645,
           "last_swing_low": 0.29695
         },
@@ -2480,8 +2452,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 0.298362,
-        "move_since_flag_pct": -0.55,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": -0.38,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -2493,23 +2465,23 @@
       "id": "zcash",
       "symbol": "ZEC",
       "name": "Zcash",
-      "price_usd": 752.12,
+      "price_usd": 749.42,
       "high_24h_usd": 785.26,
       "low_24h_usd": 691.76,
-      "change_24h_pct": 6.85865,
-      "change_7d_pct": -3.383,
-      "volume_24h_usd": 736566093,
-      "market_cap_usd": 12838255607,
+      "change_24h_pct": 6.57415,
+      "change_7d_pct": -4.6332,
+      "volume_24h_usd": 691230897,
+      "market_cap_usd": 12792222152,
       "market_cap_rank": 11,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": 5.41,
+      "excess_return_24h_vs_btc_pct": 5.59,
       "indicators": {
-        "rsi14": 34.37,
-        "ema9": 758.65570657,
-        "ema21": 756.63863348,
-        "volume_baseline_avg": 805687178.24,
+        "rsi14": 38.44,
+        "ema9": 756.80856526,
+        "ema21": 755.98239408,
+        "volume_baseline_avg": 805505559.248,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -2549,8 +2521,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T01:00:50.058406+00:00",
         "price_at_first_flag": 764.61,
-        "move_since_flag_pct": -1.63,
-        "hours_since_flag": 8.0,
+        "move_since_flag_pct": -1.99,
+        "hours_since_flag": 8.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -2562,23 +2534,23 @@
       "id": "chainlink",
       "symbol": "LINK",
       "name": "Chainlink",
-      "price_usd": 9.05,
+      "price_usd": 9.02,
       "high_24h_usd": 9.35,
       "low_24h_usd": 8.99,
-      "change_24h_pct": -1.3739,
-      "change_7d_pct": 2.3996,
-      "volume_24h_usd": 229970492,
-      "market_cap_usd": 6943059303,
+      "change_24h_pct": -1.59518,
+      "change_7d_pct": 1.4503,
+      "volume_24h_usd": 229735819,
+      "market_cap_usd": 6914263863,
       "market_cap_rank": 16,
       "flags": [
         "قاع مزدوج قيد التكوّن (لسه محدش كسر خط الرقبة) — خط الرقبة 9.33، الهدف 9.66"
       ],
-      "excess_return_24h_vs_btc_pct": -2.83,
+      "excess_return_24h_vs_btc_pct": -2.58,
       "indicators": {
-        "rsi14": 38.46,
-        "ema9": 9.10035052,
-        "ema21": 9.12636645,
-        "volume_baseline_avg": 241945240.302,
+        "rsi14": 32.14,
+        "ema9": 9.08428042,
+        "ema21": 9.11669677,
+        "volume_baseline_avg": 242036453.66,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -2623,8 +2595,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T04:00:47.857336+00:00",
         "price_at_first_flag": 9.19,
-        "move_since_flag_pct": -1.52,
-        "hours_since_flag": 5.0,
+        "move_since_flag_pct": -1.85,
+        "hours_since_flag": 5.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -2636,23 +2608,23 @@
       "id": "cardano",
       "symbol": "ADA",
       "name": "Cardano",
-      "price_usd": 0.143964,
+      "price_usd": 0.143636,
       "high_24h_usd": 0.147163,
       "low_24h_usd": 0.140122,
-      "change_24h_pct": 1.44173,
-      "change_7d_pct": -1.1985,
-      "volume_24h_usd": 205054546,
-      "market_cap_usd": 5410910101,
+      "change_24h_pct": 1.49755,
+      "change_7d_pct": -1.4499,
+      "volume_24h_usd": 204165114,
+      "market_cap_usd": 5398579811,
       "market_cap_rank": 18,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": -0.01,
+      "excess_return_24h_vs_btc_pct": 0.51,
       "indicators": {
-        "rsi14": 52.68,
-        "ema9": 0.14426245,
-        "ema21": 0.14423648,
-        "volume_baseline_avg": 249776513.058,
+        "rsi14": 47.52,
+        "ema9": 0.14413716,
+        "ema21": 0.14418189,
+        "volume_baseline_avg": 249755948.762,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -2692,8 +2664,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 0.1443,
-        "move_since_flag_pct": -0.23,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": -0.46,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -2705,23 +2677,23 @@
       "id": "stellar",
       "symbol": "XLM",
       "name": "Stellar",
-      "price_usd": 0.122538,
+      "price_usd": 0.122512,
       "high_24h_usd": 0.124363,
       "low_24h_usd": 0.120055,
-      "change_24h_pct": 1.02096,
-      "change_7d_pct": -5.0832,
-      "volume_24h_usd": 79376164,
-      "market_cap_usd": 4348737288,
+      "change_24h_pct": 1.06236,
+      "change_7d_pct": -4.9689,
+      "volume_24h_usd": 79636064,
+      "market_cap_usd": 4347840740,
       "market_cap_rank": 20,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": -0.43,
+      "excess_return_24h_vs_btc_pct": 0.08,
       "indicators": {
-        "rsi14": 61.4,
-        "ema9": 0.12220572,
-        "ema21": 0.12217037,
-        "volume_baseline_avg": 111347650.548,
+        "rsi14": 63.64,
+        "ema9": 0.12226697,
+        "ema21": 0.12220143,
+        "volume_baseline_avg": 111244554.808,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -2761,8 +2733,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 0.122043,
-        "move_since_flag_pct": 0.41,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": 0.38,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -2777,20 +2749,20 @@
       "price_usd": 2.99,
       "high_24h_usd": 3.02,
       "low_24h_usd": 2.86,
-      "change_24h_pct": 2.91681,
+      "change_24h_pct": 2.93694,
       "change_7d_pct": -0.7436,
-      "volume_24h_usd": 380563201,
-      "market_cap_usd": 3927831567,
+      "volume_24h_usd": 378742681,
+      "market_cap_usd": 3922452180,
       "market_cap_rank": 23,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": 1.46,
+      "excess_return_24h_vs_btc_pct": 1.95,
       "indicators": {
-        "rsi14": 70.0,
-        "ema9": 2.98739496,
-        "ema21": 2.97817839,
-        "volume_baseline_avg": 500013361.56,
+        "rsi14": 66.67,
+        "ema9": 2.98791597,
+        "ema21": 2.97925309,
+        "volume_baseline_avg": 499696654.3,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -2831,7 +2803,7 @@
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 2.99,
         "move_since_flag_pct": 0.0,
-        "hours_since_flag": 1.0,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -2843,23 +2815,23 @@
       "id": "litecoin",
       "symbol": "LTC",
       "name": "Litecoin",
-      "price_usd": 43.42,
+      "price_usd": 43.43,
       "high_24h_usd": 44.49,
       "low_24h_usd": 42.78,
-      "change_24h_pct": 0.41203,
-      "change_7d_pct": 7.4411,
-      "volume_24h_usd": 154732565,
-      "market_cap_usd": 3381827224,
+      "change_24h_pct": 0.58173,
+      "change_7d_pct": 7.1758,
+      "volume_24h_usd": 154211258,
+      "market_cap_usd": 3382128204,
       "market_cap_rank": 24,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": -1.04,
+      "excess_return_24h_vs_btc_pct": -0.4,
       "indicators": {
-        "rsi14": 48.0,
-        "ema9": 43.51312529,
-        "ema21": 43.54651424,
-        "volume_baseline_avg": 209977508.412,
+        "rsi14": 53.26,
+        "ema9": 43.49650023,
+        "ema21": 43.53592204,
+        "volume_baseline_avg": 209889409.138,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -2899,8 +2871,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 43.58,
-        "move_since_flag_pct": -0.37,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": -0.34,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -2912,23 +2884,23 @@
       "id": "canton-network",
       "symbol": "CC",
       "name": "Canton",
-      "price_usd": 0.074198,
+      "price_usd": 0.074068,
       "high_24h_usd": 0.075397,
       "low_24h_usd": 0.070688,
-      "change_24h_pct": 3.56194,
-      "change_7d_pct": -2.9534,
-      "volume_24h_usd": 10108081,
-      "market_cap_usd": 2978287888,
+      "change_24h_pct": 3.419,
+      "change_7d_pct": -2.9068,
+      "volume_24h_usd": 10109573,
+      "market_cap_usd": 2973044143,
       "market_cap_rank": 25,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": 2.11,
+      "excess_return_24h_vs_btc_pct": 2.43,
       "indicators": {
-        "rsi14": 53.3,
-        "ema9": 0.07414703,
-        "ema21": 0.07401519,
-        "volume_baseline_avg": 9280951.44,
+        "rsi14": 52.9,
+        "ema9": 0.07413122,
+        "ema21": 0.07402,
+        "volume_baseline_avg": 9286213.298,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -2968,8 +2940,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 0.07421,
-        "move_since_flag_pct": -0.02,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": -0.19,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": false
@@ -2978,23 +2950,23 @@
       "id": "avalanche-2",
       "symbol": "AVAX",
       "name": "Avalanche",
-      "price_usd": 6.4,
+      "price_usd": 6.38,
       "high_24h_usd": 6.55,
       "low_24h_usd": 6.26,
-      "change_24h_pct": 1.04557,
+      "change_24h_pct": 0.88018,
       "change_7d_pct": -4.7233,
-      "volume_24h_usd": 131682868,
-      "market_cap_usd": 2857948104,
+      "volume_24h_usd": 131931910,
+      "market_cap_usd": 2852358205,
       "market_cap_rank": 27,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": -0.41,
+      "excess_return_24h_vs_btc_pct": -0.11,
       "indicators": {
-        "rsi14": 57.14,
-        "ema9": 6.4124048,
-        "ema21": 6.41358277,
-        "volume_baseline_avg": 154348330.372,
+        "rsi14": 47.62,
+        "ema9": 6.40592384,
+        "ema21": 6.41052979,
+        "volume_baseline_avg": 154262809.934,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -3034,8 +3006,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 6.41,
-        "move_since_flag_pct": -0.16,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": -0.47,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -3047,23 +3019,23 @@
       "id": "the-open-network",
       "symbol": "GRAM",
       "name": "Gram (prev. Toncoin)",
-      "price_usd": 0.971116,
+      "price_usd": 0.970692,
       "high_24h_usd": 0.986815,
       "low_24h_usd": 0.932731,
-      "change_24h_pct": 2.25907,
-      "change_7d_pct": -1.791,
-      "volume_24h_usd": 35544422,
-      "market_cap_usd": 2817186150,
+      "change_24h_pct": 2.90276,
+      "change_7d_pct": -3.8011,
+      "volume_24h_usd": 34962624,
+      "market_cap_usd": 2815993251,
       "market_cap_rank": 28,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": 0.81,
+      "excess_return_24h_vs_btc_pct": 1.92,
       "indicators": {
-        "rsi14": 39.74,
-        "ema9": 0.97405762,
-        "ema21": 0.97416972,
-        "volume_baseline_avg": 39832293.274,
+        "rsi14": 49.02,
+        "ema9": 0.9733845,
+        "ema21": 0.97385356,
+        "volume_baseline_avg": 39841402.576,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -3103,8 +3075,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 0.975706,
-        "move_since_flag_pct": -0.47,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": -0.51,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -3116,23 +3088,23 @@
       "id": "sui",
       "symbol": "SUI",
       "name": "Sui",
-      "price_usd": 0.655596,
+      "price_usd": 0.652612,
       "high_24h_usd": 0.66999,
       "low_24h_usd": 0.636804,
-      "change_24h_pct": 1.78513,
+      "change_24h_pct": 1.39332,
       "change_7d_pct": -1.6367,
-      "volume_24h_usd": 217578555,
-      "market_cap_usd": 2714111258,
+      "volume_24h_usd": 213388386,
+      "market_cap_usd": 2701190093,
       "market_cap_rank": 31,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": 0.33,
+      "excess_return_24h_vs_btc_pct": 0.41,
       "indicators": {
-        "rsi14": 54.5,
-        "ema9": 0.65676636,
-        "ema21": 0.65665443,
-        "volume_baseline_avg": 285805597.278,
+        "rsi14": 43.89,
+        "ema9": 0.65593549,
+        "ema21": 0.65628694,
+        "volume_baseline_avg": 285749524.576,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -3172,8 +3144,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 0.656973,
-        "move_since_flag_pct": -0.21,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": -0.66,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -3185,23 +3157,23 @@
       "id": "bittensor",
       "symbol": "TAO",
       "name": "Bittensor",
-      "price_usd": 184.11,
+      "price_usd": 183.12,
       "high_24h_usd": 188.26,
       "low_24h_usd": 175.99,
-      "change_24h_pct": 3.0841,
-      "change_7d_pct": -3.5739,
-      "volume_24h_usd": 105534990,
-      "market_cap_usd": 2160180104,
+      "change_24h_pct": 3.03982,
+      "change_7d_pct": -4.225,
+      "volume_24h_usd": 105004226,
+      "market_cap_usd": 2148534726,
       "market_cap_rank": 39,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": 1.63,
+      "excess_return_24h_vs_btc_pct": 2.05,
       "indicators": {
-        "rsi14": 38.34,
-        "ema9": 184.67447995,
-        "ema21": 184.73948301,
-        "volume_baseline_avg": 106438636.728,
+        "rsi14": 33.65,
+        "ema9": 184.36358396,
+        "ema21": 184.59225728,
+        "volume_baseline_avg": 106297579.95,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -3241,8 +3213,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 184.62,
-        "move_since_flag_pct": -0.28,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": -0.81,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -3254,23 +3226,23 @@
       "id": "crypto-com-chain",
       "symbol": "CRO",
       "name": "Cronos",
-      "price_usd": 0.0393467,
+      "price_usd": 0.03903179,
       "high_24h_usd": 0.03999974,
       "low_24h_usd": 0.03827634,
-      "change_24h_pct": 1.37779,
-      "change_7d_pct": -3.7973,
-      "volume_24h_usd": 4406021,
-      "market_cap_usd": 2044854691,
+      "change_24h_pct": 0.84055,
+      "change_7d_pct": -3.2482,
+      "volume_24h_usd": 4350199,
+      "market_cap_usd": 2028493496,
       "market_cap_rank": 42,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": -0.08,
+      "excess_return_24h_vs_btc_pct": -0.14,
       "indicators": {
-        "rsi14": 50.81,
-        "ema9": 0.03948362,
-        "ema21": 0.03945369,
-        "volume_baseline_avg": 5468587.016,
+        "rsi14": 33.42,
+        "ema9": 0.03939325,
+        "ema21": 0.03941534,
+        "volume_baseline_avg": 5461125.944,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -3310,8 +3282,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T02:30:40.244740+00:00",
         "price_at_first_flag": 0.0394529,
-        "move_since_flag_pct": -0.27,
-        "hours_since_flag": 6.5,
+        "move_since_flag_pct": -1.07,
+        "hours_since_flag": 7.0,
         "decay_state": "fresh"
       },
       "binance_listed": false
@@ -3320,23 +3292,23 @@
       "id": "quant-network",
       "symbol": "QNT",
       "name": "Quant",
-      "price_usd": 136.45,
+      "price_usd": 135.74,
       "high_24h_usd": 142.0,
       "low_24h_usd": 133.22,
-      "change_24h_pct": -1.7778,
-      "change_7d_pct": -7.148,
-      "volume_24h_usd": 40225508,
-      "market_cap_usd": 1986137239,
+      "change_24h_pct": -1.98418,
+      "change_7d_pct": -6.0684,
+      "volume_24h_usd": 40650192,
+      "market_cap_usd": 1975915572,
       "market_cap_rank": 43,
       "flags": [
         "تباعد RSI صاعد — زخم الهبوط بيضعف قبل انعكاس السعر"
       ],
-      "excess_return_24h_vs_btc_pct": -3.23,
+      "excess_return_24h_vs_btc_pct": -2.97,
       "indicators": {
-        "rsi14": 49.88,
-        "ema9": 136.89701831,
-        "ema21": 137.19291759,
-        "volume_baseline_avg": 55438291.122,
+        "rsi14": 40.25,
+        "ema9": 136.66561465,
+        "ema21": 137.06083417,
+        "volume_baseline_avg": 55419465.8,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -3376,8 +3348,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T04:00:47.857336+00:00",
         "price_at_first_flag": 136.73,
-        "move_since_flag_pct": -0.2,
-        "hours_since_flag": 5.0,
+        "move_since_flag_pct": -0.72,
+        "hours_since_flag": 5.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -3389,23 +3361,23 @@
       "id": "memecore",
       "symbol": "M",
       "name": "MemeCore",
-      "price_usd": 0.733972,
+      "price_usd": 0.738368,
       "high_24h_usd": 0.785923,
       "low_24h_usd": 0.71876,
-      "change_24h_pct": -1.64608,
-      "change_7d_pct": -2.3738,
-      "volume_24h_usd": 1464149,
-      "market_cap_usd": 1690722771,
+      "change_24h_pct": -1.42088,
+      "change_7d_pct": -3.4739,
+      "volume_24h_usd": 1910052,
+      "market_cap_usd": 1700860135,
       "market_cap_rank": 47,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": -3.1,
+      "excess_return_24h_vs_btc_pct": -2.41,
       "indicators": {
-        "rsi14": 31.35,
-        "ema9": 0.7474712,
-        "ema21": 0.75065447,
-        "volume_baseline_avg": 1344705.35,
+        "rsi14": 30.94,
+        "ema9": 0.74565056,
+        "ema21": 0.74953752,
+        "volume_baseline_avg": 1343898.992,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -3445,8 +3417,74 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 0.749281,
-        "move_since_flag_pct": -2.04,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": -1.46,
+        "hours_since_flag": 1.5,
+        "decay_state": "fresh"
+      },
+      "binance_listed": false
+    },
+    {
+      "id": "mantle",
+      "symbol": "MNT",
+      "name": "Mantle",
+      "price_usd": 0.399509,
+      "high_24h_usd": 0.399792,
+      "low_24h_usd": 0.372439,
+      "change_24h_pct": 4.84948,
+      "change_7d_pct": 1.2604,
+      "volume_24h_usd": 31203747,
+      "market_cap_usd": 1323174660,
+      "market_cap_rank": 56,
+      "flags": [
+        "قوة نسبية خفية أثناء التماسك — بتتفوق على BTC وهي ساكنة ظاهريًا"
+      ],
+      "excess_return_24h_vs_btc_pct": 3.86,
+      "indicators": {
+        "rsi14": 86.41,
+        "ema9": 0.39662886,
+        "ema21": 0.39192152,
+        "volume_baseline_avg": 35404297.55,
+        "n_points": 500,
+        "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
+      },
+      "data_quality": {
+        "price": {
+          "tier": 1,
+          "source": "coingecko_simple_price",
+          "confidence": "real"
+        },
+        "rsi14": {
+          "tier": 0,
+          "source": "scan_synthetic_15m_samples",
+          "confidence": "approximate"
+        },
+        "structure_layer2": {
+          "tier": 0,
+          "source": "scan_synthetic_15m_samples",
+          "confidence": "approximate"
+        }
+      },
+      "early_signals": {
+        "structure": {
+          "structure": "uptrend",
+          "signal": "BOS_bullish",
+          "last_swing_high": 0.396011,
+          "last_swing_low": 0.375705
+        },
+        "volatility_squeeze": false,
+        "bullish_rsi_divergence": false,
+        "cluster_rotation_lag": null,
+        "relative_strength_consolidation": true,
+        "flag_pattern": null,
+        "double_bottom": null,
+        "triangle": null
+      },
+      "priority_review": true,
+      "opportunity_lifecycle": {
+        "first_flagged_at": "2026-11-30T09:30:42.406153+00:00",
+        "price_at_first_flag": 0.399509,
+        "move_since_flag_pct": 0.0,
+        "hours_since_flag": 0.0,
         "decay_state": "fresh"
       },
       "binance_listed": false
@@ -3455,23 +3493,23 @@
       "id": "polkadot",
       "symbol": "DOT",
       "name": "Polkadot",
-      "price_usd": 0.641605,
+      "price_usd": 0.64093,
       "high_24h_usd": 0.646503,
       "low_24h_usd": 0.617494,
-      "change_24h_pct": 2.33044,
-      "change_7d_pct": -5.4522,
-      "volume_24h_usd": 74503099,
-      "market_cap_usd": 1100017244,
-      "market_cap_rank": 64,
+      "change_24h_pct": 2.39106,
+      "change_7d_pct": -4.4568,
+      "volume_24h_usd": 75163970,
+      "market_cap_usd": 1098865656,
+      "market_cap_rank": 63,
       "flags": [
         "تباعد RSI صاعد — زخم الهبوط بيضعف قبل انعكاس السعر"
       ],
-      "excess_return_24h_vs_btc_pct": 0.88,
+      "excess_return_24h_vs_btc_pct": 1.41,
       "indicators": {
-        "rsi14": 78.66,
-        "ema9": 0.63676498,
-        "ema21": 0.63492637,
-        "volume_baseline_avg": 68835074.006,
+        "rsi14": 77.0,
+        "ema9": 0.63759798,
+        "ema21": 0.63547215,
+        "volume_baseline_avg": 68857822.672,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -3511,8 +3549,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T04:00:47.857336+00:00",
         "price_at_first_flag": 0.63358,
-        "move_since_flag_pct": 1.27,
-        "hours_since_flag": 5.0,
+        "move_since_flag_pct": 1.16,
+        "hours_since_flag": 5.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -3524,23 +3562,23 @@
       "id": "internet-computer",
       "symbol": "ICP",
       "name": "Internet Computer",
-      "price_usd": 1.94,
+      "price_usd": 1.93,
       "high_24h_usd": 1.96,
       "low_24h_usd": 1.86,
-      "change_24h_pct": 3.01485,
-      "change_7d_pct": -3.1314,
-      "volume_24h_usd": 26382407,
-      "market_cap_usd": 1086686020,
+      "change_24h_pct": 2.41465,
+      "change_7d_pct": -3.3596,
+      "volume_24h_usd": 26224053,
+      "market_cap_usd": 1077258293,
       "market_cap_rank": 66,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": 1.56,
+      "excess_return_24h_vs_btc_pct": 1.43,
       "indicators": {
-        "rsi14": 75.0,
-        "ema9": 1.94159754,
-        "ema21": 1.93537492,
-        "volume_baseline_avg": 38286021.494,
+        "rsi14": 60.0,
+        "ema9": 1.93927804,
+        "ema21": 1.93488629,
+        "volume_baseline_avg": 38270456.04,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -3580,8 +3618,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 1.95,
-        "move_since_flag_pct": -0.51,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": -1.03,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -3593,23 +3631,23 @@
       "id": "ethereum-classic",
       "symbol": "ETC",
       "name": "Ethereum Classic",
-      "price_usd": 5.72,
+      "price_usd": 5.71,
       "high_24h_usd": 5.81,
       "low_24h_usd": 5.58,
-      "change_24h_pct": 1.78363,
-      "change_7d_pct": -1.2808,
-      "volume_24h_usd": 14875893,
-      "market_cap_usd": 910935809,
+      "change_24h_pct": 1.62173,
+      "change_7d_pct": -1.8402,
+      "volume_24h_usd": 14858569,
+      "market_cap_usd": 908832420,
       "market_cap_rank": 72,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": 0.33,
+      "excess_return_24h_vs_btc_pct": 0.64,
       "indicators": {
-        "rsi14": 50.0,
-        "ema9": 5.72814182,
-        "ema21": 5.72812559,
-        "volume_baseline_avg": 19686607.328,
+        "rsi14": 43.75,
+        "ema9": 5.72451345,
+        "ema21": 5.72647781,
+        "volume_baseline_avg": 19674255.202,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -3649,8 +3687,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 5.73,
-        "move_since_flag_pct": -0.17,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": -0.35,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -3662,23 +3700,23 @@
       "id": "arbitrum",
       "symbol": "ARB",
       "name": "Arbitrum",
-      "price_usd": 0.108619,
+      "price_usd": 0.107828,
       "high_24h_usd": 0.113353,
       "low_24h_usd": 0.107622,
-      "change_24h_pct": -1.3385,
-      "change_7d_pct": -5.9516,
-      "volume_24h_usd": 61457713,
-      "market_cap_usd": 760081863,
+      "change_24h_pct": -1.95313,
+      "change_7d_pct": -5.6487,
+      "volume_24h_usd": 61057493,
+      "market_cap_usd": 754544597,
       "market_cap_rank": 77,
       "flags": [
         "تباعد RSI صاعد — زخم الهبوط بيضعف قبل انعكاس السعر"
       ],
-      "excess_return_24h_vs_btc_pct": -2.79,
+      "excess_return_24h_vs_btc_pct": -2.94,
       "indicators": {
-        "rsi14": 34.91,
-        "ema9": 0.10922299,
-        "ema21": 0.1096491,
-        "volume_baseline_avg": 83322562.496,
+        "rsi14": 33.79,
+        "ema9": 0.10894399,
+        "ema21": 0.10948354,
+        "volume_baseline_avg": 83276635.582,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -3702,7 +3740,7 @@
       "early_signals": {
         "structure": {
           "structure": "downtrend",
-          "signal": null,
+          "signal": "BOS_bearish",
           "last_swing_high": 0.113135,
           "last_swing_low": 0.108125
         },
@@ -3718,8 +3756,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T04:00:47.857336+00:00",
         "price_at_first_flag": 0.110186,
-        "move_since_flag_pct": -1.42,
-        "hours_since_flag": 5.0,
+        "move_since_flag_pct": -2.14,
+        "hours_since_flag": 5.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -3728,92 +3766,26 @@
       "binance_liquidity_ok": true
     },
     {
-      "id": "kaspa",
-      "symbol": "KAS",
-      "name": "Kaspa",
-      "price_usd": 0.02601828,
-      "high_24h_usd": 0.02639138,
-      "low_24h_usd": 0.02529502,
-      "change_24h_pct": 1.78066,
-      "change_7d_pct": -1.7508,
-      "volume_24h_usd": 5685160,
-      "market_cap_usd": 724245748,
-      "market_cap_rank": 79,
-      "flags": [
-        "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
-      ],
-      "excess_return_24h_vs_btc_pct": 0.33,
-      "indicators": {
-        "rsi14": 47.9,
-        "ema9": 0.02605862,
-        "ema21": 0.02605128,
-        "volume_baseline_avg": 7907547.856,
-        "n_points": 500,
-        "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
-      },
-      "data_quality": {
-        "price": {
-          "tier": 1,
-          "source": "coingecko_simple_price",
-          "confidence": "real"
-        },
-        "rsi14": {
-          "tier": 0,
-          "source": "scan_synthetic_15m_samples",
-          "confidence": "approximate"
-        },
-        "structure_layer2": {
-          "tier": 0,
-          "source": "scan_synthetic_15m_samples",
-          "confidence": "approximate"
-        }
-      },
-      "early_signals": {
-        "structure": {
-          "structure": "downtrend",
-          "signal": null,
-          "last_swing_high": 0.0263147,
-          "last_swing_low": 0.02532706
-        },
-        "volatility_squeeze": false,
-        "bullish_rsi_divergence": false,
-        "cluster_rotation_lag": "layer-1",
-        "relative_strength_consolidation": false,
-        "flag_pattern": null,
-        "double_bottom": null,
-        "triangle": null
-      },
-      "priority_review": true,
-      "opportunity_lifecycle": {
-        "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
-        "price_at_first_flag": 0.02600148,
-        "move_since_flag_pct": 0.06,
-        "hours_since_flag": 1.0,
-        "decay_state": "fresh"
-      },
-      "binance_listed": false
-    },
-    {
       "id": "gatechain-token",
       "symbol": "GT",
       "name": "Gate",
-      "price_usd": 6.92,
-      "high_24h_usd": 6.94,
+      "price_usd": 6.9,
+      "high_24h_usd": 6.95,
       "low_24h_usd": 6.74,
-      "change_24h_pct": 1.21452,
-      "change_7d_pct": 1.2804,
-      "volume_24h_usd": 2969851,
-      "market_cap_usd": 724190951,
-      "market_cap_rank": 78,
+      "change_24h_pct": 1.59462,
+      "change_7d_pct": 2.8458,
+      "volume_24h_usd": 1356230,
+      "market_cap_usd": 722834252,
+      "market_cap_rank": 79,
       "flags": [
         "تباعد RSI صاعد — زخم الهبوط بيضعف قبل انعكاس السعر"
       ],
-      "excess_return_24h_vs_btc_pct": -0.24,
+      "excess_return_24h_vs_btc_pct": 0.61,
       "indicators": {
-        "rsi14": 66.67,
-        "ema9": 6.88099592,
-        "ema21": 6.86939617,
-        "volume_baseline_avg": 4868851.334,
+        "rsi14": 59.09,
+        "ema9": 6.88479673,
+        "ema21": 6.87217834,
+        "volume_baseline_avg": 4862818.332,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -3853,9 +3825,75 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-29T04:00:49.073619+00:00",
         "price_at_first_flag": 6.77,
-        "move_since_flag_pct": 2.22,
-        "hours_since_flag": 29.0,
+        "move_since_flag_pct": 1.92,
+        "hours_since_flag": 29.5,
         "decay_state": "developing"
+      },
+      "binance_listed": false
+    },
+    {
+      "id": "kaspa",
+      "symbol": "KAS",
+      "name": "Kaspa",
+      "price_usd": 0.02594996,
+      "high_24h_usd": 0.02639138,
+      "low_24h_usd": 0.02529502,
+      "change_24h_pct": 1.49831,
+      "change_7d_pct": -3.9006,
+      "volume_24h_usd": 5558626,
+      "market_cap_usd": 722344114,
+      "market_cap_rank": 78,
+      "flags": [
+        "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
+      ],
+      "excess_return_24h_vs_btc_pct": 0.51,
+      "indicators": {
+        "rsi14": 48.65,
+        "ema9": 0.02603689,
+        "ema21": 0.02604207,
+        "volume_baseline_avg": 7906607.606,
+        "n_points": 500,
+        "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
+      },
+      "data_quality": {
+        "price": {
+          "tier": 1,
+          "source": "coingecko_simple_price",
+          "confidence": "real"
+        },
+        "rsi14": {
+          "tier": 0,
+          "source": "scan_synthetic_15m_samples",
+          "confidence": "approximate"
+        },
+        "structure_layer2": {
+          "tier": 0,
+          "source": "scan_synthetic_15m_samples",
+          "confidence": "approximate"
+        }
+      },
+      "early_signals": {
+        "structure": {
+          "structure": "downtrend",
+          "signal": null,
+          "last_swing_high": 0.0263147,
+          "last_swing_low": 0.02532706
+        },
+        "volatility_squeeze": false,
+        "bullish_rsi_divergence": false,
+        "cluster_rotation_lag": "layer-1",
+        "relative_strength_consolidation": false,
+        "flag_pattern": null,
+        "double_bottom": null,
+        "triangle": null
+      },
+      "priority_review": true,
+      "opportunity_lifecycle": {
+        "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
+        "price_at_first_flag": 0.02600148,
+        "move_since_flag_pct": -0.2,
+        "hours_since_flag": 1.5,
+        "decay_state": "fresh"
       },
       "binance_listed": false
     },
@@ -3863,23 +3901,23 @@
       "id": "algorand",
       "symbol": "ALGO",
       "name": "Algorand",
-      "price_usd": 0.077437,
+      "price_usd": 0.077429,
       "high_24h_usd": 0.080212,
       "low_24h_usd": 0.075817,
-      "change_24h_pct": 0.77433,
-      "change_7d_pct": -0.4941,
-      "volume_24h_usd": 18601497,
-      "market_cap_usd": 703418026,
+      "change_24h_pct": 1.19067,
+      "change_7d_pct": -1.1305,
+      "volume_24h_usd": 18343315,
+      "market_cap_usd": 703341394,
       "market_cap_rank": 82,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": -0.68,
+      "excess_return_24h_vs_btc_pct": 0.21,
       "indicators": {
-        "rsi14": 38.67,
-        "ema9": 0.07758101,
-        "ema21": 0.0778232,
-        "volume_baseline_avg": 24613849.584,
+        "rsi14": 48.29,
+        "ema9": 0.07755061,
+        "ema21": 0.07778737,
+        "volume_baseline_avg": 24586422.252,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -3919,8 +3957,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 0.077374,
-        "move_since_flag_pct": 0.08,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": 0.07,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -3932,23 +3970,23 @@
       "id": "injective-protocol",
       "symbol": "INJ",
       "name": "Injective",
-      "price_usd": 5.93,
+      "price_usd": 5.86,
       "high_24h_usd": 6.28,
-      "low_24h_usd": 5.94,
-      "change_24h_pct": -2.15056,
-      "change_7d_pct": -3.6692,
-      "volume_24h_usd": 56613351,
-      "market_cap_usd": 592847508,
+      "low_24h_usd": 5.91,
+      "change_24h_pct": -2.84357,
+      "change_7d_pct": -5.893,
+      "volume_24h_usd": 53745651,
+      "market_cap_usd": 586385666,
       "market_cap_rank": 89,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": -3.6,
+      "excess_return_24h_vs_btc_pct": -3.83,
       "indicators": {
-        "rsi14": 29.03,
-        "ema9": 5.98515676,
-        "ema21": 6.03004651,
-        "volume_baseline_avg": 84931100.588,
+        "rsi14": 23.68,
+        "ema9": 5.96012541,
+        "ema21": 6.01458773,
+        "volume_baseline_avg": 84835097.604,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -3988,8 +4026,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 5.97,
-        "move_since_flag_pct": -0.67,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": -1.84,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -4001,23 +4039,23 @@
       "id": "pi-network",
       "symbol": "PI",
       "name": "Pi Network",
-      "price_usd": 0.04986364,
+      "price_usd": 0.049508,
       "high_24h_usd": 0.051101,
       "low_24h_usd": 0.0490987,
-      "change_24h_pct": 0.53746,
-      "change_7d_pct": -10.8131,
-      "volume_24h_usd": 3089523,
-      "market_cap_usd": 568624425,
+      "change_24h_pct": -0.15059,
+      "change_7d_pct": -9.3349,
+      "volume_24h_usd": 3153039,
+      "market_cap_usd": 564568948,
       "market_cap_rank": 90,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": -0.92,
+      "excess_return_24h_vs_btc_pct": -1.14,
       "indicators": {
-        "rsi14": 40.31,
-        "ema9": 0.04968309,
-        "ema21": 0.04979859,
-        "volume_baseline_avg": 4826171.668,
+        "rsi14": 36.86,
+        "ema9": 0.04964807,
+        "ema21": 0.04977217,
+        "volume_baseline_avg": 4819440.862,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -4057,8 +4095,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 0.04947895,
-        "move_since_flag_pct": 0.78,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": 0.06,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": false
@@ -4067,23 +4105,23 @@
       "id": "filecoin",
       "symbol": "FIL",
       "name": "Filecoin",
-      "price_usd": 0.520311,
-      "high_24h_usd": 0.523114,
+      "price_usd": 0.517605,
+      "high_24h_usd": 0.523821,
       "low_24h_usd": 0.493844,
-      "change_24h_pct": 4.2778,
-      "change_7d_pct": -3.703,
-      "volume_24h_usd": 43226299,
-      "market_cap_usd": 444515115,
+      "change_24h_pct": 3.80564,
+      "change_7d_pct": -3.7385,
+      "volume_24h_usd": 42450106,
+      "market_cap_usd": 442203077,
       "market_cap_rank": 102,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
       "excess_return_24h_vs_btc_pct": 2.82,
       "indicators": {
-        "rsi14": 68.83,
-        "ema9": 0.51960171,
-        "ema21": 0.51736509,
-        "volume_baseline_avg": 55191034.842,
+        "rsi14": 59.1,
+        "ema9": 0.51920237,
+        "ema21": 0.5173869,
+        "volume_baseline_avg": 55155960.046,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -4123,8 +4161,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 0.521767,
-        "move_since_flag_pct": -0.28,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": -0.8,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -4136,23 +4174,23 @@
       "id": "flare-networks",
       "symbol": "FLR",
       "name": "Flare",
-      "price_usd": 0.0049435,
+      "price_usd": 0.00491774,
       "high_24h_usd": 0.00502926,
       "low_24h_usd": 0.00493122,
-      "change_24h_pct": -0.64602,
-      "change_7d_pct": -4.8329,
-      "volume_24h_usd": 2034858,
-      "market_cap_usd": 434857789,
+      "change_24h_pct": -1.30428,
+      "change_7d_pct": -4.1562,
+      "volume_24h_usd": 2076427,
+      "market_cap_usd": 432591884,
       "market_cap_rank": 103,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": -2.1,
+      "excess_return_24h_vs_btc_pct": -2.29,
       "indicators": {
-        "rsi14": 43.66,
-        "ema9": 0.00495085,
-        "ema21": 0.00495951,
-        "volume_baseline_avg": 3076670.988,
+        "rsi14": 33.86,
+        "ema9": 0.00494423,
+        "ema21": 0.00495572,
+        "volume_baseline_avg": 3075040.324,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -4192,8 +4230,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 0.00494984,
-        "move_since_flag_pct": -0.13,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": -0.65,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": false
@@ -4202,23 +4240,23 @@
       "id": "raydium",
       "symbol": "RAY",
       "name": "Raydium",
-      "price_usd": 1.31,
+      "price_usd": 1.32,
       "high_24h_usd": 1.33,
       "low_24h_usd": 1.24,
-      "change_24h_pct": 4.45679,
-      "change_7d_pct": 0.6039,
-      "volume_24h_usd": 15163819,
-      "market_cap_usd": 354393142,
-      "market_cap_rank": 113,
+      "change_24h_pct": 5.09177,
+      "change_7d_pct": 0.4354,
+      "volume_24h_usd": 15293717,
+      "market_cap_usd": 355350295,
+      "market_cap_rank": 111,
       "flags": [
         "CHoCH صاعد مبكر — تغيّر هيكلي محتمل قبل أي اختراق مؤكد"
       ],
-      "excess_return_24h_vs_btc_pct": 3.0,
+      "excess_return_24h_vs_btc_pct": 4.11,
       "indicators": {
-        "rsi14": 66.67,
-        "ema9": 1.31106009,
-        "ema21": 1.30183593,
-        "volume_baseline_avg": 20219507.406,
+        "rsi14": 71.43,
+        "ema9": 1.31284807,
+        "ema21": 1.30348721,
+        "volume_baseline_avg": 20215872.942,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -4258,8 +4296,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T03:00:42.436418+00:00",
         "price_at_first_flag": 1.3,
-        "move_since_flag_pct": 0.77,
-        "hours_since_flag": 6.0,
+        "move_since_flag_pct": 1.54,
+        "hours_since_flag": 6.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -4271,23 +4309,23 @@
       "id": "aptos",
       "symbol": "APT",
       "name": "Aptos",
-      "price_usd": 0.378813,
+      "price_usd": 0.377773,
       "high_24h_usd": 0.388172,
       "low_24h_usd": 0.362565,
-      "change_24h_pct": 3.33685,
-      "change_7d_pct": -2.1065,
-      "volume_24h_usd": 21708711,
-      "market_cap_usd": 337046162,
+      "change_24h_pct": 2.9279,
+      "change_7d_pct": -1.4612,
+      "volume_24h_usd": 22339210,
+      "market_cap_usd": 336121973,
       "market_cap_rank": 114,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": 1.88,
+      "excess_return_24h_vs_btc_pct": 1.94,
       "indicators": {
-        "rsi14": 55.11,
-        "ema9": 0.37813781,
-        "ema21": 0.37773373,
-        "volume_baseline_avg": 31314245.73,
+        "rsi14": 56.81,
+        "ema9": 0.37806484,
+        "ema21": 0.3777373,
+        "volume_baseline_avg": 31290775.358,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -4327,8 +4365,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 0.378786,
-        "move_since_flag_pct": 0.01,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": -0.27,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -4340,23 +4378,23 @@
       "id": "celestia",
       "symbol": "TIA",
       "name": "Celestia",
-      "price_usd": 0.329726,
+      "price_usd": 0.327256,
       "high_24h_usd": 0.344566,
       "low_24h_usd": 0.322406,
-      "change_24h_pct": 0.37366,
-      "change_7d_pct": -1.7062,
-      "volume_24h_usd": 27466500,
-      "market_cap_usd": 328231775,
+      "change_24h_pct": -0.0249,
+      "change_7d_pct": -2.2212,
+      "volume_24h_usd": 23805111,
+      "market_cap_usd": 325772643,
       "market_cap_rank": 116,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": -1.08,
+      "excess_return_24h_vs_btc_pct": -1.01,
       "indicators": {
-        "rsi14": 53.83,
-        "ema9": 0.3310859,
-        "ema21": 0.33143589,
-        "volume_baseline_avg": 27969106.16,
+        "rsi14": 34.5,
+        "ema9": 0.33031992,
+        "ema21": 0.3310559,
+        "volume_baseline_avg": 27969676.788,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -4396,8 +4434,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 0.33215,
-        "move_since_flag_pct": -0.73,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": -1.47,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -4420,11 +4458,11 @@
       "flags": [
         "انضغاط تقلب (Squeeze) — مدى الحركة بيضيق قبل احتمال انفجار"
       ],
-      "excess_return_24h_vs_btc_pct": -1.45,
+      "excess_return_24h_vs_btc_pct": -0.99,
       "indicators": {
         "rsi14": 100.0,
         "ema9": 117.42,
-        "ema21": 117.41999987,
+        "ema21": 117.41999988,
         "volume_baseline_avg": 0.0,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
@@ -4466,10 +4504,96 @@
         "first_flagged_at": "2026-11-28T16:00:42.800992+00:00",
         "price_at_first_flag": 117.42,
         "move_since_flag_pct": 0.0,
-        "hours_since_flag": 41.0,
+        "hours_since_flag": 41.5,
         "decay_state": "developing"
       },
       "binance_listed": false
+    },
+    {
+      "id": "bittorrent",
+      "symbol": "BTT",
+      "name": "BitTorrent",
+      "price_usd": 3.02976e-07,
+      "high_24h_usd": 3.04918e-07,
+      "low_24h_usd": 3.02756e-07,
+      "change_24h_pct": -0.54545,
+      "change_7d_pct": 1.2046,
+      "volume_24h_usd": 12010273,
+      "market_cap_usd": 293392690,
+      "market_cap_rank": 123,
+      "flags": [
+        "مثلث صاعد — مقاومة 3.1e-07، الهدف بعد الاختراق 3.2e-07"
+      ],
+      "excess_return_24h_vs_btc_pct": -1.53,
+      "indicators": {
+        "rsi14": 45.75,
+        "ema9": 3e-07,
+        "ema21": 3e-07,
+        "volume_baseline_avg": 15546312.472,
+        "n_points": 500,
+        "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
+      },
+      "data_quality": {
+        "price": {
+          "tier": 1,
+          "source": "coingecko_simple_price",
+          "confidence": "real"
+        },
+        "rsi14": {
+          "tier": 0,
+          "source": "scan_synthetic_15m_samples",
+          "confidence": "approximate"
+        },
+        "structure_layer2": {
+          "tier": 0,
+          "source": "scan_synthetic_15m_samples",
+          "confidence": "approximate"
+        }
+      },
+      "early_signals": {
+        "structure": {
+          "structure": "unclear",
+          "signal": null,
+          "last_swing_high": 3.04932e-07,
+          "last_swing_low": 2.99929e-07
+        },
+        "volatility_squeeze": false,
+        "bullish_rsi_divergence": false,
+        "cluster_rotation_lag": null,
+        "relative_strength_consolidation": false,
+        "flag_pattern": null,
+        "double_bottom": null,
+        "triangle": {
+          "pattern": "ascending_triangle",
+          "resistance_level": 3.1e-07,
+          "target_price": 3.2e-07
+        }
+      },
+      "priority_review": true,
+      "opportunity_lifecycle": {
+        "first_flagged_at": "2026-11-27T16:00:51.357586+00:00",
+        "price_at_first_flag": 3.00879e-07,
+        "move_since_flag_pct": 0.7,
+        "hours_since_flag": 65.5,
+        "decay_state": "decayed"
+      },
+      "last_deep_eval": {
+        "confidence_score": 10,
+        "signal_quality": "beta_driven_or_cluster",
+        "funnel_stage": "shortlist_10",
+        "breakout_signal": false,
+        "extension_continuation_signal": false,
+        "pullback_entry_signal": false,
+        "trendline_break_confirmed_signal": false,
+        "trend_following_eligible": false,
+        "score_streak": 0,
+        "escalation_strength": null,
+        "evaluated_at": "2026-11-30T00:01:03.295662+00:00"
+      },
+      "binance_listed": true,
+      "binance_spread_pct": 3.2258,
+      "binance_quote_volume_24h": 97842,
+      "binance_liquidity_ok": false
     },
     {
       "id": "safo",
@@ -4486,7 +4610,7 @@
       "flags": [
         "انضغاط تقلب (Squeeze) — مدى الحركة بيضيق قبل احتمال انفجار"
       ],
-      "excess_return_24h_vs_btc_pct": -1.45,
+      "excess_return_24h_vs_btc_pct": -0.99,
       "indicators": {
         "rsi14": 100.0,
         "ema9": 1.03,
@@ -4532,7 +4656,7 @@
         "first_flagged_at": "2026-11-28T16:00:42.800992+00:00",
         "price_at_first_flag": 1.03,
         "move_since_flag_pct": 0.0,
-        "hours_since_flag": 41.0,
+        "hours_since_flag": 41.5,
         "decay_state": "developing"
       },
       "binance_listed": false
@@ -4541,23 +4665,23 @@
       "id": "terra-luna",
       "symbol": "LUNC",
       "name": "Terra Luna Classic",
-      "price_usd": 4.51e-05,
+      "price_usd": 4.513e-05,
       "high_24h_usd": 4.655e-05,
       "low_24h_usd": 4.431e-05,
-      "change_24h_pct": -0.76261,
-      "change_7d_pct": 13.1193,
-      "volume_24h_usd": 6898218,
-      "market_cap_usd": 248677844,
+      "change_24h_pct": 0.29054,
+      "change_7d_pct": 11.574,
+      "volume_24h_usd": 7289394,
+      "market_cap_usd": 248843090,
       "market_cap_rank": 136,
       "flags": [
         "قاع مزدوج قيد التكوّن (لسه محدش كسر خط الرقبة) — خط الرقبة 4.632e-05، الهدف 4.863e-05"
       ],
-      "excess_return_24h_vs_btc_pct": -2.22,
+      "excess_return_24h_vs_btc_pct": -0.69,
       "indicators": {
-        "rsi14": 46.88,
-        "ema9": 4.54e-05,
-        "ema21": 4.544e-05,
-        "volume_baseline_avg": 13565914.15,
+        "rsi14": 45.6,
+        "ema9": 4.534e-05,
+        "ema21": 4.541e-05,
+        "volume_baseline_avg": 13481258.474,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -4602,8 +4726,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-29T04:00:49.073619+00:00",
         "price_at_first_flag": 4.448e-05,
-        "move_since_flag_pct": 1.39,
-        "hours_since_flag": 29.0,
+        "move_since_flag_pct": 1.46,
+        "hours_since_flag": 29.5,
         "decay_state": "developing"
       },
       "last_deep_eval": {
@@ -4628,23 +4752,23 @@
       "id": "tezos",
       "symbol": "XTZ",
       "name": "Tezos",
-      "price_usd": 0.22403,
+      "price_usd": 0.223834,
       "high_24h_usd": 0.230364,
       "low_24h_usd": 0.218252,
-      "change_24h_pct": 1.95174,
-      "change_7d_pct": 5.5168,
-      "volume_24h_usd": 4445176,
-      "market_cap_usd": 247045290,
+      "change_24h_pct": 2.07836,
+      "change_7d_pct": 5.4733,
+      "volume_24h_usd": 4444783,
+      "market_cap_usd": 246829644,
       "market_cap_rank": 137,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": 0.5,
+      "excess_return_24h_vs_btc_pct": 1.09,
       "indicators": {
-        "rsi14": 40.18,
-        "ema9": 0.2244194,
-        "ema21": 0.22455303,
-        "volume_baseline_avg": 4720792.258,
+        "rsi14": 45.2,
+        "ema9": 0.22430232,
+        "ema21": 0.22448766,
+        "volume_baseline_avg": 4723873.782,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -4684,8 +4808,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 0.22366,
-        "move_since_flag_pct": 0.17,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": 0.08,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -4697,23 +4821,23 @@
       "id": "sei-network",
       "symbol": "SEI",
       "name": "Sei",
-      "price_usd": 0.03659606,
+      "price_usd": 0.036461,
       "high_24h_usd": 0.03880525,
       "low_24h_usd": 0.0360865,
-      "change_24h_pct": 0.46542,
+      "change_24h_pct": -0.13305,
       "change_7d_pct": 6.6603,
-      "volume_24h_usd": 38462842,
-      "market_cap_usd": 246329521,
+      "volume_24h_usd": 37715394,
+      "market_cap_usd": 245504089,
       "market_cap_rank": 138,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": -0.99,
+      "excess_return_24h_vs_btc_pct": -1.12,
       "indicators": {
-        "rsi14": 46.46,
-        "ema9": 0.03669625,
-        "ema21": 0.03686377,
-        "volume_baseline_avg": 33299882.12,
+        "rsi14": 40.11,
+        "ema9": 0.0366492,
+        "ema21": 0.03682715,
+        "volume_baseline_avg": 33333568.308,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -4753,8 +4877,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 0.03665586,
-        "move_since_flag_pct": -0.16,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": -0.53,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -4766,23 +4890,23 @@
       "id": "plasma",
       "symbol": "XPL",
       "name": "Plasma",
-      "price_usd": 0.04531948,
+      "price_usd": 0.04534168,
       "high_24h_usd": 0.04681721,
       "low_24h_usd": 0.04478818,
-      "change_24h_pct": -0.25792,
-      "change_7d_pct": -0.3301,
-      "volume_24h_usd": 15755115,
-      "market_cap_usd": 226093852,
+      "change_24h_pct": 0.00521,
+      "change_7d_pct": -0.5994,
+      "volume_24h_usd": 15455143,
+      "market_cap_usd": 226204600,
       "market_cap_rank": 145,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": -1.71,
+      "excess_return_24h_vs_btc_pct": -0.98,
       "indicators": {
-        "rsi14": 29.18,
-        "ema9": 0.04551027,
-        "ema21": 0.04567371,
-        "volume_baseline_avg": 24010857.6,
+        "rsi14": 29.24,
+        "ema9": 0.04547655,
+        "ema21": 0.04564353,
+        "volume_baseline_avg": 23997100.596,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -4806,7 +4930,7 @@
       "early_signals": {
         "structure": {
           "structure": "uptrend",
-          "signal": "CHoCH_bearish",
+          "signal": null,
           "last_swing_high": 0.04652882,
           "last_swing_low": 0.04532025
         },
@@ -4822,8 +4946,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 0.04555073,
-        "move_since_flag_pct": -0.51,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": -0.46,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -4835,23 +4959,23 @@
       "id": "thorchain",
       "symbol": "RUNE",
       "name": "THORChain",
-      "price_usd": 0.567563,
+      "price_usd": 0.564578,
       "high_24h_usd": 0.574667,
       "low_24h_usd": 0.546695,
-      "change_24h_pct": 2.69371,
-      "change_7d_pct": 11.6269,
-      "volume_24h_usd": 131150247,
-      "market_cap_usd": 186740732,
-      "market_cap_rank": 155,
+      "change_24h_pct": 1.96931,
+      "change_7d_pct": 10.7604,
+      "volume_24h_usd": 134008857,
+      "market_cap_usd": 185757701,
+      "market_cap_rank": 156,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": 1.24,
+      "excess_return_24h_vs_btc_pct": 0.98,
       "indicators": {
-        "rsi14": 49.89,
-        "ema9": 0.56891528,
-        "ema21": 0.56814441,
-        "volume_baseline_avg": 155725684.072,
+        "rsi14": 47.26,
+        "ema9": 0.56804782,
+        "ema21": 0.56782019,
+        "volume_baseline_avg": 155977674.564,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -4891,8 +5015,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 0.568591,
-        "move_since_flag_pct": -0.18,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": -0.71,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -4907,20 +5031,20 @@
       "price_usd": 1.092,
       "high_24h_usd": 1.095,
       "low_24h_usd": 1.09,
-      "change_24h_pct": -0.08303,
-      "change_7d_pct": -0.7029,
-      "volume_24h_usd": 28971015,
-      "market_cap_usd": 183778706,
+      "change_24h_pct": -0.06464,
+      "change_7d_pct": -0.6539,
+      "volume_24h_usd": 29062718,
+      "market_cap_usd": 183800582,
       "market_cap_rank": 157,
       "flags": [
         "تباعد RSI صاعد — زخم الهبوط بيضعف قبل انعكاس السعر"
       ],
-      "excess_return_24h_vs_btc_pct": -1.54,
+      "excess_return_24h_vs_btc_pct": -1.05,
       "indicators": {
-        "rsi14": 66.67,
-        "ema9": 1.09190252,
-        "ema21": 1.09217193,
-        "volume_baseline_avg": 38979817.57,
+        "rsi14": 50.0,
+        "ema9": 1.09192202,
+        "ema21": 1.0921563,
+        "volume_baseline_avg": 38973521.604,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -4961,7 +5085,7 @@
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 1.091,
         "move_since_flag_pct": 0.09,
-        "hours_since_flag": 1.0,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": false
@@ -4970,23 +5094,23 @@
       "id": "decred",
       "symbol": "DCR",
       "name": "Decred",
-      "price_usd": 10.27,
+      "price_usd": 10.29,
       "high_24h_usd": 10.6,
       "low_24h_usd": 10.01,
-      "change_24h_pct": 1.64106,
-      "change_7d_pct": 0.131,
-      "volume_24h_usd": 693080,
-      "market_cap_usd": 181877046,
+      "change_24h_pct": 1.80389,
+      "change_7d_pct": -0.2613,
+      "volume_24h_usd": 662536,
+      "market_cap_usd": 182224896,
       "market_cap_rank": 159,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": 0.19,
+      "excess_return_24h_vs_btc_pct": 0.82,
       "indicators": {
-        "rsi14": 38.24,
-        "ema9": 10.32536674,
-        "ema21": 10.36399643,
-        "volume_baseline_avg": 699382.916,
+        "rsi14": 41.79,
+        "ema9": 10.31829339,
+        "ema21": 10.35726948,
+        "volume_baseline_avg": 699731.388,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -5026,8 +5150,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 10.29,
-        "move_since_flag_pct": -0.19,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": 0.0,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -5039,23 +5163,23 @@
       "id": "apenft",
       "symbol": "NFT",
       "name": "AINFT",
-      "price_usd": 1.81741e-07,
+      "price_usd": 1.81746e-07,
       "high_24h_usd": 1.81772e-07,
       "low_24h_usd": 1.78678e-07,
-      "change_24h_pct": 1.12705,
-      "change_7d_pct": 0.393,
-      "volume_24h_usd": 4516439,
-      "market_cap_usd": 179942395,
+      "change_24h_pct": 0.86565,
+      "change_7d_pct": 0.2148,
+      "volume_24h_usd": 4361566,
+      "market_cap_usd": 179947648,
       "market_cap_rank": 160,
       "flags": [
         "مثلث صاعد — مقاومة 1.8e-07، الهدف بعد الاختراق 1.9e-07"
       ],
-      "excess_return_24h_vs_btc_pct": -0.33,
+      "excess_return_24h_vs_btc_pct": -0.12,
       "indicators": {
-        "rsi14": 80.25,
+        "rsi14": 80.18,
         "ema9": 1.8e-07,
         "ema21": 1.8e-07,
-        "volume_baseline_avg": 6118127.826,
+        "volume_baseline_avg": 6108171.636,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -5100,101 +5224,32 @@
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 1.81757e-07,
         "move_since_flag_pct": -0.01,
-        "hours_since_flag": 1.0,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": false
     },
     {
-      "id": "the-graph",
-      "symbol": "GRT",
-      "name": "The Graph",
-      "price_usd": 0.01640484,
-      "high_24h_usd": 0.01649135,
-      "low_24h_usd": 0.01564684,
-      "change_24h_pct": 3.14015,
-      "change_7d_pct": 0.3798,
-      "volume_24h_usd": 4509208,
-      "market_cap_usd": 179490646,
-      "market_cap_rank": 161,
-      "flags": [
-        "CHoCH صاعد مبكر — تغيّر هيكلي محتمل قبل أي اختراق مؤكد"
-      ],
-      "excess_return_24h_vs_btc_pct": 1.69,
-      "indicators": {
-        "rsi14": 63.8,
-        "ema9": 0.01635222,
-        "ema21": 0.01630488,
-        "volume_baseline_avg": 6322398.014,
-        "n_points": 500,
-        "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
-      },
-      "data_quality": {
-        "price": {
-          "tier": 1,
-          "source": "coingecko_simple_price",
-          "confidence": "real"
-        },
-        "rsi14": {
-          "tier": 0,
-          "source": "scan_synthetic_15m_samples",
-          "confidence": "approximate"
-        },
-        "structure_layer2": {
-          "tier": 0,
-          "source": "scan_synthetic_15m_samples",
-          "confidence": "approximate"
-        }
-      },
-      "early_signals": {
-        "structure": {
-          "structure": "downtrend",
-          "signal": "CHoCH_bullish",
-          "last_swing_high": 0.01637993,
-          "last_swing_low": 0.01567438
-        },
-        "volatility_squeeze": false,
-        "bullish_rsi_divergence": false,
-        "cluster_rotation_lag": null,
-        "relative_strength_consolidation": false,
-        "flag_pattern": null,
-        "double_bottom": null,
-        "triangle": null
-      },
-      "priority_review": true,
-      "opportunity_lifecycle": {
-        "first_flagged_at": "2026-11-30T09:00:47.859602+00:00",
-        "price_at_first_flag": 0.01640484,
-        "move_since_flag_pct": 0.0,
-        "hours_since_flag": 0.0,
-        "decay_state": "fresh"
-      },
-      "binance_listed": true,
-      "binance_spread_pct": 0.0628,
-      "binance_quote_volume_24h": 328564,
-      "binance_liquidity_ok": false
-    },
-    {
       "id": "backpack",
       "symbol": "BP",
       "name": "Backpack",
-      "price_usd": 0.715779,
+      "price_usd": 0.718164,
       "high_24h_usd": 0.771327,
       "low_24h_usd": 0.704735,
-      "change_24h_pct": -1.2634,
-      "change_7d_pct": -17.5926,
-      "volume_24h_usd": 3100111,
-      "market_cap_usd": 178943613,
-      "market_cap_rank": 162,
+      "change_24h_pct": -1.72974,
+      "change_7d_pct": -16.75,
+      "volume_24h_usd": 3095349,
+      "market_cap_usd": 179539939,
+      "market_cap_rank": 161,
       "flags": [
         "تباعد RSI صاعد — زخم الهبوط بيضعف قبل انعكاس السعر"
       ],
       "excess_return_24h_vs_btc_pct": -2.72,
       "indicators": {
-        "rsi14": 29.96,
-        "ema9": 0.71597103,
-        "ema21": 0.72620792,
-        "volume_baseline_avg": 4600560.066,
+        "rsi14": 32.42,
+        "ema9": 0.71640963,
+        "ema21": 0.72547665,
+        "volume_baseline_avg": 4597602.008,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -5234,8 +5289,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-29T16:00:43.395760+00:00",
         "price_at_first_flag": 0.768637,
-        "move_since_flag_pct": -6.88,
-        "hours_since_flag": 17.0,
+        "move_since_flag_pct": -6.57,
+        "hours_since_flag": 17.5,
         "decay_state": "decayed"
       },
       "binance_listed": false
@@ -5244,23 +5299,23 @@
       "id": "kaia",
       "symbol": "KAIA",
       "name": "Kaia",
-      "price_usd": 0.02716498,
+      "price_usd": 0.02717722,
       "high_24h_usd": 0.02835648,
       "low_24h_usd": 0.02679033,
-      "change_24h_pct": -0.60199,
-      "change_7d_pct": -4.819,
-      "volume_24h_usd": 3481411,
-      "market_cap_usd": 175970014,
+      "change_24h_pct": -0.17644,
+      "change_7d_pct": -4.4925,
+      "volume_24h_usd": 3465996,
+      "market_cap_usd": 176049309,
       "market_cap_rank": 164,
       "flags": [
         "تأخر دوران قطاعي — عملات تانية في layer-1 تحركت وهي لسه ساكنة"
       ],
-      "excess_return_24h_vs_btc_pct": -2.05,
+      "excess_return_24h_vs_btc_pct": -1.16,
       "indicators": {
-        "rsi14": 22.27,
-        "ema9": 0.02728495,
-        "ema21": 0.02744274,
-        "volume_baseline_avg": 4065931.256,
+        "rsi14": 34.11,
+        "ema9": 0.0272634,
+        "ema21": 0.02741861,
+        "volume_baseline_avg": 4065139.214,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -5300,8 +5355,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 0.02716557,
-        "move_since_flag_pct": -0.0,
-        "hours_since_flag": 1.0,
+        "move_since_flag_pct": 0.04,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -5313,23 +5368,23 @@
       "id": "shuffle-2",
       "symbol": "SHFL",
       "name": "Shuffle",
-      "price_usd": 0.327335,
+      "price_usd": 0.327515,
       "high_24h_usd": 0.32978,
       "low_24h_usd": 0.319904,
-      "change_24h_pct": 0.59146,
-      "change_7d_pct": -3.5758,
-      "volume_24h_usd": 451809,
-      "market_cap_usd": 167309100,
+      "change_24h_pct": 0.70654,
+      "change_7d_pct": -4.4377,
+      "volume_24h_usd": 445371,
+      "market_cap_usd": 167413889,
       "market_cap_rank": 170,
       "flags": [
         "تباعد RSI صاعد — زخم الهبوط بيضعف قبل انعكاس السعر"
       ],
-      "excess_return_24h_vs_btc_pct": -0.86,
+      "excess_return_24h_vs_btc_pct": -0.28,
       "indicators": {
-        "rsi14": 48.6,
-        "ema9": 0.32741168,
-        "ema21": 0.32693032,
-        "volume_baseline_avg": 558016.658,
+        "rsi14": 47.53,
+        "ema9": 0.32743234,
+        "ema21": 0.32698347,
+        "volume_baseline_avg": 558179.654,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -5369,8 +5424,69 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T00:00:50.599013+00:00",
         "price_at_first_flag": 0.328304,
-        "move_since_flag_pct": -0.3,
-        "hours_since_flag": 9.0,
+        "move_since_flag_pct": -0.24,
+        "hours_since_flag": 9.5,
+        "decay_state": "fresh"
+      },
+      "binance_listed": false
+    },
+    {
+      "id": "soon-2",
+      "symbol": "SOON",
+      "name": "SOON",
+      "price_usd": 0.248866,
+      "high_24h_usd": 0.247956,
+      "low_24h_usd": 0.236678,
+      "change_24h_pct": 3.53144,
+      "change_7d_pct": -6.0019,
+      "volume_24h_usd": 6729703,
+      "market_cap_usd": 161722480,
+      "market_cap_rank": 172,
+      "flags": [
+        "انضغاط تقلب (Squeeze) — مدى الحركة بيضيق قبل احتمال انفجار"
+      ],
+      "excess_return_24h_vs_btc_pct": 2.55,
+      "indicators": {
+        "rsi14": 5.05,
+        "ema9": 0.25104775,
+        "ema21": 0.28271759,
+        "volume_baseline_avg": 97583461.1734694,
+        "n_points": 98,
+        "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
+      },
+      "data_quality": {
+        "price": {
+          "tier": 1,
+          "source": "coingecko_simple_price",
+          "confidence": "real"
+        },
+        "rsi14": {
+          "tier": 0,
+          "source": "scan_synthetic_15m_samples",
+          "confidence": "approximate"
+        },
+        "structure_layer2": {
+          "tier": 0,
+          "source": "scan_synthetic_15m_samples",
+          "confidence": "approximate"
+        }
+      },
+      "early_signals": {
+        "structure": null,
+        "volatility_squeeze": true,
+        "bullish_rsi_divergence": false,
+        "cluster_rotation_lag": null,
+        "relative_strength_consolidation": false,
+        "flag_pattern": null,
+        "double_bottom": null,
+        "triangle": null
+      },
+      "priority_review": true,
+      "opportunity_lifecycle": {
+        "first_flagged_at": "2026-11-30T04:00:47.857336+00:00",
+        "price_at_first_flag": 0.245903,
+        "move_since_flag_pct": 1.2,
+        "hours_since_flag": 5.5,
         "decay_state": "fresh"
       },
       "binance_listed": false
@@ -5379,23 +5495,23 @@
       "id": "zebec-network",
       "symbol": "ZBCN",
       "name": "Zebec Network",
-      "price_usd": 0.0016039,
+      "price_usd": 0.00158923,
       "high_24h_usd": 0.00166796,
       "low_24h_usd": 0.00158148,
-      "change_24h_pct": 0.17758,
-      "change_7d_pct": -12.0757,
-      "volume_24h_usd": 7434529,
-      "market_cap_usd": 160387749,
+      "change_24h_pct": -0.75765,
+      "change_7d_pct": -12.8997,
+      "volume_24h_usd": 7355794,
+      "market_cap_usd": 158920772,
       "market_cap_rank": 175,
       "flags": [
         "تباعد RSI صاعد — زخم الهبوط بيضعف قبل انعكاس السعر"
       ],
-      "excess_return_24h_vs_btc_pct": -1.28,
+      "excess_return_24h_vs_btc_pct": -1.74,
       "indicators": {
-        "rsi14": 58.7,
-        "ema9": 0.00160025,
-        "ema21": 0.00160181,
-        "volume_baseline_avg": 8293187.734,
+        "rsi14": 53.38,
+        "ema9": 0.00159805,
+        "ema21": 0.00160067,
+        "volume_baseline_avg": 8292944.776,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -5435,69 +5551,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T08:00:51.053098+00:00",
         "price_at_first_flag": 0.00160171,
-        "move_since_flag_pct": 0.14,
-        "hours_since_flag": 1.0,
-        "decay_state": "fresh"
-      },
-      "binance_listed": false
-    },
-    {
-      "id": "soon-2",
-      "symbol": "SOON",
-      "name": "SOON",
-      "price_usd": 0.245311,
-      "high_24h_usd": 0.247956,
-      "low_24h_usd": 0.235816,
-      "change_24h_pct": 3.74398,
-      "change_7d_pct": -7.4933,
-      "volume_24h_usd": 6649080,
-      "market_cap_usd": 159411186,
-      "market_cap_rank": 174,
-      "flags": [
-        "انضغاط تقلب (Squeeze) — مدى الحركة بيضيق قبل احتمال انفجار"
-      ],
-      "excess_return_24h_vs_btc_pct": 2.29,
-      "indicators": {
-        "rsi14": 3.98,
-        "ema9": 0.25159319,
-        "ema21": 0.28610275,
-        "volume_baseline_avg": 98520097.85567011,
-        "n_points": 97,
-        "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
-      },
-      "data_quality": {
-        "price": {
-          "tier": 1,
-          "source": "coingecko_simple_price",
-          "confidence": "real"
-        },
-        "rsi14": {
-          "tier": 0,
-          "source": "scan_synthetic_15m_samples",
-          "confidence": "approximate"
-        },
-        "structure_layer2": {
-          "tier": 0,
-          "source": "scan_synthetic_15m_samples",
-          "confidence": "approximate"
-        }
-      },
-      "early_signals": {
-        "structure": null,
-        "volatility_squeeze": true,
-        "bullish_rsi_divergence": false,
-        "cluster_rotation_lag": null,
-        "relative_strength_consolidation": false,
-        "flag_pattern": null,
-        "double_bottom": null,
-        "triangle": null
-      },
-      "priority_review": true,
-      "opportunity_lifecycle": {
-        "first_flagged_at": "2026-11-30T04:00:47.857336+00:00",
-        "price_at_first_flag": 0.245903,
-        "move_since_flag_pct": -0.24,
-        "hours_since_flag": 5.0,
+        "move_since_flag_pct": -0.78,
+        "hours_since_flag": 1.5,
         "decay_state": "fresh"
       },
       "binance_listed": false
@@ -5506,23 +5561,23 @@
       "id": "jasmycoin",
       "symbol": "JASMY",
       "name": "JasmyCoin",
-      "price_usd": 0.00304985,
+      "price_usd": 0.00302905,
       "high_24h_usd": 0.00306541,
       "low_24h_usd": 0.00294468,
-      "change_24h_pct": 1.09641,
-      "change_7d_pct": -2.6274,
-      "volume_24h_usd": 5102398,
-      "market_cap_usd": 150799792,
-      "market_cap_rank": 181,
+      "change_24h_pct": 0.66389,
+      "change_7d_pct": -2.1379,
+      "volume_24h_usd": 5229220,
+      "market_cap_usd": 149771220,
+      "market_cap_rank": 182,
       "flags": [
         "تباعد RSI صاعد — زخم الهبوط بيضعف قبل انعكاس السعر"
       ],
-      "excess_return_24h_vs_btc_pct": -0.36,
+      "excess_return_24h_vs_btc_pct": -0.32,
       "indicators": {
-        "rsi14": 69.51,
-        "ema9": 0.0030298,
-        "ema21": 0.00302076,
-        "volume_baseline_avg": 6764666.624,
+        "rsi14": 64.63,
+        "ema9": 0.00302965,
+        "ema21": 0.00302152,
+        "volume_baseline_avg": 6761541.326,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -5562,8 +5617,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T04:00:47.857336+00:00",
         "price_at_first_flag": 0.00300442,
-        "move_since_flag_pct": 1.51,
-        "hours_since_flag": 5.0,
+        "move_since_flag_pct": 0.82,
+        "hours_since_flag": 5.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -5575,23 +5630,23 @@
       "id": "cap-4",
       "symbol": "CAP",
       "name": "Cap",
-      "price_usd": 0.087476,
+      "price_usd": 0.086355,
       "high_24h_usd": 0.092344,
-      "low_24h_usd": 0.088943,
-      "change_24h_pct": -4.38311,
-      "change_7d_pct": -4.9464,
-      "volume_24h_usd": 3467055,
-      "market_cap_usd": 136463104,
-      "market_cap_rank": 190,
+      "low_24h_usd": 0.087059,
+      "change_24h_pct": -5.28724,
+      "change_7d_pct": -5.7319,
+      "volume_24h_usd": 3754142,
+      "market_cap_usd": 134713970,
+      "market_cap_rank": 191,
       "flags": [
         "قاع مزدوج قيد التكوّن (لسه محدش كسر خط الرقبة) — خط الرقبة 0.093705، الهدف 0.096626"
       ],
-      "excess_return_24h_vs_btc_pct": -5.84,
+      "excess_return_24h_vs_btc_pct": -6.27,
       "indicators": {
-        "rsi14": 7.76,
-        "ema9": 0.08950258,
-        "ema21": 0.09024592,
-        "volume_baseline_avg": 7788832.768,
+        "rsi14": 6.18,
+        "ema9": 0.08887306,
+        "ema21": 0.0898922,
+        "volume_baseline_avg": 7764197.052,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -5636,8 +5691,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-25T04:00:44.911923+00:00",
         "price_at_first_flag": 0.091871,
-        "move_since_flag_pct": -4.78,
-        "hours_since_flag": 125.0,
+        "move_since_flag_pct": -6.0,
+        "hours_since_flag": 125.5,
         "decay_state": "decayed"
       },
       "binance_listed": false
@@ -5646,23 +5701,23 @@
       "id": "vision-3",
       "symbol": "VSN",
       "name": "Vision",
-      "price_usd": 0.03379884,
+      "price_usd": 0.03373749,
       "high_24h_usd": 0.03415036,
       "low_24h_usd": 0.03284028,
-      "change_24h_pct": 2.29784,
-      "change_7d_pct": 10.4593,
-      "volume_24h_usd": 5029848,
-      "market_cap_usd": 129483815,
-      "market_cap_rank": 200,
+      "change_24h_pct": 2.32784,
+      "change_7d_pct": 10.2391,
+      "volume_24h_usd": 4930158,
+      "market_cap_usd": 129248764,
+      "market_cap_rank": 201,
       "flags": [
         "قاع مزدوج مؤكد بعد كسر خط الرقبة — خط الرقبة 0.03365967، الهدف 0.03483285"
       ],
-      "excess_return_24h_vs_btc_pct": 0.84,
+      "excess_return_24h_vs_btc_pct": 1.34,
       "indicators": {
-        "rsi14": 60.47,
-        "ema9": 0.03375697,
-        "ema21": 0.03358693,
-        "volume_baseline_avg": 2481194.402,
+        "rsi14": 58.92,
+        "ema9": 0.03375308,
+        "ema21": 0.03360062,
+        "volume_baseline_avg": 2487950.532,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -5707,8 +5762,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T00:00:50.599013+00:00",
         "price_at_first_flag": 0.033618,
-        "move_since_flag_pct": 0.54,
-        "hours_since_flag": 9.0,
+        "move_since_flag_pct": 0.36,
+        "hours_since_flag": 9.5,
         "decay_state": "fresh"
       },
       "binance_listed": false
@@ -5717,23 +5772,23 @@
       "id": "jito-governance-token",
       "symbol": "JTO",
       "name": "Jito",
-      "price_usd": 0.227075,
+      "price_usd": 0.22651,
       "high_24h_usd": 0.228581,
       "low_24h_usd": 0.213142,
-      "change_24h_pct": 4.73551,
-      "change_7d_pct": -4.2307,
-      "volume_24h_usd": 10400292,
-      "market_cap_usd": 124804985,
-      "market_cap_rank": 206,
+      "change_24h_pct": 4.40131,
+      "change_7d_pct": -4.4979,
+      "volume_24h_usd": 10435674,
+      "market_cap_usd": 124494023,
+      "market_cap_rank": 208,
       "flags": [
         "CHoCH صاعد مبكر — تغيّر هيكلي محتمل قبل أي اختراق مؤكد"
       ],
-      "excess_return_24h_vs_btc_pct": 3.28,
+      "excess_return_24h_vs_btc_pct": 3.42,
       "indicators": {
-        "rsi14": 58.3,
-        "ema9": 0.22662223,
-        "ema21": 0.22564028,
-        "volume_baseline_avg": 14054823.936,
+        "rsi14": 59.49,
+        "ema9": 0.22659978,
+        "ema21": 0.22571935,
+        "volume_baseline_avg": 14046413.078,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -5773,8 +5828,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T03:00:42.436418+00:00",
         "price_at_first_flag": 0.227456,
-        "move_since_flag_pct": -0.17,
-        "hours_since_flag": 6.0,
+        "move_since_flag_pct": -0.42,
+        "hours_since_flag": 6.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -5789,20 +5844,20 @@
       "price_usd": 1.039,
       "high_24h_usd": 1.039,
       "low_24h_usd": 1.038,
-      "change_24h_pct": 0.08061,
-      "change_7d_pct": 0.2444,
-      "volume_24h_usd": 140527,
-      "market_cap_usd": 114705035,
+      "change_24h_pct": 0.03625,
+      "change_7d_pct": 0.2606,
+      "volume_24h_usd": 139509,
+      "market_cap_usd": 114704635,
       "market_cap_rank": 215,
       "flags": [
         "انضغاط تقلب (Squeeze) — مدى الحركة بيضيق قبل احتمال انفجار"
       ],
-      "excess_return_24h_vs_btc_pct": -1.37,
+      "excess_return_24h_vs_btc_pct": -0.95,
       "indicators": {
         "rsi14": 100.0,
-        "ema9": 1.03899995,
-        "ema21": 1.0389962,
-        "volume_baseline_avg": 449296.426,
+        "ema9": 1.03899996,
+        "ema21": 1.03899655,
+        "volume_baseline_avg": 449126.292,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -5843,101 +5898,32 @@
         "first_flagged_at": "2026-11-30T04:00:47.857336+00:00",
         "price_at_first_flag": 1.039,
         "move_since_flag_pct": 0.0,
-        "hours_since_flag": 5.0,
+        "hours_since_flag": 5.5,
         "decay_state": "fresh"
       },
       "binance_listed": false
     },
     {
-      "id": "basic-attention-token",
-      "symbol": "BAT",
-      "name": "Basic Attention",
-      "price_usd": 0.074654,
-      "high_24h_usd": 0.075448,
-      "low_24h_usd": 0.07071,
-      "change_24h_pct": 3.85098,
-      "change_7d_pct": -2.2835,
-      "volume_24h_usd": 6900201,
-      "market_cap_usd": 111662127,
-      "market_cap_rank": 220,
-      "flags": [
-        "CHoCH صاعد مبكر — تغيّر هيكلي محتمل قبل أي اختراق مؤكد"
-      ],
-      "excess_return_24h_vs_btc_pct": 2.4,
-      "indicators": {
-        "rsi14": 60.72,
-        "ema9": 0.07421943,
-        "ema21": 0.07386275,
-        "volume_baseline_avg": 10433278.844,
-        "n_points": 500,
-        "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
-      },
-      "data_quality": {
-        "price": {
-          "tier": 1,
-          "source": "coingecko_simple_price",
-          "confidence": "real"
-        },
-        "rsi14": {
-          "tier": 0,
-          "source": "scan_synthetic_15m_samples",
-          "confidence": "approximate"
-        },
-        "structure_layer2": {
-          "tier": 0,
-          "source": "scan_synthetic_15m_samples",
-          "confidence": "approximate"
-        }
-      },
-      "early_signals": {
-        "structure": {
-          "structure": "downtrend",
-          "signal": "CHoCH_bullish",
-          "last_swing_high": 0.074312,
-          "last_swing_low": 0.070943
-        },
-        "volatility_squeeze": false,
-        "bullish_rsi_divergence": false,
-        "cluster_rotation_lag": null,
-        "relative_strength_consolidation": false,
-        "flag_pattern": null,
-        "double_bottom": null,
-        "triangle": null
-      },
-      "priority_review": true,
-      "opportunity_lifecycle": {
-        "first_flagged_at": "2026-11-30T07:00:44.348644+00:00",
-        "price_at_first_flag": 0.074488,
-        "move_since_flag_pct": 0.22,
-        "hours_since_flag": 2.0,
-        "decay_state": "fresh"
-      },
-      "binance_listed": true,
-      "binance_spread_pct": 0.1339,
-      "binance_quote_volume_24h": 252996,
-      "binance_liquidity_ok": false
-    },
-    {
       "id": "eigenlayer",
       "symbol": "EIGEN",
       "name": "EigenCloud (prev. EigenLayer)",
-      "price_usd": 0.101678,
+      "price_usd": 0.101174,
       "high_24h_usd": 0.105731,
       "low_24h_usd": 0.098903,
-      "change_24h_pct": -0.61348,
-      "change_7d_pct": -14.0009,
-      "volume_24h_usd": 9414823,
-      "market_cap_usd": 108033316,
-      "market_cap_rank": 225,
+      "change_24h_pct": -0.72505,
+      "change_7d_pct": -13.9713,
+      "volume_24h_usd": 9211355,
+      "market_cap_usd": 107497658,
+      "market_cap_rank": 226,
       "flags": [
         "تباعد RSI صاعد — زخم الهبوط بيضعف قبل انعكاس السعر"
       ],
-      "excess_return_24h_vs_btc_pct": -2.07,
+      "excess_return_24h_vs_btc_pct": -1.71,
       "indicators": {
-        "rsi14": 55.8,
-        "ema9": 0.10184325,
-        "ema21": 0.10182549,
-        "volume_baseline_avg": 9804576.594,
+        "rsi14": 61.33,
+        "ema9": 0.1017094,
+        "ema21": 0.10176627,
+        "volume_baseline_avg": 9787010.322,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -5977,8 +5963,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T04:00:47.857336+00:00",
         "price_at_first_flag": 0.101018,
-        "move_since_flag_pct": 0.65,
-        "hours_since_flag": 5.0,
+        "move_since_flag_pct": 0.15,
+        "hours_since_flag": 5.5,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -6001,11 +5987,11 @@
       "flags": [
         "انضغاط تقلب (Squeeze) — مدى الحركة بيضيق قبل احتمال انفجار"
       ],
-      "excess_return_24h_vs_btc_pct": -1.45,
+      "excess_return_24h_vs_btc_pct": -0.99,
       "indicators": {
         "rsi14": 100.0,
         "ema9": 1042.15,
-        "ema21": 1042.14999635,
+        "ema21": 1042.14999668,
         "volume_baseline_avg": 0.0,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
@@ -6047,7 +6033,7 @@
         "first_flagged_at": "2026-11-28T20:00:43.444894+00:00",
         "price_at_first_flag": 1042.15,
         "move_since_flag_pct": 0.0,
-        "hours_since_flag": 37.0,
+        "hours_since_flag": 37.5,
         "decay_state": "developing"
       },
       "binance_listed": false
@@ -6056,23 +6042,23 @@
       "id": "anvil",
       "symbol": "ANVL",
       "name": "Anvil",
-      "price_usd": 0.00120484,
+      "price_usd": 0.00119924,
       "high_24h_usd": 0.00126245,
       "low_24h_usd": 0.00118364,
-      "change_24h_pct": -1.02193,
-      "change_7d_pct": -0.4244,
-      "volume_24h_usd": 64586,
-      "market_cap_usd": 106124019,
-      "market_cap_rank": 229,
+      "change_24h_pct": -1.31536,
+      "change_7d_pct": -0.6014,
+      "volume_24h_usd": 65759,
+      "market_cap_usd": 105630528,
+      "market_cap_rank": 231,
       "flags": [
         "تباعد RSI صاعد — زخم الهبوط بيضعف قبل انعكاس السعر"
       ],
-      "excess_return_24h_vs_btc_pct": -2.47,
+      "excess_return_24h_vs_btc_pct": -2.3,
       "indicators": {
-        "rsi14": 48.99,
-        "ema9": 0.00121071,
-        "ema21": 0.00121513,
-        "volume_baseline_avg": 71413.568,
+        "rsi14": 46.89,
+        "ema9": 0.00120842,
+        "ema21": 0.00121369,
+        "volume_baseline_avg": 71410.964,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -6112,8 +6098,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-30T04:00:47.857336+00:00",
         "price_at_first_flag": 0.0012219,
-        "move_since_flag_pct": -1.4,
-        "hours_since_flag": 5.0,
+        "move_since_flag_pct": -1.85,
+        "hours_since_flag": 5.5,
         "decay_state": "fresh"
       },
       "binance_listed": false
@@ -6122,23 +6108,23 @@
       "id": "stp-network",
       "symbol": "AWE",
       "name": "AWE Network",
-      "price_usd": 0.050686,
+      "price_usd": 0.050684,
       "high_24h_usd": 0.05104,
       "low_24h_usd": 0.04785329,
-      "change_24h_pct": 2.90262,
-      "change_7d_pct": -4.7611,
-      "volume_24h_usd": 1124945,
-      "market_cap_usd": 98454360,
+      "change_24h_pct": 3.0746,
+      "change_7d_pct": -4.4638,
+      "volume_24h_usd": 1229291,
+      "market_cap_usd": 98448734,
       "market_cap_rank": 241,
       "flags": [
         "CHoCH صاعد مبكر — تغيّر هيكلي محتمل قبل أي اختراق مؤكد"
       ],
-      "excess_return_24h_vs_btc_pct": 1.45,
+      "excess_return_24h_vs_btc_pct": 2.09,
       "indicators": {
-        "rsi14": 46.98,
-        "ema9": 0.05064949,
-        "ema21": 0.05037297,
-        "volume_baseline_avg": 1037628.59,
+        "rsi14": 61.74,
+        "ema9": 0.05065639,
+        "ema21": 0.05040124,
+        "volume_baseline_avg": 1037515.772,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -6179,7 +6165,7 @@
         "first_flagged_at": "2026-11-30T01:30:43.096713+00:00",
         "price_at_first_flag": 0.050454,
         "move_since_flag_pct": 0.46,
-        "hours_since_flag": 7.5,
+        "hours_since_flag": 8.0,
         "decay_state": "fresh"
       },
       "binance_listed": true,
@@ -6191,23 +6177,23 @@
       "id": "ultima",
       "symbol": "ULTIMA",
       "name": "Ultima",
-      "price_usd": 1111.49,
+      "price_usd": 1111.52,
       "high_24h_usd": 1148.43,
       "low_24h_usd": 1080.78,
-      "change_24h_pct": 1.21505,
-      "change_7d_pct": 16.1505,
-      "volume_24h_usd": 5498726,
-      "market_cap_usd": 94151698,
-      "market_cap_rank": 245,
+      "change_24h_pct": 1.04095,
+      "change_7d_pct": 15.4167,
+      "volume_24h_usd": 5392547,
+      "market_cap_usd": 94154430,
+      "market_cap_rank": 244,
       "flags": [
         "قاع مزدوج مؤكد بعد كسر خط الرقبة — خط الرقبة 1104.74، الهدف 1132.19"
       ],
-      "excess_return_24h_vs_btc_pct": -0.24,
+      "excess_return_24h_vs_btc_pct": 0.06,
       "indicators": {
-        "rsi14": 20.73,
-        "ema9": 1115.94274159,
-        "ema21": 1116.08230214,
-        "volume_baseline_avg": 4866282.116,
+        "rsi14": 25.77,
+        "ema9": 1115.05819327,
+        "ema21": 1115.6675474,
+        "volume_baseline_avg": 4866515.316,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -6253,7 +6239,7 @@
         "first_flagged_at": "2026-11-29T08:00:42.333238+00:00",
         "price_at_first_flag": 1087.08,
         "move_since_flag_pct": 2.25,
-        "hours_since_flag": 25.0,
+        "hours_since_flag": 25.5,
         "decay_state": "developing"
       },
       "binance_listed": false
@@ -6262,23 +6248,23 @@
       "id": "golem",
       "symbol": "GLM",
       "name": "Golem",
-      "price_usd": 0.093156,
+      "price_usd": 0.092982,
       "high_24h_usd": 0.095366,
       "low_24h_usd": 0.090616,
-      "change_24h_pct": 1.63438,
-      "change_7d_pct": 4.8072,
-      "volume_24h_usd": 1775734,
-      "market_cap_usd": 93155563,
+      "change_24h_pct": 1.38331,
+      "change_7d_pct": 4.9601,
+      "volume_24h_usd": 1749924,
+      "market_cap_usd": 92982384,
       "market_cap_rank": 246,
       "flags": [
         "تباعد RSI صاعد — زخم الهبوط بيضعف قبل انعكاس السعر"
       ],
-      "excess_return_24h_vs_btc_pct": 0.18,
+      "excess_return_24h_vs_btc_pct": 0.4,
       "indicators": {
-        "rsi14": 50.71,
-        "ema9": 0.09310673,
-        "ema21": 0.09306655,
-        "volume_baseline_avg": 2216839.344,
+        "rsi14": 54.42,
+        "ema9": 0.09308179,
+        "ema21": 0.09305886,
+        "volume_baseline_avg": 2215716.546,
         "n_points": 500,
         "note": "approximated from 15-min snapshots (~3.5h window for RSI14), not true candles"
       },
@@ -6318,8 +6304,8 @@
       "opportunity_lifecycle": {
         "first_flagged_at": "2026-11-29T16:00:43.395760+00:00",
         "price_at_first_flag": 0.092668,
-        "move_since_flag_pct": 0.53,
-        "hours_since_flag": 17.0,
+        "move_since_flag_pct": 0.34,
+        "hours_since_flag": 17.5,
         "decay_state": "fresh"
       },
       "last_deep_eval": {
