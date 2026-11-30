@@ -1,4 +1,4 @@
-# Radar digest - 2026-11-30 02:35 UTC
+# Radar digest - 2026-11-30 03:04 UTC
 
 ## Market
 - BTC scenario **C** | price 59925 | wk close 59983 vs 82800 | 50W 73905 (-18.92%) | 1h old
@@ -13,7 +13,7 @@
 - NIGHT: **ONGOING** | +67% impulse, retr 0.23 | OI dd 9% | fund 0.0050 | hold False | inval 0.04786 | OB 0.03912-0.04112
 
 ## Pre-pump candidates
-- none
+- LIT: [B+C] 7d 20.6%
 
 ## ETF pipeline (new this run)
 - chainlink: other - Fidelity podává žádost o spotový ETF na Chainlink na Nasdaqu - CoinMarketCap
@@ -35,12 +35,12 @@
 - (4 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 6 | mean 7.8% (0.34R) | in profit 3 | older than 7d 3
-- worst: KITE -0.91R, FF -0.59R, LUNC -0.04R | best: JUP 0.06R, SENT 1.15R, NIGHT 2.38R
+- open 5 | mean 10.6% (0.63R) | in profit 4 | older than 7d 3
+- worst: FF -0.57R, JUP 0.10R, LUNC 0.19R | best: LUNC 0.19R, SENT 1.11R, NIGHT 2.34R
 
 ## System
-- CoinGecko 9691/10000 used, month-end projection 9996 (100%), throttle level 1 | by script {'scan': 3066, 'check_liquidity': 484, 'breakout_check': 6035, 'counterfactual_check': 106}
+- CoinGecko 9694/10000 used, month-end projection 9985 (100%), throttle level 1 | by script {'scan': 3068, 'check_liquidity': 485, 'breakout_check': 6035, 'counterfactual_check': 106}
 - Trials guard: OK (0 untracked)
-- Hypotheses: H1 NOT_SUPPORTED (n=59), H2 SUPPORTED (n=289)
-- radar-flags.json scan age: 5m
+- Hypotheses: H1 NOT_SUPPORTED (n=59), H2 SUPPORTED (n=290)
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 49
