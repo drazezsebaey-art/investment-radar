@@ -1,7 +1,7 @@
-# Radar digest - 2026-11-30 08:03 UTC
+# Radar digest - 2026-11-30 08:35 UTC
 
 ## Market
-- BTC scenario **C** | price 59658 | wk close 59983 vs 82800 | 50W 73905 (-19.28%) | 28m old
+- BTC scenario **C** | price 59658 | wk close 59983 vs 82800 | 50W 73905 (-19.28%) | 60m old
 - Alts: **BTC_LED** [BTC_DOM_FALLING_BELOW_60] | BTC.D 56.05% | ETH/BTC 0.02790 | breadth7d -% | stables 30d -5.43%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.31pt | 7d -0.28pt | n=121
 - Gold: PAXG 1m -9.17% | real10y 2.73 (9bp 1m) | USD 1m 1.85% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 22
@@ -23,14 +23,14 @@
 - ondo-finance: other - How to buy iShares A.I. Innovation and Tech Active ETF Tokenized ETF (Ondo) (BAIon) in Cay
 
 ## Derivatives flags (OKX)
-- BTC: LONG_FLUSH_24H | OI/mc -% | topPos 0.90 | taker 0.98
-- ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.95
-- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.99 | taker 0.99
-- AVAX: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc -% | topPos 0.87 | taker 0.84
-- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.78 | taker 1.00
-- TAO: LONG_FLUSH_24H | OI/mc -% | topPos 0.93 | taker 1.07
-- WLD: LONG_FLUSH_24H | OI/mc -% | topPos 0.75 | taker 1.00
-- ADA: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.96
+- BTC: LONG_FLUSH_24H | OI/mc 0.23% | topPos 0.90 | taker 0.96
+- ETH: LONG_FLUSH_24H | OI/mc 0.71% | topPos 0.86 | taker 0.94
+- NEAR: LONG_FLUSH_24H | OI/mc 1.08% | topPos 0.99 | taker 0.98
+- AVAX: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.35% | topPos 0.87 | taker 0.83
+- TAO: LONG_FLUSH_24H | OI/mc 0.74% | topPos 0.94 | taker 1.05
+- ZEC: LONG_FLUSH_24H | OI/mc 1.10% | topPos 1.06 | taker 1.01
+- BCH: LONG_FLUSH_24H | OI/mc 0.57% | topPos 0.80 | taker 0.92
+- ONDO: LONG_FLUSH_24H | OI/mc -% | topPos 0.76 | taker 0.86
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -39,12 +39,12 @@
 - (4 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 9.3% (0.51R) | in profit 3 | older than 7d 3
-- worst: FF -0.85R, LUNC -0.04R, JUP 0.09R | best: JUP 0.09R, SENT 1.07R, NIGHT 2.30R
+- open 5 | mean 8.4% (0.45R) | in profit 3 | older than 7d 3
+- worst: FF -0.88R, LUNC -0.17R, JUP 0.05R | best: JUP 0.05R, SENT 1.02R, NIGHT 2.23R
 
 ## System
-- CoinGecko 9716/10000 used, month-end projection 9937 (99%), throttle level 2 | by script {'scan': 3088, 'check_liquidity': 487, 'breakout_check': 6035, 'counterfactual_check': 106}
+- CoinGecko 9718/10000 used, month-end projection 9939 (99%), throttle level 2 | by script {'scan': 3090, 'check_liquidity': 487, 'breakout_check': 6035, 'counterfactual_check': 106}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=59), H2 SUPPORTED (n=290)
-- radar-flags.json scan age: 3m
+- radar-flags.json scan age: 5m
 - excluded from radar (pegged/tokenized equity): 50
