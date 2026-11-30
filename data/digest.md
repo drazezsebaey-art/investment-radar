@@ -1,7 +1,7 @@
-# Radar digest - 2026-11-30 15:36 UTC
+# Radar digest - 2026-11-30 16:04 UTC
 
 ## Market
-- BTC scenario **C** | price 58642 | wk close 59983 vs 82800 | 50W 73905 (-20.65%) | 1m old
+- BTC scenario **C** | price 58642 | wk close 59983 vs 82800 | 50W 73905 (-20.65%) | 29m old
 - Alts: **BTC_LED** [BTC_DOM_FALLING_BELOW_60] | BTC.D 55.91% | ETH/BTC 0.02778 | breadth7d 66% | stables 30d -5.18%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.16pt | 7d -0.44pt | n=121
 - Gold: PAXG 1m -9.58% | real10y 2.73 (9bp 1m) | USD 1m 1.85% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 22
@@ -12,7 +12,7 @@
 - none
 
 ## Pre-pump candidates
-- none
+- ZEC: [A+C] 7d -10.1%
 
 ## ETF pipeline (new this run)
 - ripple NEW: filing - ETF Collateral Reaches $25M XRP in Schwab Filing - DailyCoin
@@ -40,12 +40,12 @@
 - (6 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 12.4% (0.75R) | in profit 3 | older than 7d 2
-- worst: JUP -0.10R, LUNC 0.08R, SENT 1.09R | best: LUNC 0.08R, SENT 1.09R, NIGHT 1.92R
+- open 4 | mean 13.0% (0.79R) | in profit 3 | older than 7d 2
+- worst: JUP -0.06R, LUNC 0.13R, SENT 1.11R | best: LUNC 0.13R, SENT 1.11R, NIGHT 1.99R
 
 ## System
-- CoinGecko 9811/10000 used, month-end projection 9935 (99%), throttle level 2 | by script {'scan': 3118, 'check_liquidity': 491, 'breakout_check': 6096, 'counterfactual_check': 106}
+- CoinGecko 9814/10000 used, month-end projection 9924 (99%), throttle level 2 | by script {'scan': 3120, 'check_liquidity': 492, 'breakout_check': 6096, 'counterfactual_check': 106}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=59), H2 SUPPORTED (n=291)
-- radar-flags.json scan age: 6m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 3m
+- excluded from radar (pegged/tokenized equity): 49
