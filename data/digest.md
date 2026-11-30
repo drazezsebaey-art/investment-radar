@@ -1,4 +1,4 @@
-# Radar digest - 2026-11-30 18:35 UTC
+# Radar digest - 2026-11-30 19:04 UTC
 
 ## Market
 - BTC scenario **C** | price 58989 | wk close 59983 vs 82800 | 50W 73905 (-20.18%) | 1h old
@@ -12,7 +12,8 @@
 - none
 
 ## Pre-pump candidates
-- WLFI: [B+D] 7d -69.6%
+- WLFI: [B+D] 7d -69.9%
+- ZEC: [A+C] 7d -5.5%
 
 ## ETF pipeline (new this run)
 - cap-4 NEW: other - XRP price prediction as ETF outflows rise, RLUSD market cap falls - Invezz
@@ -34,12 +35,12 @@
 - (6 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 13.3% (0.73R) | in profit 3 | older than 7d 2
-- worst: LUNC -0.29R, JUP 0.02R, SENT 1.12R | best: JUP 0.02R, SENT 1.12R, NIGHT 2.08R
+- open 4 | mean 13.4% (0.75R) | in profit 3 | older than 7d 2
+- worst: LUNC -0.21R, JUP 0.02R, SENT 1.13R | best: JUP 0.02R, SENT 1.13R, NIGHT 2.06R
 
 ## System
-- CoinGecko 9824/10000 used, month-end projection 9907 (99%), throttle level 2 | by script {'scan': 3130, 'check_liquidity': 492, 'breakout_check': 6096, 'counterfactual_check': 106}
+- CoinGecko 9826/10000 used, month-end projection 9895 (99%), throttle level 2 | by script {'scan': 3132, 'check_liquidity': 492, 'breakout_check': 6096, 'counterfactual_check': 106}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=59), H2 SUPPORTED (n=291)
-- radar-flags.json scan age: 5m
-- excluded from radar (pegged/tokenized equity): 48
+- radar-flags.json scan age: 3m
+- excluded from radar (pegged/tokenized equity): 49
