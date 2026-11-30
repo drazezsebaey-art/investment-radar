@@ -1,4 +1,4 @@
-# Radar digest - 2026-11-30 20:35 UTC
+# Radar digest - 2026-11-30 21:04 UTC
 
 ## Market
 - BTC scenario **C** | price 58189 | wk close 59983 vs 82800 | 50W 73905 (-21.27%) | 1h old
@@ -12,7 +12,7 @@
 - none
 
 ## Pre-pump candidates
-- ZEC: [A+C] 7d -6.0%
+- none
 
 ## ETF pipeline (new this run)
 - ripple NEW: launch - XRP Clings to $0.93 as ETF Inflows Return and XRPL Lending Launch Puts $1.13 Upside in Foc
@@ -33,12 +33,12 @@
 - (6 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 12.4% (0.66R) | in profit 2 | older than 7d 2
-- worst: LUNC -0.40R, JUP -0.03R, SENT 1.12R | best: JUP -0.03R, SENT 1.12R, NIGHT 1.95R
+- open 4 | mean 13.2% (0.73R) | in profit 3 | older than 7d 2
+- worst: LUNC -0.24R, JUP 0.00R, SENT 1.15R | best: JUP 0.00R, SENT 1.15R, NIGHT 2.02R
 
 ## System
-- CoinGecko 9841/10000 used, month-end projection 9896 (99%), throttle level 2 | by script {'scan': 3146, 'check_liquidity': 493, 'breakout_check': 6096, 'counterfactual_check': 106}
+- CoinGecko 9843/10000 used, month-end projection 9884 (99%), throttle level 2 | by script {'scan': 3148, 'check_liquidity': 493, 'breakout_check': 6096, 'counterfactual_check': 106}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=59), H2 SUPPORTED (n=291)
-- radar-flags.json scan age: 5m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 3m
+- excluded from radar (pegged/tokenized equity): 51
