@@ -1,11 +1,1034 @@
 {
-  "generated_at": "2026-12-01T20:30:53.750320+00:00",
-  "market_regime": null,
-  "n_candidates_evaluated": 0,
+  "generated_at": "2026-12-01T21:13:51.067483+00:00",
+  "market_regime": {
+    "risk_state": "neutral",
+    "volatility_state": "normal",
+    "btc_trend_recent_pct": -0.05,
+    "btc_trend_full_window_pct": -23.17,
+    "btc_volatility_now": 1.17,
+    "btc_volatility_baseline_avg": 1.117,
+    "breadth_pct_green": 81.4
+  },
+  "n_candidates_evaluated": 10,
   "n_high_priority": 0,
   "n_watch": 0,
-  "n_gate_rejected": 0,
+  "n_gate_rejected": 1,
   "n_trades_opened_this_run": 0,
   "n_watch_objects_recorded_this_run": 0,
-  "candidates": []
+  "candidates": [
+    {
+      "asset_id": "aave",
+      "symbol": "AAVE",
+      "v2_score": 68,
+      "v2_score_breakdown": {
+        "liquidity_sequence": {
+          "points": 25,
+          "max": 25,
+          "detail": "inducement:high_quality"
+        },
+        "displacement_fvg": {
+          "points": 8,
+          "max": 20,
+          "detail": "fvg:moderate"
+        },
+        "order_block": {
+          "points": 15,
+          "max": 15,
+          "detail": "order_block:strong"
+        },
+        "structure": {
+          "points": 20,
+          "max": 20,
+          "detail": "structure:CHoCH_bullish"
+        },
+        "market_regime": {
+          "points": 0,
+          "max": 10,
+          "detail": "regime:neutral"
+        },
+        "relative_strength": {
+          "points": 0,
+          "max": 10,
+          "detail": "beta_driven_or_weak"
+        }
+      },
+      "v2_decision_state": "WATCH",
+      "v2_archetype": "B_inducement_sweep_choch_fvg",
+      "funnel_stage": "shortlist_10",
+      "price_usd": 98.52,
+      "v2_target_framework": {
+        "entry": 98.52,
+        "stop": 96.23,
+        "targets": [
+          {
+            "horizon_label": "fast",
+            "max_hours": 48,
+            "projected_pct_at_horizon": 27.89,
+            "target_pct": 27.89,
+            "target_price": 126.0,
+            "feasible": true,
+            "rr": 12.0,
+            "obstacles_in_path": [
+              110.83,
+              115.05,
+              125.395
+            ],
+            "path_quality": "crowded"
+          },
+          {
+            "horizon_label": "medium",
+            "max_hours": 168,
+            "projected_pct_at_horizon": 97.62,
+            "target_pct": 97.62,
+            "target_price": 194.7,
+            "feasible": true,
+            "rr": 42.0,
+            "obstacles_in_path": [
+              110.83,
+              115.05,
+              125.395,
+              133.538
+            ],
+            "path_quality": "crowded"
+          },
+          {
+            "horizon_label": "extended",
+            "max_hours": 336,
+            "projected_pct_at_horizon": 195.25,
+            "target_pct": 195.25,
+            "target_price": 290.88,
+            "feasible": true,
+            "rr": 84.0,
+            "obstacles_in_path": [
+              110.83,
+              115.05,
+              125.395,
+              133.538
+            ],
+            "path_quality": "crowded"
+          }
+        ],
+        "any_target_feasible": true
+      },
+      "v2_gate_passed": false,
+      "v2_gate_reject_reasons": [
+        "OI_CROWDING_RISK",
+        "NO_VOLUME_CONFIRMATION"
+      ],
+      "v2_final_status": "REJECTED_BY_GATE"
+    },
+    {
+      "asset_id": "jupiter-exchange-solana",
+      "symbol": "JUP",
+      "v2_score": 52,
+      "v2_score_breakdown": {
+        "liquidity_sequence": {
+          "points": 25,
+          "max": 25,
+          "detail": "inducement:high_quality"
+        },
+        "displacement_fvg": {
+          "points": 20,
+          "max": 20,
+          "detail": "fvg:exceptional"
+        },
+        "order_block": {
+          "points": 2,
+          "max": 15,
+          "detail": "order_block:weak"
+        },
+        "structure": {
+          "points": 0,
+          "max": 20,
+          "detail": "none"
+        },
+        "market_regime": {
+          "points": 0,
+          "max": 10,
+          "detail": "regime:neutral"
+        },
+        "relative_strength": {
+          "points": 5,
+          "max": 10,
+          "detail": "relative_strength:18.25%"
+        }
+      },
+      "v2_decision_state": "WAIT_FOR_CONFIRMATION",
+      "v2_archetype": "liquidity_event_only",
+      "funnel_stage": "agent_room_priority",
+      "price_usd": 0.245533,
+      "v2_target_framework": {
+        "entry": 0.245533,
+        "stop": 0.23801157,
+        "targets": [
+          {
+            "horizon_label": "fast",
+            "max_hours": 48,
+            "projected_pct_at_horizon": 36.76,
+            "target_pct": 36.76,
+            "target_price": 0.33579016,
+            "feasible": true,
+            "rr": 12.0,
+            "obstacles_in_path": [
+              0.252717,
+              0.25955,
+              0.26723
+            ],
+            "path_quality": "crowded"
+          },
+          {
+            "horizon_label": "medium",
+            "max_hours": 168,
+            "projected_pct_at_horizon": 128.66,
+            "target_pct": 128.66,
+            "target_price": 0.56143306,
+            "feasible": true,
+            "rr": 42.0,
+            "obstacles_in_path": [
+              0.252717,
+              0.25955,
+              0.26723
+            ],
+            "path_quality": "crowded"
+          },
+          {
+            "horizon_label": "extended",
+            "max_hours": 336,
+            "projected_pct_at_horizon": 257.32,
+            "target_pct": 257.32,
+            "target_price": 0.87733312,
+            "feasible": true,
+            "rr": 84.0,
+            "obstacles_in_path": [
+              0.252717,
+              0.25955,
+              0.26723
+            ],
+            "path_quality": "crowded"
+          }
+        ],
+        "any_target_feasible": true
+      },
+      "v2_gate_passed": false,
+      "v2_gate_reject_reasons": [
+        "NO_VOLUME_CONFIRMATION"
+      ],
+      "v2_final_status": "WAIT_FOR_CONFIRMATION"
+    },
+    {
+      "asset_id": "jasmycoin",
+      "symbol": "JASMY",
+      "v2_score": 50,
+      "v2_score_breakdown": {
+        "liquidity_sequence": {
+          "points": 25,
+          "max": 25,
+          "detail": "inducement:high_quality"
+        },
+        "displacement_fvg": {
+          "points": 3,
+          "max": 20,
+          "detail": "fvg:weak"
+        },
+        "order_block": {
+          "points": 2,
+          "max": 15,
+          "detail": "order_block:weak"
+        },
+        "structure": {
+          "points": 20,
+          "max": 20,
+          "detail": "structure:CHoCH_bullish"
+        },
+        "market_regime": {
+          "points": 0,
+          "max": 10,
+          "detail": "regime:neutral"
+        },
+        "relative_strength": {
+          "points": 0,
+          "max": 10,
+          "detail": "beta_driven_or_weak"
+        }
+      },
+      "v2_decision_state": "WAIT_FOR_CONFIRMATION",
+      "v2_archetype": "B_inducement_sweep_choch_fvg",
+      "funnel_stage": "shortlist_10",
+      "price_usd": 0.00309185,
+      "v2_target_framework": {
+        "entry": 0.00309185,
+        "stop": 0.00301918,
+        "targets": [
+          {
+            "horizon_label": "fast",
+            "max_hours": 48,
+            "projected_pct_at_horizon": 28.2,
+            "target_pct": 28.2,
+            "target_price": 0.00396389,
+            "feasible": true,
+            "rr": 12.0,
+            "obstacles_in_path": [
+              0.003094,
+              0.003183,
+              0.0033,
+              0.003359,
+              0.003476,
+              0.003874
+            ],
+            "path_quality": "crowded"
+          },
+          {
+            "horizon_label": "medium",
+            "max_hours": 168,
+            "projected_pct_at_horizon": 98.72,
+            "target_pct": 98.72,
+            "target_price": 0.00614399,
+            "feasible": true,
+            "rr": 42.0,
+            "obstacles_in_path": [
+              0.003094,
+              0.003183,
+              0.0033,
+              0.003359,
+              0.003476,
+              0.003874
+            ],
+            "path_quality": "crowded"
+          },
+          {
+            "horizon_label": "extended",
+            "max_hours": 336,
+            "projected_pct_at_horizon": 197.43,
+            "target_pct": 197.43,
+            "target_price": 0.00919613,
+            "feasible": true,
+            "rr": 84.0,
+            "obstacles_in_path": [
+              0.003094,
+              0.003183,
+              0.0033,
+              0.003359,
+              0.003476,
+              0.003874
+            ],
+            "path_quality": "crowded"
+          }
+        ],
+        "any_target_feasible": true
+      },
+      "v2_gate_passed": false,
+      "v2_gate_reject_reasons": [
+        "NO_VOLUME_CONFIRMATION"
+      ],
+      "v2_final_status": "WAIT_FOR_CONFIRMATION"
+    },
+    {
+      "asset_id": "morpho",
+      "symbol": "MORPHO",
+      "v2_score": 50,
+      "v2_score_breakdown": {
+        "liquidity_sequence": {
+          "points": 25,
+          "max": 25,
+          "detail": "inducement:high_quality"
+        },
+        "displacement_fvg": {
+          "points": 3,
+          "max": 20,
+          "detail": "fvg:weak"
+        },
+        "order_block": {
+          "points": 2,
+          "max": 15,
+          "detail": "order_block:weak"
+        },
+        "structure": {
+          "points": 20,
+          "max": 20,
+          "detail": "structure:CHoCH_bullish"
+        },
+        "market_regime": {
+          "points": 0,
+          "max": 10,
+          "detail": "regime:neutral"
+        },
+        "relative_strength": {
+          "points": 0,
+          "max": 10,
+          "detail": "beta_driven_or_weak"
+        }
+      },
+      "v2_decision_state": "WAIT_FOR_CONFIRMATION",
+      "v2_archetype": "B_inducement_sweep_choch_fvg",
+      "funnel_stage": "shortlist_10",
+      "price_usd": 1.6,
+      "v2_target_framework": {
+        "entry": 1.6,
+        "stop": 1.56039286,
+        "targets": [
+          {
+            "horizon_label": "fast",
+            "max_hours": 48,
+            "projected_pct_at_horizon": 29.71,
+            "target_pct": 29.71,
+            "target_price": 2.07528568,
+            "feasible": true,
+            "rr": 12.0,
+            "obstacles_in_path": [
+              1.6027,
+              1.645567,
+              1.68715,
+              1.78272,
+              2.05405
+            ],
+            "path_quality": "crowded"
+          },
+          {
+            "horizon_label": "medium",
+            "max_hours": 168,
+            "projected_pct_at_horizon": 103.97,
+            "target_pct": 103.97,
+            "target_price": 3.26349988,
+            "feasible": true,
+            "rr": 42.0,
+            "obstacles_in_path": [
+              1.6027,
+              1.645567,
+              1.68715,
+              1.78272,
+              2.05405,
+              2.136667,
+              2.2759
+            ],
+            "path_quality": "crowded"
+          },
+          {
+            "horizon_label": "extended",
+            "max_hours": 336,
+            "projected_pct_at_horizon": 207.94,
+            "target_pct": 207.94,
+            "target_price": 4.92699976,
+            "feasible": true,
+            "rr": 84.0,
+            "obstacles_in_path": [
+              1.6027,
+              1.645567,
+              1.68715,
+              1.78272,
+              2.05405,
+              2.136667,
+              2.2759
+            ],
+            "path_quality": "crowded"
+          }
+        ],
+        "any_target_feasible": true
+      },
+      "v2_gate_passed": false,
+      "v2_gate_reject_reasons": [
+        "NO_VOLUME_CONFIRMATION"
+      ],
+      "v2_final_status": "WAIT_FOR_CONFIRMATION"
+    },
+    {
+      "asset_id": "fetch-ai",
+      "symbol": "FET",
+      "v2_score": 47,
+      "v2_score_breakdown": {
+        "liquidity_sequence": {
+          "points": 25,
+          "max": 25,
+          "detail": "inducement:high_quality"
+        },
+        "displacement_fvg": {
+          "points": 20,
+          "max": 20,
+          "detail": "fvg:exceptional"
+        },
+        "order_block": {
+          "points": 2,
+          "max": 15,
+          "detail": "order_block:weak"
+        },
+        "structure": {
+          "points": 0,
+          "max": 20,
+          "detail": "none"
+        },
+        "market_regime": {
+          "points": 0,
+          "max": 10,
+          "detail": "regime:neutral"
+        },
+        "relative_strength": {
+          "points": 0,
+          "max": 10,
+          "detail": "beta_driven_or_weak"
+        }
+      },
+      "v2_decision_state": "WAIT_FOR_CONFIRMATION",
+      "v2_archetype": "liquidity_event_only",
+      "funnel_stage": "agent_room_priority",
+      "price_usd": 0.123639,
+      "v2_target_framework": {
+        "entry": 0.123639,
+        "stop": 0.11984614,
+        "targets": [
+          {
+            "horizon_label": "fast",
+            "max_hours": 48,
+            "projected_pct_at_horizon": 36.81,
+            "target_pct": 36.81,
+            "target_price": 0.16915332,
+            "feasible": true,
+            "rr": 12.0,
+            "obstacles_in_path": [
+              0.1257,
+              0.1314,
+              0.1349,
+              0.14745,
+              0.14935,
+              0.15135
+            ],
+            "path_quality": "crowded"
+          },
+          {
+            "horizon_label": "medium",
+            "max_hours": 168,
+            "projected_pct_at_horizon": 128.84,
+            "target_pct": 128.84,
+            "target_price": 0.28293912,
+            "feasible": true,
+            "rr": 42.0,
+            "obstacles_in_path": [
+              0.1257,
+              0.1314,
+              0.1349,
+              0.14745,
+              0.14935,
+              0.15135
+            ],
+            "path_quality": "crowded"
+          },
+          {
+            "horizon_label": "extended",
+            "max_hours": 336,
+            "projected_pct_at_horizon": 257.69,
+            "target_pct": 257.69,
+            "target_price": 0.44223924,
+            "feasible": true,
+            "rr": 84.0,
+            "obstacles_in_path": [
+              0.1257,
+              0.1314,
+              0.1349,
+              0.14745,
+              0.14935,
+              0.15135
+            ],
+            "path_quality": "crowded"
+          }
+        ],
+        "any_target_feasible": true
+      },
+      "v2_gate_passed": false,
+      "v2_gate_reject_reasons": [
+        "NO_VOLUME_CONFIRMATION"
+      ],
+      "v2_final_status": "WAIT_FOR_CONFIRMATION"
+    },
+    {
+      "asset_id": "meteora",
+      "symbol": "MET",
+      "v2_score": 43,
+      "v2_score_breakdown": {
+        "liquidity_sequence": {
+          "points": 25,
+          "max": 25,
+          "detail": "inducement:high_quality"
+        },
+        "displacement_fvg": {
+          "points": 3,
+          "max": 20,
+          "detail": "fvg:weak"
+        },
+        "order_block": {
+          "points": 15,
+          "max": 15,
+          "detail": "order_block:strong"
+        },
+        "structure": {
+          "points": 0,
+          "max": 20,
+          "detail": "none"
+        },
+        "market_regime": {
+          "points": 0,
+          "max": 10,
+          "detail": "regime:neutral"
+        },
+        "relative_strength": {
+          "points": 0,
+          "max": 10,
+          "detail": "beta_driven_or_weak"
+        }
+      },
+      "v2_decision_state": "WAIT_FOR_CONFIRMATION",
+      "v2_archetype": "liquidity_event_only",
+      "funnel_stage": "shortlist_10",
+      "price_usd": 0.178895,
+      "v2_target_framework": {
+        "entry": 0.178895,
+        "stop": 0.17205929,
+        "targets": [
+          {
+            "horizon_label": "fast",
+            "max_hours": 48,
+            "projected_pct_at_horizon": 45.85,
+            "target_pct": 45.85,
+            "target_price": 0.26092352,
+            "feasible": true,
+            "rr": 12.0,
+            "obstacles_in_path": [
+              0.2149
+            ],
+            "path_quality": "moderate"
+          },
+          {
+            "horizon_label": "medium",
+            "max_hours": 168,
+            "projected_pct_at_horizon": 160.49,
+            "target_pct": 160.49,
+            "target_price": 0.46599482,
+            "feasible": true,
+            "rr": 42.0,
+            "obstacles_in_path": [
+              0.2149,
+              0.275975,
+              0.2866
+            ],
+            "path_quality": "crowded"
+          },
+          {
+            "horizon_label": "extended",
+            "max_hours": 336,
+            "projected_pct_at_horizon": 320.97,
+            "target_pct": 320.97,
+            "target_price": 0.75309464,
+            "feasible": true,
+            "rr": 84.0,
+            "obstacles_in_path": [
+              0.2149,
+              0.275975,
+              0.2866
+            ],
+            "path_quality": "crowded"
+          }
+        ],
+        "any_target_feasible": true
+      },
+      "v2_gate_passed": false,
+      "v2_gate_reject_reasons": [
+        "OI_CROWDING_RISK",
+        "OVEREXTENDED_OPPORTUNITY_DECAYED"
+      ],
+      "v2_final_status": "WAIT_FOR_CONFIRMATION"
+    },
+    {
+      "asset_id": "nvidia-bstocks",
+      "symbol": "NVDAB",
+      "v2_score": 43,
+      "v2_score_breakdown": {
+        "liquidity_sequence": {
+          "points": 25,
+          "max": 25,
+          "detail": "inducement:high_quality"
+        },
+        "displacement_fvg": {
+          "points": 3,
+          "max": 20,
+          "detail": "fvg:weak"
+        },
+        "order_block": {
+          "points": 15,
+          "max": 15,
+          "detail": "order_block:strong"
+        },
+        "structure": {
+          "points": 0,
+          "max": 20,
+          "detail": "none"
+        },
+        "market_regime": {
+          "points": 0,
+          "max": 10,
+          "detail": "regime:neutral"
+        },
+        "relative_strength": {
+          "points": 0,
+          "max": 10,
+          "detail": "beta_driven_or_weak"
+        }
+      },
+      "v2_decision_state": "WAIT_FOR_CONFIRMATION",
+      "v2_archetype": "liquidity_event_only",
+      "funnel_stage": "shortlist_10",
+      "price_usd": 156.36,
+      "v2_target_framework": {
+        "entry": 156.36,
+        "stop": 153.03357143,
+        "targets": [
+          {
+            "horizon_label": "fast",
+            "max_hours": 48,
+            "projected_pct_at_horizon": 25.53,
+            "target_pct": 25.53,
+            "target_price": 196.27714284,
+            "feasible": true,
+            "rr": 12.0,
+            "obstacles_in_path": [
+              157.505,
+              162.573333,
+              171.045
+            ],
+            "path_quality": "crowded"
+          },
+          {
+            "horizon_label": "medium",
+            "max_hours": 168,
+            "projected_pct_at_horizon": 89.35,
+            "target_pct": 89.35,
+            "target_price": 296.06999994,
+            "feasible": true,
+            "rr": 42.0,
+            "obstacles_in_path": [
+              157.505,
+              162.573333,
+              171.045,
+              210.416667
+            ],
+            "path_quality": "crowded"
+          },
+          {
+            "horizon_label": "extended",
+            "max_hours": 336,
+            "projected_pct_at_horizon": 178.7,
+            "target_pct": 178.7,
+            "target_price": 435.77999988,
+            "feasible": true,
+            "rr": 84.0,
+            "obstacles_in_path": [
+              157.505,
+              162.573333,
+              171.045,
+              210.416667
+            ],
+            "path_quality": "crowded"
+          }
+        ],
+        "any_target_feasible": true
+      },
+      "v2_gate_passed": false,
+      "v2_gate_reject_reasons": [
+        "NO_VOLUME_CONFIRMATION"
+      ],
+      "v2_final_status": "WAIT_FOR_CONFIRMATION"
+    },
+    {
+      "asset_id": "midnight-3",
+      "symbol": "NIGHT",
+      "v2_score": 27,
+      "v2_score_breakdown": {
+        "liquidity_sequence": {
+          "points": 0,
+          "max": 25,
+          "detail": "none"
+        },
+        "displacement_fvg": {
+          "points": 20,
+          "max": 20,
+          "detail": "fvg:exceptional"
+        },
+        "order_block": {
+          "points": 2,
+          "max": 15,
+          "detail": "order_block:weak"
+        },
+        "structure": {
+          "points": 0,
+          "max": 20,
+          "detail": "none"
+        },
+        "market_regime": {
+          "points": 0,
+          "max": 10,
+          "detail": "regime:neutral"
+        },
+        "relative_strength": {
+          "points": 5,
+          "max": 10,
+          "detail": "relative_strength:47.65%"
+        }
+      },
+      "v2_decision_state": "NO_TRADE",
+      "v2_archetype": "order_block_retest_only",
+      "funnel_stage": "agent_room_priority",
+      "price_usd": 0.052227,
+      "v2_target_framework": {
+        "entry": 0.052227,
+        "stop": 0.05063457,
+        "targets": [
+          {
+            "horizon_label": "fast",
+            "max_hours": 48,
+            "projected_pct_at_horizon": 36.59,
+            "target_pct": 36.59,
+            "target_price": 0.07133616,
+            "feasible": true,
+            "rr": 12.0,
+            "obstacles_in_path": [
+              0.055398
+            ],
+            "path_quality": "moderate"
+          },
+          {
+            "horizon_label": "medium",
+            "max_hours": 168,
+            "projected_pct_at_horizon": 128.06,
+            "target_pct": 128.06,
+            "target_price": 0.11910906,
+            "feasible": true,
+            "rr": 42.0,
+            "obstacles_in_path": [
+              0.055398
+            ],
+            "path_quality": "moderate"
+          },
+          {
+            "horizon_label": "extended",
+            "max_hours": 336,
+            "projected_pct_at_horizon": 256.12,
+            "target_pct": 256.12,
+            "target_price": 0.18599112,
+            "feasible": true,
+            "rr": 84.0,
+            "obstacles_in_path": [
+              0.055398
+            ],
+            "path_quality": "moderate"
+          }
+        ],
+        "any_target_feasible": true
+      },
+      "v2_gate_passed": false,
+      "v2_gate_reject_reasons": [
+        "OI_CROWDING_RISK",
+        "NO_VOLUME_CONFIRMATION"
+      ],
+      "v2_final_status": "NO_TRADE"
+    },
+    {
+      "asset_id": "gnosis",
+      "symbol": "GNO",
+      "v2_score": 17,
+      "v2_score_breakdown": {
+        "liquidity_sequence": {
+          "points": 0,
+          "max": 25,
+          "detail": "none"
+        },
+        "displacement_fvg": {
+          "points": 15,
+          "max": 20,
+          "detail": "fvg:strong"
+        },
+        "order_block": {
+          "points": 2,
+          "max": 15,
+          "detail": "order_block:weak"
+        },
+        "structure": {
+          "points": 0,
+          "max": 20,
+          "detail": "none"
+        },
+        "market_regime": {
+          "points": 0,
+          "max": 10,
+          "detail": "regime:neutral"
+        },
+        "relative_strength": {
+          "points": 0,
+          "max": 10,
+          "detail": "beta_driven_or_weak"
+        }
+      },
+      "v2_decision_state": "NO_TRADE",
+      "v2_archetype": "order_block_retest_only",
+      "funnel_stage": "agent_room_priority",
+      "price_usd": 88.52,
+      "v2_target_framework": {
+        "entry": 88.52,
+        "stop": 86.08071429,
+        "targets": [
+          {
+            "horizon_label": "fast",
+            "max_hours": 48,
+            "projected_pct_at_horizon": 33.07,
+            "target_pct": 33.07,
+            "target_price": 117.79142852,
+            "feasible": true,
+            "rr": 12.0,
+            "obstacles_in_path": [
+              90.715,
+              100.646,
+              111.05,
+              115.62
+            ],
+            "path_quality": "crowded"
+          },
+          {
+            "horizon_label": "medium",
+            "max_hours": 168,
+            "projected_pct_at_horizon": 115.74,
+            "target_pct": 115.74,
+            "target_price": 190.96999982,
+            "feasible": true,
+            "rr": 42.0,
+            "obstacles_in_path": [
+              90.715,
+              100.646,
+              111.05,
+              115.62
+            ],
+            "path_quality": "crowded"
+          },
+          {
+            "horizon_label": "extended",
+            "max_hours": 336,
+            "projected_pct_at_horizon": 231.47,
+            "target_pct": 231.47,
+            "target_price": 293.41999964,
+            "feasible": true,
+            "rr": 84.0,
+            "obstacles_in_path": [
+              90.715,
+              100.646,
+              111.05,
+              115.62
+            ],
+            "path_quality": "crowded"
+          }
+        ],
+        "any_target_feasible": true
+      },
+      "v2_gate_passed": false,
+      "v2_gate_reject_reasons": [
+        "POOR_LIQUIDITY"
+      ],
+      "v2_final_status": "NO_TRADE"
+    },
+    {
+      "asset_id": "bianrensheng",
+      "symbol": "币安人生",
+      "v2_score": 10,
+      "v2_score_breakdown": {
+        "liquidity_sequence": {
+          "points": 0,
+          "max": 25,
+          "detail": "none"
+        },
+        "displacement_fvg": {
+          "points": 8,
+          "max": 20,
+          "detail": "fvg:moderate"
+        },
+        "order_block": {
+          "points": 2,
+          "max": 15,
+          "detail": "order_block:weak"
+        },
+        "structure": {
+          "points": 0,
+          "max": 20,
+          "detail": "none"
+        },
+        "market_regime": {
+          "points": 0,
+          "max": 10,
+          "detail": "regime:neutral"
+        },
+        "relative_strength": {
+          "points": 0,
+          "max": 10,
+          "detail": "beta_driven_or_weak"
+        }
+      },
+      "v2_decision_state": "NO_TRADE",
+      "v2_archetype": "order_block_retest_only",
+      "funnel_stage": "agent_room_priority",
+      "price_usd": 0.466236,
+      "v2_target_framework": {
+        "entry": 0.466236,
+        "stop": 0.45520579,
+        "targets": [
+          {
+            "horizon_label": "fast",
+            "max_hours": 48,
+            "projected_pct_at_horizon": 28.39,
+            "target_pct": 28.39,
+            "target_price": 0.59859852,
+            "feasible": true,
+            "rr": 12.0,
+            "obstacles_in_path": [
+              0.467458,
+              0.476666,
+              0.502216,
+              0.521882,
+              0.544644
+            ],
+            "path_quality": "crowded"
+          },
+          {
+            "horizon_label": "medium",
+            "max_hours": 168,
+            "projected_pct_at_horizon": 99.36,
+            "target_pct": 99.36,
+            "target_price": 0.92950482,
+            "feasible": true,
+            "rr": 42.0,
+            "obstacles_in_path": [
+              0.467458,
+              0.476666,
+              0.502216,
+              0.521882,
+              0.544644
+            ],
+            "path_quality": "crowded"
+          },
+          {
+            "horizon_label": "extended",
+            "max_hours": 336,
+            "projected_pct_at_horizon": 198.73,
+            "target_pct": 198.73,
+            "target_price": 1.39277364,
+            "feasible": true,
+            "rr": 84.0,
+            "obstacles_in_path": [
+              0.467458,
+              0.476666,
+              0.502216,
+              0.521882,
+              0.544644
+            ],
+            "path_quality": "crowded"
+          }
+        ],
+        "any_target_feasible": true
+      },
+      "v2_gate_passed": true,
+      "v2_gate_reject_reasons": [],
+      "v2_final_status": "NO_TRADE"
+    }
+  ]
 }
