@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-01 05:03 UTC
+# Radar digest - 2026-12-01 05:36 UTC
 
 ## Market
-- BTC scenario **C** | price 60514 | wk close 59983 vs 82800 | 50W 73905 (-18.12%) | 1h old
+- BTC scenario **C** | price 60495 | wk close 59983 vs 82800 | 50W 73905 (-18.14%) | 1m old
 - Alts: **BTC_LED** [BTC_DOM_FALLING_BELOW_60] | BTC.D 55.89% | ETH/BTC 0.02812 | breadth7d -% | stables 30d -5.20%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.17pt | 7d -0.12pt | n=121
 - Gold: PAXG 1m -9.21% | real10y 2.79 (12bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
@@ -9,26 +9,29 @@
 - 10y 1m: -11bp = real 12 + breakeven -20 -> **MIXED**
 
 ## Coins in correction (entry_ready first)
-- NES: **RESET_DONE** | +268% impulse, retr 0.11 | OI dd 60% | fund -0.0792 | hold False | inval 0.22550 | OB 0.23490-0.24850
+- NES: **RESET_DONE** | +268% impulse, retr 0.08 | OI dd 60% | fund -0.1254 | hold False | inval 0.22550 | OB 0.23490-0.24850
 
 ## Pre-pump candidates
-- WLFI: [B+D] 7d -63.5%
+- none
 
 ## ETF pipeline (new this run)
-- ripple NEW: other - XRP ETF Price Forecast — XRP ($10.32), XRPR ($7.56), XRPI ($4.92) $12.56 Upside Target on 
+- kucoin-shares NEW: filing - Fidelity Files S-1 for Spot Chainlink ETF, Entering Third US LINK Fund - KuCoin
+- kucoin-shares NEW: filing - Fidelity Files for Chainlink ETF, LINK Price Rises Amid PCE Volatility - KuCoin
+- kucoin-shares NEW: other - Hyperliquid HYPE Rises 7% Ahead of ETF Inclusion - KuCoin
+- kucoin-shares NEW: other - Why Is Franklin Templeton Adding HYPE to Its Crypto Index ETF? - KuCoin
+- kucoin-shares NEW: other - BTC ETF net outflows reach $59.8 billion in November; ETH ETF continues nine-week outflow 
 - ripple NEW: other - XRP price prediction as ETF outflows rise, RLUSD market cap falls - Invezz
 - chainlink: other - Bitwise Chainlink ETF (CLNK) latest press releases and corporate news – Yahoo Finance - Ya
-- chainlink: other - Graphique interactif des capital-actions CLNK| Capital-actions BITWISE CHAINLINK ETF - Yah
 
 ## Derivatives flags (OKX)
 - BTC: SHORT_SQUEEZE_24H | OI/mc 0.24% | topPos 0.92 | taker 0.98
-- ETH: SHORT_SQUEEZE_24H | OI/mc 0.72% | topPos 0.89 | taker 1.00
-- SOL: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.86 | taker 1.01
-- AVAX: AGGRESSIVE_BUYING, LONG_FLUSH_24H | OI/mc -% | topPos 0.88 | taker 1.21
-- SEI: AGGRESSIVE_SELLING | OI/mc 0.81% | topPos 0.86 | taker 0.83
-- TAO: LONG_FLUSH_24H | OI/mc 0.78% | topPos 0.97 | taker 0.86
+- ETH: SHORT_SQUEEZE_24H | OI/mc 0.73% | topPos 0.89 | taker 0.99
+- SOL: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.86 | taker 1.00
+- AVAX: AGGRESSIVE_BUYING, LONG_FLUSH_24H | OI/mc -% | topPos 0.87 | taker 1.21
+- SEI: AGGRESSIVE_SELLING | OI/mc 0.81% | topPos 0.86 | taker 0.84
+- TAO: LONG_FLUSH_24H | OI/mc 0.77% | topPos 0.97 | taker 0.87
 - ZEC: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc -% | topPos 1.10 | taker 1.08
-- ADA: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.87 | taker 1.12
+- ADA: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.86 | taker 1.13
 
 ## Revenue / buyback flags
 - world-liberty-financial: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -36,12 +39,12 @@
 - (6 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 18.4% (1.25R) | in profit 4 | older than 7d 2
-- worst: JUP 0.10R, LUNC 1.04R, SENT 1.61R | best: LUNC 1.04R, SENT 1.61R, NIGHT 2.24R
+- open 4 | mean 17.9% (1.18R) | in profit 4 | older than 7d 2
+- worst: JUP 0.05R, LUNC 0.79R, SENT 1.59R | best: LUNC 0.79R, SENT 1.59R, NIGHT 2.27R
 
 ## System
-- CoinGecko 152/10000 used, month-end projection 1571 (16%), throttle level 0 | by script {'scan': 22, 'check_liquidity': 14, 'breakout_check': 109, 'counterfactual_check': 7}
+- CoinGecko 154/10000 used, month-end projection 1591 (16%), throttle level 0 | by script {'scan': 24, 'check_liquidity': 14, 'breakout_check': 109, 'counterfactual_check': 7}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=59), H2 SUPPORTED (n=291)
-- radar-flags.json scan age: 3m
+- radar-flags.json scan age: 6m
 - excluded from radar (pegged/tokenized equity): 50
