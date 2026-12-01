@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-01 18:17 UTC
+# Radar digest - 2026-12-01 18:36 UTC
 
 ## Market
-- BTC scenario **C** | price 60602 | wk close 59983 vs 82800 | 50W 73905 (-18.00%) | 42m old
+- BTC scenario **C** | price 60602 | wk close 59983 vs 82800 | 50W 73905 (-18.00%) | 60m old
 - Alts: **BTC_LED** [-] | BTC.D 56.16% | ETH/BTC 0.02787 | breadth7d 50% | stables 30d -5.21%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.15pt | 7d -0.07pt | n=121
 - Gold: PAXG 1m -6.94% | real10y 2.79 (12bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
@@ -12,20 +12,20 @@
 - NES: **RESET_DONE** | +268% impulse, retr 0.21 | OI dd 39% | fund -0.0224 | hold False | inval 0.24330 | OB 0.23490-0.24850
 
 ## Pre-pump candidates
-- none
+- RAY: [C+E] 7d 9.4%
 
 ## ETF pipeline (new this run)
 - kucoin-shares NEW: other - Franklin Templeton Adds Hyperliquid’s HYPE to Crypto Index ETF from Dec. 1 - KuCoin
 
 ## Derivatives flags (OKX)
-- ETH: LONG_FLUSH_24H | OI/mc 0.73% | topPos 0.88 | taker 1.03
-- NEAR: SHORT_SQUEEZE_24H | OI/mc -% | topPos 1.01 | taker 1.04
-- AVAX: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.85 | taker 1.06
-- SEI: SHORT_SQUEEZE_24H | OI/mc 0.79% | topPos 0.85 | taker 0.88
-- TAO: AGGRESSIVE_SELLING | OI/mc 0.76% | topPos 0.91 | taker 0.80
-- ZEC: SHORT_SQUEEZE_FUEL | OI/mc -% | topPos 1.10 | taker 1.09
-- ADA: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.87 | taker 1.01
-- LINK: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.89 | taker 0.98
+- BTC: LONG_FLUSH_24H | OI/mc 0.24% | topPos 0.94 | taker 1.04
+- ETH: LONG_FLUSH_24H | OI/mc 0.72% | topPos 0.88 | taker 1.02
+- NEAR: SHORT_SQUEEZE_24H | OI/mc -% | topPos 1.01 | taker 1.06
+- AVAX: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.86 | taker 1.01
+- SEI: SHORT_SQUEEZE_24H | OI/mc 0.79% | topPos 0.84 | taker 0.89
+- TAO: AGGRESSIVE_SELLING | OI/mc 0.76% | topPos 0.92 | taker 0.85
+- ZEC: SHORT_SQUEEZE_FUEL, SHORT_SQUEEZE_24H | OI/mc -% | topPos 1.09 | taker 1.08
+- ADA: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.86 | taker 1.00
 
 ## Revenue / buyback flags
 - world-liberty-financial: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -33,12 +33,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 16.0% (0.95R) | in profit 4 | older than 7d 2
-- worst: JUP 0.07R, LUNC 0.09R, SENT 1.49R | best: LUNC 0.09R, SENT 1.49R, NIGHT 2.14R
+- open 4 | mean 15.5% (0.87R) | in profit 3 | older than 7d 2
+- worst: LUNC -0.14R, JUP 0.11R, SENT 1.44R | best: JUP 0.11R, SENT 1.44R, NIGHT 2.08R
 
 ## System
-- CoinGecko 476/10000 used, month-end projection 4919 (49%), throttle level 0 | by script {'scan': 82, 'check_liquidity': 25, 'breakout_check': 355, 'counterfactual_check': 14}
+- CoinGecko 479/10000 used, month-end projection 4950 (50%), throttle level 0 | by script {'scan': 84, 'check_liquidity': 26, 'breakout_check': 355, 'counterfactual_check': 14}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=59), H2 SUPPORTED (n=292)
-- radar-flags.json scan age: 17m
-- excluded from radar (pegged/tokenized equity): 49
+- radar-flags.json scan age: 5m
+- excluded from radar (pegged/tokenized equity): 50
