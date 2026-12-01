@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-01 18:36 UTC
+# Radar digest - 2026-12-01 19:04 UTC
 
 ## Market
-- BTC scenario **C** | price 60602 | wk close 59983 vs 82800 | 50W 73905 (-18.00%) | 60m old
+- BTC scenario **C** | price 60602 | wk close 59983 vs 82800 | 50W 73905 (-18.00%) | 1h old
 - Alts: **BTC_LED** [-] | BTC.D 56.16% | ETH/BTC 0.02787 | breadth7d 50% | stables 30d -5.21%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.15pt | 7d -0.07pt | n=121
 - Gold: PAXG 1m -6.94% | real10y 2.79 (12bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
@@ -12,7 +12,8 @@
 - NES: **RESET_DONE** | +268% impulse, retr 0.21 | OI dd 39% | fund -0.0224 | hold False | inval 0.24330 | OB 0.23490-0.24850
 
 ## Pre-pump candidates
-- RAY: [C+E] 7d 9.4%
+- RAY: [C+E] 7d 10.0%
+- ZEC: [A+B] 7d 20.5%
 
 ## ETF pipeline (new this run)
 - kucoin-shares NEW: other - Franklin Templeton Adds Hyperliquid’s HYPE to Crypto Index ETF from Dec. 1 - KuCoin
@@ -33,12 +34,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 15.5% (0.87R) | in profit 3 | older than 7d 2
-- worst: LUNC -0.14R, JUP 0.11R, SENT 1.44R | best: JUP 0.11R, SENT 1.44R, NIGHT 2.08R
+- open 4 | mean 16.2% (0.93R) | in profit 3 | older than 7d 2
+- worst: LUNC -0.03R, JUP 0.10R, SENT 1.49R | best: JUP 0.10R, SENT 1.49R, NIGHT 2.18R
 
 ## System
-- CoinGecko 479/10000 used, month-end projection 4950 (50%), throttle level 0 | by script {'scan': 84, 'check_liquidity': 26, 'breakout_check': 355, 'counterfactual_check': 14}
+- CoinGecko 481/10000 used, month-end projection 4970 (50%), throttle level 0 | by script {'scan': 86, 'check_liquidity': 26, 'breakout_check': 355, 'counterfactual_check': 14}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=59), H2 SUPPORTED (n=292)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 4m
 - excluded from radar (pegged/tokenized equity): 50
