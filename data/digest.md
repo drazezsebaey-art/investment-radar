@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-01 08:04 UTC
+# Radar digest - 2026-12-01 08:35 UTC
 
 ## Market
-- BTC scenario **C** | price 60664 | wk close 59983 vs 82800 | 50W 73905 (-17.92%) | 29m old
+- BTC scenario **C** | price 60664 | wk close 59983 vs 82800 | 50W 73905 (-17.92%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_FALLING_BELOW_60] | BTC.D 56.01% | ETH/BTC 0.02806 | breadth7d 34% | stables 30d -5.20%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.09pt | 7d 0.00pt | n=121
 - Gold: PAXG 1m -9.21% | real10y 2.79 (12bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
@@ -21,14 +21,14 @@
 - chainlink: other - Graphique interactif des capital-actions CLNK| Capital-actions BITWISE CHAINLINK ETF - Yah
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_24H | OI/mc 0.24% | topPos 0.93 | taker 0.97
-- SOL: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.85 | taker 1.01
-- AVAX: AGGRESSIVE_BUYING, LONG_FLUSH_24H | OI/mc -% | topPos 0.88 | taker 1.21
-- XRP: SHORT_SQUEEZE_24H | OI/mc 0.12% | topPos 0.85 | taker 1.01
-- SEI: AGGRESSIVE_SELLING | OI/mc 0.80% | topPos 0.84 | taker 0.79
-- TAO: LONG_FLUSH_24H | OI/mc 0.77% | topPos 0.96 | taker 0.87
-- ZEC: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc -% | topPos 1.10 | taker 1.09
-- ADA: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.86 | taker 1.12
+- BTC: SHORT_SQUEEZE_24H | OI/mc 0.24% | topPos 0.93 | taker 0.99
+- ETH: SHORT_SQUEEZE_24H | OI/mc 0.74% | topPos 0.90 | taker 0.99
+- SOL: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.85 | taker 1.03
+- AVAX: AGGRESSIVE_BUYING, LONG_FLUSH_24H | OI/mc -% | topPos 0.87 | taker 1.23
+- XRP: SHORT_SQUEEZE_24H | OI/mc 0.12% | topPos 0.85 | taker 1.02
+- SEI: AGGRESSIVE_SELLING | OI/mc 0.80% | topPos 0.84 | taker 0.81
+- TAO: LONG_FLUSH_24H | OI/mc 0.78% | topPos 0.96 | taker 0.89
+- ZEC: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc -% | topPos 1.11 | taker 1.09
 
 ## Revenue / buyback flags
 - world-liberty-financial: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -36,12 +36,12 @@
 - (6 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 16.5% (1.09R) | in profit 3 | older than 7d 2
-- worst: JUP -0.02R, LUNC 0.77R, SENT 1.49R | best: LUNC 0.77R, SENT 1.49R, NIGHT 2.14R
+- open 4 | mean 16.2% (1.08R) | in profit 3 | older than 7d 2
+- worst: JUP -0.01R, LUNC 0.75R, SENT 1.42R | best: LUNC 0.75R, SENT 1.42R, NIGHT 2.14R
 
 ## System
-- CoinGecko 226/10000 used, month-end projection 2335 (23%), throttle level 0 | by script {'scan': 34, 'check_liquidity': 17, 'breakout_check': 164, 'counterfactual_check': 11}
+- CoinGecko 228/10000 used, month-end projection 2356 (24%), throttle level 0 | by script {'scan': 36, 'check_liquidity': 17, 'breakout_check': 164, 'counterfactual_check': 11}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=59), H2 SUPPORTED (n=292)
-- radar-flags.json scan age: 4m
+- radar-flags.json scan age: 5m
 - excluded from radar (pegged/tokenized equity): 50
