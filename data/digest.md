@@ -1,32 +1,38 @@
-# Radar digest - 2026-12-01 19:04 UTC
+# Radar digest - 2026-12-01 19:37 UTC
 
 ## Market
-- BTC scenario **C** | price 60602 | wk close 59983 vs 82800 | 50W 73905 (-18.00%) | 1h old
-- Alts: **BTC_LED** [-] | BTC.D 56.16% | ETH/BTC 0.02787 | breadth7d 50% | stables 30d -5.21%
-- Alt risk (BTC.D): **NORMAL**  | 3d 0.15pt | 7d -0.07pt | n=121
+- BTC scenario **C** | price 60758 | wk close 59983 vs 82800 | 50W 73905 (-17.79%) | 1m old
+- Alts: **BTC_LED** [-] | BTC.D 56.12% | ETH/BTC 0.02783 | breadth7d 54% | stables 30d -5.20%
+- Alt risk (BTC.D): **NORMAL**  | 3d 0.03pt | 7d -0.06pt | n=121
 - Gold: PAXG 1m -6.94% | real10y 2.79 (12bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
 - 10y 1w: -10bp = real -9 + breakeven 0 -> **REAL_YIELD_DRIVEN**
 - 10y 1m: -11bp = real 12 + breakeven -20 -> **MIXED**
 
 ## Coins in correction (entry_ready first)
-- NES: **RESET_DONE** | +268% impulse, retr 0.21 | OI dd 39% | fund -0.0224 | hold False | inval 0.24330 | OB 0.23490-0.24850
+- none
 
 ## Pre-pump candidates
-- RAY: [C+E] 7d 10.0%
 - ZEC: [A+B] 7d 20.5%
 
 ## ETF pipeline (new this run)
-- kucoin-shares NEW: other - Franklin Templeton Adds Hyperliquid’s HYPE to Crypto Index ETF from Dec. 1 - KuCoin
+- hyperliquid NEW: launch - Fidelity registers trust for potential spot HYPE ETF launch - Traders Union
+- hyperliquid NEW: filing - Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans - The 
+- hyperliquid NEW: filing - Fidelity Registers Hyperliquid Fund Trust in Delaware, With No SEC Filing Yet - Yahoo Fina
+- hyperliquid NEW: filing - Fidelity confirms Hyperliquid fund trust filing as HYPE ETF plans remain undisclosed - Tra
+- hyperliquid NEW: other - Fidelity Registers Hyperliquid Trust in Delaware, Fueling HYPE ETF Speculation - BigGo Fin
+- ripple NEW: other - XRP Price Forecast — XRP-USD ($0.9566) $1.10 Upside Target on ETF Inflows and Escrow Unloc
+- hyperliquid NEW: other - Fidelity registers Hyperliquid fund in Delaware as HYPE ETF rivals already trade - PrimeXB
+- hyperliquid NEW: other - Franklin Templeton Adds Hyperliquid’s HYPE to Crypto Index ETF from Dec. 1 - KuCoin
 
 ## Derivatives flags (OKX)
-- BTC: LONG_FLUSH_24H | OI/mc 0.24% | topPos 0.94 | taker 1.04
-- ETH: LONG_FLUSH_24H | OI/mc 0.72% | topPos 0.88 | taker 1.02
+- BTC: SHORT_SQUEEZE_24H | OI/mc 0.24% | topPos 0.94 | taker 1.05
+- SOL: SHORT_SQUEEZE_24H | OI/mc 0.57% | topPos 0.86 | taker 1.00
 - NEAR: SHORT_SQUEEZE_24H | OI/mc -% | topPos 1.01 | taker 1.06
-- AVAX: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.86 | taker 1.01
-- SEI: SHORT_SQUEEZE_24H | OI/mc 0.79% | topPos 0.84 | taker 0.89
-- TAO: AGGRESSIVE_SELLING | OI/mc 0.76% | topPos 0.92 | taker 0.85
-- ZEC: SHORT_SQUEEZE_FUEL, SHORT_SQUEEZE_24H | OI/mc -% | topPos 1.09 | taker 1.08
-- ADA: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.86 | taker 1.00
+- AVAX: SHORT_SQUEEZE_24H | OI/mc 0.37% | topPos 0.87 | taker 1.03
+- SUI: SHORT_SQUEEZE_24H | OI/mc 0.73% | topPos 0.82 | taker 1.02
+- SEI: SHORT_SQUEEZE_24H | OI/mc 0.79% | topPos 0.84 | taker 0.91
+- ZEC: SHORT_SQUEEZE_FUEL, SHORT_SQUEEZE_24H | OI/mc 1.08% | topPos 1.09 | taker 1.10
+- ADA: SHORT_SQUEEZE_24H | OI/mc 0.43% | topPos 0.86 | taker 1.03
 
 ## Revenue / buyback flags
 - world-liberty-financial: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -34,12 +40,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 16.2% (0.93R) | in profit 3 | older than 7d 2
-- worst: LUNC -0.03R, JUP 0.10R, SENT 1.49R | best: JUP 0.10R, SENT 1.49R, NIGHT 2.18R
+- open 4 | mean 16.1% (0.95R) | in profit 4 | older than 7d 2
+- worst: JUP 0.08R, LUNC 0.09R, SENT 1.48R | best: LUNC 0.09R, SENT 1.48R, NIGHT 2.16R
 
 ## System
-- CoinGecko 481/10000 used, month-end projection 4970 (50%), throttle level 0 | by script {'scan': 86, 'check_liquidity': 26, 'breakout_check': 355, 'counterfactual_check': 14}
+- CoinGecko 483/10000 used, month-end projection 4991 (50%), throttle level 0 | by script {'scan': 88, 'check_liquidity': 26, 'breakout_check': 355, 'counterfactual_check': 14}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=59), H2 SUPPORTED (n=292)
-- radar-flags.json scan age: 4m
+- radar-flags.json scan age: 6m
 - excluded from radar (pegged/tokenized equity): 50
