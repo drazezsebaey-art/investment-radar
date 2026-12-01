@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-01 09:36 UTC
+# Radar digest - 2026-12-01 10:04 UTC
 
 ## Market
-- BTC scenario **C** | price 61221 | wk close 59983 vs 82800 | 50W 73905 (-17.16%) | 1m old
+- BTC scenario **C** | price 61221 | wk close 59983 vs 82800 | 50W 73905 (-17.16%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_FALLING_BELOW_60] | BTC.D 56.01% | ETH/BTC 0.02806 | breadth7d 34% | stables 30d -5.20%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.09pt | 7d 0.00pt | n=121
 - Gold: PAXG 1m -9.21% | real10y 2.79 (12bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
@@ -12,7 +12,7 @@
 - NES: **RESET_DONE** | +268% impulse, retr 0.16 | OI dd 60% | fund -0.0954 | hold False | inval 0.22550 | OB 0.23490-0.24850
 
 ## Pre-pump candidates
-- ZEC: [A+B] 7d 10.9%
+- none
 
 ## ETF pipeline (new this run)
 - solana NEW: other - Crypto ETF News Today: BTC, ETH, SOL Record Outflows in November - CoinGabbar
@@ -39,12 +39,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 17.7% (1.17R) | in profit 4 | older than 7d 2
-- worst: JUP 0.09R, LUNC 0.84R, SENT 1.49R | best: LUNC 0.84R, SENT 1.49R, NIGHT 2.27R
+- open 4 | mean 17.0% (1.13R) | in profit 4 | older than 7d 2
+- worst: JUP 0.07R, LUNC 0.78R, SENT 1.45R | best: LUNC 0.78R, SENT 1.45R, NIGHT 2.21R
 
 ## System
-- CoinGecko 279/10000 used, month-end projection 2883 (29%), throttle level 0 | by script {'scan': 40, 'check_liquidity': 18, 'breakout_check': 210, 'counterfactual_check': 11}
+- CoinGecko 281/10000 used, month-end projection 2904 (29%), throttle level 0 | by script {'scan': 42, 'check_liquidity': 18, 'breakout_check': 210, 'counterfactual_check': 11}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=59), H2 SUPPORTED (n=292)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 50
