@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-02 22:37 UTC
+# Radar digest - 2026-12-02 23:04 UTC
 
 ## Market
 - BTC scenario **C** | price 59195 | wk close 59983 vs 82800 | 50W 73905 (-19.90%) | 1h old
@@ -12,11 +12,9 @@
 - none
 
 ## Pre-pump candidates
-- BDX: [C+E] 7d -8.7%
 - LTC: [A+E] 7d -1.5%
 - XRP: [A+E] 7d -0.8%
-- SOL: [A+E] 7d 1.5%
-- NEAR: [C+E] 7d 7.7%
+- SOL: [A+E] 7d 1.0%
 
 ## ETF pipeline (new this run)
 - hyperliquid NEW: filing - Fidelity Confirms Delaware Filing for Hyperliquid Trust - The Defiant
@@ -39,12 +37,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 17.1% (0.99R) | in profit 2 | older than 7d 2
-- worst: JUP -0.16R, NIGHT 1.49R, SENT 1.65R | best: JUP -0.16R, NIGHT 1.49R, SENT 1.65R
+- open 3 | mean 16.8% (0.97R) | in profit 2 | older than 7d 2
+- worst: JUP -0.17R, NIGHT 1.52R, SENT 1.58R | best: JUP -0.17R, NIGHT 1.52R, SENT 1.58R
 
 ## System
-- CoinGecko 982/10000 used, month-end projection 10147 (102%), throttle level 2 | by script {'scan': 204, 'check_liquidity': 53, 'breakout_check': 702, 'counterfactual_check': 23}
+- CoinGecko 984/10000 used, month-end projection 10168 (102%), throttle level 2 | by script {'scan': 206, 'check_liquidity': 53, 'breakout_check': 702, 'counterfactual_check': 23}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=300)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 4m
 - excluded from radar (pegged/tokenized equity): 50
