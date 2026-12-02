@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-02 06:17 UTC
+# Radar digest - 2026-12-02 06:36 UTC
 
 ## Market
-- BTC scenario **C** | price 60039 | wk close 59983 vs 82800 | 50W 73905 (-18.76%) | 42m old
+- BTC scenario **C** | price 60039 | wk close 59983 vs 82800 | 50W 73905 (-18.76%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_FALLING_BELOW_60] | BTC.D 55.96% | ETH/BTC 0.02779 | breadth7d 50% | stables 30d -4.68%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.14pt | 7d -0.14pt | n=121
 - Gold: PAXG 1m -7.02% | real10y 2.78 (15bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
@@ -19,14 +19,14 @@
 - none
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_24H | OI/mc 0.24% | topPos 0.91 | taker 1.04
-- SOL: LONG_FLUSH_24H | OI/mc 0.56% | topPos 0.86 | taker 0.94
+- SOL: LONG_FLUSH_24H | OI/mc 0.56% | topPos 0.85 | taker 0.94
 - XRP: LONG_FLUSH_24H | OI/mc 0.12% | topPos 0.87 | taker 0.97
 - SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.81 | taker 0.95
-- SEI: LONG_FLUSH_24H | OI/mc 0.77% | topPos 0.85 | taker 1.03
-- TAO: AGGRESSIVE_SELLING, SHORT_SQUEEZE_24H | OI/mc 0.76% | topPos 0.93 | taker 0.81
-- WLD: LONG_FLUSH_24H | OI/mc 2.30% | topPos 0.78 | taker 0.94
+- SEI: LONG_FLUSH_24H | OI/mc 0.77% | topPos 0.85 | taker 1.07
+- TAO: AGGRESSIVE_SELLING, SHORT_SQUEEZE_24H | OI/mc 0.76% | topPos 0.93 | taker 0.80
+- WLD: LONG_FLUSH_24H | OI/mc 2.29% | topPos 0.78 | taker 0.93
 - ADA: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.91
+- LINK: LONG_FLUSH_24H | OI/mc -% | topPos 0.88 | taker 0.98
 
 ## Revenue / buyback flags
 - world-liberty-financial: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -34,12 +34,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 13.8% (0.80R) | in profit 2 | older than 7d 2
-- worst: JUP -0.04R, LUNC -0.04R, SENT 1.30R | best: LUNC -0.04R, SENT 1.30R, NIGHT 2.00R
+- open 4 | mean 14.0% (0.81R) | in profit 2 | older than 7d 2
+- worst: JUP -0.06R, LUNC -0.05R, SENT 1.38R | best: LUNC -0.05R, SENT 1.38R, NIGHT 1.96R
 
 ## System
-- CoinGecko 742/10000 used, month-end projection 7667 (77%), throttle level 0 | by script {'scan': 130, 'check_liquidity': 43, 'breakout_check': 550, 'counterfactual_check': 19}
+- CoinGecko 744/10000 used, month-end projection 7688 (77%), throttle level 0 | by script {'scan': 132, 'check_liquidity': 43, 'breakout_check': 550, 'counterfactual_check': 19}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=59), H2 SUPPORTED (n=297)
-- radar-flags.json scan age: 17m
+- radar-flags.json scan age: 6m
 - excluded from radar (pegged/tokenized equity): 50
