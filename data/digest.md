@@ -1,9 +1,9 @@
-# Radar digest - 2026-12-02 11:05 UTC
+# Radar digest - 2026-12-02 11:37 UTC
 
 ## Market
-- BTC scenario **C** | price 59862 | wk close 59983 vs 82800 | 50W 73905 (-19.00%) | 1h old
-- Alts: **BTC_LED** [BTC_DOM_FALLING_BELOW_60] | BTC.D 55.99% | ETH/BTC 0.02785 | breadth7d 52% | stables 30d -4.68%
-- Alt risk (BTC.D): **NORMAL**  | 3d -0.19pt | 7d 0.01pt | n=121
+- BTC scenario **C** | price 59827 | wk close 59983 vs 82800 | 50W 73905 (-19.05%) | 1m old
+- Alts: **BTC_LED** [BTC_DOM_FALLING_BELOW_60] | BTC.D 55.94% | ETH/BTC 0.02797 | breadth7d 50% | stables 30d -4.68%
+- Alt risk (BTC.D): **NORMAL**  | 3d -0.15pt | 7d -0.06pt | n=121
 - Gold: PAXG 1m -6.23% | real10y 2.78 (15bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
 - 10y 1w: 1bp = real 1 + breakeven 0 -> **SMALL_MOVE**
 - 10y 1m: -5bp = real 15 + breakeven -20 -> **SMALL_MOVE**
@@ -15,20 +15,17 @@
 - none
 
 ## ETF pipeline (new this run)
-- ripple NEW: other - XRP Profit-Taking Hits Five-Week High as Spot ETF Flows Turn Negative - BigGo Finance
-- hyperliquid NEW: other - Fidelity Forms Hyperliquid Fund Trust in Delaware - Wisevoter
-- hyperliquid NEW: other - HYPE remains below key moving averages despite a one-day rise after a Delaware trust recor
-- hyperliquid NEW: other - Hyperliquid Price Prediction: HYPE Eyes Another Breakdown Despite Fidelity's Trust - Crypt
+- bitcoin-cash: other - IBIT to BCH Price today: Live rate iShares Bitcoin Trust ETF (Dinari Tokenized ETF) in Bit
 
 ## Derivatives flags (OKX)
-- BTC: LONG_FLUSH_24H | OI/mc 0.24% | topPos 0.90 | taker 1.02
-- ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.85 | taker 1.01
-- SOL: SHORT_SQUEEZE_24H | OI/mc 0.56% | topPos 0.85 | taker 0.94
+- BTC: LONG_FLUSH_24H | OI/mc 0.24% | topPos 0.90 | taker 1.01
+- SOL: SHORT_SQUEEZE_24H | OI/mc 0.56% | topPos 0.84 | taker 0.93
 - XRP: LONG_FLUSH_24H | OI/mc 0.12% | topPos 0.87 | taker 0.94
-- SEI: LONG_FLUSH_24H | OI/mc 0.77% | topPos 0.86 | taker 1.09
-- TAO: AGGRESSIVE_SELLING, SHORT_SQUEEZE_24H | OI/mc 0.76% | topPos 0.93 | taker 0.84
+- SEI: LONG_FLUSH_24H | OI/mc 0.77% | topPos 0.86 | taker 1.06
+- TAO: AGGRESSIVE_SELLING, SHORT_SQUEEZE_24H | OI/mc 0.75% | topPos 0.93 | taker 0.83
 - ZEC: LONG_FLUSH_24H | OI/mc -% | topPos 0.99 | taker 1.03
-- WLD: LONG_FLUSH_24H | OI/mc 2.32% | topPos 0.78 | taker 0.93
+- WLD: LONG_FLUSH_24H | OI/mc 2.34% | topPos 0.79 | taker 0.92
+- LINK: LONG_FLUSH_24H | OI/mc -% | topPos 0.89 | taker 1.01
 
 ## Revenue / buyback flags
 - world-liberty-financial: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -36,12 +33,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 13.0% (0.72R) | in profit 2 | older than 7d 2
-- worst: LUNC -0.20R, JUP -0.05R, SENT 1.50R | best: JUP -0.05R, SENT 1.50R, NIGHT 1.63R
+- open 4 | mean 12.8% (0.72R) | in profit 2 | older than 7d 2
+- worst: LUNC -0.12R, JUP -0.05R, SENT 1.52R | best: JUP -0.05R, SENT 1.52R, NIGHT 1.53R
 
 ## System
-- CoinGecko 815/10000 used, month-end projection 8422 (84%), throttle level 0 | by script {'scan': 150, 'check_liquidity': 49, 'breakout_check': 596, 'counterfactual_check': 20}
+- CoinGecko 817/10000 used, month-end projection 8442 (84%), throttle level 0 | by script {'scan': 152, 'check_liquidity': 49, 'breakout_check': 596, 'counterfactual_check': 20}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=59), H2 SUPPORTED (n=297)
-- radar-flags.json scan age: 4m
+- radar-flags.json scan age: 7m
 - excluded from radar (pegged/tokenized equity): 50
