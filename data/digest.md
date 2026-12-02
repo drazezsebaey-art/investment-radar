@@ -1,9 +1,9 @@
-# Radar digest - 2026-12-02 19:04 UTC
+# Radar digest - 2026-12-02 19:37 UTC
 
 ## Market
-- BTC scenario **C** | price 59574 | wk close 59983 vs 82800 | 50W 73905 (-19.39%) | 1h old
-- Alts: **BTC_LED** [BTC_DOM_FALLING_BELOW_60] | BTC.D 55.87% | ETH/BTC 0.02798 | breadth7d 56% | stables 30d -4.68%
-- Alt risk (BTC.D): **NORMAL**  | 3d -0.31pt | 7d -0.02pt | n=121
+- BTC scenario **C** | price 59796 | wk close 59983 vs 82800 | 50W 73905 (-19.09%) | 1m old
+- Alts: **BTC_LED** [BTC_DOM_FALLING_BELOW_60] | BTC.D 55.87% | ETH/BTC 0.02805 | breadth7d 54% | stables 30d -4.68%
+- Alt risk (BTC.D): **NORMAL**  | 3d -0.40pt | 7d -0.23pt | n=121
 - Gold: PAXG 1m -5.86% | real10y 2.78 (15bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
 - 10y 1w: 1bp = real 1 + breakeven 0 -> **SMALL_MOVE**
 - 10y 1m: -5bp = real 15 + breakeven -20 -> **SMALL_MOVE**
@@ -12,31 +12,30 @@
 - none
 
 ## Pre-pump candidates
-- TRX: [A+E] 7d -4.0%
+- TRX: [A+E] 7d -4.3%
 - XRP: [A+E] 7d 1.0%
+- LTC: [A+E] 7d 1.6%
+- INJ: [A+E] 7d 2.8%
 - SOL: [A+E] 7d 3.8%
-- LTC: [A+E] 7d 4.2%
-- INJ: [A+E] 7d 7.0%
 
 ## ETF pipeline (new this run)
-- hyperliquid NEW: filing - Fidelity Forms Hyperliquid Trust Without Filing an ETF Application - www.tokenpost.com
-- hyperliquid NEW: filing - Fidelity forms a Delaware trust for a possible HYPE investment product, but has not filed 
-- hyperliquid NEW: other - Fidelity moves to set up Hyperliquid fund trust - 디지털투데이
-- litecoin NEW: other - Hashdex’s NCIQ ETF Adds BNB, AVAX, HBAR, LTC, SUI; Expands to 14 Cryptos - The Crypto Time
-- binancecoin NEW: other - Hashdex’s NCIQ ETF Adds BNB, AVAX, HBAR, LTC, SUI; Expands to 14 Cryptos - The Crypto Time
-- hedera-hashgraph NEW: other - Hashdex’s NCIQ ETF Adds BNB, AVAX, HBAR, LTC, SUI; Expands to 14 Cryptos - The Crypto Time
-- hyperliquid NEW: other - Hyperliquid price: Fidelity confirms Delaware trust for potential HYPE fund - ad-hoc-news.
-- ondo-finance: conversion - 1 TWD to USPXon | Convert Taiwan New Dollar to Franklin US Equity Index Tokenized ETF (Ond
+- hyperliquid NEW: other - Fidelity registers Hyperliquid fund trust in Delaware - grafa.com
+- hyperliquid NEW: other - Nate Geraci: Grayscale Hyperliquid Staking ETF and regulatory issues discussed - Traders U
+- chainlink: other - Grayscale’s Chainlink ETF marks one year on US ... - Pluang
+- chainlink: other - Grayscale’s Chainlink Trust ETF marks one year of trading under GLNK - Crypto Briefing
+- chainlink: other - Grayscale’s Chainlink ETF marks one year on US ... - Pluang
+- chainlink: other - Grayscale’s Chainlink Trust ETF marks one year of trading under GLNK - Cryptonews.net
+- chainlink: other - Grayscale’s Chainlink Trust ETF marks one year of trading under GLNK - Crypto Briefing
 
 ## Derivatives flags (OKX)
-- ETH: SHORT_SQUEEZE_24H | OI/mc 0.70% | topPos 0.84 | taker 1.01
-- SOL: LONG_FLUSH_24H | OI/mc 0.56% | topPos 0.84 | taker 0.97
-- AVAX: LONG_FLUSH_24H | OI/mc 0.36% | topPos 0.88 | taker 0.96
-- SEI: LONG_FLUSH_24H | OI/mc 0.77% | topPos 0.85 | taker 1.10
-- TAO: LONG_FLUSH_24H | OI/mc 0.77% | topPos 0.94 | taker 0.95
-- ZEC: LONG_FLUSH_24H | OI/mc -% | topPos 0.99 | taker 1.01
-- WLD: LONG_FLUSH_24H | OI/mc 2.34% | topPos 0.79 | taker 0.98
-- ADA: LONG_FLUSH_24H | OI/mc 0.44% | topPos 0.87 | taker 0.94
+- ETH: SHORT_SQUEEZE_24H | OI/mc 0.70% | topPos 0.84 | taker 0.99
+- AVAX: LONG_FLUSH_24H | OI/mc 0.36% | topPos 0.87 | taker 0.95
+- SUI: LONG_FLUSH_24H | OI/mc 0.73% | topPos 0.81 | taker 0.95
+- SEI: LONG_FLUSH_24H | OI/mc 0.76% | topPos 0.85 | taker 1.07
+- TAO: LONG_FLUSH_24H | OI/mc 0.75% | topPos 0.94 | taker 0.96
+- WLD: LONG_FLUSH_24H | OI/mc 2.32% | topPos 0.79 | taker 0.95
+- ADA: LONG_FLUSH_24H | OI/mc 0.43% | topPos 0.86 | taker 0.90
+- LINK: LONG_FLUSH_24H | OI/mc -% | topPos 0.90 | taker 1.10
 
 ## Revenue / buyback flags
 - world-liberty-financial: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -44,12 +43,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 12.2% (0.62R) | in profit 2 | older than 7d 2
-- worst: LUNC -0.48R, JUP -0.15R, NIGHT 1.37R | best: JUP -0.15R, NIGHT 1.37R, SENT 1.73R
+- open 4 | mean 11.8% (0.61R) | in profit 2 | older than 7d 2
+- worst: LUNC -0.41R, JUP -0.12R, NIGHT 1.34R | best: JUP -0.12R, NIGHT 1.34R, SENT 1.62R
 
 ## System
-- CoinGecko 967/10000 used, month-end projection 9992 (100%), throttle level 1 | by script {'scan': 190, 'check_liquidity': 52, 'breakout_check': 702, 'counterfactual_check': 23}
+- CoinGecko 969/10000 used, month-end projection 10013 (100%), throttle level 2 | by script {'scan': 192, 'check_liquidity': 52, 'breakout_check': 702, 'counterfactual_check': 23}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=299)
-- radar-flags.json scan age: 4m
+- radar-flags.json scan age: 7m
 - excluded from radar (pegged/tokenized equity): 50
