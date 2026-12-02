@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-02 17:37 UTC
+# Radar digest - 2026-12-02 18:18 UTC
 
 ## Market
-- BTC scenario **C** | price 59574 | wk close 59983 vs 82800 | 50W 73905 (-19.39%) | 1m old
+- BTC scenario **C** | price 59574 | wk close 59983 vs 82800 | 50W 73905 (-19.39%) | 42m old
 - Alts: **BTC_LED** [BTC_DOM_FALLING_BELOW_60] | BTC.D 55.87% | ETH/BTC 0.02798 | breadth7d 56% | stables 30d -4.68%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.31pt | 7d -0.02pt | n=121
 - Gold: PAXG 1m -5.86% | real10y 2.78 (15bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
@@ -12,12 +12,12 @@
 - none
 
 ## Pre-pump candidates
-- BDX: [C+E] 7d -7.3%
+- BDX: [C+E] 7d -8.3%
 - TRX: [A+E] 7d -4.0%
-- XRP: [A+E] 7d 4.0%
-- LTC: [A+E] 7d 5.4%
-- SOL: [A+E] 7d 7.1%
-- INJ: [A+E] 7d 7.5%
+- XRP: [A+E] 7d 3.5%
+- LTC: [A+E] 7d 4.2%
+- SOL: [A+E] 7d 6.5%
+- INJ: [A+E] 7d 7.0%
 
 ## ETF pipeline (new this run)
 - hyperliquid NEW: filing - Fidelity Forms Hyperliquid Trust Without Filing an ETF Application - www.tokenpost.com
@@ -45,12 +45,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 13.5% (0.71R) | in profit 2 | older than 7d 2
-- worst: LUNC -0.37R, JUP -0.09R, NIGHT 1.53R | best: JUP -0.09R, NIGHT 1.53R, SENT 1.77R
+- open 4 | mean 13.3% (0.70R) | in profit 2 | older than 7d 2
+- worst: LUNC -0.36R, JUP -0.10R, NIGHT 1.50R | best: JUP -0.10R, NIGHT 1.50R, SENT 1.76R
 
 ## System
-- CoinGecko 902/10000 used, month-end projection 9321 (93%), throttle level 1 | by script {'scan': 184, 'check_liquidity': 52, 'breakout_check': 643, 'counterfactual_check': 23}
+- CoinGecko 963/10000 used, month-end projection 9951 (100%), throttle level 1 | by script {'scan': 186, 'check_liquidity': 52, 'breakout_check': 702, 'counterfactual_check': 23}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=299)
-- radar-flags.json scan age: 7m
+- radar-flags.json scan age: 18m
 - excluded from radar (pegged/tokenized equity): 49

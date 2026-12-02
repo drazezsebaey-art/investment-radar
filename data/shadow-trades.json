@@ -24308,9 +24308,7 @@
       },
       "rejected_reason": "confidence_score 10 < AUTO_TRADE_MIN_SCORE 40",
       "last_check_source": "price_history_snapshots",
-      "sector_tags": [
-        "real-world-assets-rwa"
-      ]
+      "sector_tags": []
     },
     {
       "id": "vet-shadow-20261201T031348",
@@ -25528,6 +25526,51 @@
       "rejected_reason": "confidence_score 20 < AUTO_TRADE_MIN_SCORE 40",
       "last_check_source": "okx_candles",
       "sector_tags": []
+    },
+    {
+      "id": "icp-shadow-20261202T181357",
+      "asset_id": "internet-computer",
+      "symbol": "ICP",
+      "type": "paper",
+      "auto": true,
+      "triggered_by": "priority_review:cluster_rotation_lag",
+      "entry_archetype": "rotation_lag",
+      "engine_version": "auto_paper_trade-v62",
+      "decay_state_at_entry": "fresh",
+      "hours_since_flagged_at_entry": 0.5,
+      "funnel_stage_at_entry": "shortlist_20",
+      "date_opened": "2026-12-02",
+      "status": "open",
+      "entry": 1.98,
+      "stop": 1.92839797,
+      "used_trend_following_stop": false,
+      "targets": [
+        2.05740305,
+        2.10900507,
+        2.18640812
+      ],
+      "created_at": "2026-12-02T18:13:57.347340+00:00",
+      "filled_at": "2026-12-02T18:00:47.946890+00:00",
+      "price_observed_at": "2026-12-02T18:00:47.946890+00:00",
+      "actual_entry": 1.98,
+      "targets_hit": [],
+      "confidence_score_at_entry": 0,
+      "signal_quality_at_entry": "beta_driven_or_cluster",
+      "market_regime_at_entry": {
+        "risk_state": "neutral",
+        "volatility_state": "normal",
+        "btc_trend_recent_pct": -0.15,
+        "btc_trend_full_window_pct": -22.5,
+        "btc_volatility_now": 0.807,
+        "btc_volatility_baseline_avg": 1.137,
+        "breadth_pct_green": 29.1
+      },
+      "rejected_reason": "confidence_score 0 < AUTO_TRADE_MIN_SCORE 40",
+      "last_check_source": "okx_candles",
+      "sector_tags": [
+        "layer-1",
+        "artificial-intelligence"
+      ]
     }
   ]
 }
