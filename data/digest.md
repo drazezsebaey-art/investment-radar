@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-02 12:36 UTC
+# Radar digest - 2026-12-02 13:05 UTC
 
 ## Market
 - BTC scenario **C** | price 59827 | wk close 59983 vs 82800 | 50W 73905 (-19.05%) | 1h old
@@ -12,9 +12,9 @@
 - none
 
 ## Pre-pump candidates
-- XRP: [A+E] 7d 3.3%
+- XRP: [A+E] 7d 3.5%
 - LTC: [A+E] 7d 4.9%
-- SOL: [A+E] 7d 7.1%
+- SOL: [A+E] 7d 7.2%
 
 ## ETF pipeline (new this run)
 - bitcoin-cash: other - IBIT to BCH Price today: Live rate iShares Bitcoin Trust ETF (Dinari Tokenized ETF) in Bit
@@ -35,12 +35,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 13.5% (0.76R) | in profit 2 | older than 7d 2
-- worst: LUNC -0.09R, JUP -0.04R, NIGHT 1.55R | best: JUP -0.04R, NIGHT 1.55R, SENT 1.62R
+- open 4 | mean 14.2% (0.80R) | in profit 2 | older than 7d 2
+- worst: LUNC -0.11R, JUP -0.04R, NIGHT 1.58R | best: JUP -0.04R, NIGHT 1.58R, SENT 1.76R
 
 ## System
-- CoinGecko 877/10000 used, month-end projection 9062 (91%), throttle level 1 | by script {'scan': 164, 'check_liquidity': 50, 'breakout_check': 643, 'counterfactual_check': 20}
+- CoinGecko 879/10000 used, month-end projection 9083 (91%), throttle level 1 | by script {'scan': 166, 'check_liquidity': 50, 'breakout_check': 643, 'counterfactual_check': 20}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=59), H2 SUPPORTED (n=297)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 4m
 - excluded from radar (pegged/tokenized equity): 50
