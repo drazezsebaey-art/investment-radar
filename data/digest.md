@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-02 05:04 UTC
+# Radar digest - 2026-12-02 05:36 UTC
 
 ## Market
-- BTC scenario **C** | price 59609 | wk close 59983 vs 82800 | 50W 73905 (-19.34%) | 1h old
+- BTC scenario **C** | price 60039 | wk close 59983 vs 82800 | 50W 73905 (-18.76%) | 1m old
 - Alts: **BTC_LED** [BTC_DOM_FALLING_BELOW_60] | BTC.D 55.96% | ETH/BTC 0.02779 | breadth7d 50% | stables 30d -4.68%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.14pt | 7d -0.14pt | n=121
 - Gold: PAXG 1m -7.02% | real10y 2.78 (15bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
@@ -9,26 +9,24 @@
 - 10y 1m: -5bp = real 15 + breakeven -20 -> **SMALL_MOVE**
 
 ## Coins in correction (entry_ready first)
-- none
+- SENT: **ONGOING** | +76% impulse, retr 0.15 | OI dd 32% | fund -0.0007 | hold False | inval 0.02318 | OB 0.01886-0.01970
+- NES: **RESET_DONE** | +268% impulse, retr 0.21 | OI dd 39% | fund -0.0244 | hold False | inval 0.24330 | OB 0.23490-0.24850
 
 ## Pre-pump candidates
 - none
 
 ## ETF pipeline (new this run)
-- ripple NEW: other - Near Protocol (NEAR) Beats Bitcoin (BTC), Ethereum (ETH) and XRP ETFs in 30-Day ETP Inflow
-- hyperliquid NEW: other - Fidelity's Hyperliquid Trust Can't Be Bought Until SEC Acts - Altcoin Buzz
-- hyperliquid NEW: other - Grayscale Claims Its Hyperliquid Staking ETF Is the World’s Largest HYPE Fund - ValueWalk
-- near: other - Near Protocol (NEAR) Beats Bitcoin (BTC), Ethereum (ETH) and XRP ETFs in 30-Day ETP Inflow
+- none
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_24H | OI/mc 0.24% | topPos 0.91 | taker 1.02
-- SOL: LONG_FLUSH_24H | OI/mc 0.56% | topPos 0.85 | taker 0.92
-- XRP: LONG_FLUSH_24H | OI/mc 0.12% | topPos 0.87 | taker 0.96
-- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.82 | taker 0.94
+- BTC: SHORT_SQUEEZE_24H | OI/mc 0.24% | topPos 0.91 | taker 1.04
+- SOL: LONG_FLUSH_24H | OI/mc 0.56% | topPos 0.86 | taker 0.94
+- XRP: LONG_FLUSH_24H | OI/mc 0.12% | topPos 0.87 | taker 0.97
+- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.81 | taker 0.95
 - SEI: LONG_FLUSH_24H | OI/mc 0.77% | topPos 0.85 | taker 1.03
-- TAO: AGGRESSIVE_SELLING, SHORT_SQUEEZE_24H | OI/mc 0.76% | topPos 0.92 | taker 0.82
-- ZEC: LONG_FLUSH_24H | OI/mc -% | topPos 1.02 | taker 1.01
-- WLD: LONG_FLUSH_24H | OI/mc 2.25% | topPos 0.78 | taker 0.93
+- TAO: AGGRESSIVE_SELLING, SHORT_SQUEEZE_24H | OI/mc 0.76% | topPos 0.93 | taker 0.81
+- WLD: LONG_FLUSH_24H | OI/mc 2.30% | topPos 0.78 | taker 0.94
+- ADA: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.91
 
 ## Revenue / buyback flags
 - world-liberty-financial: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -36,12 +34,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 14.2% (0.85R) | in profit 3 | older than 7d 2
-- worst: JUP -0.05R, LUNC 0.11R, SENT 1.31R | best: LUNC 0.11R, SENT 1.31R, NIGHT 2.03R
+- open 4 | mean 14.1% (0.81R) | in profit 2 | older than 7d 2
+- worst: LUNC -0.05R, JUP -0.03R, SENT 1.31R | best: JUP -0.03R, SENT 1.31R, NIGHT 2.03R
 
 ## System
-- CoinGecko 690/10000 used, month-end projection 7130 (71%), throttle level 0 | by script {'scan': 126, 'check_liquidity': 43, 'breakout_check': 502, 'counterfactual_check': 19}
+- CoinGecko 692/10000 used, month-end projection 7151 (72%), throttle level 0 | by script {'scan': 128, 'check_liquidity': 43, 'breakout_check': 502, 'counterfactual_check': 19}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=59), H2 SUPPORTED (n=297)
-- radar-flags.json scan age: 4m
+- radar-flags.json scan age: 6m
 - excluded from radar (pegged/tokenized equity): 50
