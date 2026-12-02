@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-02 20:37 UTC
+# Radar digest - 2026-12-02 21:05 UTC
 
 ## Market
 - BTC scenario **C** | price 59796 | wk close 59983 vs 82800 | 50W 73905 (-19.09%) | 1h old
@@ -13,10 +13,10 @@
 
 ## Pre-pump candidates
 - TRX: [A+E] 7d -4.2%
+- XRP: [A+E] 7d 0.1%
 - LTC: [A+E] 7d 0.9%
-- XRP: [A+E] 7d 1.3%
 - INJ: [A+E] 7d 3.1%
-- SOL: [A+E] 7d 4.1%
+- SOL: [A+E] 7d 3.1%
 
 ## ETF pipeline (new this run)
 - hyperliquid NEW: other - Fidelity registers Hyperliquid fund trust in Delaware - grafa.com
@@ -43,12 +43,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 12.5% (0.64R) | in profit 2 | older than 7d 2
-- worst: LUNC -0.43R, JUP -0.09R, NIGHT 1.41R | best: JUP -0.09R, NIGHT 1.41R, SENT 1.69R
+- open 4 | mean 12.5% (0.61R) | in profit 2 | older than 7d 2
+- worst: LUNC -0.63R, JUP -0.13R, NIGHT 1.43R | best: JUP -0.13R, NIGHT 1.43R, SENT 1.76R
 
 ## System
-- CoinGecko 974/10000 used, month-end projection 10065 (101%), throttle level 2 | by script {'scan': 196, 'check_liquidity': 53, 'breakout_check': 702, 'counterfactual_check': 23}
+- CoinGecko 976/10000 used, month-end projection 10085 (101%), throttle level 2 | by script {'scan': 198, 'check_liquidity': 53, 'breakout_check': 702, 'counterfactual_check': 23}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=299)
-- radar-flags.json scan age: 7m
+- radar-flags.json scan age: 5m
 - excluded from radar (pegged/tokenized equity): 50
