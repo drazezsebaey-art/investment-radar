@@ -1,9 +1,9 @@
-# Radar digest - 2026-12-02 23:04 UTC
+# Radar digest - 2026-12-02 23:37 UTC
 
 ## Market
-- BTC scenario **C** | price 59195 | wk close 59983 vs 82800 | 50W 73905 (-19.90%) | 1h old
-- Alts: **BTC_LED** [BTC_DOM_FALLING_BELOW_60] | BTC.D 55.87% | ETH/BTC 0.02805 | breadth7d 54% | stables 30d -4.68%
-- Alt risk (BTC.D): **NORMAL**  | 3d -0.40pt | 7d -0.23pt | n=121
+- BTC scenario **C** | price 58926 | wk close 59983 vs 82800 | 50W 73905 (-20.27%) | 1m old
+- Alts: **BTC_LED** [BTC_DOM_FALLING_BELOW_60] | BTC.D 55.83% | ETH/BTC 0.02791 | breadth7d 55% | stables 30d -4.69%
+- Alt risk (BTC.D): **NORMAL**  | 3d -0.30pt | 7d -0.32pt | n=121
 - Gold: PAXG 1m -5.50% | real10y 2.88 (28bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
 - 10y 1w: 14bp = real 9 + breakeven 4 -> **MIXED**
 - 10y 1m: 12bp = real 28 + breakeven -13 -> **MIXED**
@@ -12,24 +12,23 @@
 - none
 
 ## Pre-pump candidates
+- BDX: [C+E] 7d -8.2%
 - LTC: [A+E] 7d -1.5%
 - XRP: [A+E] 7d -0.8%
 - SOL: [A+E] 7d 1.0%
 
 ## ETF pipeline (new this run)
-- hyperliquid NEW: filing - Fidelity Confirms Delaware Filing for Hyperliquid Trust - The Defiant
-- hyperliquid NEW: other - Fidelity registers trust linked to Hyperliquid in Delaware - portalcripto.com.br
-- ondo-finance: other - Global X Copper Miners ETF (Ondo Tokenized) Price, COPXON Price, Live Charts, and Marketca
+- none
 
 ## Derivatives flags (OKX)
-- BTC: LONG_FLUSH_24H | OI/mc 0.24% | topPos 0.90 | taker 1.00
-- ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.84 | taker 0.99
-- SOL: LONG_FLUSH_24H | OI/mc 0.57% | topPos 0.84 | taker 0.97
-- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.88 | taker 0.95
-- XRP: LONG_FLUSH_24H | OI/mc 0.13% | topPos 0.87 | taker 0.93
-- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.81 | taker 0.96
-- SEI: LONG_FLUSH_24H | OI/mc 0.77% | topPos 0.84 | taker 1.10
-- TAO: LONG_FLUSH_24H | OI/mc 0.76% | topPos 0.94 | taker 0.97
+- BTC: LONG_FLUSH_24H | OI/mc 0.24% | topPos 0.90 | taker 1.02
+- ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.84 | taker 1.00
+- SOL: LONG_FLUSH_24H | OI/mc 0.58% | topPos 0.84 | taker 1.00
+- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.87 | taker 1.00
+- XRP: LONG_FLUSH_24H | OI/mc 0.13% | topPos 0.87 | taker 0.91
+- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.81 | taker 1.01
+- SEI: LONG_FLUSH_24H | OI/mc 0.78% | topPos 0.83 | taker 1.08
+- TAO: LONG_FLUSH_24H | OI/mc 0.76% | topPos 0.93 | taker 1.02
 
 ## Revenue / buyback flags
 - world-liberty-financial: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -37,12 +36,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 16.8% (0.97R) | in profit 2 | older than 7d 2
-- worst: JUP -0.17R, NIGHT 1.52R, SENT 1.58R | best: JUP -0.17R, NIGHT 1.52R, SENT 1.58R
+- open 3 | mean 15.7% (0.92R) | in profit 2 | older than 7d 2
+- worst: JUP -0.26R, NIGHT 1.50R, SENT 1.53R | best: JUP -0.26R, NIGHT 1.50R, SENT 1.53R
 
 ## System
-- CoinGecko 984/10000 used, month-end projection 10168 (102%), throttle level 2 | by script {'scan': 206, 'check_liquidity': 53, 'breakout_check': 702, 'counterfactual_check': 23}
+- CoinGecko 986/10000 used, month-end projection 10189 (102%), throttle level 2 | by script {'scan': 208, 'check_liquidity': 53, 'breakout_check': 702, 'counterfactual_check': 23}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=300)
-- radar-flags.json scan age: 4m
+- radar-flags.json scan age: 6m
 - excluded from radar (pegged/tokenized equity): 50
