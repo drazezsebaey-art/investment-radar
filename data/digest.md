@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-03 12:35 UTC
+# Radar digest - 2026-12-03 13:03 UTC
 
 ## Market
 - BTC scenario **C** | price 52875 | wk close 59983 vs 82800 | 50W 73905 (-28.46%) | 1h old
@@ -12,14 +12,10 @@
 - SENT: **ONGOING** | +81% impulse, retr 0.29 | OI dd 29% | fund 0.0050 | hold False | inval 0.02318 | OB 0.01886-0.01970
 
 ## Pre-pump candidates
-- TRX: [A+C+E] 7d -6.2%
-- INJ: [A+C+E] 7d -5.0%
-- NEAR: [A+C+E] 7d 2.0%
-- KITE: [C+E] 7d -23.3%
-- M: [C+E] 7d -17.9%
-- PI: [C+E] 7d -14.1%
-- XLM: [B+E] 7d -11.6%
-- OZO: [C+E] 7d -9.9%
+- TRX: [A+C] 7d -6.2%
+- INJ: [A+C] 7d -5.0%
+- COMP: [C+E] 7d -1.9%
+- NEAR: [A+C] 7d 1.1%
 
 ## ETF pipeline (new this run)
 - ripple NEW: delay_or_rejection - XRP drops almost 7% after U.S. spot ETF outflows and Ripple withdraws support for protocol
@@ -42,12 +38,12 @@
 - (6 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 8.7% (0.55R) | in profit 2 | older than 7d 2
-- worst: JUP -0.65R, SENT 1.07R, NIGHT 1.22R | best: JUP -0.65R, SENT 1.07R, NIGHT 1.22R
+- open 3 | mean 8.8% (0.55R) | in profit 2 | older than 7d 2
+- worst: JUP -0.65R, SENT 1.11R, NIGHT 1.19R | best: JUP -0.65R, SENT 1.11R, NIGHT 1.19R
 
 ## System
-- CoinGecko 1160/10000 used, month-end projection 11987 (120%), throttle level 2 | by script {'scan': 268, 'check_liquidity': 59, 'breakout_check': 808, 'counterfactual_check': 25}
+- CoinGecko 1163/10000 used, month-end projection 12018 (120%), throttle level 2 | by script {'scan': 270, 'check_liquidity': 60, 'breakout_check': 808, 'counterfactual_check': 25}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=304)
-- radar-flags.json scan age: 5m
-- excluded from radar (pegged/tokenized equity): 49
+- radar-flags.json scan age: 3m
+- excluded from radar (pegged/tokenized equity): 50
