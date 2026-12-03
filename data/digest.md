@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-03 17:03 UTC
+# Radar digest - 2026-12-03 17:36 UTC
 
 ## Market
-- BTC scenario **C** | price 54336 | wk close 59983 vs 82800 | 50W 73905 (-26.48%) | 1h old
+- BTC scenario **C** | price 53455 | wk close 59983 vs 82800 | 50W 73905 (-27.67%) | 1m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 54.19% | ETH/BTC 0.02956 | breadth7d 92% | stables 30d -4.52%
 - Alt risk (BTC.D): **NORMAL**  | 3d -1.87pt | 7d -2.09pt | n=121
 - Gold: PAXG 1m -2.61% | real10y 2.88 (28bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
@@ -9,33 +9,30 @@
 - 10y 1m: 12bp = real 28 + breakeven -13 -> **MIXED**
 
 ## Coins in correction (entry_ready first)
-- SENT: **ONGOING** | +81% impulse, retr 0.21 | OI dd 29% | fund 0.0050 | hold False | inval 0.02318 | OB 0.01886-0.01970
+- NIGHT: **RESET_DONE** | +67% impulse, retr 0.34 | OI dd 26% | fund 0.0032 | hold True | inval 0.04554 | OB 0.03912-0.04112
 
 ## Pre-pump candidates
-- ZEC: [A+B+C] 7d 27.8%
-- TRX: [A+C] 7d -6.2%
+- ZEC: [A+B+C] 7d 27.0%
+- TRX: [A+C] 7d -6.0%
+- LINK: [A+C] 7d -5.8%
 - ETH: [B+C] 7d -4.5%
-- BCH: [A+C] 7d 0.9%
-- IOTA: [B+C] 7d 3.1%
-- INJ: [A+C] 7d 3.8%
-- HYPE: [A+C] 7d 7.8%
-- NEAR: [A+C] 7d 11.4%
+- SOL: [A+B] 7d -3.5%
+- BCH: [A+C] 7d -0.4%
+- INJ: [A+C] 7d 1.6%
+- HYPE: [A+C] 7d 8.2%
 
 ## ETF pipeline (new this run)
-- solana NEW: other - Bitwise Solana Staking ETF (BSOL) Dividend History, Date, and Yield - CoinCodex
-- hyperliquid NEW: other - HYPE joins Franklin templeton crypto index ETF as institutional access expands - FXStreet
-- hyperliquid NEW: other - Why Is Hyperliquid (HYPE) Entering Franklin Templeton’s Crypto ETF? - Kalkine Media
-- ondo-finance: other - iShares Core S&P MidCap Tokenized ETF (Ondo) USD (IJHON-USD) Seasonal returns chart - Yaho
+- none
 
 ## Derivatives flags (OKX)
-- ETH: SHORT_SQUEEZE_FUEL | OI/mc 0.79% | topPos 0.86 | taker 0.93
-- NEAR: SHORT_SQUEEZE_24H | OI/mc 1.16% | topPos 1.01 | taker 1.02
-- AVAX: LONG_FLUSH_24H | OI/mc 0.38% | topPos 0.84 | taker 0.93
-- SUI: LONG_FLUSH_24H | OI/mc 0.81% | topPos 0.83 | taker 0.96
-- SEI: LONG_FLUSH_24H | OI/mc 0.77% | topPos 0.87 | taker 1.03
-- TAO: LONG_FLUSH_24H | OI/mc 0.77% | topPos 0.92 | taker 0.90
-- ZEC: SHORT_SQUEEZE_FUEL, SHORT_SQUEEZE_24H | OI/mc 1.00% | topPos 1.09 | taker 1.01
-- WLD: LONG_FLUSH_24H | OI/mc 2.26% | topPos 0.81 | taker 0.95
+- BTC: LONG_FLUSH_24H | OI/mc 0.28% | topPos 0.89 | taker 0.92
+- ETH: SHORT_SQUEEZE_FUEL | OI/mc 0.80% | topPos 0.88 | taker 0.92
+- SOL: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc 0.62% | topPos 0.83 | taker 0.95
+- NEAR: SHORT_SQUEEZE_24H | OI/mc 1.14% | topPos 1.01 | taker 1.01
+- AVAX: LONG_FLUSH_24H | OI/mc 0.38% | topPos 0.85 | taker 0.93
+- SUI: LONG_FLUSH_24H | OI/mc 0.80% | topPos 0.83 | taker 0.94
+- SEI: LONG_FLUSH_24H | OI/mc 0.76% | topPos 0.88 | taker 1.00
+- TAO: LONG_FLUSH_24H | OI/mc 0.76% | topPos 0.92 | taker 0.90
 
 ## Revenue / buyback flags
 - world-liberty-financial: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -43,12 +40,12 @@
 - (6 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 15.9% (0.96R) | in profit 2 | older than 7d 2
-- worst: JUP -0.37R, SENT 1.17R, NIGHT 2.08R | best: JUP -0.37R, SENT 1.17R, NIGHT 2.08R
+- open 3 | mean 15.4% (0.93R) | in profit 2 | older than 7d 2
+- worst: JUP -0.35R, SENT 1.12R, NIGHT 2.02R | best: JUP -0.35R, SENT 1.12R, NIGHT 2.02R
 
 ## System
-- CoinGecko 1182/10000 used, month-end projection 12214 (122%), throttle level 2 | by script {'scan': 286, 'check_liquidity': 63, 'breakout_check': 808, 'counterfactual_check': 25}
+- CoinGecko 1184/10000 used, month-end projection 12235 (122%), throttle level 2 | by script {'scan': 288, 'check_liquidity': 63, 'breakout_check': 808, 'counterfactual_check': 25}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=304)
-- radar-flags.json scan age: 3m
+- radar-flags.json scan age: 6m
 - excluded from radar (pegged/tokenized equity): 50
