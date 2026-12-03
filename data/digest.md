@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-03 20:35 UTC
+# Radar digest - 2026-12-03 21:03 UTC
 
 ## Market
 - BTC scenario **C** | price 51391 | wk close 59983 vs 82800 | 50W 73905 (-30.46%) | 1h old
@@ -13,14 +13,14 @@
 - NIGHT: **RESET_DONE** | +67% impulse, retr 0.36 | OI dd 26% | fund 0.0050 | hold True | inval 0.04554 | OB 0.03912-0.04112
 
 ## Pre-pump candidates
-- ZEC: [A+B+C] 7d 26.5%
-- LINK: [A+C] 7d -9.2%
-- PENDLE: [C+E] 7d -8.1%
-- TRX: [A+C] 7d -7.4%
-- BCH: [A+C] 7d -4.4%
-- RAY: [C+E] 7d -3.8%
-- COMP: [C+E] 7d -1.8%
-- INJ: [A+C] 7d -1.7%
+- CVX: [C+E] 7d -9.8%
+- ONDO: [A+C] 7d -8.3%
+- XLM: [B+C] 7d -8.3%
+- LINK: [A+C] 7d -7.7%
+- TRX: [A+C] 7d -7.1%
+- PENDLE: [C+E] 7d -5.4%
+- LDO: [C+D] 7d -5.4%
+- SOL: [A+C] 7d -4.1%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - What Holding an XRP ETF for 5 Years Could Cost You - 24/7 Wall St.
@@ -42,12 +42,12 @@
 - (6 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 14.7% (0.89R) | in profit 2 | older than 7d 2
-- worst: JUP -0.37R, SENT 1.08R, NIGHT 1.97R | best: JUP -0.37R, SENT 1.08R, NIGHT 1.97R
+- open 3 | mean 15.9% (0.95R) | in profit 2 | older than 7d 2
+- worst: JUP -0.31R, SENT 1.20R, NIGHT 1.97R | best: JUP -0.31R, SENT 1.20R, NIGHT 1.97R
 
 ## System
-- CoinGecko 1198/10000 used, month-end projection 12379 (124%), throttle level 2 | by script {'scan': 300, 'check_liquidity': 65, 'breakout_check': 808, 'counterfactual_check': 25}
+- CoinGecko 1200/10000 used, month-end projection 12400 (124%), throttle level 2 | by script {'scan': 302, 'check_liquidity': 65, 'breakout_check': 808, 'counterfactual_check': 25}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=304)
-- radar-flags.json scan age: 5m
-- excluded from radar (pegged/tokenized equity): 51
+- radar-flags.json scan age: 3m
+- excluded from radar (pegged/tokenized equity): 50
