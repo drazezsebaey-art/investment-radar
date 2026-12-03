@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-03 06:36 UTC
+# Radar digest - 2026-12-03 07:04 UTC
 
 ## Market
-- BTC scenario **C** | price 57738 | wk close 59983 vs 82800 | 50W 73905 (-21.88%) | 60m old
+- BTC scenario **C** | price 57738 | wk close 59983 vs 82800 | 50W 73905 (-21.88%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_FALLING_BELOW_60] | BTC.D 55.91% | ETH/BTC 0.02800 | breadth7d 55% | stables 30d -4.49%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.34pt | 7d -0.28pt | n=121
 - Gold: PAXG 1m -5.39% | real10y 2.88 (28bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
@@ -12,13 +12,13 @@
 - SENT: **ONGOING** | +81% impulse, retr 0.11 | OI dd 29% | fund 0.0017 | hold False | inval 0.02504 | OB 0.02504-0.02564
 
 ## Pre-pump candidates
-- XRP: [A+B+E] 7d -5.8%
-- NEAR: [A+B+E] 7d 0.2%
+- XRP: [A+B+E] 7d -6.0%
+- NEAR: [A+B+E] 7d 1.4%
+- M: [C+E] 7d -15.0%
 - LTC: [A+E] 7d -8.1%
 - INJ: [A+E] 7d -5.2%
 - TRX: [A+E] 7d -5.1%
-- SOL: [A+E] 7d -4.5%
-- ZEC: [A+E] 7d -4.3%
+- SOL: [A+E] 7d -4.6%
 - HYPE: [A+E] 7d -1.1%
 
 ## ETF pipeline (new this run)
@@ -45,12 +45,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 14.4% (0.85R) | in profit 2 | older than 7d 2
-- worst: JUP -0.37R, SENT 1.46R, NIGHT 1.46R | best: JUP -0.37R, SENT 1.46R, NIGHT 1.46R
+- open 3 | mean 14.0% (0.84R) | in profit 2 | older than 7d 2
+- worst: JUP -0.41R, SENT 1.43R, NIGHT 1.49R | best: JUP -0.41R, SENT 1.43R, NIGHT 1.49R
 
 ## System
-- CoinGecko 1068/10000 used, month-end projection 11036 (110%), throttle level 2 | by script {'scan': 236, 'check_liquidity': 55, 'breakout_check': 752, 'counterfactual_check': 25}
+- CoinGecko 1070/10000 used, month-end projection 11057 (111%), throttle level 2 | by script {'scan': 238, 'check_liquidity': 55, 'breakout_check': 752, 'counterfactual_check': 25}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=302)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 4m
 - excluded from radar (pegged/tokenized equity): 50
