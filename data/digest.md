@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-03 21:36 UTC
+# Radar digest - 2026-12-03 22:03 UTC
 
 ## Market
-- BTC scenario **C** | price 53991 | wk close 59983 vs 82800 | 50W 73905 (-26.95%) | 1m old
+- BTC scenario **C** | price 53991 | wk close 59983 vs 82800 | 50W 73905 (-26.95%) | 28m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 53.39% | ETH/BTC 0.03053 | breadth7d 93% | stables 30d -4.49%
 - Alt risk (BTC.D): **NORMAL**  | 3d -2.29pt | 7d -2.81pt | n=121
 - Gold: PAXG 1m -2.61% | real10y 2.88 (28bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
@@ -13,13 +13,14 @@
 - NIGHT: **RESET_DONE** | +67% impulse, retr 0.32 | OI dd 26% | fund 0.0050 | hold True | inval 0.04554 | OB 0.03912-0.04112
 
 ## Pre-pump candidates
-- ONDO: [A+C] 7d -8.3%
+- CVX: [C+E] 7d -9.8%
 - LINK: [A+C] 7d -7.7%
 - TRX: [A+C] 7d -7.1%
-- LDO: [C+D] 7d -5.4%
+- PENDLE: [C+E] 7d -5.4%
+- AAVE: [C+E] 7d -3.2%
 - BCH: [A+C] 7d -2.2%
-- HYPE: [A+C] 7d 3.9%
-- NEAR: [A+C] 7d 9.8%
+- COMP: [C+E] 7d -1.6%
+- RAY: [C+E] 7d -0.8%
 
 ## ETF pipeline (new this run)
 - ondo-finance: other - Innovator ZFEB ETF (Ondo Tokenized ETF) (ZFEBON) Price Prediction for 2026 to 2031 - Bybit
@@ -40,12 +41,12 @@
 - (6 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 18.7% (1.10R) | in profit 2 | older than 7d 2
-- worst: JUP -0.17R, SENT 1.37R, NIGHT 2.10R | best: JUP -0.17R, SENT 1.37R, NIGHT 2.10R
+- open 3 | mean 18.1% (1.07R) | in profit 2 | older than 7d 2
+- worst: JUP -0.20R, SENT 1.32R, NIGHT 2.09R | best: JUP -0.20R, SENT 1.32R, NIGHT 2.09R
 
 ## System
-- CoinGecko 1202/10000 used, month-end projection 12421 (124%), throttle level 2 | by script {'scan': 304, 'check_liquidity': 65, 'breakout_check': 808, 'counterfactual_check': 25}
+- CoinGecko 1204/10000 used, month-end projection 12441 (124%), throttle level 2 | by script {'scan': 306, 'check_liquidity': 65, 'breakout_check': 808, 'counterfactual_check': 25}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=304)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 50
