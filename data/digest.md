@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-03 10:35 UTC
+# Radar digest - 2026-12-03 11:03 UTC
 
 ## Market
-- BTC scenario **C** | price 55229 | wk close 59983 vs 82800 | 50W 73905 (-25.27%) | 59m old
+- BTC scenario **C** | price 55229 | wk close 59983 vs 82800 | 50W 73905 (-25.27%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_FALLING_BELOW_60] | BTC.D 55.29% | ETH/BTC 0.02807 | breadth7d 69% | stables 30d -4.49%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.76pt | 7d -0.93pt | n=121
 - Gold: PAXG 1m -4.06% | real10y 2.88 (28bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
@@ -15,6 +15,8 @@
 - INJ: [A+C] 7d -7.3%
 - TRX: [A+C] 7d -5.9%
 - COMP: [C+E] 7d -3.7%
+- STRK: [B+C] 7d -3.5%
+- NEAR: [A+C] 7d 2.0%
 
 ## ETF pipeline (new this run)
 - solana NEW: other - Solana ETF Feels the Chill as Investors Pull Nearly $7 Million - TipRanks
@@ -36,12 +38,12 @@
 - (6 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 8.6% (0.53R) | in profit 2 | older than 7d 2
-- worst: JUP -0.55R, SENT 1.05R, NIGHT 1.09R | best: JUP -0.55R, SENT 1.05R, NIGHT 1.09R
+- open 3 | mean 8.4% (0.52R) | in profit 2 | older than 7d 2
+- worst: JUP -0.55R, SENT 1.03R, NIGHT 1.09R | best: JUP -0.55R, SENT 1.03R, NIGHT 1.09R
 
 ## System
-- CoinGecko 1095/10000 used, month-end projection 11315 (113%), throttle level 2 | by script {'scan': 260, 'check_liquidity': 58, 'breakout_check': 752, 'counterfactual_check': 25}
+- CoinGecko 1097/10000 used, month-end projection 11336 (113%), throttle level 2 | by script {'scan': 262, 'check_liquidity': 58, 'breakout_check': 752, 'counterfactual_check': 25}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=304)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 50
