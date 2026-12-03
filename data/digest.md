@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-03 14:35 UTC
+# Radar digest - 2026-12-03 15:04 UTC
 
 ## Market
 - BTC scenario **C** | price 51900 | wk close 59983 vs 82800 | 50W 73905 (-29.77%) | 1h old
@@ -15,12 +15,12 @@
 ## Pre-pump candidates
 - CRV: [C+E] 7d -11.4%
 - XLM: [B+C] 7d -10.0%
+- LTC: [A+C] 7d -9.5%
+- ONDO: [A+C] 7d -9.5%
 - LINK: [A+C] 7d -8.5%
 - PENDLE: [C+E] 7d -8.2%
+- AAVE: [C+E] 7d -7.4%
 - TRX: [A+C] 7d -6.5%
-- LDO: [C+D] 7d -6.5%
-- IOTA: [B+C] 7d -5.0%
-- RAY: [C+E] 7d -4.4%
 
 ## ETF pipeline (new this run)
 - near: launch - NEAR Protocol Price Forecast: ETF inflows reach second-highest level since launch, support
@@ -43,12 +43,12 @@
 - (6 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 13.4% (0.81R) | in profit 2 | older than 7d 2
-- worst: JUP -0.43R, SENT 1.28R, NIGHT 1.58R | best: JUP -0.43R, SENT 1.28R, NIGHT 1.58R
+- open 3 | mean 15.8% (0.94R) | in profit 2 | older than 7d 2
+- worst: JUP -0.33R, SENT 1.35R, NIGHT 1.81R | best: JUP -0.33R, SENT 1.35R, NIGHT 1.81R
 
 ## System
-- CoinGecko 1171/10000 used, month-end projection 12100 (121%), throttle level 2 | by script {'scan': 276, 'check_liquidity': 62, 'breakout_check': 808, 'counterfactual_check': 25}
+- CoinGecko 1173/10000 used, month-end projection 12121 (121%), throttle level 2 | by script {'scan': 278, 'check_liquidity': 62, 'breakout_check': 808, 'counterfactual_check': 25}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=304)
-- radar-flags.json scan age: 5m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 3m
+- excluded from radar (pegged/tokenized equity): 49
