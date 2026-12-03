@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-03 04:36 UTC
+# Radar digest - 2026-12-03 05:05 UTC
 
 ## Market
-- BTC scenario **C** | price 59327 | wk close 59983 vs 82800 | 50W 73905 (-19.73%) | 60m old
+- BTC scenario **C** | price 59327 | wk close 59983 vs 82800 | 50W 73905 (-19.73%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_FALLING_BELOW_60] | BTC.D 55.91% | ETH/BTC 0.02800 | breadth7d 55% | stables 30d -4.49%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.34pt | 7d -0.28pt | n=121
 - Gold: PAXG 1m -5.39% | real10y 2.88 (28bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
@@ -13,9 +13,9 @@
 
 ## Pre-pump candidates
 - LTC: [A+E] 7d -4.2%
-- XRP: [A+E] 7d -2.7%
-- SOL: [A+E] 7d 0.1%
-- NEAR: [B+E] 7d 5.0%
+- XRP: [A+E] 7d -3.6%
+- SOL: [A+E] 7d -0.6%
+- NEAR: [B+E] 7d 5.7%
 
 ## ETF pipeline (new this run)
 - ondo-finance: other - Global X Copper Miners ETF (Ondo Tokenized) Price, COPXON Price, Live Charts, and Marketca
@@ -37,11 +37,11 @@
 
 ## Paper book (open trades, marked to last scan)
 - open 3 | mean 18.1% (1.05R) | in profit 2 | older than 7d 2
-- worst: JUP -0.21R, NIGHT 1.64R, SENT 1.72R | best: JUP -0.21R, NIGHT 1.64R, SENT 1.72R
+- worst: JUP -0.23R, NIGHT 1.63R, SENT 1.76R | best: JUP -0.23R, NIGHT 1.63R, SENT 1.76R
 
 ## System
-- CoinGecko 1059/10000 used, month-end projection 10943 (109%), throttle level 2 | by script {'scan': 228, 'check_liquidity': 54, 'breakout_check': 752, 'counterfactual_check': 25}
+- CoinGecko 1061/10000 used, month-end projection 10964 (110%), throttle level 2 | by script {'scan': 230, 'check_liquidity': 54, 'breakout_check': 752, 'counterfactual_check': 25}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=300)
-- radar-flags.json scan age: 6m
-- excluded from radar (pegged/tokenized equity): 49
+- radar-flags.json scan age: 4m
+- excluded from radar (pegged/tokenized equity): 50
