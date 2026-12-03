@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-03 03:37 UTC
+# Radar digest - 2026-12-03 04:05 UTC
 
 ## Market
-- BTC scenario **C** | price 59327 | wk close 59983 vs 82800 | 50W 73905 (-19.73%) | 1m old
+- BTC scenario **C** | price 59327 | wk close 59983 vs 82800 | 50W 73905 (-19.73%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_FALLING_BELOW_60] | BTC.D 55.91% | ETH/BTC 0.02800 | breadth7d 55% | stables 30d -4.49%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.34pt | 7d -0.28pt | n=121
 - Gold: PAXG 1m -5.50% | real10y 2.88 (28bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
@@ -12,14 +12,10 @@
 - none
 
 ## Pre-pump candidates
-- TRX: [A+E] 7d -4.1%
-- LTC: [A+E] 7d -4.1%
-- XRP: [A+E] 7d -2.4%
-- SOL: [A+E] 7d -0.1%
-- INJ: [A+E] 7d 0.0%
-- ZEC: [A+E] 7d 0.5%
-- NEAR: [B+E] 7d 2.8%
-- HYPE: [A+E] 7d 3.3%
+- LTC: [A+E] 7d -4.2%
+- XRP: [A+E] 7d -2.7%
+- SOL: [A+E] 7d 0.1%
+- NEAR: [B+E] 7d 5.0%
 
 ## ETF pipeline (new this run)
 - ondo-finance: other - Global X Copper Miners ETF (Ondo Tokenized) Price, COPXON Price, Live Charts, and Marketca
@@ -40,12 +36,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 15.9% (0.93R) | in profit 2 | older than 7d 2
-- worst: JUP -0.23R, NIGHT 1.49R, SENT 1.54R | best: JUP -0.23R, NIGHT 1.49R, SENT 1.54R
+- open 3 | mean 16.8% (0.98R) | in profit 2 | older than 7d 2
+- worst: JUP -0.23R, NIGHT 1.57R, SENT 1.60R | best: JUP -0.23R, NIGHT 1.57R, SENT 1.60R
 
 ## System
-- CoinGecko 1054/10000 used, month-end projection 10891 (109%), throttle level 2 | by script {'scan': 224, 'check_liquidity': 53, 'breakout_check': 752, 'counterfactual_check': 25}
+- CoinGecko 1057/10000 used, month-end projection 10922 (109%), throttle level 2 | by script {'scan': 226, 'check_liquidity': 54, 'breakout_check': 752, 'counterfactual_check': 25}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=300)
-- radar-flags.json scan age: 7m
+- radar-flags.json scan age: 4m
 - excluded from radar (pegged/tokenized equity): 50
