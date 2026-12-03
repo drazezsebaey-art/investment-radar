@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-03 22:35 UTC
+# Radar digest - 2026-12-03 23:03 UTC
 
 ## Market
 - BTC scenario **C** | price 53991 | wk close 59983 vs 82800 | 50W 73905 (-26.95%) | 1h old
@@ -13,14 +13,12 @@
 - NIGHT: **RESET_DONE** | +67% impulse, retr 0.32 | OI dd 26% | fund 0.0050 | hold True | inval 0.04554 | OB 0.03912-0.04112
 
 ## Pre-pump candidates
-- CVX: [C+E] 7d -8.1%
 - ONDO: [A+C] 7d -7.6%
 - LINK: [A+C] 7d -6.9%
 - TRX: [A+C] 7d -6.7%
-- PENDLE: [C+E] 7d -4.3%
 - SOL: [A+C] 7d -2.6%
-- AAVE: [C+E] 7d -2.3%
-- COMP: [C+E] 7d -0.6%
+- BCH: [A+C] 7d -0.3%
+- HYPE: [A+C] 7d 3.2%
 
 ## ETF pipeline (new this run)
 - ondo-finance: other - Innovator ZFEB ETF (Ondo Tokenized ETF) (ZFEBON) Price Prediction for 2026 to 2031 - Bybit
@@ -41,12 +39,12 @@
 - (6 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 19.5% (1.14R) | in profit 2 | older than 7d 2
-- worst: JUP -0.09R, SENT 1.41R, NIGHT 2.11R | best: JUP -0.09R, SENT 1.41R, NIGHT 2.11R
+- open 3 | mean 19.3% (1.14R) | in profit 2 | older than 7d 2
+- worst: JUP -0.08R, SENT 1.32R, NIGHT 2.16R | best: JUP -0.08R, SENT 1.32R, NIGHT 2.16R
 
 ## System
-- CoinGecko 1206/10000 used, month-end projection 12462 (125%), throttle level 2 | by script {'scan': 308, 'check_liquidity': 65, 'breakout_check': 808, 'counterfactual_check': 25}
+- CoinGecko 1208/10000 used, month-end projection 12483 (125%), throttle level 2 | by script {'scan': 310, 'check_liquidity': 65, 'breakout_check': 808, 'counterfactual_check': 25}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=304)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 50
