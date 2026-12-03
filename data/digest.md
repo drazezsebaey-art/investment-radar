@@ -1,37 +1,40 @@
-# Radar digest - 2026-12-03 23:03 UTC
+# Radar digest - 2026-12-03 23:36 UTC
 
 ## Market
-- BTC scenario **C** | price 53991 | wk close 59983 vs 82800 | 50W 73905 (-26.95%) | 1h old
-- Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 53.39% | ETH/BTC 0.03053 | breadth7d 93% | stables 30d -4.49%
-- Alt risk (BTC.D): **NORMAL**  | 3d -2.29pt | 7d -2.81pt | n=121
+- BTC scenario **C** | price 53034 | wk close 59983 vs 82800 | 50W 73905 (-28.24%) | 1m old
+- Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 53.67% | ETH/BTC 0.03059 | breadth7d 92% | stables 30d -4.49%
+- Alt risk (BTC.D): **NORMAL**  | 3d -2.01pt | 7d -2.60pt | n=121
 - Gold: PAXG 1m -2.85% | real10y 2.91 (29bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
 - 10y 1w: 16bp = real 12 + breakeven 1 -> **REAL_YIELD_DRIVEN**
 - 10y 1m: 16bp = real 29 + breakeven -17 -> **MIXED**
 
 ## Coins in correction (entry_ready first)
-- SENT: **ONGOING** | +81% impulse, retr 0.20 | OI dd 33% | fund 0.0050 | hold False | inval 0.02318 | OB 0.01886-0.01970
-- NIGHT: **RESET_DONE** | +67% impulse, retr 0.32 | OI dd 26% | fund 0.0050 | hold True | inval 0.04554 | OB 0.03912-0.04112
+- SENT: **ONGOING** | +81% impulse, retr 0.22 | OI dd 33% | fund 0.0050 | hold False | inval 0.02318 | OB 0.01886-0.01970
+- NIGHT: **RESET_DONE** | +67% impulse, retr 0.33 | OI dd 26% | fund 0.0050 | hold True | inval 0.04554 | OB 0.03912-0.04112
 
 ## Pre-pump candidates
-- ONDO: [A+C] 7d -7.6%
-- LINK: [A+C] 7d -6.9%
-- TRX: [A+C] 7d -6.7%
+- XLM: [B+C] 7d -7.5%
+- LINK: [A+C] 7d -7.3%
+- ONDO: [A+C] 7d -7.0%
+- TRX: [A+C] 7d -6.9%
+- CVX: [C+E] 7d -6.7%
+- LDO: [C+D] 7d -4.3%
+- PENDLE: [C+E] 7d -3.7%
 - SOL: [A+C] 7d -2.6%
-- BCH: [A+C] 7d -0.3%
-- HYPE: [A+C] 7d 3.2%
 
 ## ETF pipeline (new this run)
-- ondo-finance: other - Innovator ZFEB ETF (Ondo Tokenized ETF) (ZFEBON) Price Prediction for 2026 to 2031 - Bybit
+- ripple NEW: other - XRP ETF Price Forecast — XRP ($9.61), XRPR, XRPI $11.17 Upside Target on $0.943 Reclaim - 
+- hyperliquid NEW: other - Hyperliquid’s HYPE Joins Franklin Templeton Crypto Index ETF - Analytics Insight
 
 ## Derivatives flags (OKX)
-- SOL: SHORT_SQUEEZE_24H | OI/mc 0.58% | topPos 0.83 | taker 0.97
-- NEAR: LONG_FLUSH_24H | OI/mc 1.11% | topPos 1.01 | taker 0.99
-- AVAX: LONG_FLUSH_24H | OI/mc 0.37% | topPos 0.84 | taker 0.96
-- TAO: LONG_FLUSH_24H | OI/mc 0.76% | topPos 0.93 | taker 0.93
-- ZEC: SHORT_SQUEEZE_FUEL, SHORT_SQUEEZE_24H | OI/mc 0.98% | topPos 1.08 | taker 1.02
-- WLD: LONG_FLUSH_24H | OI/mc 2.05% | topPos 0.79 | taker 0.95
-- ADA: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.93
-- XLM: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.97
+- BTC: LONG_FLUSH_24H | OI/mc 0.28% | topPos 0.88 | taker 0.93
+- ETH: LONG_FLUSH_24H | OI/mc 0.73% | topPos 0.87 | taker 0.95
+- NEAR: LONG_FLUSH_24H | OI/mc 1.12% | topPos 1.01 | taker 0.99
+- AVAX: LONG_FLUSH_24H | OI/mc 0.37% | topPos 0.84 | taker 0.95
+- XRP: LONG_FLUSH_24H | OI/mc 0.15% | topPos 0.90 | taker 0.93
+- TAO: LONG_FLUSH_24H | OI/mc 0.77% | topPos 0.93 | taker 0.93
+- ZEC: SHORT_SQUEEZE_FUEL | OI/mc 1.03% | topPos 1.08 | taker 1.02
+- WLD: LONG_FLUSH_24H | OI/mc 2.06% | topPos 0.77 | taker 0.95
 
 ## Revenue / buyback flags
 - world-liberty-financial: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -39,12 +42,12 @@
 - (6 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 19.3% (1.14R) | in profit 2 | older than 7d 2
-- worst: JUP -0.08R, SENT 1.32R, NIGHT 2.16R | best: JUP -0.08R, SENT 1.32R, NIGHT 2.16R
+- open 3 | mean 18.3% (1.08R) | in profit 2 | older than 7d 2
+- worst: JUP -0.13R, SENT 1.30R, NIGHT 2.07R | best: JUP -0.13R, SENT 1.30R, NIGHT 2.07R
 
 ## System
-- CoinGecko 1208/10000 used, month-end projection 12483 (125%), throttle level 2 | by script {'scan': 310, 'check_liquidity': 65, 'breakout_check': 808, 'counterfactual_check': 25}
+- CoinGecko 1210/10000 used, month-end projection 12503 (125%), throttle level 2 | by script {'scan': 312, 'check_liquidity': 65, 'breakout_check': 808, 'counterfactual_check': 25}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=304)
-- radar-flags.json scan age: 3m
+- radar-flags.json scan age: 6m
 - excluded from radar (pegged/tokenized equity): 50
