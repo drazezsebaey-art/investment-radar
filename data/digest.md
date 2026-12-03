@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-03 08:35 UTC
+# Radar digest - 2026-12-03 09:04 UTC
 
 ## Market
-- BTC scenario **C** | price 56331 | wk close 59983 vs 82800 | 50W 73905 (-23.78%) | 60m old
+- BTC scenario **C** | price 56331 | wk close 59983 vs 82800 | 50W 73905 (-23.78%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_FALLING_BELOW_60] | BTC.D 55.29% | ETH/BTC 0.02807 | breadth7d 69% | stables 30d -4.49%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.76pt | 7d -0.93pt | n=121
 - Gold: PAXG 1m -5.39% | real10y 2.88 (28bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
@@ -12,10 +12,10 @@
 - none
 
 ## Pre-pump candidates
-- STRK: [B+C] 7d -10.3%
-- XRP: [A+B] 7d -5.4%
-- TRX: [A+C] 7d -5.0%
-- NEAR: [A+B] 7d 2.5%
+- XRP: [A+B] 7d -5.5%
+- TRX: [A+C] 7d -5.1%
+- STRK: [B+C] 7d -2.7%
+- NEAR: [A+B] 7d 2.8%
 
 ## ETF pipeline (new this run)
 - hastra-auto NEW: other - JP Morgan Chase & (JPM): JPMorgan prices iShares Bitcoin ETF auto-callable notes - Quantis
@@ -41,12 +41,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 10.6% (0.64R) | in profit 2 | older than 7d 2
-- worst: JUP -0.46R, NIGHT 1.11R, SENT 1.27R | best: JUP -0.46R, NIGHT 1.11R, SENT 1.27R
+- open 3 | mean 10.4% (0.62R) | in profit 2 | older than 7d 2
+- worst: JUP -0.47R, NIGHT 1.06R, SENT 1.29R | best: JUP -0.47R, NIGHT 1.06R, SENT 1.29R
 
 ## System
-- CoinGecko 1078/10000 used, month-end projection 11139 (111%), throttle level 2 | by script {'scan': 244, 'check_liquidity': 57, 'breakout_check': 752, 'counterfactual_check': 25}
+- CoinGecko 1088/10000 used, month-end projection 11243 (112%), throttle level 2 | by script {'scan': 254, 'check_liquidity': 57, 'breakout_check': 752, 'counterfactual_check': 25}
 - Trials guard: OK (0 untracked)
-- Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=303)
-- radar-flags.json scan age: 5m
-- excluded from radar (pegged/tokenized equity): 51
+- Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=304)
+- radar-flags.json scan age: 3m
+- excluded from radar (pegged/tokenized equity): 50
