@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-04 04:35 UTC
+# Radar digest - 2026-12-04 05:03 UTC
 
 ## Market
 - BTC scenario **C** | price 52618 | wk close 59983 vs 82800 | 50W 73905 (-28.80%) | 1h old
@@ -19,7 +19,7 @@
 - PENDLE: [C+E] 7d -7.9%
 - TRX: [A+C] 7d -7.7%
 - LDO: [C+D] 7d -7.2%
-- BCH: [A+C] 7d -6.7%
+- SOL: [A+C] 7d -7.2%
 
 ## ETF pipeline (new this run)
 - litecoin NEW: other - Hashdex expands NCIQ ETF with BNB, Litecoin, Sui, Avalanche, and Hedera - Crypto Briefing
@@ -44,12 +44,12 @@
 - (6 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 8.3% (0.49R) | in profit 3 | older than 7d 2
-- worst: NEAR -0.26R, JUP -0.20R, ALGO 0.14R | best: ALGO 0.14R, SENT 1.02R, NIGHT 1.76R
+- open 5 | mean 7.5% (0.44R) | in profit 3 | older than 7d 2
+- worst: NEAR -0.32R, JUP -0.24R, ALGO 0.06R | best: ALGO 0.06R, SENT 0.97R, NIGHT 1.75R
 
 ## System
-- CoinGecko 1289/10000 used, month-end projection 12619 (126%), throttle level 2 | by script {'scan': 332, 'check_liquidity': 66, 'breakout_check': 862, 'counterfactual_check': 29}
+- CoinGecko 1299/10000 used, month-end projection 12551 (126%), throttle level 2 | by script {'scan': 342, 'check_liquidity': 66, 'breakout_check': 862, 'counterfactual_check': 29}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=304)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 50
