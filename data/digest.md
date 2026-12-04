@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-04 03:36 UTC
+# Radar digest - 2026-12-04 04:03 UTC
 
 ## Market
-- BTC scenario **C** | price 52618 | wk close 59983 vs 82800 | 50W 73905 (-28.80%) | 1m old
+- BTC scenario **C** | price 52618 | wk close 59983 vs 82800 | 50W 73905 (-28.80%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 53.62% | ETH/BTC 0.03046 | breadth7d -% | stables 30d -4.48%
 - Alt risk (BTC.D): **NORMAL**  | 3d -2.23pt | 7d -2.69pt | n=121
 - Gold: PAXG 1m -2.85% | real10y 2.91 (29bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
@@ -12,6 +12,7 @@
 - SENT: **ONGOING** | +81% impulse, retr 0.29 | OI dd 33% | fund 0.0050 | hold False | inval 0.02318 | OB 0.01886-0.01970
 
 ## Pre-pump candidates
+- CRV: [C+E] 7d -9.7%
 - XLM: [B+C] 7d -9.1%
 - CVX: [C+E] 7d -8.9%
 - ONDO: [A+C] 7d -8.6%
@@ -19,7 +20,6 @@
 - TRX: [A+C] 7d -7.7%
 - PENDLE: [C+E] 7d -6.4%
 - LDO: [C+D] 7d -6.2%
-- SOL: [A+C] 7d -4.7%
 
 ## ETF pipeline (new this run)
 - litecoin NEW: other - Hashdex expands NCIQ ETF with BNB, Litecoin, Sui, Avalanche, and Hedera - Crypto Briefing
@@ -44,12 +44,12 @@
 - (6 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 8.8% (0.53R) | in profit 3 | older than 7d 2
-- worst: NEAR -0.21R, JUP -0.17R, ALGO 0.18R | best: ALGO 0.18R, SENT 0.98R, NIGHT 1.84R
+- open 5 | mean 8.6% (0.51R) | in profit 3 | older than 7d 2
+- worst: NEAR -0.26R, JUP -0.18R, ALGO 0.16R | best: ALGO 0.16R, SENT 1.02R, NIGHT 1.79R
 
 ## System
-- CoinGecko 1284/10000 used, month-end projection 12737 (127%), throttle level 2 | by script {'scan': 328, 'check_liquidity': 65, 'breakout_check': 862, 'counterfactual_check': 29}
+- CoinGecko 1286/10000 used, month-end projection 12589 (126%), throttle level 2 | by script {'scan': 330, 'check_liquidity': 65, 'breakout_check': 862, 'counterfactual_check': 29}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=304)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 50
