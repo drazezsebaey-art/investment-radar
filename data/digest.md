@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-04 19:36 UTC
+# Radar digest - 2026-12-04 20:03 UTC
 
 ## Market
-- BTC scenario **C** | price 49414 | wk close 59983 vs 82800 | 50W 73905 (-33.14%) | 1m old
+- BTC scenario **C** | price 49414 | wk close 59983 vs 82800 | 50W 73905 (-33.14%) | 28m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 52.90% | ETH/BTC 0.03146 | breadth7d 93% | stables 30d -4.47%
 - Alt risk (BTC.D): **NORMAL**  | 3d -3.26pt | 7d -3.14pt | n=121
 - Gold: PAXG 1m -2.39% | real10y 2.91 (29bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
@@ -12,12 +12,10 @@
 - none
 
 ## Pre-pump candidates
-- LINK: [A+C] 7d -12.4%
-- PENDLE: [C+E] 7d -10.4%
 - TRX: [A+C] 7d -8.8%
 - COMP: [C+E] 7d -6.0%
 - HYPE: [A+C] 7d -2.4%
-- NEAR: [A+C] 7d 3.5%
+- NEAR: [A+C] 7d 5.6%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP Posts First ETF Inflow of December Despite Price Crash - TradingView
@@ -42,12 +40,12 @@
 - (16 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 5.0% (0.31R) | in profit 2 | older than 7d 2
-- worst: NEAR -0.49R, JUP -0.44R, ALGO -0.13R | best: ALGO -0.13R, SENT 0.80R, NIGHT 1.80R
+- open 5 | mean 4.6% (0.29R) | in profit 2 | older than 7d 2
+- worst: NEAR -0.54R, JUP -0.47R, ALGO -0.06R | best: ALGO -0.06R, SENT 0.77R, NIGHT 1.73R
 
 ## System
-- CoinGecko 1421/10000 used, month-end projection 11618 (116%), throttle level 2 | by script {'scan': 400, 'check_liquidity': 68, 'breakout_check': 924, 'counterfactual_check': 29}
+- CoinGecko 1423/10000 used, month-end projection 11508 (115%), throttle level 2 | by script {'scan': 402, 'check_liquidity': 68, 'breakout_check': 924, 'counterfactual_check': 29}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=307)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 51
