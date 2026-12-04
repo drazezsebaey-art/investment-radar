@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-04 16:35 UTC
+# Radar digest - 2026-12-04 17:03 UTC
 
 ## Market
 - BTC scenario **C** | price 50978 | wk close 59983 vs 82800 | 50W 73905 (-31.02%) | 1h old
@@ -12,12 +12,11 @@
 - SENT: **ONGOING** | +81% impulse, retr 0.36 | OI dd 33% | fund 0.0050 | hold False | inval 0.02318 | OB 0.01886-0.01970
 
 ## Pre-pump candidates
-- LINK: [A+C] 7d -9.2%
-- PENDLE: [C+E] 7d -8.1%
-- TRX: [A+C] 7d -7.5%
-- COMP: [C+E] 7d -3.2%
-- HYPE: [A+C] 7d -1.9%
-- NEAR: [A+C] 7d 9.3%
+- LINK: [A+C] 7d -10.4%
+- TRX: [A+C] 7d -7.2%
+- COMP: [C+E] 7d -4.1%
+- HYPE: [A+C] 7d -3.1%
+- NEAR: [A+C] 7d 7.6%
 
 ## ETF pipeline (new this run)
 - hedera-hashgraph NEW: other - Hashdex Adds BNB, Litecoin, Sui, Avalanche and Hedera to NCIQ Spot Crypto ETF - BigGo Fina
@@ -44,12 +43,12 @@
 - (16 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 5.7% (0.35R) | in profit 3 | older than 7d 2
-- worst: NEAR -0.53R, JUP -0.46R, ALGO 0.15R | best: ALGO 0.15R, SENT 0.84R, NIGHT 1.75R
+- open 5 | mean 5.8% (0.35R) | in profit 3 | older than 7d 2
+- worst: NEAR -0.47R, JUP -0.44R, ALGO 0.07R | best: ALGO 0.07R, SENT 0.84R, NIGHT 1.75R
 
 ## System
-- CoinGecko 1409/10000 used, month-end projection 11912 (119%), throttle level 2 | by script {'scan': 388, 'check_liquidity': 68, 'breakout_check': 924, 'counterfactual_check': 29}
+- CoinGecko 1411/10000 used, month-end projection 11795 (118%), throttle level 2 | by script {'scan': 390, 'check_liquidity': 68, 'breakout_check': 924, 'counterfactual_check': 29}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=305)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 2m
 - excluded from radar (pegged/tokenized equity): 51
