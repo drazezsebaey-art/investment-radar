@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-04 00:35 UTC
+# Radar digest - 2026-12-04 01:03 UTC
 
 ## Market
 - BTC scenario **C** | price 53034 | wk close 59983 vs 82800 | 50W 73905 (-28.24%) | 1h old
@@ -20,7 +20,7 @@
 - CVX: [C+E] 7d -6.8%
 - PENDLE: [C+E] 7d -4.4%
 - LDO: [C+D] 7d -4.0%
-- SOL: [A+C] 7d -3.1%
+- SOL: [A+C] 7d -2.6%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP ETF Price Forecast — XRP ($9.61), XRPR, XRPI $11.17 Upside Target on $0.943 Reclaim - 
@@ -42,12 +42,12 @@
 - (6 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 11.2% (0.66R) | in profit 4 | older than 7d 2
-- worst: JUP -0.05R, NEAR 0.02R, ALGO 0.06R | best: ALGO 0.06R, SENT 1.24R, NIGHT 2.04R
+- open 5 | mean 11.0% (0.65R) | in profit 3 | older than 7d 2
+- worst: JUP -0.08R, NEAR -0.04R, ALGO 0.16R | best: ALGO 0.16R, SENT 1.22R, NIGHT 1.99R
 
 ## System
-- CoinGecko 1272/10000 used, month-end projection 13144 (131%), throttle level 2 | by script {'scan': 316, 'check_liquidity': 65, 'breakout_check': 862, 'counterfactual_check': 29}
+- CoinGecko 1274/10000 used, month-end projection 12984 (130%), throttle level 2 | by script {'scan': 318, 'check_liquidity': 65, 'breakout_check': 862, 'counterfactual_check': 29}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=304)
-- radar-flags.json scan age: 4m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 50
