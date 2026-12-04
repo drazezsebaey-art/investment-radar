@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-04 13:36 UTC
+# Radar digest - 2026-12-04 14:20 UTC
 
 ## Market
-- BTC scenario **C** | price 52507 | wk close 59983 vs 82800 | 50W 73905 (-28.95%) | 1m old
+- BTC scenario **C** | price 52507 | wk close 59983 vs 82800 | 50W 73905 (-28.95%) | 45m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 53.39% | ETH/BTC 0.03066 | breadth7d -% | stables 30d -4.46%
 - Alt risk (BTC.D): **NORMAL**  | 3d -2.62pt | 7d -2.97pt | n=121
 - Gold: PAXG 1m -5.33% | real10y 2.91 (29bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
@@ -12,13 +12,11 @@
 - SENT: **ONGOING** | +81% impulse, retr 0.32 | OI dd 33% | fund 0.0050 | hold False | inval 0.02318 | OB 0.01886-0.01970
 
 ## Pre-pump candidates
-- LINK: [A+C] 7d -10.5%
-- PENDLE: [C+E] 7d -9.2%
-- TRX: [A+C] 7d -6.9%
-- BCH: [A+C] 7d -4.7%
-- HYPE: [A+C] 7d -3.3%
-- COMP: [C+E] 7d -3.1%
-- NEAR: [A+C] 7d 6.0%
+- LINK: [A+C] 7d -10.0%
+- TRX: [A+C] 7d -6.6%
+- BCH: [A+C] 7d -4.8%
+- HYPE: [A+C] 7d -3.1%
+- NEAR: [A+C] 7d 7.4%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP Posts First ETF Inflow of December Despite Price Crash - U.Today
@@ -41,11 +39,11 @@
 
 ## Paper book (open trades, marked to last scan)
 - open 5 | mean 8.5% (0.51R) | in profit 3 | older than 7d 2
-- worst: NEAR -0.36R, JUP -0.35R, ALGO 0.61R | best: ALGO 0.61R, SENT 0.91R, NIGHT 1.75R
+- worst: JUP -0.31R, NEAR -0.30R, ALGO 0.51R | best: ALGO 0.51R, SENT 0.91R, NIGHT 1.77R
 
 ## System
-- CoinGecko 1396/10000 used, month-end projection 12219 (122%), throttle level 2 | by script {'scan': 376, 'check_liquidity': 67, 'breakout_check': 924, 'counterfactual_check': 29}
+- CoinGecko 1398/10000 used, month-end projection 12094 (121%), throttle level 2 | by script {'scan': 378, 'check_liquidity': 67, 'breakout_check': 924, 'counterfactual_check': 29}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=305)
-- radar-flags.json scan age: 5m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 3m
+- excluded from radar (pegged/tokenized equity): 49
