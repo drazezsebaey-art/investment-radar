@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-04 14:20 UTC
+# Radar digest - 2026-12-04 14:35 UTC
 
 ## Market
-- BTC scenario **C** | price 52507 | wk close 59983 vs 82800 | 50W 73905 (-28.95%) | 45m old
+- BTC scenario **C** | price 52507 | wk close 59983 vs 82800 | 50W 73905 (-28.95%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 53.39% | ETH/BTC 0.03066 | breadth7d -% | stables 30d -4.46%
 - Alt risk (BTC.D): **NORMAL**  | 3d -2.62pt | 7d -2.97pt | n=121
 - Gold: PAXG 1m -5.33% | real10y 2.91 (29bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
@@ -13,23 +13,26 @@
 
 ## Pre-pump candidates
 - LINK: [A+C] 7d -10.0%
+- CRO: [B+C] 7d -9.7%
 - TRX: [A+C] 7d -6.6%
 - BCH: [A+C] 7d -4.8%
 - HYPE: [A+C] 7d -3.1%
+- STABLE: [B+C] 7d -1.6%
 - NEAR: [A+C] 7d 7.4%
+- ZEC: [A+B] 7d 21.3%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP Posts First ETF Inflow of December Despite Price Crash - U.Today
 
 ## Derivatives flags (OKX)
-- SOL: LONG_FLUSH_24H | OI/mc 0.61% | topPos 0.83 | taker 1.06
-- AVAX: LONG_FLUSH_24H | OI/mc 0.36% | topPos 0.86 | taker 1.04
-- SEI: SHORT_SQUEEZE_24H | OI/mc 0.75% | topPos 0.89 | taker 1.02
-- TAO: LONG_FLUSH_24H | OI/mc 0.75% | topPos 0.89 | taker 0.98
-- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.00% | topPos 1.05 | taker 1.03
-- WLD: LONG_FLUSH_24H | OI/mc 2.05% | topPos 0.78 | taker 1.05
-- XLM: LONG_FLUSH_24H | OI/mc 0.22% | topPos 0.86 | taker 0.98
-- BCH: SHORT_SQUEEZE_24H | OI/mc 0.53% | topPos 0.81 | taker 1.03
+- ETH: SHORT_SQUEEZE_24H | OI/mc 0.76% | topPos 0.86 | taker 1.02
+- SOL: LONG_FLUSH_24H | OI/mc 0.62% | topPos 0.82 | taker 1.02
+- NEAR: LONG_FLUSH_24H | OI/mc 1.08% | topPos 0.99 | taker 0.97
+- AVAX: LONG_FLUSH_24H | OI/mc 0.36% | topPos 0.86 | taker 1.02
+- XRP: LONG_FLUSH_24H | OI/mc 0.16% | topPos 0.88 | taker 0.94
+- SEI: SHORT_SQUEEZE_24H | OI/mc 0.75% | topPos 0.90 | taker 0.94
+- TAO: LONG_FLUSH_24H | OI/mc 0.75% | topPos 0.90 | taker 0.95
+- ZEC: SHORT_SQUEEZE_FUEL | OI/mc 0.99% | topPos 1.06 | taker 1.02
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -38,12 +41,12 @@
 - (16 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 8.5% (0.51R) | in profit 3 | older than 7d 2
-- worst: JUP -0.31R, NEAR -0.30R, ALGO 0.51R | best: ALGO 0.51R, SENT 0.91R, NIGHT 1.77R
+- open 5 | mean 8.6% (0.52R) | in profit 3 | older than 7d 2
+- worst: NEAR -0.30R, JUP -0.29R, ALGO 0.51R | best: ALGO 0.51R, SENT 0.89R, NIGHT 1.78R
 
 ## System
-- CoinGecko 1398/10000 used, month-end projection 12094 (121%), throttle level 2 | by script {'scan': 378, 'check_liquidity': 67, 'breakout_check': 924, 'counterfactual_check': 29}
+- CoinGecko 1400/10000 used, month-end projection 12112 (121%), throttle level 2 | by script {'scan': 380, 'check_liquidity': 67, 'breakout_check': 924, 'counterfactual_check': 29}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=305)
-- radar-flags.json scan age: 3m
-- excluded from radar (pegged/tokenized equity): 49
+- radar-flags.json scan age: 5m
+- excluded from radar (pegged/tokenized equity): 50
