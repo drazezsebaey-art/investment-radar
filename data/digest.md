@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-04 14:35 UTC
+# Radar digest - 2026-12-04 15:03 UTC
 
 ## Market
 - BTC scenario **C** | price 52507 | wk close 59983 vs 82800 | 50W 73905 (-28.95%) | 1h old
@@ -18,8 +18,7 @@
 - BCH: [A+C] 7d -4.8%
 - HYPE: [A+C] 7d -3.1%
 - STABLE: [B+C] 7d -1.6%
-- NEAR: [A+C] 7d 7.4%
-- ZEC: [A+B] 7d 21.3%
+- NEAR: [A+C] 7d 6.9%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP Posts First ETF Inflow of December Despite Price Crash - U.Today
@@ -41,12 +40,12 @@
 - (16 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 8.6% (0.52R) | in profit 3 | older than 7d 2
-- worst: NEAR -0.30R, JUP -0.29R, ALGO 0.51R | best: ALGO 0.51R, SENT 0.89R, NIGHT 1.78R
+- open 5 | mean 8.1% (0.49R) | in profit 3 | older than 7d 2
+- worst: NEAR -0.36R, JUP -0.31R, ALGO 0.48R | best: ALGO 0.48R, SENT 0.91R, NIGHT 1.71R
 
 ## System
-- CoinGecko 1400/10000 used, month-end projection 12112 (121%), throttle level 2 | by script {'scan': 380, 'check_liquidity': 67, 'breakout_check': 924, 'counterfactual_check': 29}
+- CoinGecko 1402/10000 used, month-end projection 11990 (120%), throttle level 2 | by script {'scan': 382, 'check_liquidity': 67, 'breakout_check': 924, 'counterfactual_check': 29}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=305)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 2m
 - excluded from radar (pegged/tokenized equity): 50
