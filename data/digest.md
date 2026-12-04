@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-04 01:36 UTC
+# Radar digest - 2026-12-04 02:03 UTC
 
 ## Market
-- BTC scenario **C** | price 52619 | wk close 59983 vs 82800 | 50W 73905 (-28.80%) | 1m old
+- BTC scenario **C** | price 52619 | wk close 59983 vs 82800 | 50W 73905 (-28.80%) | 28m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 53.67% | ETH/BTC 0.03059 | breadth7d 92% | stables 30d -4.49%
 - Alt risk (BTC.D): **NORMAL**  | 3d -2.01pt | 7d -2.60pt | n=121
 - Gold: PAXG 1m -2.85% | real10y 2.91 (29bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
@@ -12,14 +12,14 @@
 - SENT: **ONGOING** | +81% impulse, retr 0.25 | OI dd 33% | fund 0.0050 | hold False | inval 0.02318 | OB 0.01886-0.01970
 
 ## Pre-pump candidates
-- XLM: [B+C] 7d -7.4%
-- TRX: [A+C] 7d -7.0%
-- ONDO: [A+C] 7d -6.8%
-- LINK: [A+C] 7d -6.7%
-- CVX: [C+E] 7d -6.3%
-- PENDLE: [C+E] 7d -5.1%
-- LDO: [C+D] 7d -3.9%
-- UNI: [C+E] 7d -2.6%
+- XLM: [B+C] 7d -7.8%
+- CVX: [C+E] 7d -7.3%
+- CRV: [C+E] 7d -7.3%
+- LINK: [A+C] 7d -7.3%
+- TRX: [A+C] 7d -7.1%
+- ONDO: [A+C] 7d -6.7%
+- PENDLE: [C+E] 7d -5.0%
+- LDO: [C+D] 7d -4.1%
 
 ## ETF pipeline (new this run)
 - solana NEW: other - Solana Staking ETF Feels the Chill as Nearly $7 Million Exits - TipRanks
@@ -41,12 +41,12 @@
 - (6 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 11.3% (0.66R) | in profit 3 | older than 7d 2
-- worst: JUP -0.07R, NEAR -0.06R, ALGO 0.31R | best: ALGO 0.31R, SENT 1.20R, NIGHT 1.93R
+- open 5 | mean 11.5% (0.68R) | in profit 4 | older than 7d 2
+- worst: JUP -0.08R, NEAR 0.02R, ALGO 0.30R | best: ALGO 0.30R, SENT 1.25R, NIGHT 1.90R
 
 ## System
-- CoinGecko 1276/10000 used, month-end projection 13005 (130%), throttle level 2 | by script {'scan': 320, 'check_liquidity': 65, 'breakout_check': 862, 'counterfactual_check': 29}
+- CoinGecko 1278/10000 used, month-end projection 12849 (128%), throttle level 2 | by script {'scan': 322, 'check_liquidity': 65, 'breakout_check': 862, 'counterfactual_check': 29}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=304)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 50
