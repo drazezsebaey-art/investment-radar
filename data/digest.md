@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-04 15:36 UTC
+# Radar digest - 2026-12-04 16:03 UTC
 
 ## Market
-- BTC scenario **C** | price 50978 | wk close 59983 vs 82800 | 50W 73905 (-31.02%) | 1m old
+- BTC scenario **C** | price 50978 | wk close 59983 vs 82800 | 50W 73905 (-31.02%) | 28m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 53.51% | ETH/BTC 0.03050 | breadth7d 93% | stables 30d -4.48%
 - Alt risk (BTC.D): **NORMAL**  | 3d -2.67pt | 7d -2.56pt | n=121
 - Gold: PAXG 1m -5.33% | real10y 2.91 (29bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
@@ -12,11 +12,11 @@
 - SENT: **ONGOING** | +81% impulse, retr 0.36 | OI dd 33% | fund 0.0050 | hold False | inval 0.02318 | OB 0.01886-0.01970
 
 ## Pre-pump candidates
-- LINK: [A+C] 7d -10.9%
-- TRX: [A+C] 7d -7.3%
-- HYPE: [A+C] 7d -4.9%
-- COMP: [C+E] 7d -4.2%
-- NEAR: [A+C] 7d 6.9%
+- LINK: [A+C] 7d -9.2%
+- TRX: [A+C] 7d -7.5%
+- COMP: [C+E] 7d -3.2%
+- HYPE: [A+C] 7d -1.9%
+- NEAR: [A+C] 7d 9.3%
 
 ## ETF pipeline (new this run)
 - hedera-hashgraph NEW: other - Hashdex Adds BNB, Litecoin, Sui, Avalanche and Hedera to NCIQ Spot Crypto ETF - BigGo Fina
@@ -43,12 +43,12 @@
 - (16 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 6.5% (0.39R) | in profit 3 | older than 7d 2
-- worst: NEAR -0.49R, JUP -0.40R, ALGO 0.35R | best: ALGO 0.35R, SENT 0.86R, NIGHT 1.64R
+- open 5 | mean 6.5% (0.40R) | in profit 3 | older than 7d 2
+- worst: NEAR -0.47R, JUP -0.42R, ALGO 0.27R | best: ALGO 0.27R, SENT 0.88R, NIGHT 1.71R
 
 ## System
-- CoinGecko 1404/10000 used, month-end projection 12007 (120%), throttle level 2 | by script {'scan': 384, 'check_liquidity': 67, 'breakout_check': 924, 'counterfactual_check': 29}
+- CoinGecko 1407/10000 used, month-end projection 11896 (119%), throttle level 2 | by script {'scan': 386, 'check_liquidity': 68, 'breakout_check': 924, 'counterfactual_check': 29}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=305)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 51
