@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-04 21:35 UTC
+# Radar digest - 2026-12-04 22:03 UTC
 
 ## Market
-- BTC scenario **C** | price 48386 | wk close 59983 vs 82800 | 50W 73905 (-34.53%) | 1m old
+- BTC scenario **C** | price 48386 | wk close 59983 vs 82800 | 50W 73905 (-34.53%) | 28m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 52.90% | ETH/BTC 0.03146 | breadth7d 93% | stables 30d -4.47%
 - Alt risk (BTC.D): **NORMAL**  | 3d -3.26pt | 7d -3.14pt | n=121
 - Gold: PAXG 1m -2.39% | real10y 2.91 (29bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
@@ -12,10 +12,10 @@
 - none
 
 ## Pre-pump candidates
-- TRX: [A+C] 7d -9.5%
-- COMP: [C+E] 7d -5.6%
-- HYPE: [A+C] 7d -0.8%
-- NEAR: [A+C] 7d 6.4%
+- TRX: [A+C] 7d -9.8%
+- COMP: [C+E] 7d -7.6%
+- HYPE: [A+C] 7d -3.1%
+- NEAR: [A+C] 7d 4.0%
 
 ## ETF pipeline (new this run)
 - near: conversion - Bitwise NEAR ETF Trades as Grayscale Files Conversion Plan - www.tokenpost.com
@@ -40,12 +40,12 @@
 - (16 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 4.0% (0.25R) | in profit 3 | older than 7d 2
-- worst: NEAR -0.58R, JUP -0.54R, ALGO 0.05R | best: ALGO 0.05R, SENT 0.72R, NIGHT 1.60R
+- open 5 | mean 3.4% (0.21R) | in profit 3 | older than 7d 2
+- worst: NEAR -0.58R, JUP -0.56R, ALGO 0.00R | best: ALGO 0.00R, SENT 0.69R, NIGHT 1.52R
 
 ## System
-- CoinGecko 1429/10000 used, month-end projection 11432 (114%), throttle level 2 | by script {'scan': 408, 'check_liquidity': 68, 'breakout_check': 924, 'counterfactual_check': 29}
+- CoinGecko 1431/10000 used, month-end projection 11326 (113%), throttle level 2 | by script {'scan': 410, 'check_liquidity': 68, 'breakout_check': 924, 'counterfactual_check': 29}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=310)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 51
