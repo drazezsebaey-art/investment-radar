@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-04 10:35 UTC
+# Radar digest - 2026-12-04 11:03 UTC
 
 ## Market
 - BTC scenario **C** | price 50922 | wk close 59983 vs 82800 | 50W 73905 (-31.10%) | 1h old
@@ -12,14 +12,14 @@
 - SENT: **ONGOING** | +81% impulse, retr 0.30 | OI dd 33% | fund 0.0050 | hold False | inval 0.02318 | OB 0.01886-0.01970
 
 ## Pre-pump candidates
-- ONDO: [A+C] 7d -14.4%
-- LINK: [A+C] 7d -12.5%
-- LTC: [A+C] 7d -11.9%
-- PENDLE: [C+E] 7d -10.4%
-- SOL: [A+C] 7d -9.3%
-- AAVE: [C+E] 7d -9.1%
-- TRX: [A+C] 7d -8.2%
-- RAY: [C+E] 7d -7.4%
+- LINK: [A+C] 7d -11.5%
+- LTC: [A+C] 7d -11.3%
+- PENDLE: [C+E] 7d -9.8%
+- AAVE: [C+E] 7d -8.9%
+- SOL: [A+C] 7d -8.8%
+- TRX: [A+C] 7d -8.4%
+- RAY: [C+E] 7d -7.2%
+- BCH: [A+C] 7d -5.3%
 
 ## ETF pipeline (new this run)
 - near: other - Near Protocol (NEAR) Beats Bitcoin (BTC), Ethereum (ETH) and XRP ETFs in 30-Day ETP Inflow
@@ -41,12 +41,12 @@
 - (16 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 9.5% (0.56R) | in profit 3 | older than 7d 2
-- worst: NEAR -0.36R, JUP -0.24R, ALGO 0.58R | best: ALGO 0.58R, SENT 1.02R, NIGHT 1.82R
+- open 5 | mean 8.4% (0.51R) | in profit 3 | older than 7d 2
+- worst: NEAR -0.41R, JUP -0.32R, ALGO 0.51R | best: ALGO 0.51R, SENT 0.98R, NIGHT 1.78R
 
 ## System
-- CoinGecko 1322/10000 used, month-end projection 11995 (120%), throttle level 2 | by script {'scan': 364, 'check_liquidity': 67, 'breakout_check': 862, 'counterfactual_check': 29}
+- CoinGecko 1324/10000 used, month-end projection 11868 (119%), throttle level 2 | by script {'scan': 366, 'check_liquidity': 67, 'breakout_check': 862, 'counterfactual_check': 29}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=305)
-- radar-flags.json scan age: 4m
-- excluded from radar (pegged/tokenized equity): 49
+- radar-flags.json scan age: 2m
+- excluded from radar (pegged/tokenized equity): 50
