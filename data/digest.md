@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-04 18:35 UTC
+# Radar digest - 2026-12-04 19:03 UTC
 
 ## Market
-- BTC scenario **C** | price 50506 | wk close 59983 vs 82800 | 50W 73905 (-31.66%) | 60m old
+- BTC scenario **C** | price 50506 | wk close 59983 vs 82800 | 50W 73905 (-31.66%) | 1h old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 53.51% | ETH/BTC 0.03050 | breadth7d 93% | stables 30d -4.48%
 - Alt risk (BTC.D): **NORMAL**  | 3d -2.67pt | 7d -2.56pt | n=121
 - Gold: PAXG 1m -2.39% | real10y 2.91 (29bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
@@ -12,11 +12,10 @@
 - SENT: **RESET_DONE** | +81% impulse, retr 0.39 | OI dd 42% | fund 0.0050 | hold False | inval 0.01901 | OB 0.01886-0.01970
 
 ## Pre-pump candidates
-- LINK: [A+C] 7d -11.0%
-- TRX: [A+C] 7d -7.9%
-- COMP: [C+E] 7d -4.9%
-- HYPE: [A+C] 7d -4.2%
-- NEAR: [A+C] 7d 4.8%
+- TRX: [A+C] 7d -8.8%
+- COMP: [C+E] 7d -6.0%
+- HYPE: [A+C] 7d -2.4%
+- NEAR: [A+C] 7d 3.5%
 
 ## ETF pipeline (new this run)
 - zcash: other - Zcash Price Prediction for December 2026: Can Four Straight Days of ETF Inflows Carry ZEC 
@@ -38,12 +37,12 @@
 - (16 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 5.7% (0.34R) | in profit 3 | older than 7d 2
-- worst: NEAR -0.56R, JUP -0.43R, ALGO 0.07R | best: ALGO 0.07R, SENT 0.84R, NIGHT 1.81R
+- open 5 | mean 4.2% (0.26R) | in profit 2 | older than 7d 2
+- worst: NEAR -0.64R, JUP -0.48R, ALGO -0.07R | best: ALGO -0.07R, SENT 0.75R, NIGHT 1.74R
 
 ## System
-- CoinGecko 1417/10000 used, month-end projection 11714 (117%), throttle level 2 | by script {'scan': 396, 'check_liquidity': 68, 'breakout_check': 924, 'counterfactual_check': 29}
+- CoinGecko 1419/10000 used, month-end projection 11601 (116%), throttle level 2 | by script {'scan': 398, 'check_liquidity': 68, 'breakout_check': 924, 'counterfactual_check': 29}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=307)
-- radar-flags.json scan age: 4m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 51
