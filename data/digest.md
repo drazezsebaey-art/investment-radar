@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-04 12:35 UTC
+# Radar digest - 2026-12-04 13:03 UTC
 
 ## Market
 - BTC scenario **C** | price 51073 | wk close 59983 vs 82800 | 50W 73905 (-30.89%) | 1h old
@@ -12,14 +12,14 @@
 - SENT: **ONGOING** | +81% impulse, retr 0.33 | OI dd 33% | fund 0.0050 | hold False | inval 0.02318 | OB 0.01886-0.01970
 
 ## Pre-pump candidates
-- LTC: [A+C] 7d -12.3%
-- LINK: [A+C] 7d -11.7%
-- STABLE: [B+C] 7d -11.2%
-- PENDLE: [C+E] 7d -10.2%
-- TRX: [A+C] 7d -8.1%
-- BCH: [A+C] 7d -6.1%
-- HYPE: [A+C] 7d -5.3%
-- COMP: [C+E] 7d -3.4%
+- LINK: [A+C] 7d -10.5%
+- PENDLE: [C+E] 7d -9.2%
+- STABLE: [B+C] 7d -7.1%
+- TRX: [A+C] 7d -6.9%
+- RAY: [C+E] 7d -6.5%
+- BCH: [A+C] 7d -4.7%
+- HYPE: [A+C] 7d -3.3%
+- COMP: [C+E] 7d -3.1%
 
 ## ETF pipeline (new this run)
 - binancecoin NEW: other - Five Altcoins Included in Hashdex’s US Spot ETF, with BNB Holding the Largest Share - Bitc
@@ -47,12 +47,12 @@
 - (16 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 10.5% (0.63R) | in profit 3 | older than 7d 2
-- worst: NEAR -0.30R, JUP -0.27R, ALGO 0.84R | best: ALGO 0.84R, SENT 1.03R, NIGHT 1.86R
+- open 5 | mean 9.7% (0.58R) | in profit 3 | older than 7d 2
+- worst: NEAR -0.36R, JUP -0.29R, ALGO 0.75R | best: ALGO 0.75R, SENT 0.98R, NIGHT 1.81R
 
 ## System
-- CoinGecko 1392/10000 used, month-end projection 12329 (123%), throttle level 2 | by script {'scan': 372, 'check_liquidity': 67, 'breakout_check': 924, 'counterfactual_check': 29}
+- CoinGecko 1394/10000 used, month-end projection 12202 (122%), throttle level 2 | by script {'scan': 374, 'check_liquidity': 67, 'breakout_check': 924, 'counterfactual_check': 29}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=305)
-- radar-flags.json scan age: 4m
-- excluded from radar (pegged/tokenized equity): 49
+- radar-flags.json scan age: 2m
+- excluded from radar (pegged/tokenized equity): 50
