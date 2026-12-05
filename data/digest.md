@@ -1,10 +1,10 @@
-# Radar digest - 2026-12-05 10:02 UTC
+# Radar digest - 2026-12-05 10:34 UTC
 
 ## Market
-- BTC scenario **C** | price 44491 | wk close 59983 vs 82800 | 50W 73905 (-39.80%) | 28m old
+- BTC scenario **C** | price 44491 | wk close 59983 vs 82800 | 50W 73905 (-39.80%) | 1h old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 52% | ETH/BTC 0.03137 | breadth7d 90% | stables 30d -4.51%
 - Alt risk (BTC.D): **NORMAL**  | 3d -3.96pt | 7d -4.06pt | n=121
-- Gold: PAXG 1m -1.65% | real10y 2.95 (30bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
+- Gold: PAXG 1m -1.79% | real10y 2.95 (30bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 11
 - 10y 1w: 23bp = real 22 + breakeven -4 -> **REAL_YIELD_DRIVEN**
 - 10y 1m: 13bp = real 30 + breakeven -15 -> **MIXED**
 
@@ -12,7 +12,7 @@
 - none
 
 ## Pre-pump candidates
-- HYPE: [A+C] 7d -7.1%
+- HYPE: [A+C] 7d -8.5%
 
 ## ETF pipeline (new this run)
 - hyperliquid NEW: other - Fidelity NEAR ETF and Hyperliquid Fund Filings Explained - CoinGabbar
@@ -23,14 +23,14 @@
 - ondo-finance: other - Franklin US Treasury Bond ETF (Ondo Tokenized ETF) Analytics - CryptoRank
 
 ## Derivatives flags (OKX)
-- BTC: QUIET_DELEVERAGING, LONG_FLUSH_24H | OI/mc -% | topPos 0.91 | taker 0.96
-- SOL: QUIET_DELEVERAGING, LONG_FLUSH_24H | OI/mc -% | topPos 0.82 | taker 0.93
-- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 1.00 | taker 0.97
-- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.97
-- XRP: SHORT_SQUEEZE_24H | OI/mc 0.15% | topPos 0.93 | taker 0.90
-- SEI: QUIET_DELEVERAGING, LONG_FLUSH_24H | OI/mc -% | topPos 0.83 | taker 1.01
-- TAO: QUIET_DELEVERAGING, LONG_FLUSH_24H | OI/mc -% | topPos 0.91 | taker 0.95
-- ZEC: QUIET_DELEVERAGING, LONG_FLUSH_24H | OI/mc -% | topPos 1.03 | taker 1.02
+- BTC: QUIET_DELEVERAGING, LONG_FLUSH_24H | OI/mc -% | topPos 0.90 | taker 0.96
+- SOL: QUIET_DELEVERAGING, LONG_FLUSH_24H | OI/mc -% | topPos 0.83 | taker 0.92
+- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.99 | taker 0.97
+- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.88 | taker 0.97
+- SEI: QUIET_DELEVERAGING, LONG_FLUSH_24H | OI/mc -% | topPos 0.81 | taker 0.99
+- TAO: QUIET_DELEVERAGING, LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 0.93
+- ZEC: QUIET_DELEVERAGING, LONG_FLUSH_24H | OI/mc -% | topPos 1.02 | taker 1.01
+- WLD: QUIET_DELEVERAGING | OI/mc -% | topPos 0.79 | taker 1.00
 
 ## Revenue / buyback flags
 - world-liberty-financial: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -40,12 +40,12 @@
 - (28 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 11.2% (0.67R) | in profit 3 | older than 7d 2
-- worst: ALGO 0.39R, SENT 0.46R, NIGHT 1.16R | best: ALGO 0.39R, SENT 0.46R, NIGHT 1.16R
+- open 3 | mean 11.3% (0.67R) | in profit 3 | older than 7d 2
+- worst: SENT 0.44R, ALGO 0.49R, NIGHT 1.09R | best: SENT 0.44R, ALGO 0.49R, NIGHT 1.09R
 
 ## System
-- CoinGecko 1563/10000 used, month-end projection 10970 (110%), throttle level 2 | by script {'scan': 466, 'check_liquidity': 80, 'breakout_check': 985, 'counterfactual_check': 32}
+- CoinGecko 1565/10000 used, month-end projection 10985 (110%), throttle level 2 | by script {'scan': 468, 'check_liquidity': 80, 'breakout_check': 985, 'counterfactual_check': 32}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=315)
-- radar-flags.json scan age: 2m
-- excluded from radar (pegged/tokenized equity): 53
+- radar-flags.json scan age: 4m
+- excluded from radar (pegged/tokenized equity): 55
