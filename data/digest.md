@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-05 21:35 UTC
+# Radar digest - 2026-12-05 22:02 UTC
 
 ## Market
-- BTC scenario **C** | price 43852 | wk close 59983 vs 82800 | 50W 73905 (-40.66%) | 1m old
+- BTC scenario **C** | price 43852 | wk close 59983 vs 82800 | 50W 73905 (-40.66%) | 29m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 51.74% | ETH/BTC 0.03044 | breadth7d 91% | stables 30d -4.51%
 - Alt risk (BTC.D): **NORMAL**  | 3d -4.13pt | 7d -4.27pt | n=121
 - Gold: PAXG 1m -2.44% | real10y 2.95 (30bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 11
@@ -12,14 +12,14 @@
 - ALGO: **ONGOING** | +97% impulse, retr 0.01 | OI dd 0% | fund -0.0793 | hold False | inval 0.08810 | OB 0.07487-0.07712
 
 ## Pre-pump candidates
-- XRP: [A+E] 7d -22.1%
-- SOL: [A+E] 7d -19.8%
-- PEARL: [C+E] 7d -17.6%
-- AVAX: [D+E] 7d -17.2%
+- XRP: [A+E] 7d -20.8%
+- SOL: [A+E] 7d -18.8%
+- AVAX: [D+E] 7d -16.5%
 - TRX: [A+E] 7d -14.9%
 - CC: [C+E] 7d -11.6%
 - HASH: [C+E] 7d -10.9%
 - HBAR: [C+E] 7d -10.8%
+- XLM: [C+E] 7d -10.6%
 
 ## ETF pipeline (new this run)
 - kucoin-shares NEW: other - Bitwise Solana ETF Stakes 99.99% of Assets, Outlines Redemption Strategy - KuCoin
@@ -47,12 +47,12 @@
 - (28 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 15.8% (0.89R) | in profit 3 | older than 7d 2
-- worst: 币安人生 -0.31R, SENT -0.01R, NIGHT 0.77R | best: NIGHT 0.77R, STRK 1.43R, ALGO 2.55R
+- open 5 | mean 17.1% (0.96R) | in profit 4 | older than 7d 2
+- worst: 币安人生 -0.34R, SENT 0.02R, NIGHT 0.73R | best: NIGHT 0.73R, STRK 1.70R, ALGO 2.69R
 
 ## System
-- CoinGecko 1678/10000 used, month-end projection 10670 (107%), throttle level 2 | by script {'scan': 512, 'check_liquidity': 90, 'breakout_check': 1044, 'counterfactual_check': 32}
+- CoinGecko 1689/10000 used, month-end projection 10649 (106%), throttle level 2 | by script {'scan': 522, 'check_liquidity': 91, 'breakout_check': 1044, 'counterfactual_check': 32}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=316)
-- radar-flags.json scan age: 5m
-- excluded from radar (pegged/tokenized equity): 51
+- radar-flags.json scan age: 2m
+- excluded from radar (pegged/tokenized equity): 52
