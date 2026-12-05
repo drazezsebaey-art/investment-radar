@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-05 01:35 UTC
+# Radar digest - 2026-12-05 02:02 UTC
 
 ## Market
-- BTC scenario **C** | price 44039 | wk close 59983 vs 82800 | 50W 73905 (-40.41%) | 1m old
+- BTC scenario **C** | price 44039 | wk close 59983 vs 82800 | 50W 73905 (-40.41%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.14% | ETH/BTC 0.03142 | breadth7d -% | stables 30d -4.50%
 - Alt risk (BTC.D): **NORMAL**  | 3d -3.98pt | 7d -3.90pt | n=121
 - Gold: PAXG 1m -1.19% | real10y 2.95 (30bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
@@ -12,7 +12,7 @@
 - none
 
 ## Pre-pump candidates
-- none
+- ZEC: [A+C] 7d 20.3%
 
 ## ETF pipeline (new this run)
 - solana NEW: filing - SOLC: SEC Form 424B3 filed by Canary Marinade Solana ETF Shares of Beneficial Interest - Q
@@ -35,12 +35,12 @@
 - (16 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 6.0% (0.37R) | in profit 3 | older than 7d 2
-- worst: ALGO 0.05R, SENT 0.07R, NIGHT 0.99R | best: ALGO 0.05R, SENT 0.07R, NIGHT 0.99R
+- open 3 | mean 5.0% (0.31R) | in profit 2 | older than 7d 2
+- worst: SENT -0.05R, ALGO 0.17R, NIGHT 0.82R | best: SENT -0.05R, ALGO 0.17R, NIGHT 0.82R
 
 ## System
-- CoinGecko 1522/10000 used, month-end projection 11674 (117%), throttle level 2 | by script {'scan': 432, 'check_liquidity': 73, 'breakout_check': 985, 'counterfactual_check': 32}
+- CoinGecko 1525/10000 used, month-end projection 11578 (116%), throttle level 2 | by script {'scan': 434, 'check_liquidity': 74, 'breakout_check': 985, 'counterfactual_check': 32}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=315)
-- radar-flags.json scan age: 5m
-- excluded from radar (pegged/tokenized equity): 53
+- radar-flags.json scan age: 2m
+- excluded from radar (pegged/tokenized equity): 54
