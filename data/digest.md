@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-05 05:02 UTC
+# Radar digest - 2026-12-05 05:35 UTC
 
 ## Market
-- BTC scenario **C** | price 44307 | wk close 59983 vs 82800 | 50W 73905 (-40.05%) | 1h old
+- BTC scenario **C** | price 44995 | wk close 59983 vs 82800 | 50W 73905 (-39.12%) | 1m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 51.90% | ETH/BTC 0.03144 | breadth7d 88% | stables 30d -4.51%
 - Alt risk (BTC.D): **NORMAL**  | 3d -4.00pt | 7d -4.17pt | n=121
 - Gold: PAXG 1m -1.65% | real10y 2.95 (30bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 21
@@ -15,18 +15,17 @@
 - HYPE: [A+C] 7d -7.0%
 
 ## ETF pipeline (new this run)
-- solana NEW: other - How Bitwise plans to handle redemptions with 99.99% of its Solana ETF assets staked - Cryp
-- ripple NEW: other - XRP Posts First ETF Inflow of December Despite Price Crash - Cryptonews.net
+- none
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_24H | OI/mc 0.26% | topPos 0.90 | taker 0.95
-- ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.86 | taker 0.93
-- NEAR: LONG_FLUSH_24H | OI/mc 1.10% | topPos 0.99 | taker 0.94
-- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.85 | taker 0.94
-- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.85 | taker 0.95
+- NEAR: LONG_FLUSH_24H | OI/mc 1.09% | topPos 1.00 | taker 0.95
+- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.95
 - SEI: LONG_FLUSH_24H | OI/mc 0.72% | topPos 0.84 | taker 0.98
-- TAO: QUIET_DELEVERAGING, LONG_FLUSH_24H | OI/mc -% | topPos 0.91 | taker 0.92
-- ZEC: QUIET_DELEVERAGING | OI/mc -% | topPos 1.05 | taker 1.01
+- TAO: QUIET_DELEVERAGING, LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 0.92
+- ZEC: QUIET_DELEVERAGING, SHORT_SQUEEZE_24H | OI/mc -% | topPos 1.05 | taker 1.01
+- WLD: QUIET_DELEVERAGING | OI/mc -% | topPos 0.82 | taker 0.99
+- ADA: LONG_FLUSH_24H | OI/mc -% | topPos 0.81 | taker 0.91
+- LINK: QUIET_DELEVERAGING, LONG_FLUSH_24H | OI/mc -% | topPos 0.98 | taker 0.91
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -35,12 +34,12 @@
 - (16 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 12.1% (0.73R) | in profit 3 | older than 7d 2
-- worst: SENT 0.31R, ALGO 0.66R, NIGHT 1.22R | best: SENT 0.31R, ALGO 0.66R, NIGHT 1.22R
+- open 3 | mean 13.4% (0.81R) | in profit 3 | older than 7d 2
+- worst: SENT 0.38R, ALGO 0.65R, NIGHT 1.40R | best: SENT 0.38R, ALGO 0.65R, NIGHT 1.40R
 
 ## System
-- CoinGecko 1538/10000 used, month-end projection 11329 (113%), throttle level 2 | by script {'scan': 446, 'check_liquidity': 75, 'breakout_check': 985, 'counterfactual_check': 32}
+- CoinGecko 1541/10000 used, month-end projection 11352 (114%), throttle level 2 | by script {'scan': 448, 'check_liquidity': 76, 'breakout_check': 985, 'counterfactual_check': 32}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=315)
-- radar-flags.json scan age: 2m
-- excluded from radar (pegged/tokenized equity): 53
+- radar-flags.json scan age: 5m
+- excluded from radar (pegged/tokenized equity): 52
