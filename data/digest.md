@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-05 20:34 UTC
+# Radar digest - 2026-12-05 21:02 UTC
 
 ## Market
 - BTC scenario **C** | price 43281 | wk close 59983 vs 82800 | 50W 73905 (-41.44%) | 1h old
@@ -12,14 +12,14 @@
 - ALGO: **ONGOING** | +93% impulse, retr 0.13 | OI dd 0% | fund -0.0745 | hold False | inval 0.08810 | OB 0.07487-0.07712
 
 ## Pre-pump candidates
-- HYPE: [A+C+E] 7d -5.0%
-- XRP: [A+E] 7d -21.8%
-- SOL: [A+E] 7d -20.1%
-- AVAX: [D+E] 7d -18.0%
+- XRP: [A+E] 7d -22.1%
+- SOL: [A+E] 7d -19.8%
 - PEARL: [C+E] 7d -17.7%
+- AVAX: [D+E] 7d -17.2%
 - TRX: [A+E] 7d -14.9%
-- DCR: [C+E] 7d -12.9%
 - HBAR: [C+E] 7d -12.4%
+- XLM: [C+E] 7d -12.2%
+- CC: [C+E] 7d -11.4%
 
 ## ETF pipeline (new this run)
 - none
@@ -42,12 +42,12 @@
 - (28 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 14.2% (0.80R) | in profit 3 | older than 7d 2
-- worst: 币安人生 -0.31R, SENT -0.03R, NIGHT 0.76R | best: NIGHT 0.76R, STRK 1.24R, ALGO 2.35R
+- open 5 | mean 13.9% (0.76R) | in profit 3 | older than 7d 2
+- worst: 币安人生 -0.47R, SENT -0.06R, NIGHT 0.74R | best: NIGHT 0.74R, STRK 1.11R, ALGO 2.47R
 
 ## System
-- CoinGecko 1672/10000 used, month-end projection 10724 (107%), throttle level 2 | by script {'scan': 508, 'check_liquidity': 88, 'breakout_check': 1044, 'counterfactual_check': 32}
+- CoinGecko 1675/10000 used, month-end projection 10651 (106%), throttle level 2 | by script {'scan': 510, 'check_liquidity': 89, 'breakout_check': 1044, 'counterfactual_check': 32}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=316)
-- radar-flags.json scan age: 4m
-- excluded from radar (pegged/tokenized equity): 53
+- radar-flags.json scan age: 2m
+- excluded from radar (pegged/tokenized equity): 54
