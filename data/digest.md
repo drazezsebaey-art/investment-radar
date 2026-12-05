@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-05 14:34 UTC
+# Radar digest - 2026-12-05 15:02 UTC
 
 ## Market
 - BTC scenario **C** | price 41609 | wk close 59983 vs 82800 | 50W 73905 (-43.70%) | 1h old
@@ -12,8 +12,7 @@
 - none
 
 ## Pre-pump candidates
-- HYPE: [A+C] 7d -8.6%
-- ZEC: [A+C] 7d 12.2%
+- none
 
 ## ETF pipeline (new this run)
 - hyperliquid NEW: other - Fidelity Expands Crypto ETF Plans With NEAR And Hyperliquid Fund Filings - TronWeekly
@@ -37,12 +36,12 @@
 - (28 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 11.4% (0.74R) | in profit 5 | older than 7d 2
-- worst: SENT 0.21R, 币安人生 0.47R, STRK 0.71R | best: STRK 0.71R, NIGHT 1.02R, ALGO 1.30R
+- open 5 | mean 10.2% (0.56R) | in profit 4 | older than 7d 2
+- worst: 币安人生 -0.27R, SENT 0.14R, STRK 0.73R | best: STRK 0.73R, NIGHT 0.92R, ALGO 1.28R
 
 ## System
-- CoinGecko 1643/10000 used, month-end projection 11113 (111%), throttle level 2 | by script {'scan': 484, 'check_liquidity': 83, 'breakout_check': 1044, 'counterfactual_check': 32}
+- CoinGecko 1645/10000 used, month-end projection 11026 (110%), throttle level 2 | by script {'scan': 486, 'check_liquidity': 83, 'breakout_check': 1044, 'counterfactual_check': 32}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=315)
-- radar-flags.json scan age: 4m
+- radar-flags.json scan age: 2m
 - excluded from radar (pegged/tokenized equity): 55
