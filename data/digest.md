@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-05 11:35 UTC
+# Radar digest - 2026-12-05 12:15 UTC
 
 ## Market
-- BTC scenario **C** | price 44242 | wk close 59983 vs 82800 | 50W 73905 (-40.14%) | 1m old
+- BTC scenario **C** | price 44242 | wk close 59983 vs 82800 | 50W 73905 (-40.14%) | 41m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 51.60% | ETH/BTC 0.03179 | breadth7d 93% | stables 30d -4.53%
 - Alt risk (BTC.D): **NORMAL**  | 3d -4.39pt | 7d -4.50pt | n=121
 - Gold: PAXG 1m -1.79% | real10y 2.95 (30bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 11
@@ -12,7 +12,7 @@
 - none
 
 ## Pre-pump candidates
-- HYPE: [A+C] 7d -10.0%
+- HYPE: [A+C] 7d -8.5%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - Bitwise XRP ETF: Down 53% This Year, And I Still Don't See A Floor (NYSEARCA:XRP) - Seekin
@@ -38,12 +38,12 @@
 - (28 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 11.7% (0.71R) | in profit 3 | older than 7d 2
-- worst: SENT 0.36R, ALGO 0.65R, NIGHT 1.11R | best: SENT 0.36R, ALGO 0.65R, NIGHT 1.11R
+- open 5 | mean 6.5% (0.39R) | in profit 3 | older than 7d 2
+- worst: 币安人生 0.00R, STRK 0.00R, SENT 0.31R | best: SENT 0.31R, ALGO 0.61R, NIGHT 1.04R
 
 ## System
-- CoinGecko 1569/10000 used, month-end projection 10910 (109%), throttle level 2 | by script {'scan': 472, 'check_liquidity': 80, 'breakout_check': 985, 'counterfactual_check': 32}
+- CoinGecko 1631/10000 used, month-end projection 11236 (112%), throttle level 2 | by script {'scan': 474, 'check_liquidity': 81, 'breakout_check': 1044, 'counterfactual_check': 32}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=315)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 14m
 - excluded from radar (pegged/tokenized equity): 55
