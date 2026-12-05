@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-05 12:15 UTC
+# Radar digest - 2026-12-05 12:34 UTC
 
 ## Market
-- BTC scenario **C** | price 44242 | wk close 59983 vs 82800 | 50W 73905 (-40.14%) | 41m old
+- BTC scenario **C** | price 44242 | wk close 59983 vs 82800 | 50W 73905 (-40.14%) | 1h old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 51.60% | ETH/BTC 0.03179 | breadth7d 93% | stables 30d -4.53%
 - Alt risk (BTC.D): **NORMAL**  | 3d -4.39pt | 7d -4.50pt | n=121
 - Gold: PAXG 1m -1.79% | real10y 2.95 (30bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 11
@@ -21,14 +21,14 @@
 - chainlink: other - After one year, Grayscale’s Chainlink ETF has L... - Pluang
 
 ## Derivatives flags (OKX)
-- ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.87 | taker 0.94
-- NEAR: QUIET_DELEVERAGING, LONG_FLUSH_24H | OI/mc -% | topPos 0.99 | taker 0.95
-- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.88 | taker 0.97
-- SEI: QUIET_DELEVERAGING, LONG_FLUSH_24H | OI/mc -% | topPos 0.81 | taker 0.99
-- TAO: QUIET_DELEVERAGING, LONG_FLUSH_24H | OI/mc -% | topPos 0.91 | taker 0.93
-- WLD: QUIET_DELEVERAGING | OI/mc -% | topPos 0.81 | taker 0.98
-- ADA: QUIET_DELEVERAGING, LONG_FLUSH_24H | OI/mc -% | topPos 0.83 | taker 0.92
-- LINK: QUIET_DELEVERAGING | OI/mc -% | topPos 0.99 | taker 0.88
+- BTC: LONG_FLUSH_24H | OI/mc 0.26% | topPos 0.90 | taker 0.95
+- ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.85 | taker 0.93
+- SOL: LONG_FLUSH_24H | OI/mc 0.53% | topPos 0.83 | taker 0.92
+- NEAR: QUIET_DELEVERAGING, LONG_FLUSH_24H | OI/mc -% | topPos 0.99 | taker 0.94
+- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.97
+- XRP: LONG_FLUSH_24H | OI/mc 0.16% | topPos 0.94 | taker 0.90
+- SEI: QUIET_DELEVERAGING, LONG_FLUSH_24H | OI/mc -% | topPos 0.84 | taker 0.97
+- TAO: QUIET_DELEVERAGING, LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 0.94
 
 ## Revenue / buyback flags
 - world-liberty-financial: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -38,12 +38,12 @@
 - (28 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 6.5% (0.39R) | in profit 3 | older than 7d 2
-- worst: 币安人生 0.00R, STRK 0.00R, SENT 0.31R | best: SENT 0.31R, ALGO 0.61R, NIGHT 1.04R
+- open 5 | mean 4.8% (0.22R) | in profit 3 | older than 7d 2
+- worst: 币安人生 -0.50R, STRK -0.04R, SENT 0.17R | best: SENT 0.17R, ALGO 0.55R, NIGHT 0.93R
 
 ## System
-- CoinGecko 1631/10000 used, month-end projection 11236 (112%), throttle level 2 | by script {'scan': 474, 'check_liquidity': 81, 'breakout_check': 1044, 'counterfactual_check': 32}
+- CoinGecko 1634/10000 used, month-end projection 11256 (113%), throttle level 2 | by script {'scan': 476, 'check_liquidity': 82, 'breakout_check': 1044, 'counterfactual_check': 32}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=315)
-- radar-flags.json scan age: 14m
+- radar-flags.json scan age: 4m
 - excluded from radar (pegged/tokenized equity): 55
