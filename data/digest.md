@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-05 12:34 UTC
+# Radar digest - 2026-12-05 13:02 UTC
 
 ## Market
 - BTC scenario **C** | price 44242 | wk close 59983 vs 82800 | 50W 73905 (-40.14%) | 1h old
@@ -12,7 +12,8 @@
 - none
 
 ## Pre-pump candidates
-- HYPE: [A+C] 7d -8.5%
+- HYPE: [A+C] 7d -11.4%
+- ZEC: [A+C] 7d 5.1%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - Bitwise XRP ETF: Down 53% This Year, And I Still Don't See A Floor (NYSEARCA:XRP) - Seekin
@@ -38,12 +39,12 @@
 - (28 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 4.8% (0.22R) | in profit 3 | older than 7d 2
-- worst: 币安人生 -0.50R, STRK -0.04R, SENT 0.17R | best: SENT 0.17R, ALGO 0.55R, NIGHT 0.93R
+- open 5 | mean 3.1% (0.10R) | in profit 3 | older than 7d 2
+- worst: 币安人生 -0.68R, STRK -0.20R, SENT 0.07R | best: SENT 0.07R, ALGO 0.42R, NIGHT 0.87R
 
 ## System
-- CoinGecko 1634/10000 used, month-end projection 11256 (113%), throttle level 2 | by script {'scan': 476, 'check_liquidity': 82, 'breakout_check': 1044, 'counterfactual_check': 32}
+- CoinGecko 1637/10000 used, month-end projection 11174 (112%), throttle level 2 | by script {'scan': 478, 'check_liquidity': 83, 'breakout_check': 1044, 'counterfactual_check': 32}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=315)
-- radar-flags.json scan age: 4m
+- radar-flags.json scan age: 2m
 - excluded from radar (pegged/tokenized equity): 55
