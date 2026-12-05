@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-05 22:34 UTC
+# Radar digest - 2026-12-05 23:02 UTC
 
 ## Market
 - BTC scenario **C** | price 43852 | wk close 59983 vs 82800 | 50W 73905 (-40.66%) | 1h old
@@ -12,14 +12,14 @@
 - ALGO: **ONGOING** | +97% impulse, retr 0.01 | OI dd 0% | fund -0.0793 | hold False | inval 0.08810 | OB 0.07487-0.07712
 
 ## Pre-pump candidates
-- XRP: [A+E] 7d -20.8%
-- SOL: [A+E] 7d -18.8%
-- AVAX: [D+E] 7d -16.5%
-- TRX: [A+E] 7d -14.8%
-- HASH: [C+E] 7d -10.6%
-- XLM: [C+E] 7d -10.0%
-- CC: [C+E] 7d -8.2%
-- XDC: [C+E] 7d -6.2%
+- XRP: [A+E] 7d -22.0%
+- LINK: [A+E] 7d -19.9%
+- SOL: [A+E] 7d -19.9%
+- AVAX: [D+E] 7d -17.5%
+- TRX: [A+E] 7d -14.9%
+- HASH: [C+E] 7d -10.7%
+- XLM: [C+E] 7d -6.9%
+- HYPE: [A+E] 7d -5.9%
 
 ## ETF pipeline (new this run)
 - kucoin-shares NEW: other - Bitwise Solana ETF Stakes 99.99% of Assets, Outlines Redemption Strategy - KuCoin
@@ -47,12 +47,12 @@
 - (28 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 19.3% (1.08R) | in profit 3 | older than 7d 2
-- worst: 币安人生 -0.32R, SENT -0.01R, NIGHT 0.71R | best: NIGHT 0.71R, STRK 2.33R, ALGO 2.67R
+- open 5 | mean 18.3% (0.98R) | in profit 3 | older than 7d 2
+- worst: 币安人生 -0.55R, SENT -0.08R, NIGHT 0.66R | best: NIGHT 0.66R, ALGO 2.42R, STRK 2.47R
 
 ## System
-- CoinGecko 1692/10000 used, month-end projection 10668 (107%), throttle level 2 | by script {'scan': 524, 'check_liquidity': 92, 'breakout_check': 1044, 'counterfactual_check': 32}
+- CoinGecko 1694/10000 used, month-end projection 10591 (106%), throttle level 2 | by script {'scan': 526, 'check_liquidity': 92, 'breakout_check': 1044, 'counterfactual_check': 32}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=316)
-- radar-flags.json scan age: 4m
-- excluded from radar (pegged/tokenized equity): 51
+- radar-flags.json scan age: 2m
+- excluded from radar (pegged/tokenized equity): 52
