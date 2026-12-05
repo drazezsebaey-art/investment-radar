@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-05 18:34 UTC
+# Radar digest - 2026-12-05 19:02 UTC
 
 ## Market
 - BTC scenario **C** | price 44210 | wk close 59983 vs 82800 | 50W 73905 (-40.18%) | 1h old
@@ -12,14 +12,14 @@
 - ALGO: **ONGOING** | +86% impulse, retr 0.00 | OI dd 0% | fund -0.0732 | hold False | inval 0.08810 | OB 0.07487-0.07712
 
 ## Pre-pump candidates
-- HYPE: [A+C+E] 7d -4.0%
-- XRP: [A+E] 7d -21.0%
-- CRO: [C+E] 7d -20.4%
+- XRP: [A+E] 7d -21.7%
+- SOL: [A+E] 7d -20.1%
 - TRX: [A+E] 7d -14.1%
 - PEARL: [C+E] 7d -13.9%
 - CRCLB: [C+E] 7d -13.5%
-- HBAR: [C+E] 7d -11.1%
 - XLM: [C+E] 7d -10.8%
+- DCR: [C+E] 7d -10.7%
+- HASH: [C+E] 7d -9.9%
 
 ## ETF pipeline (new this run)
 - solana NEW: other - How Bitwise plans to handle redemptions with 99.99% of its Solana ETF assets staked - Cryp
@@ -43,12 +43,12 @@
 - (28 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 14.2% (0.81R) | in profit 4 | older than 7d 2
-- worst: 币安人生 -0.23R, SENT 0.04R, NIGHT 1.00R | best: NIGHT 1.00R, STRK 1.09R, ALGO 2.15R
+- open 5 | mean 13.4% (0.77R) | in profit 4 | older than 7d 2
+- worst: 币安人生 -0.19R, SENT 0.03R, NIGHT 0.93R | best: NIGHT 0.93R, STRK 1.12R, ALGO 1.94R
 
 ## System
-- CoinGecko 1663/10000 used, month-end projection 10853 (108%), throttle level 2 | by script {'scan': 500, 'check_liquidity': 87, 'breakout_check': 1044, 'counterfactual_check': 32}
+- CoinGecko 1665/10000 used, month-end projection 10772 (108%), throttle level 2 | by script {'scan': 502, 'check_liquidity': 87, 'breakout_check': 1044, 'counterfactual_check': 32}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=316)
-- radar-flags.json scan age: 4m
-- excluded from radar (pegged/tokenized equity): 54
+- radar-flags.json scan age: 2m
+- excluded from radar (pegged/tokenized equity): 55
