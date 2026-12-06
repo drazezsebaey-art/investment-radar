@@ -1,40 +1,39 @@
-# Radar digest - 2026-12-06 11:02 UTC
+# Radar digest - 2026-12-06 11:35 UTC
 
 ## Market
-- BTC scenario **C** | price 44139 | wk close 59983 vs 82800 | 50W 73905 (-40.28%) | 1h old
-- Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 51.40% | ETH/BTC 0.03179 | breadth7d 94% | stables 30d -4.47%
-- Alt risk (BTC.D): **NORMAL**  | 3d -4.51pt | 7d -4.70pt | n=121
+- BTC scenario **C** | price 45011 | wk close 59983 vs 82800 | 50W 73905 (-39.10%) | 1m old
+- Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 51.92% | ETH/BTC 0.03120 | breadth7d 96% | stables 30d -4.47%
+- Alt risk (BTC.D): **NORMAL**  | 3d -3.37pt | 7d -4.26pt | n=121
 - Gold: PAXG 1m -2.27% | real10y 2.95 (30bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 11
 - 10y 1w: 23bp = real 22 + breakeven -4 -> **REAL_YIELD_DRIVEN**
 - 10y 1m: 13bp = real 30 + breakeven -15 -> **MIXED**
 
 ## Coins in correction (entry_ready first)
-- ALGO: **ONGOING** | +97% impulse, retr 0.14 | OI dd 0% | fund -0.0599 | hold False | inval 0.08810 | OB 0.07487-0.07712
-- STRK: **RESET_DONE** | +188% impulse, retr 0.04 | OI dd 46% | fund -0.0345 | hold False | inval 0.02761 | OB 0.03073-0.03369
+- ALGO: **ONGOING** | +97% impulse, retr 0.23 | OI dd 0% | fund -0.0906 | hold False | inval 0.08810 | OB 0.07487-0.07712
+- STRK: **RESET_DONE** | +188% impulse, retr 0.12 | OI dd 46% | fund -0.0335 | hold False | inval 0.02761 | OB 0.03073-0.03369
 
 ## Pre-pump candidates
 - SOL: [A+B+E] 7d -14.0%
-- XLM: [B+C+E] 7d -5.5%
-- HYPE: [A+C+E] 7d -1.1%
-- LTC: [A+E] 7d -23.6%
-- ASTER: [B+C] 7d -21.1%
-- LINK: [A+E] 7d -19.5%
+- XLM: [B+C+E] 7d -5.3%
+- APT: [B+C+E] 7d -2.0%
+- HYPE: [A+C+E] 7d 1.0%
+- LTC: [A+E] 7d -23.2%
 - XRP: [A+E] 7d -18.6%
-- GRAM: [C+E] 7d -17.8%
+- LINK: [A+E] 7d -18.2%
+- GRAM: [C+E] 7d -16.4%
 
 ## ETF pipeline (new this run)
-- dogecoin NEW: other - Dogecoin (DOGE) Price Prediction: 6-cent resistance, weak momentum, and spot ETF flows sta
-- zcash: other - Zcash falls more than 50% as ETF outflows mount and EU privacy coin ban nears - PrimeXBT
+- ripple NEW: other - XRP price is crashing despite ETF inflows and steady RLUSD growth - Invezz
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_24H | OI/mc 0.26% | topPos 0.92 | taker 1.01
-- ETH: SHORT_SQUEEZE_24H | OI/mc 0.73% | topPos 0.90 | taker 0.99
-- SOL: SHORT_SQUEEZE_FUEL | OI/mc 0.52% | topPos 0.86 | taker 1.00
-- SUI: LONG_FLUSH_24H | OI/mc 0.73% | topPos 0.84 | taker 0.92
-- SEI: LONG_FLUSH_24H | OI/mc 0.70% | topPos 0.82 | taker 1.04
-- TAO: LONG_FLUSH_24H | OI/mc 0.65% | topPos 0.89 | taker 1.00
-- ZEC: LONG_FLUSH_24H | OI/mc 1.00% | topPos 0.99 | taker 1.00
-- ADA: LONG_FLUSH_24H | OI/mc 0.44% | topPos 0.85 | taker 0.97
+- SOL: SHORT_SQUEEZE_FUEL, SHORT_SQUEEZE_24H | OI/mc 0.53% | topPos 0.86 | taker 1.02
+- SUI: LONG_FLUSH_24H | OI/mc 0.73% | topPos 0.85 | taker 0.92
+- SEI: SHORT_SQUEEZE_FUEL | OI/mc 0.70% | topPos 0.81 | taker 1.03
+- TAO: LONG_FLUSH_24H | OI/mc 0.65% | topPos 0.89 | taker 1.02
+- WLD: SHORT_SQUEEZE_FUEL | OI/mc 1.88% | topPos 0.86 | taker 1.08
+- ADA: LONG_FLUSH_24H | OI/mc 0.45% | topPos 0.85 | taker 0.98
+- LINK: LONG_FLUSH_24H | OI/mc 0.32% | topPos 0.95 | taker 0.97
+- XLM: SHORT_SQUEEZE_FUEL | OI/mc 0.20% | topPos 0.92 | taker 1.00
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -46,12 +45,12 @@
 - (34 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 9.9% (0.51R) | in profit 2 | older than 7d 2
-- worst: 币安人生 -0.58R, SENT -0.11R, NIGHT 1.05R | best: SENT -0.11R, NIGHT 1.05R, ALGO 1.66R
+- open 4 | mean 10.0% (0.51R) | in profit 2 | older than 7d 2
+- worst: 币安人生 -0.61R, SENT -0.12R, NIGHT 1.02R | best: SENT -0.12R, NIGHT 1.02R, ALGO 1.74R
 
 ## System
-- CoinGecko 1825/10000 used, month-end projection 10365 (104%), throttle level 2 | by script {'scan': 574, 'check_liquidity': 114, 'breakout_check': 1103, 'counterfactual_check': 34}
+- CoinGecko 1828/10000 used, month-end projection 10382 (104%), throttle level 2 | by script {'scan': 576, 'check_liquidity': 115, 'breakout_check': 1103, 'counterfactual_check': 34}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=318)
-- radar-flags.json scan age: 2m
+- radar-flags.json scan age: 5m
 - excluded from radar (pegged/tokenized equity): 50
