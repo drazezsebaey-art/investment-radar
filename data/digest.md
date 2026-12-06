@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-06 08:02 UTC
+# Radar digest - 2026-12-06 08:34 UTC
 
 ## Market
-- BTC scenario **C** | price 43846 | wk close 59983 vs 82800 | 50W 73905 (-40.67%) | 28m old
+- BTC scenario **C** | price 43846 | wk close 59983 vs 82800 | 50W 73905 (-40.67%) | 1h old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 51.40% | ETH/BTC 0.03179 | breadth7d 94% | stables 30d -4.47%
 - Alt risk (BTC.D): **NORMAL**  | 3d -4.51pt | 7d -4.70pt | n=121
 - Gold: PAXG 1m -2.39% | real10y 2.95 (30bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 11
@@ -13,13 +13,13 @@
 - STRK: **RESET_DONE** | +188% impulse, retr 0.17 | OI dd 46% | fund -0.0302 | hold False | inval 0.02761 | OB 0.03073-0.03369
 
 ## Pre-pump candidates
-- HYPE: [A+C+E] 7d -6.8%
-- STABLE: [B+E] 7d -29.8%
-- LTC: [A+E] 7d -25.1%
-- LINK: [A+E] 7d -20.6%
+- XLM: [B+C+E] 7d -7.1%
+- HYPE: [A+C+E] 7d -4.0%
+- LTC: [A+E] 7d -25.0%
+- LINK: [A+E] 7d -20.2%
 - XRP: [A+E] 7d -19.8%
-- ONDO: [A+E] 7d -19.6%
-- CRO: [C+E] 7d -16.5%
+- GRAM: [C+E] 7d -19.0%
+- ONDO: [A+E] 7d -18.8%
 - SOL: [A+E] 7d -16.1%
 
 ## ETF pipeline (new this run)
@@ -29,14 +29,14 @@
 - ondo-finance: other - How to buy PIMCO High Yield Corporate Bond Index Tokenized ETF (Ondo) (HYSon) in Vanuatu -
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_24H | OI/mc 0.26% | topPos 0.91 | taker 0.99
-- ETH: SHORT_SQUEEZE_24H | OI/mc 0.73% | topPos 0.90 | taker 0.97
-- NEAR: LONG_FLUSH_24H | OI/mc 1.04% | topPos 0.99 | taker 0.97
-- XRP: LONG_FLUSH_24H | OI/mc -% | topPos 0.93 | taker 0.98
-- SUI: LONG_FLUSH_24H | OI/mc 0.73% | topPos 0.85 | taker 0.91
-- SEI: LONG_FLUSH_24H | OI/mc 0.70% | topPos 0.82 | taker 1.03
-- TAO: LONG_FLUSH_24H | OI/mc 0.64% | topPos 0.90 | taker 0.98
-- ADA: LONG_FLUSH_24H | OI/mc 0.44% | topPos 0.85 | taker 0.97
+- ETH: SHORT_SQUEEZE_24H | OI/mc 0.72% | topPos 0.90 | taker 0.97
+- SUI: LONG_FLUSH_24H | OI/mc 0.74% | topPos 0.85 | taker 0.91
+- SEI: LONG_FLUSH_24H | OI/mc 0.70% | topPos 0.81 | taker 1.02
+- TAO: LONG_FLUSH_24H | OI/mc 0.65% | topPos 0.89 | taker 0.99
+- ADA: LONG_FLUSH_24H | OI/mc 0.45% | topPos 0.86 | taker 0.97
+- XLM: SHORT_SQUEEZE_FUEL | OI/mc 0.20% | topPos 0.91 | taker 0.97
+- ONDO: LONG_FLUSH_24H | OI/mc 0.60% | topPos 0.84 | taker 1.00
+- ALGO: SHORT_SQUEEZE_FUEL | OI/mc 0.70% | topPos 0.95 | taker 0.98
 
 ## Revenue / buyback flags
 - world-liberty-financial: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -46,12 +46,12 @@
 - (28 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 9.0% (0.50R) | in profit 2 | older than 7d 2
-- worst: 币安人生 -0.34R, SENT -0.22R, NIGHT 0.87R | best: SENT -0.22R, NIGHT 0.87R, ALGO 1.70R
+- open 4 | mean 9.7% (0.56R) | in profit 2 | older than 7d 2
+- worst: 币安人生 -0.27R, SENT -0.16R, NIGHT 0.92R | best: SENT -0.16R, NIGHT 0.92R, ALGO 1.73R
 
 ## System
-- CoinGecko 1808/10000 used, month-end projection 10509 (105%), throttle level 2 | by script {'scan': 562, 'check_liquidity': 109, 'breakout_check': 1103, 'counterfactual_check': 34}
+- CoinGecko 1811/10000 used, month-end projection 10526 (105%), throttle level 2 | by script {'scan': 564, 'check_liquidity': 110, 'breakout_check': 1103, 'counterfactual_check': 34}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=317)
-- radar-flags.json scan age: 2m
-- excluded from radar (pegged/tokenized equity): 52
+- radar-flags.json scan age: 4m
+- excluded from radar (pegged/tokenized equity): 51
