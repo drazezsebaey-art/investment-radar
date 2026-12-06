@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-05 23:35 UTC
+# Radar digest - 2026-12-06 00:16 UTC
 
 ## Market
-- BTC scenario **C** | price 42648 | wk close 59983 vs 82800 | 50W 73905 (-42.29%) | 1m old
+- BTC scenario **C** | price 42648 | wk close 59983 vs 82800 | 50W 73905 (-42.29%) | 42m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 51.37% | ETH/BTC 0.03085 | breadth7d 92% | stables 30d -4.51%
 - Alt risk (BTC.D): **NORMAL**  | 3d -4.50pt | 7d -4.72pt | n=121
 - Gold: PAXG 1m -2.40% | real10y 2.95 (30bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 11
@@ -14,13 +14,13 @@
 
 ## Pre-pump candidates
 - XLM: [B+C+E] 7d -6.9%
-- XRP: [A+E] 7d -22.0%
+- KITE: [C+E] 7d -29.3%
+- LTC: [A+E] 7d -26.1%
+- ONDO: [A+E] 7d -20.5%
 - LINK: [A+E] 7d -19.9%
-- SOL: [A+E] 7d -19.9%
-- AVAX: [D+E] 7d -17.5%
+- SOL: [A+E] 7d -19.8%
+- AVAX: [D+E] 7d -17.1%
 - TRX: [A+E] 7d -14.9%
-- HASH: [C+E] 7d -10.7%
-- CC: [C+E] 7d -9.3%
 
 ## ETF pipeline (new this run)
 - none
@@ -43,12 +43,12 @@
 - (28 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 17.9% (0.93R) | in profit 3 | older than 7d 2
-- worst: 币安人生 -0.70R, SENT -0.14R, NIGHT 0.71R | best: NIGHT 0.71R, ALGO 2.23R, STRK 2.57R
+- open 6 | mean 17.9% (0.97R) | in profit 3 | older than 7d 2
+- worst: 币安人生 -0.51R, SENT -0.11R, HBAR 0.00R | best: NIGHT 0.77R, ALGO 2.43R, STRK 3.22R
 
 ## System
-- CoinGecko 1697/10000 used, month-end projection 10610 (106%), throttle level 2 | by script {'scan': 528, 'check_liquidity': 93, 'breakout_check': 1044, 'counterfactual_check': 32}
+- CoinGecko 1761/10000 used, month-end projection 10918 (109%), throttle level 2 | by script {'scan': 530, 'check_liquidity': 94, 'breakout_check': 1103, 'counterfactual_check': 34}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=316)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 15m
 - excluded from radar (pegged/tokenized equity): 52
