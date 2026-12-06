@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-06 14:34 UTC
+# Radar digest - 2026-12-06 15:02 UTC
 
 ## Market
-- BTC scenario **C** | price 46633 | wk close 59983 vs 82800 | 50W 73905 (-36.90%) | 60m old
+- BTC scenario **C** | price 46633 | wk close 59983 vs 82800 | 50W 73905 (-36.90%) | 1h old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 51.92% | ETH/BTC 0.03120 | breadth7d 96% | stables 30d -4.47%
 - Alt risk (BTC.D): **NORMAL**  | 3d -3.37pt | 7d -4.26pt | n=121
 - Gold: PAXG 1m -2.27% | real10y 2.95 (30bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 11
@@ -13,13 +13,13 @@
 - STRK: **RESET_DONE** | +197% impulse, retr 0.11 | OI dd 46% | fund -0.0142 | hold False | inval 0.02761 | OB 0.03073-0.03369
 
 ## Pre-pump candidates
-- XRP: [A+B+E] 7d -16.8%
-- SOL: [A+B+E] 7d -14.0%
-- ETH: [B+D+E] 7d -13.2%
+- SOL: [A+B+E] 7d -14.8%
+- ETH: [B+D+E] 7d -13.9%
 - XLM: [B+C+E] 7d -2.6%
 - HYPE: [A+C+E] 7d -1.5%
 - LTC: [A+E] 7d -23.0%
 - LINK: [A+E] 7d -18.2%
+- SEI: [B+E] 7d -15.9%
 - ONDO: [A+E] 7d -15.8%
 
 ## ETF pipeline (new this run)
@@ -45,12 +45,12 @@
 - (34 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 12.3% (0.57R) | in profit 3 | older than 7d 2
-- worst: 币安人生 -1.00R, SENT 0.28R, NIGHT 1.06R | best: SENT 0.28R, NIGHT 1.06R, ALGO 1.92R
+- open 3 | mean 19.2% (1.17R) | in profit 3 | older than 7d 2
+- worst: SENT 0.20R, NIGHT 1.11R, ALGO 2.21R | best: SENT 0.20R, NIGHT 1.11R, ALGO 2.21R
 
 ## System
-- CoinGecko 1905/10000 used, month-end projection 10577 (106%), throttle level 2 | by script {'scan': 588, 'check_liquidity': 119, 'breakout_check': 1164, 'counterfactual_check': 34}
+- CoinGecko 1907/10000 used, month-end projection 10510 (105%), throttle level 2 | by script {'scan': 590, 'check_liquidity': 119, 'breakout_check': 1164, 'counterfactual_check': 34}
 - Trials guard: OK (0 untracked)
-- Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=320)
-- radar-flags.json scan age: 4m
+- Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=321)
+- radar-flags.json scan age: 2m
 - excluded from radar (pegged/tokenized equity): 50
