@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-06 08:34 UTC
+# Radar digest - 2026-12-06 09:02 UTC
 
 ## Market
 - BTC scenario **C** | price 43846 | wk close 59983 vs 82800 | 50W 73905 (-40.67%) | 1h old
@@ -13,14 +13,14 @@
 - STRK: **RESET_DONE** | +188% impulse, retr 0.17 | OI dd 46% | fund -0.0302 | hold False | inval 0.02761 | OB 0.03073-0.03369
 
 ## Pre-pump candidates
+- TRX: [A+C+E] 7d -13.8%
 - XLM: [B+C+E] 7d -7.1%
 - HYPE: [A+C+E] 7d -4.0%
 - LTC: [A+E] 7d -25.0%
 - LINK: [A+E] 7d -20.2%
-- XRP: [A+E] 7d -19.8%
 - GRAM: [C+E] 7d -19.0%
 - ONDO: [A+E] 7d -18.8%
-- SOL: [A+E] 7d -16.1%
+- SOL: [A+E] 7d -16.6%
 
 ## ETF pipeline (new this run)
 - cap-4 NEW: other - Tokenized ETF Market Cap Hits $1.5B, Up 585% in 2026, as Holders Near 1 Million - Cryptone
@@ -46,12 +46,12 @@
 - (28 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 9.7% (0.56R) | in profit 2 | older than 7d 2
-- worst: 币安人生 -0.27R, SENT -0.16R, NIGHT 0.92R | best: SENT -0.16R, NIGHT 0.92R, ALGO 1.73R
+- open 4 | mean 9.9% (0.57R) | in profit 2 | older than 7d 2
+- worst: 币安人生 -0.30R, SENT -0.17R, NIGHT 0.88R | best: SENT -0.17R, NIGHT 0.88R, ALGO 1.85R
 
 ## System
-- CoinGecko 1811/10000 used, month-end projection 10526 (105%), throttle level 2 | by script {'scan': 564, 'check_liquidity': 110, 'breakout_check': 1103, 'counterfactual_check': 34}
+- CoinGecko 1814/10000 used, month-end projection 10462 (105%), throttle level 2 | by script {'scan': 566, 'check_liquidity': 111, 'breakout_check': 1103, 'counterfactual_check': 34}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=317)
-- radar-flags.json scan age: 4m
-- excluded from radar (pegged/tokenized equity): 51
+- radar-flags.json scan age: 2m
+- excluded from radar (pegged/tokenized equity): 52
