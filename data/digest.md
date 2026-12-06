@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-06 22:34 UTC
+# Radar digest - 2026-12-06 23:02 UTC
 
 ## Market
 - BTC scenario **C** | price 46717 | wk close 46416 vs 82800 | 50W 73072 (-36.07%) | 1h old
@@ -12,10 +12,10 @@
 - STRK: **RESET_DONE** | +197% impulse, retr 0.21 | OI dd 31% | fund -0.0043 | hold False | inval 0.02761 | OB 0.03073-0.03369
 
 ## Pre-pump candidates
-- XRP: [A+B] 7d -18.1%
-- SOL: [A+B] 7d -14.4%
-- ETH: [B+D] 7d -13.5%
-- RAY: [B+C] 7d -3.5%
+- SOL: [A+B+C] 7d -14.3%
+- XRP: [A+B] 7d -17.9%
+- TAO: [B+C] 7d -15.7%
+- ETH: [B+D] 7d -13.2%
 
 ## ETF pipeline (new this run)
 - solana NEW: other - How Much of Solana’s Staking Rewards Do SOL ETF Investors Actually Keep? - 24/7 Wall St.
@@ -41,12 +41,12 @@
 - (34 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 20.1% (1.23R) | in profit 3 | older than 7d 2
-- worst: SENT 0.24R, NIGHT 1.09R, ALGO 2.36R | best: SENT 0.24R, NIGHT 1.09R, ALGO 2.36R
+- open 3 | mean 19.0% (1.16R) | in profit 3 | older than 7d 2
+- worst: SENT 0.22R, NIGHT 1.06R, ALGO 2.21R | best: SENT 0.22R, NIGHT 1.06R, ALGO 2.21R
 
 ## System
-- CoinGecko 1949/10000 used, month-end projection 10212 (102%), throttle level 2 | by script {'scan': 628, 'check_liquidity': 123, 'breakout_check': 1164, 'counterfactual_check': 34}
+- CoinGecko 1951/10000 used, month-end projection 10151 (102%), throttle level 2 | by script {'scan': 630, 'check_liquidity': 123, 'breakout_check': 1164, 'counterfactual_check': 34}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=321)
-- radar-flags.json scan age: 4m
-- excluded from radar (pegged/tokenized equity): 49
+- radar-flags.json scan age: 2m
+- excluded from radar (pegged/tokenized equity): 50
