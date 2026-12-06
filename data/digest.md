@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-06 11:35 UTC
+# Radar digest - 2026-12-06 12:15 UTC
 
 ## Market
-- BTC scenario **C** | price 45011 | wk close 59983 vs 82800 | 50W 73905 (-39.10%) | 1m old
+- BTC scenario **C** | price 45011 | wk close 59983 vs 82800 | 50W 73905 (-39.10%) | 41m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 51.92% | ETH/BTC 0.03120 | breadth7d 96% | stables 30d -4.47%
 - Alt risk (BTC.D): **NORMAL**  | 3d -3.37pt | 7d -4.26pt | n=121
 - Gold: PAXG 1m -2.27% | real10y 2.95 (30bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 11
@@ -13,12 +13,12 @@
 - STRK: **RESET_DONE** | +188% impulse, retr 0.12 | OI dd 46% | fund -0.0335 | hold False | inval 0.02761 | OB 0.03073-0.03369
 
 ## Pre-pump candidates
-- SOL: [A+B+E] 7d -14.0%
+- SOL: [A+B+E] 7d -13.5%
 - XLM: [B+C+E] 7d -5.3%
 - APT: [B+C+E] 7d -2.0%
 - HYPE: [A+C+E] 7d 1.0%
 - LTC: [A+E] 7d -23.2%
-- XRP: [A+E] 7d -18.6%
+- XRP: [A+E] 7d -18.4%
 - LINK: [A+E] 7d -18.2%
 - GRAM: [C+E] 7d -16.4%
 
@@ -45,12 +45,12 @@
 - (34 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 10.0% (0.51R) | in profit 2 | older than 7d 2
-- worst: 币安人生 -0.61R, SENT -0.12R, NIGHT 1.02R | best: SENT -0.12R, NIGHT 1.02R, ALGO 1.74R
+- open 4 | mean 10.4% (0.53R) | in profit 2 | older than 7d 2
+- worst: 币安人生 -0.58R, SENT -0.00R, NIGHT 1.00R | best: SENT -0.00R, NIGHT 1.00R, ALGO 1.72R
 
 ## System
-- CoinGecko 1828/10000 used, month-end projection 10382 (104%), throttle level 2 | by script {'scan': 576, 'check_liquidity': 115, 'breakout_check': 1103, 'counterfactual_check': 34}
+- CoinGecko 1892/10000 used, month-end projection 10664 (107%), throttle level 2 | by script {'scan': 578, 'check_liquidity': 116, 'breakout_check': 1164, 'counterfactual_check': 34}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=318)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 15m
 - excluded from radar (pegged/tokenized equity): 50
