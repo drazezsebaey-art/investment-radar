@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-06 18:34 UTC
+# Radar digest - 2026-12-06 19:02 UTC
 
 ## Market
 - BTC scenario **C** | price 46682 | wk close 46416 vs 82800 | 50W 73072 (-36.11%) | 1h old
@@ -12,14 +12,13 @@
 - STRK: **RESET_DONE** | +197% impulse, retr 0.14 | OI dd 31% | fund -0.0035 | hold False | inval 0.02761 | OB 0.03073-0.03369
 
 ## Pre-pump candidates
-- XRP: [A+B+E] 7d -18.4%
-- SOL: [A+B+E] 7d -14.4%
-- ETH: [B+D+E] 7d -13.5%
-- AVAX: [B+D+E] 7d -12.8%
-- HYPE: [A+C+E] 7d -6.1%
-- XLM: [B+C+E] 7d -3.6%
 - RAY: [B+C+E] 7d -2.2%
-- LTC: [A+E] 7d -23.5%
+- XRP: [A+B] 7d -18.6%
+- SOL: [A+B] 7d -14.4%
+- ETH: [B+D] 7d -12.9%
+- AVAX: [B+D] 7d -12.4%
+- HYPE: [A+C] 7d -6.1%
+- XLM: [B+C] 7d -3.6%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP ETF inflows defy crypto's quantum scare - TheStreet
@@ -47,12 +46,12 @@
 - (34 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 22.6% (1.38R) | in profit 3 | older than 7d 2
-- worst: SENT 0.28R, NIGHT 1.06R, ALGO 2.80R | best: SENT 0.28R, NIGHT 1.06R, ALGO 2.80R
+- open 3 | mean 21.0% (1.28R) | in profit 3 | older than 7d 2
+- worst: SENT 0.23R, NIGHT 1.07R, ALGO 2.55R | best: SENT 0.23R, NIGHT 1.07R, ALGO 2.55R
 
 ## System
-- CoinGecko 1931/10000 used, month-end projection 10411 (104%), throttle level 2 | by script {'scan': 612, 'check_liquidity': 121, 'breakout_check': 1164, 'counterfactual_check': 34}
+- CoinGecko 1933/10000 used, month-end projection 10346 (104%), throttle level 2 | by script {'scan': 614, 'check_liquidity': 121, 'breakout_check': 1164, 'counterfactual_check': 34}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=321)
-- radar-flags.json scan age: 4m
+- radar-flags.json scan age: 2m
 - excluded from radar (pegged/tokenized equity): 50
