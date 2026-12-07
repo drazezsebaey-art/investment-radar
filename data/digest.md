@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-07 14:35 UTC
+# Radar digest - 2026-12-07 15:02 UTC
 
 ## Market
 - BTC scenario **C** | price 46731 | wk close 46416 vs 82800 | 50W 73072 (-36.05%) | 1h old
@@ -12,11 +12,9 @@
 - none
 
 ## Pre-pump candidates
-- PUMP: [D+E] 7d -12.7%
-- BCH: [A+B] 7d -11.9%
-- HYPE: [A+E] 7d -9.9%
-- VVV: [D+E] 7d -8.5%
-- NEAR: [A+E] 7d -7.5%
+- BCH: [A+B] 7d -11.6%
+- PUMP: [D+E] 7d -10.9%
+- HYPE: [A+E] 7d -8.0%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP’s Leveraged ETF Draws Fresh Cash as Token Slides Nearly 48% in Three Months - TipRanks
@@ -41,12 +39,12 @@
 - (34 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 9.2% (0.53R) | in profit 3 | older than 7d 2
-- worst: JUP -0.37R, SENT 0.22R, NIGHT 1.04R | best: SENT 0.22R, NIGHT 1.04R, ALGO 1.20R
+- open 4 | mean 9.6% (0.55R) | in profit 3 | older than 7d 2
+- worst: JUP -0.33R, SENT 0.34R, NIGHT 1.08R | best: SENT 0.34R, NIGHT 1.08R, ALGO 1.13R
 
 ## System
-- CoinGecko 2153/10000 used, month-end projection 10138 (101%), throttle level 2 | by script {'scan': 700, 'check_liquidity': 129, 'breakout_check': 1286, 'counterfactual_check': 38}
+- CoinGecko 2155/10000 used, month-end projection 10084 (101%), throttle level 2 | by script {'scan': 702, 'check_liquidity': 129, 'breakout_check': 1286, 'counterfactual_check': 38}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=325)
-- radar-flags.json scan age: 4m
+- radar-flags.json scan age: 2m
 - excluded from radar (pegged/tokenized equity): 50
