@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-07 13:02 UTC
+# Radar digest - 2026-12-07 13:35 UTC
 
 ## Market
-- BTC scenario **C** | price 47670 | wk close 46416 vs 82800 | 50W 73072 (-34.76%) | 1h old
+- BTC scenario **C** | price 46731 | wk close 46416 vs 82800 | 50W 73072 (-36.05%) | 1m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 52.67% | ETH/BTC 0.03108 | breadth7d 88% | stables 30d -4.00%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.79pt | 7d -3.38pt | n=121
 - Gold: PAXG 1m -3.12% | real10y 2.95 (30bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 11
@@ -9,28 +9,26 @@
 - 10y 1m: 13bp = real 30 + breakeven -15 -> **MIXED**
 
 ## Coins in correction (entry_ready first)
-- STRK: **RESET_DONE** | +197% impulse, retr 0.39 | OI dd 31% | fund -0.0130 | hold False | inval 0.02761 | OB 0.03073-0.03369
+- none
 
 ## Pre-pump candidates
 - XRP: [A+B] 7d -15.9%
-- SOL: [A+B] 7d -13.5%
-- PUMP: [D+E] 7d -11.6%
-- BCH: [A+B] 7d -10.9%
-- HYPE: [A+E] 7d -8.1%
+- PUMP: [D+E] 7d -12.3%
+- BCH: [A+B] 7d -11.6%
+- HYPE: [A+E] 7d -9.2%
 
 ## ETF pipeline (new this run)
-- solana NEW: other - Solana ETF Draws Fresh Cash as SOL’s Bearish Signal Deepens - TipRanks
-- zcash: other - Zcash price falls below $800 after 50% rally against Bitcoin despite $42.8M in ETF inflows
+- ripple NEW: other - XRP’s Leveraged ETF Draws Fresh Cash as Token Slides Nearly 48% in Three Months - TipRanks
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc 0.26% | topPos 0.95 | taker 1.03
-- ETH: LONG_FLUSH_24H | OI/mc 0.73% | topPos 0.92 | taker 1.02
-- SOL: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc 0.55% | topPos 0.87 | taker 1.01
-- NEAR: LONG_FLUSH_24H | OI/mc 1.05% | topPos 0.99 | taker 0.94
-- XRP: SHORT_SQUEEZE_FUEL | OI/mc 0.16% | topPos 0.93 | taker 1.04
-- SEI: SHORT_SQUEEZE_24H | OI/mc 0.68% | topPos 0.80 | taker 1.11
-- TAO: SHORT_SQUEEZE_FUEL | OI/mc 0.67% | topPos 0.95 | taker 1.03
-- ZEC: LONG_FLUSH_24H | OI/mc 1.05% | topPos 0.97 | taker 0.97
+- BTC: SHORT_SQUEEZE_FUEL | OI/mc 0.26% | topPos 0.95 | taker 1.01
+- ETH: LONG_FLUSH_24H | OI/mc 0.74% | topPos 0.92 | taker 1.00
+- SOL: LONG_FLUSH_24H | OI/mc 0.54% | topPos 0.87 | taker 0.99
+- NEAR: LONG_FLUSH_24H | OI/mc 1.04% | topPos 0.99 | taker 0.90
+- XRP: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc 0.16% | topPos 0.93 | taker 1.01
+- SEI: SHORT_SQUEEZE_24H | OI/mc 0.67% | topPos 0.81 | taker 1.06
+- ZEC: LONG_FLUSH_24H | OI/mc 1.06% | topPos 0.96 | taker 0.96
+- WLD: SHORT_SQUEEZE_24H | OI/mc 1.86% | topPos 0.83 | taker 0.90
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -42,12 +40,12 @@
 - (34 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 10.6% (0.62R) | in profit 3 | older than 7d 2
-- worst: JUP -0.25R, SENT 0.27R, ALGO 1.24R | best: SENT 0.27R, ALGO 1.24R, NIGHT 1.24R
+- open 4 | mean 10.3% (0.60R) | in profit 3 | older than 7d 2
+- worst: JUP -0.28R, SENT 0.26R, NIGHT 1.15R | best: SENT 0.26R, NIGHT 1.15R, ALGO 1.29R
 
 ## System
-- CoinGecko 2138/10000 used, month-end projection 10132 (101%), throttle level 2 | by script {'scan': 686, 'check_liquidity': 128, 'breakout_check': 1286, 'counterfactual_check': 38}
+- CoinGecko 2140/10000 used, month-end projection 10141 (101%), throttle level 2 | by script {'scan': 688, 'check_liquidity': 128, 'breakout_check': 1286, 'counterfactual_check': 38}
 - Trials guard: OK (0 untracked)
-- Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=323)
-- radar-flags.json scan age: 2m
-- excluded from radar (pegged/tokenized equity): 51
+- Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=324)
+- radar-flags.json scan age: 5m
+- excluded from radar (pegged/tokenized equity): 50
