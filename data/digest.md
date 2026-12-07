@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-07 18:34 UTC
+# Radar digest - 2026-12-07 19:02 UTC
 
 ## Market
 - BTC scenario **C** | price 47216 | wk close 46416 vs 82800 | 50W 73072 (-35.38%) | 1h old
@@ -15,7 +15,8 @@
 ## Pre-pump candidates
 - PUMP: [D+E] 7d -11.6%
 - HYPE: [A+E] 7d -10.1%
-- NEAR: [A+E] 7d -6.6%
+- NEAR: [A+E] 7d -6.4%
+- VVV: [D+E] 7d 4.3%
 
 ## ETF pipeline (new this run)
 - cap-4 NEW: other - Can China's Data Week Help iShares China Large-Cap ETF (NYSEARCA:FXI) After a 10.85% Loss 
@@ -40,12 +41,12 @@
 - (34 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 11.7% (0.67R) | in profit 3 | older than 7d 2
-- worst: JUP -0.38R, SENT 0.47R, NIGHT 1.22R | best: SENT 0.47R, NIGHT 1.22R, ALGO 1.36R
+- open 4 | mean 10.2% (0.57R) | in profit 3 | older than 7d 2
+- worst: JUP -0.52R, SENT 0.42R, ALGO 1.17R | best: SENT 0.42R, ALGO 1.17R, NIGHT 1.20R
 
 ## System
-- CoinGecko 2225/10000 used, month-end projection 10219 (102%), throttle level 2 | by script {'scan': 716, 'check_liquidity': 132, 'breakout_check': 1339, 'counterfactual_check': 38}
+- CoinGecko 2228/10000 used, month-end projection 10170 (102%), throttle level 2 | by script {'scan': 718, 'check_liquidity': 133, 'breakout_check': 1339, 'counterfactual_check': 38}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=325)
-- radar-flags.json scan age: 4m
+- radar-flags.json scan age: 2m
 - excluded from radar (pegged/tokenized equity): 49
