@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-07 10:34 UTC
+# Radar digest - 2026-12-07 11:02 UTC
 
 ## Market
 - BTC scenario **C** | price 48350 | wk close 46416 vs 82800 | 50W 73072 (-33.83%) | 1h old
@@ -12,11 +12,12 @@
 - STRK: **RESET_DONE** | +197% impulse, retr 0.34 | OI dd 31% | fund -0.0723 | hold False | inval 0.02761 | OB 0.03073-0.03369
 
 ## Pre-pump candidates
-- SOL: [A+B] 7d -12.3%
-- BCH: [A+B] 7d -11.9%
-- PUMP: [D+E] 7d -9.7%
-- ETH: [B+D] 7d -9.3%
-- HYPE: [A+E] 7d -7.2%
+- SOL: [A+B] 7d -12.7%
+- BCH: [A+B] 7d -11.4%
+- PUMP: [D+E] 7d -10.6%
+- ETH: [B+D] 7d -10.0%
+- HYPE: [A+E] 7d -7.7%
+- ZEC: [A+E] 7d 8.3%
 
 ## ETF pipeline (new this run)
 - binancecoin NEW: other - Five Altcoins Included in Hashdex’s US Spot ETF, with BNB Holding the Largest Share - Cryp
@@ -42,12 +43,12 @@
 - (34 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 18.1% (1.10R) | in profit 3 | older than 7d 2
-- worst: SENT 0.44R, NIGHT 1.21R, ALGO 1.64R | best: SENT 0.44R, NIGHT 1.21R, ALGO 1.64R
+- open 3 | mean 17.7% (1.07R) | in profit 3 | older than 7d 2
+- worst: SENT 0.47R, NIGHT 1.19R, ALGO 1.54R | best: SENT 0.47R, NIGHT 1.19R, ALGO 1.54R
 
 ## System
-- CoinGecko 2070/10000 used, month-end projection 10001 (100%), throttle level 2 | by script {'scan': 676, 'check_liquidity': 127, 'breakout_check': 1229, 'counterfactual_check': 38}
+- CoinGecko 2072/10000 used, month-end projection 9946 (100%), throttle level 1 | by script {'scan': 678, 'check_liquidity': 127, 'breakout_check': 1229, 'counterfactual_check': 38}
 - Trials guard: OK (0 untracked)
-- Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=322)
-- radar-flags.json scan age: 4m
-- excluded from radar (pegged/tokenized equity): 50
+- Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=323)
+- radar-flags.json scan age: 2m
+- excluded from radar (pegged/tokenized equity): 51
