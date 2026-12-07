@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-07 19:38 UTC
+# Radar digest - 2026-12-07 20:02 UTC
 
 ## Market
-- BTC scenario **C** | price 47539 | wk close 46416 vs 82800 | 50W 73072 (-34.94%) | 1m old
+- BTC scenario **C** | price 47539 | wk close 46416 vs 82800 | 50W 73072 (-34.94%) | 25m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 52.88% | ETH/BTC 0.03059 | breadth7d 88% | stables 30d -3.98%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.02pt | 7d -2.80pt | n=121
 - Gold: PAXG 1m -0.37% | real10y 2.95 (30bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 11
@@ -13,12 +13,14 @@
 - VVV: **RESUMING** | +83% impulse, retr 0.43 | OI dd 14% | fund 0.0050 | hold False | inval 22.65000 | OB 22.65000-23.65000
 
 ## Pre-pump candidates
-- ONDO: [A+B] 7d -17.4%
-- PUMP: [D+E] 7d -12.8%
-- BCH: [A+B] 7d -10.5%
-- HYPE: [A+E] 7d -10.2%
-- NEAR: [A+E] 7d -6.4%
-- VVV: [D+E] 7d 4.3%
+- ONDO: [A+B+E] 7d -17.4%
+- BCH: [A+B+E] 7d -10.5%
+- LTC: [A+E] 7d -19.0%
+- LINK: [A+E] 7d -17.9%
+- SOL: [A+E] 7d -15.3%
+- XRP: [A+E] 7d -14.5%
+- AVAX: [D+E] 7d -11.7%
+- ETH: [D+E] 7d -10.6%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP price prediction: $2.83 million ETF inflows in sell-off week as Bitcoin funds lose $1.
@@ -43,12 +45,12 @@
 - (34 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 9.9% (0.55R) | in profit 3 | older than 7d 2
-- worst: JUP -0.51R, SENT 0.43R, ALGO 1.13R | best: SENT 0.43R, ALGO 1.13R, NIGHT 1.16R
+- open 4 | mean 9.7% (0.54R) | in profit 3 | older than 7d 2
+- worst: JUP -0.51R, SENT 0.41R, ALGO 1.09R | best: SENT 0.41R, ALGO 1.09R, NIGHT 1.17R
 
 ## System
-- CoinGecko 2230/10000 used, month-end projection 10179 (102%), throttle level 2 | by script {'scan': 720, 'check_liquidity': 133, 'breakout_check': 1339, 'counterfactual_check': 38}
+- CoinGecko 2232/10000 used, month-end projection 10126 (101%), throttle level 2 | by script {'scan': 722, 'check_liquidity': 133, 'breakout_check': 1339, 'counterfactual_check': 38}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=325)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 2m
 - excluded from radar (pegged/tokenized equity): 50
