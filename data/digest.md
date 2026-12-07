@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-07 03:35 UTC
+# Radar digest - 2026-12-07 04:02 UTC
 
 ## Market
-- BTC scenario **C** | price 46900 | wk close 46416 vs 82800 | 50W 73072 (-35.82%) | 1m old
+- BTC scenario **C** | price 46900 | wk close 46416 vs 82800 | 50W 73072 (-35.82%) | 28m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 52.37% | ETH/BTC 0.03120 | breadth7d 91% | stables 30d -4.01%
 - Alt risk (BTC.D): **NORMAL**  | 3d -1.30pt | 7d -3.76pt | n=121
 - Gold: PAXG 1m -2.43% | real10y 2.95 (30bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 11
@@ -13,11 +13,10 @@
 
 ## Pre-pump candidates
 - ONDO: [A+B] 7d -15.7%
-- SOL: [A+B] 7d -13.4%
-- ETH: [B+D] 7d -11.2%
+- SOL: [A+B] 7d -14.5%
+- ETH: [B+D] 7d -12.1%
 - PUMP: [D+E] 7d -9.6%
 - HYPE: [A+E] 7d -3.8%
-- ZEC: [A+E] 7d 5.3%
 
 ## ETF pipeline (new this run)
 - hedera-hashgraph NEW: other - Hashdex expands NCIQ ETF with BNB, Litecoin, Sui, Avalanche, and Hedera - Cryptonews.net
@@ -46,12 +45,12 @@
 - (34 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 19.5% (1.19R) | in profit 3 | older than 7d 2
-- worst: SENT 0.32R, NIGHT 1.31R, ALGO 1.94R | best: SENT 0.32R, NIGHT 1.31R, ALGO 1.94R
+- open 3 | mean 19.2% (1.17R) | in profit 3 | older than 7d 2
+- worst: SENT 0.29R, NIGHT 1.32R, ALGO 1.89R | best: SENT 0.29R, NIGHT 1.32R, ALGO 1.89R
 
 ## System
-- CoinGecko 2038/10000 used, month-end projection 10315 (103%), throttle level 2 | by script {'scan': 648, 'check_liquidity': 123, 'breakout_check': 1229, 'counterfactual_check': 38}
+- CoinGecko 2040/10000 used, month-end projection 10255 (103%), throttle level 2 | by script {'scan': 650, 'check_liquidity': 123, 'breakout_check': 1229, 'counterfactual_check': 38}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=321)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 2m
 - excluded from radar (pegged/tokenized equity): 50
