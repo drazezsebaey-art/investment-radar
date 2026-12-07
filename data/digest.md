@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-07 01:02 UTC
+# Radar digest - 2026-12-07 01:35 UTC
 
 ## Market
-- BTC scenario **C** | price 46270 | wk close 46416 vs 82800 | 50W 73072 (-36.68%) | 1h old
+- BTC scenario **C** | price 46221 | wk close 46416 vs 82800 | 50W 73072 (-36.75%) | 1m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 52.24% | ETH/BTC 0.03097 | breadth7d 94% | stables 30d -4.45%
 - Alt risk (BTC.D): **NORMAL**  | 3d -1.15pt | 7d -4.03pt | n=121
 - Gold: PAXG 1m -2.43% | real10y 2.95 (30bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 11
@@ -9,26 +9,26 @@
 - 10y 1m: 13bp = real 30 + breakeven -15 -> **MIXED**
 
 ## Coins in correction (entry_ready first)
-- none
+- STRK: **RESET_DONE** | +197% impulse, retr 0.41 | OI dd 31% | fund 0.0050 | hold False | inval 0.02761 | OB 0.03073-0.03369
 
 ## Pre-pump candidates
+- LTC: [A+B] 7d -19.7%
 - XRP: [A+B] 7d -18.0%
 - SOL: [A+B] 7d -14.7%
-- ETH: [B+D] 7d -13.5%
 
 ## ETF pipeline (new this run)
-- sui: other - 21Shares 2x Long Sui ETF (TXXS) Seasonal returns chart - Yahoo Finance UK
-- ondo-finance: other - Franklin US Equity Index ETF (Ondo Tokenized ETF) (USPXON) - $63.73 - Bleap
+- ripple NEW: institutional_backing - XRP Climbs 5.7% Off 52-Week Low as ETF Inflows Stall and Lending Upgrade Loses Validator B
+- chainlink: other - After one year, Grayscale’s Chainlink ETF has L... - Pluang
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_24H | OI/mc 0.24% | topPos 0.92 | taker 1.03
-- ETH: SHORT_SQUEEZE_FUEL | OI/mc 0.72% | topPos 0.90 | taker 1.04
-- SOL: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc 0.52% | topPos 0.86 | taker 1.03
+- SOL: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc 0.53% | topPos 0.86 | taker 1.03
 - AVAX: SHORT_SQUEEZE_24H | OI/mc 0.36% | topPos 0.91 | taker 1.08
-- XRP: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc 0.16% | topPos 0.94 | taker 0.98
-- SEI: SHORT_SQUEEZE_24H | OI/mc 0.71% | topPos 0.80 | taker 1.13
-- TAO: SHORT_SQUEEZE_24H | OI/mc 0.68% | topPos 0.95 | taker 1.11
-- ZEC: LONG_FLUSH_24H | OI/mc 1.00% | topPos 0.99 | taker 0.98
+- XRP: SHORT_SQUEEZE_FUEL | OI/mc 0.16% | topPos 0.94 | taker 0.98
+- SEI: SHORT_SQUEEZE_24H | OI/mc 0.70% | topPos 0.80 | taker 1.13
+- TAO: SHORT_SQUEEZE_24H | OI/mc 0.68% | topPos 0.95 | taker 1.08
+- ZEC: LONG_FLUSH_24H | OI/mc 1.02% | topPos 0.98 | taker 0.99
+- WLD: SHORT_SQUEEZE_FUEL, SHORT_SQUEEZE_24H | OI/mc 1.87% | topPos 0.85 | taker 1.06
+- LINK: SHORT_SQUEEZE_24H | OI/mc 0.31% | topPos 0.97 | taker 0.98
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -40,12 +40,12 @@
 - (34 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 17.4% (1.06R) | in profit 3 | older than 7d 2
-- worst: SENT 0.28R, NIGHT 1.14R, ALGO 1.75R | best: SENT 0.28R, NIGHT 1.14R, ALGO 1.75R
+- open 3 | mean 17.5% (1.06R) | in profit 3 | older than 7d 2
+- worst: SENT 0.29R, NIGHT 1.12R, ALGO 1.78R | best: SENT 0.29R, NIGHT 1.12R, ALGO 1.78R
 
 ## System
-- CoinGecko 2028/10000 used, month-end projection 10406 (104%), throttle level 2 | by script {'scan': 638, 'check_liquidity': 123, 'breakout_check': 1229, 'counterfactual_check': 38}
+- CoinGecko 2030/10000 used, month-end projection 10416 (104%), throttle level 2 | by script {'scan': 640, 'check_liquidity': 123, 'breakout_check': 1229, 'counterfactual_check': 38}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=321)
-- radar-flags.json scan age: 2m
+- radar-flags.json scan age: 5m
 - excluded from radar (pegged/tokenized equity): 50
