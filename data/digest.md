@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-06 23:35 UTC
+# Radar digest - 2026-12-07 00:15 UTC
 
 ## Market
-- BTC scenario **C** | price 46270 | wk close 46416 vs 82800 | 50W 73072 (-36.68%) | 1m old
+- BTC scenario **C** | price 46270 | wk close 46416 vs 82800 | 50W 73072 (-36.68%) | 41m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 52.24% | ETH/BTC 0.03097 | breadth7d 94% | stables 30d -4.45%
 - Alt risk (BTC.D): **NORMAL**  | 3d -1.15pt | 7d -4.03pt | n=121
 - Gold: PAXG 1m -2.43% | real10y 2.95 (30bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 11
@@ -12,8 +12,10 @@
 - none
 
 ## Pre-pump candidates
-- SOL: [A+B] 7d -14.3%
-- ETH: [B+D] 7d -13.2%
+- XRP: [A+B] 7d -17.1%
+- BCH: [A+B] 7d -15.8%
+- SOL: [A+B] 7d -13.1%
+- ETH: [B+D] 7d -12.6%
 
 ## ETF pipeline (new this run)
 - sui: other - 21Shares 2x Long Sui ETF (TXXS) Seasonal returns chart - Yahoo Finance UK
@@ -39,12 +41,12 @@
 - (34 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 19.1% (1.16R) | in profit 3 | older than 7d 2
-- worst: SENT 0.30R, NIGHT 1.10R, ALGO 2.09R | best: SENT 0.30R, NIGHT 1.10R, ALGO 2.09R
+- open 3 | mean 18.6% (1.13R) | in profit 3 | older than 7d 2
+- worst: SENT 0.33R, NIGHT 1.13R, ALGO 1.92R | best: SENT 0.33R, NIGHT 1.13R, ALGO 1.92R
 
 ## System
-- CoinGecko 1953/10000 used, month-end projection 10161 (102%), throttle level 2 | by script {'scan': 632, 'check_liquidity': 123, 'breakout_check': 1164, 'counterfactual_check': 34}
+- CoinGecko 2024/10000 used, month-end projection 10457 (105%), throttle level 2 | by script {'scan': 634, 'check_liquidity': 123, 'breakout_check': 1229, 'counterfactual_check': 38}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=321)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 15m
 - excluded from radar (pegged/tokenized equity): 50
