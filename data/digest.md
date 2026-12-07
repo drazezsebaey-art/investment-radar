@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-07 18:16 UTC
+# Radar digest - 2026-12-07 18:34 UTC
 
 ## Market
-- BTC scenario **C** | price 47216 | wk close 46416 vs 82800 | 50W 73072 (-35.38%) | 42m old
+- BTC scenario **C** | price 47216 | wk close 46416 vs 82800 | 50W 73072 (-35.38%) | 1h old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 52.58% | ETH/BTC 0.03094 | breadth7d 91% | stables 30d -3.99%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.81pt | 7d -3.48pt | n=121
 - Gold: PAXG 1m -0.37% | real10y 2.95 (30bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 11
@@ -13,24 +13,22 @@
 - VVV: **RESUMING** | +83% impulse, retr 0.47 | OI dd 14% | fund 0.0050 | hold False | inval 22.65000 | OB 22.65000-23.65000
 
 ## Pre-pump candidates
-- ONDO: [A+B] 7d -16.7%
-- PUMP: [D+E] 7d -10.7%
-- HYPE: [A+E] 7d -9.9%
+- PUMP: [D+E] 7d -11.6%
+- HYPE: [A+E] 7d -10.1%
 - NEAR: [A+E] 7d -6.6%
-- VVV: [D+E] 7d 3.4%
 
 ## ETF pipeline (new this run)
 - cap-4 NEW: other - Can China's Data Week Help iShares China Large-Cap ETF (NYSEARCA:FXI) After a 10.85% Loss 
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_FUEL | OI/mc 0.26% | topPos 0.95 | taker 1.02
-- SOL: LONG_FLUSH_24H | OI/mc 0.53% | topPos 0.86 | taker 0.96
-- NEAR: LONG_FLUSH_24H | OI/mc 1.03% | topPos 0.99 | taker 0.89
-- AVAX: LONG_FLUSH_24H | OI/mc 0.36% | topPos 0.89 | taker 0.92
-- XRP: LONG_FLUSH_24H | OI/mc 0.16% | topPos 0.93 | taker 1.00
-- TAO: LONG_FLUSH_24H | OI/mc 0.66% | topPos 0.96 | taker 0.95
-- ZEC: LONG_FLUSH_24H | OI/mc -% | topPos 0.94 | taker 0.93
-- WLD: LONG_FLUSH_24H | OI/mc 1.86% | topPos 0.84 | taker 0.88
+- BTC: SHORT_SQUEEZE_FUEL, SHORT_SQUEEZE_24H | OI/mc 0.25% | topPos 0.94 | taker 1.02
+- ETH: SHORT_SQUEEZE_24H | OI/mc 0.70% | topPos 0.89 | taker 1.01
+- SOL: LONG_FLUSH_24H | OI/mc 0.53% | topPos 0.86 | taker 0.99
+- NEAR: LONG_FLUSH_24H | OI/mc 1.01% | topPos 1.00 | taker 0.92
+- AVAX: LONG_FLUSH_24H | OI/mc 0.36% | topPos 0.89 | taker 0.98
+- ZEC: LONG_FLUSH_24H | OI/mc -% | topPos 0.93 | taker 0.93
+- WLD: LONG_FLUSH_24H | OI/mc 1.84% | topPos 0.84 | taker 0.90
+- ADA: LONG_FLUSH_24H | OI/mc 0.42% | topPos 0.88 | taker 1.06
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -42,12 +40,12 @@
 - (34 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 10.3% (0.58R) | in profit 3 | older than 7d 2
-- worst: JUP -0.49R, SENT 0.41R, NIGHT 1.16R | best: SENT 0.41R, NIGHT 1.16R, ALGO 1.24R
+- open 4 | mean 11.7% (0.67R) | in profit 3 | older than 7d 2
+- worst: JUP -0.38R, SENT 0.47R, NIGHT 1.22R | best: SENT 0.47R, NIGHT 1.22R, ALGO 1.36R
 
 ## System
-- CoinGecko 2223/10000 used, month-end projection 10209 (102%), throttle level 2 | by script {'scan': 714, 'check_liquidity': 132, 'breakout_check': 1339, 'counterfactual_check': 38}
+- CoinGecko 2225/10000 used, month-end projection 10219 (102%), throttle level 2 | by script {'scan': 716, 'check_liquidity': 132, 'breakout_check': 1339, 'counterfactual_check': 38}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=325)
-- radar-flags.json scan age: 16m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 4m
+- excluded from radar (pegged/tokenized equity): 49
