@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-07 17:02 UTC
+# Radar digest - 2026-12-07 17:35 UTC
 
 ## Market
-- BTC scenario **C** | price 47384 | wk close 46416 vs 82800 | 50W 73072 (-35.15%) | 1h old
+- BTC scenario **C** | price 47216 | wk close 46416 vs 82800 | 50W 73072 (-35.38%) | 1m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 52.58% | ETH/BTC 0.03094 | breadth7d 91% | stables 30d -3.99%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.81pt | 7d -3.48pt | n=121
 - Gold: PAXG 1m -0.37% | real10y 2.95 (30bp 1m) | USD 1m 1.76% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 11
@@ -9,29 +9,28 @@
 - 10y 1m: 13bp = real 30 + breakeven -15 -> **MIXED**
 
 ## Coins in correction (entry_ready first)
-- none
+- ZETA: **RESET_DONE** | +176% impulse, retr 0.24 | OI dd 0% | fund 0.0050 | hold False | inval 0.02026 | OB 0.02075-0.02214
+- VVV: **RESUMING** | +83% impulse, retr 0.47 | OI dd 14% | fund 0.0050 | hold False | inval 22.65000 | OB 22.65000-23.65000
 
 ## Pre-pump candidates
-- ONDO: [A+B] 7d -15.6%
-- PUMP: [D+E] 7d -9.8%
-- BCH: [A+B] 7d -9.6%
-- HYPE: [A+E] 7d -7.4%
+- ONDO: [A+B] 7d -16.7%
+- PUMP: [D+E] 7d -10.7%
+- HYPE: [A+E] 7d -9.9%
+- NEAR: [A+E] 7d -6.5%
+- VVV: [D+E] 7d 3.4%
 
 ## ETF pipeline (new this run)
-- solana NEW: other - Solana’s Slide Hits Bitwise ETF as Investors Pull $6.9 Million - TipRanks
-- solana NEW: other - Solana ETF Feels the Pressure as BSOL Investors Pull $6.9 Million - TipRanks
-- ripple NEW: other - XRP Outperforms Bitcoin and Ethereum in Weekly ETF Flows - TradingView
-- cap-4 NEW: other - iShares Silver Trust Tokenized ETF (Ondo) Price (SLVon/USD) Today | Live Price, Market Cap
+- cap-4 NEW: other - Can China's Data Week Help iShares China Large-Cap ETF (NYSEARCA:FXI) After a 10.85% Loss 
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc 0.26% | topPos 0.95 | taker 1.03
-- ETH: LONG_FLUSH_24H | OI/mc 0.72% | topPos 0.90 | taker 1.02
-- SOL: LONG_FLUSH_24H | OI/mc 0.53% | topPos 0.85 | taker 0.97
-- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.99 | taker 0.91
+- BTC: SHORT_SQUEEZE_FUEL | OI/mc 0.26% | topPos 0.95 | taker 1.02
+- SOL: LONG_FLUSH_24H | OI/mc 0.53% | topPos 0.86 | taker 0.96
+- NEAR: LONG_FLUSH_24H | OI/mc 1.03% | topPos 0.99 | taker 0.89
+- AVAX: LONG_FLUSH_24H | OI/mc 0.36% | topPos 0.89 | taker 0.92
 - XRP: LONG_FLUSH_24H | OI/mc 0.16% | topPos 0.93 | taker 1.00
-- SEI: SHORT_SQUEEZE_24H | OI/mc 0.66% | topPos 0.78 | taker 1.00
-- TAO: LONG_FLUSH_24H | OI/mc 0.66% | topPos 0.95 | taker 1.00
-- ZEC: LONG_FLUSH_24H | OI/mc -% | topPos 0.95 | taker 0.95
+- TAO: LONG_FLUSH_24H | OI/mc 0.66% | topPos 0.96 | taker 0.95
+- ZEC: LONG_FLUSH_24H | OI/mc -% | topPos 0.94 | taker 0.93
+- WLD: LONG_FLUSH_24H | OI/mc 1.86% | topPos 0.84 | taker 0.88
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -43,12 +42,12 @@
 - (34 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 9.8% (0.55R) | in profit 3 | older than 7d 2
-- worst: JUP -0.50R, SENT 0.33R, ALGO 1.13R | best: SENT 0.33R, ALGO 1.13R, NIGHT 1.23R
+- open 4 | mean 10.2% (0.56R) | in profit 3 | older than 7d 2
+- worst: JUP -0.56R, SENT 0.41R, NIGHT 1.17R | best: SENT 0.41R, NIGHT 1.17R, ALGO 1.24R
 
 ## System
-- CoinGecko 2165/10000 used, month-end projection 10005 (100%), throttle level 2 | by script {'scan': 710, 'check_liquidity': 131, 'breakout_check': 1286, 'counterfactual_check': 38}
+- CoinGecko 2167/10000 used, month-end projection 10014 (100%), throttle level 2 | by script {'scan': 712, 'check_liquidity': 131, 'breakout_check': 1286, 'counterfactual_check': 38}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=325)
-- radar-flags.json scan age: 2m
-- excluded from radar (pegged/tokenized equity): 51
+- radar-flags.json scan age: 5m
+- excluded from radar (pegged/tokenized equity): 50
