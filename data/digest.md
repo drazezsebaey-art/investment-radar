@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-08 07:35 UTC
+# Radar digest - 2026-12-08 08:02 UTC
 
 ## Market
-- BTC scenario **C** | price 47548 | wk close 46416 vs 82800 | 50W 73072 (-34.93%) | 1m old
+- BTC scenario **C** | price 47548 | wk close 46416 vs 82800 | 50W 73072 (-34.93%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.87% | ETH/BTC 0.03024 | breadth7d -% | stables 30d -3.73%
 - Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 0.87pt | 7d -3.02pt | n=121
 - Gold: PAXG 1m 0.13% | real10y 2.90 (26bp 1m) | USD 1m 2.63% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 11
@@ -14,10 +14,11 @@
 - STRK: **RESET_DONE** | +197% impulse, retr 0.33 | OI dd 50% | fund -0.0074 | hold False | inval 0.02761 | OB 0.03073-0.03369
 
 ## Pre-pump candidates
-- HYPE: [A+E] 7d -14.7%
-- VVV: [D+E] 7d -10.8%
-- NEAR: [A+E] 7d -9.3%
-- ZEC: [A+E] 7d -8.5%
+- PUMP: [D+E] 7d -19.0%
+- HYPE: [A+E] 7d -14.3%
+- VVV: [D+E] 7d -10.2%
+- NEAR: [A+E] 7d -10.1%
+- ZEC: [A+E] 7d -9.3%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP Price Prediction: $0.80 price action sits below key moving averages as ETF inflows and
@@ -42,12 +43,12 @@
 - (34 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 10.0% (0.53R) | in profit 3 | older than 7d 2
-- worst: JUP -0.60R, SENT 0.78R, NIGHT 0.97R | best: SENT 0.78R, NIGHT 0.97R, ALGO 0.99R
+- open 4 | mean 10.1% (0.54R) | in profit 3 | older than 7d 2
+- worst: JUP -0.57R, SENT 0.82R, NIGHT 0.95R | best: SENT 0.82R, NIGHT 0.95R, ALGO 0.97R
 
 ## System
-- CoinGecko 2393/10000 used, month-end projection 10174 (102%), throttle level 2 | by script {'scan': 768, 'check_liquidity': 139, 'breakout_check': 1446, 'counterfactual_check': 40}
+- CoinGecko 2395/10000 used, month-end projection 10124 (101%), throttle level 2 | by script {'scan': 770, 'check_liquidity': 139, 'breakout_check': 1446, 'counterfactual_check': 40}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=326)
-- radar-flags.json scan age: 5m
-- excluded from radar (pegged/tokenized equity): 48
+- radar-flags.json scan age: 2m
+- excluded from radar (pegged/tokenized equity): 50
