@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-08 20:34 UTC
+# Radar digest - 2026-12-08 21:02 UTC
 
 ## Market
 - BTC scenario **C** | price 47406 | wk close 46416 vs 82800 | 50W 73072 (-35.12%) | 1h old
@@ -13,9 +13,7 @@
 - ALGO: **RESET_DONE** | +103% impulse, retr 0.57 | OI dd 22% | fund -0.0046 | hold False | inval 0.08810 | OB 0.07487-0.07712
 
 ## Pre-pump candidates
-- JUP: [D+E] 7d -19.3%
-- PUMP: [D+E] 7d -18.9%
-- HYPE: [A+E] 7d -13.6%
+- none
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP Trades at $0.80 as Spot ETF Assets Shrink From $1.24B to $862.8M - CryptoDaily
@@ -43,12 +41,12 @@
 - (35 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 8.0% (0.41R) | in profit 3 | older than 7d 2
-- worst: JUP -0.60R, ALGO 0.25R, NIGHT 0.97R | best: ALGO 0.25R, NIGHT 0.97R, SENT 1.00R
+- open 4 | mean 7.9% (0.40R) | in profit 3 | older than 7d 2
+- worst: JUP -0.62R, ALGO 0.28R, SENT 0.94R | best: ALGO 0.28R, SENT 0.94R, NIGHT 1.01R
 
 ## System
-- CoinGecko 2516/10000 used, month-end projection 9957 (100%), throttle level 1 | by script {'scan': 828, 'check_liquidity': 147, 'breakout_check': 1501, 'counterfactual_check': 40}
+- CoinGecko 2519/10000 used, month-end projection 9916 (99%), throttle level 1 | by script {'scan': 830, 'check_liquidity': 148, 'breakout_check': 1501, 'counterfactual_check': 40}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=327)
-- radar-flags.json scan age: 4m
-- excluded from radar (pegged/tokenized equity): 49
+- radar-flags.json scan age: 2m
+- excluded from radar (pegged/tokenized equity): 48
