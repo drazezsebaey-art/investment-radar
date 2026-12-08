@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-08 17:36 UTC
+# Radar digest - 2026-12-08 18:02 UTC
 
 ## Market
-- BTC scenario **C** | price 46892 | wk close 46416 vs 82800 | 50W 73072 (-35.83%) | 1m old
+- BTC scenario **C** | price 46892 | wk close 46416 vs 82800 | 50W 73072 (-35.83%) | 28m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 52.70% | ETH/BTC 0.03038 | breadth7d 89% | stables 30d -3.72%
 - Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 1.02pt | 7d -3.48pt | n=121
 - Gold: PAXG 1m 2.51% | real10y 2.90 (26bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_DESPITE_REAL_YIELD_UP', 'GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 11
@@ -16,12 +16,12 @@
 ## Pre-pump candidates
 - STABLE: [C+E] 7d -29.3%
 - PUMP: [D+E] 7d -20.5%
-- SOL: [A+E] 7d -19.8%
 - LTC: [A+E] 7d -19.1%
-- XRP: [A+E] 7d -18.1%
-- ETH: [D+E] 7d -17.0%
+- SOL: [A+E] 7d -18.0%
 - HYPE: [A+E] 7d -16.5%
+- XRP: [A+E] 7d -16.4%
 - BCH: [A+E] 7d -15.5%
+- ETH: [D+E] 7d -15.4%
 
 ## ETF pipeline (new this run)
 - ondo-finance: other - Roundhill Memory ETF Tokenized ETF (Ondo) Price (DRAMon/USD) Today | Live Price, Market Ca
@@ -46,12 +46,12 @@
 - (35 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 7.4% (0.36R) | in profit 3 | older than 7d 2
-- worst: JUP -0.75R, ALGO 0.56R, NIGHT 0.78R | best: ALGO 0.56R, NIGHT 0.78R, SENT 0.86R
+- open 4 | mean 8.0% (0.40R) | in profit 3 | older than 7d 2
+- worst: JUP -0.67R, ALGO 0.55R, NIGHT 0.84R | best: ALGO 0.55R, NIGHT 0.84R, SENT 0.89R
 
 ## System
-- CoinGecko 2498/10000 used, month-end projection 10046 (100%), throttle level 2 | by script {'scan': 816, 'check_liquidity': 141, 'breakout_check': 1501, 'counterfactual_check': 40}
+- CoinGecko 2503/10000 used, month-end projection 10012 (100%), throttle level 2 | by script {'scan': 818, 'check_liquidity': 144, 'breakout_check': 1501, 'counterfactual_check': 40}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=327)
-- radar-flags.json scan age: 5m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 2m
+- excluded from radar (pegged/tokenized equity): 49
