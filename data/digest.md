@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-08 00:34 UTC
+# Radar digest - 2026-12-08 01:02 UTC
 
 ## Market
 - BTC scenario **C** | price 47891 | wk close 46416 vs 82800 | 50W 73072 (-34.46%) | 1h old
@@ -16,12 +16,12 @@
 ## Pre-pump candidates
 - LTC: [A+E] 7d -19.8%
 - LINK: [A+E] 7d -19.2%
-- SOL: [A+E] 7d -17.7%
-- XRP: [A+E] 7d -16.2%
+- SOL: [A+E] 7d -18.6%
+- XRP: [A+E] 7d -16.7%
+- AVAX: [D+E] 7d -15.4%
 - PUMP: [D+E] 7d -15.1%
-- AVAX: [D+E] 7d -14.7%
+- ETH: [D+E] 7d -13.7%
 - HYPE: [A+E] 7d -13.1%
-- ETH: [D+E] 7d -13.0%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP ETF Price Forecast — XRP ($8.74) $10.21 Upside Target on $0.915 Reclaim - TradingNEWS
@@ -46,12 +46,12 @@
 - (34 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 9.1% (0.49R) | in profit 3 | older than 7d 2
-- worst: JUP -0.63R, SENT 0.54R, NIGHT 0.99R | best: SENT 0.54R, NIGHT 0.99R, ALGO 1.06R
+- open 4 | mean 8.5% (0.45R) | in profit 3 | older than 7d 2
+- worst: JUP -0.62R, SENT 0.52R, NIGHT 0.94R | best: SENT 0.52R, NIGHT 0.94R, ALGO 0.96R
 
 ## System
-- CoinGecko 2307/10000 used, month-end projection 10217 (102%), throttle level 2 | by script {'scan': 740, 'check_liquidity': 135, 'breakout_check': 1392, 'counterfactual_check': 40}
+- CoinGecko 2309/10000 used, month-end projection 10165 (102%), throttle level 2 | by script {'scan': 742, 'check_liquidity': 135, 'breakout_check': 1392, 'counterfactual_check': 40}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=325)
-- radar-flags.json scan age: 4m
+- radar-flags.json scan age: 2m
 - excluded from radar (pegged/tokenized equity): 50
