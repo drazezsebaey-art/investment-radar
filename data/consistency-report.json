@@ -1,12 +1,30 @@
 {
-  "checked_at": "2026-12-08T05:31:43.677345+00:00",
+  "checked_at": "2026-12-08T06:15:41.770541+00:00",
   "n_errors": 0,
-  "n_warnings": 1,
+  "n_warnings": 4,
   "findings": [
     {
       "severity": "warning",
+      "category": "priority_review_pipeline",
+      "message": "RUNE: has a confidence_score but OI/funding data was never fetched for it",
+      "symbol": "RUNE"
+    },
+    {
+      "severity": "warning",
+      "category": "priority_review_pipeline",
+      "message": "XEC: has a confidence_score but OI/funding data was never fetched for it",
+      "symbol": "XEC"
+    },
+    {
+      "severity": "warning",
+      "category": "monitoring_gap",
+      "message": "[shadow] XEC (xec-shadow-20261208T061431): monitored via current-spot-only fallback - no candle/snapshot data reaching it",
+      "trade_id": "xec-shadow-20261208T061431"
+    },
+    {
+      "severity": "warning",
       "category": "unlock_coverage",
-      "message": "19/19 (100%) coins with an open trade have no researched unlock schedule at all"
+      "message": "22/22 (100%) coins with an open trade have no researched unlock schedule at all"
     }
   ]
 }
