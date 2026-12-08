@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-08 10:35 UTC
+# Radar digest - 2026-12-08 11:02 UTC
 
 ## Market
 - BTC scenario **C** | price 47878 | wk close 46416 vs 82800 | 50W 73072 (-34.48%) | 1h old
@@ -14,13 +14,13 @@
 
 ## Pre-pump candidates
 - PUMP: [D+E] 7d -18.5%
+- SOL: [A+E] 7d -18.3%
 - JUP: [D+E] 7d -18.1%
-- SOL: [A+E] 7d -18.0%
 - LTC: [A+E] 7d -17.4%
-- XRP: [A+E] 7d -16.9%
-- ETH: [D+E] 7d -15.1%
+- XRP: [A+E] 7d -17.0%
+- ETH: [D+E] 7d -14.9%
 - HYPE: [A+E] 7d -13.4%
-- AVAX: [D+E] 7d -13.0%
+- AVAX: [D+E] 7d -12.6%
 
 ## ETF pipeline (new this run)
 - kucoin-shares NEW: other - ZEC Spot ETF Records $4.51 Million Daily Net Inflow - KuCoin
@@ -47,12 +47,12 @@
 - (35 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 10.4% (0.56R) | in profit 3 | older than 7d 2
-- worst: JUP -0.58R, NIGHT 0.83R, ALGO 0.98R | best: NIGHT 0.83R, ALGO 0.98R, SENT 0.99R
+- open 4 | mean 10.3% (0.55R) | in profit 3 | older than 7d 2
+- worst: JUP -0.60R, NIGHT 0.81R, ALGO 0.96R | best: NIGHT 0.81R, ALGO 0.96R, SENT 1.02R
 
 ## System
-- CoinGecko 2414/10000 used, month-end projection 10090 (101%), throttle level 2 | by script {'scan': 788, 'check_liquidity': 140, 'breakout_check': 1446, 'counterfactual_check': 40}
+- CoinGecko 2416/10000 used, month-end projection 10042 (100%), throttle level 2 | by script {'scan': 790, 'check_liquidity': 140, 'breakout_check': 1446, 'counterfactual_check': 40}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=326)
-- radar-flags.json scan age: 4m
-- excluded from radar (pegged/tokenized equity): 48
+- radar-flags.json scan age: 2m
+- excluded from radar (pegged/tokenized equity): 49
