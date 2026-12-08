@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-08 14:35 UTC
+# Radar digest - 2026-12-08 15:02 UTC
 
 ## Market
 - BTC scenario **C** | price 47460 | wk close 46416 vs 82800 | 50W 73072 (-35.05%) | 1h old
@@ -13,14 +13,14 @@
 - ALGO: **ONGOING** | +103% impulse, retr 0.50 | OI dd 12% | fund -0.0143 | hold False | inval 0.08810 | OB 0.07487-0.07712
 
 ## Pre-pump candidates
-- XRP: [A+B+E] 7d -16.0%
-- JUP: [D+E] 7d -19.5%
-- SOL: [A+E] 7d -19.0%
-- PUMP: [D+E] 7d -18.0%
-- LTC: [A+E] 7d -17.9%
-- HYPE: [A+E] 7d -15.9%
-- ETH: [D+E] 7d -15.6%
-- BCH: [A+E] 7d -13.6%
+- XRP: [A+B+E] 7d -16.9%
+- SOL: [A+E] 7d -19.2%
+- JUP: [D+E] 7d -19.2%
+- PUMP: [D+E] 7d -19.1%
+- LTC: [A+E] 7d -18.3%
+- ETH: [D+E] 7d -16.5%
+- HYPE: [A+E] 7d -15.6%
+- AVAX: [D+E] 7d -13.9%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - Key facts: XRP ETF Inflows $2.83M; $0.80 Risk; Quantum Priority 2027 - TradingView
@@ -49,12 +49,12 @@
 - (35 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 8.8% (0.45R) | in profit 3 | older than 7d 2
-- worst: JUP -0.66R, ALGO 0.62R, NIGHT 0.89R | best: ALGO 0.62R, NIGHT 0.89R, SENT 0.95R
+- open 4 | mean 8.0% (0.40R) | in profit 3 | older than 7d 2
+- worst: JUP -0.71R, ALGO 0.54R, NIGHT 0.87R | best: ALGO 0.54R, NIGHT 0.87R, SENT 0.90R
 
 ## System
-- CoinGecko 2486/10000 used, month-end projection 10163 (102%), throttle level 2 | by script {'scan': 804, 'check_liquidity': 141, 'breakout_check': 1501, 'counterfactual_check': 40}
+- CoinGecko 2488/10000 used, month-end projection 10115 (101%), throttle level 2 | by script {'scan': 806, 'check_liquidity': 141, 'breakout_check': 1501, 'counterfactual_check': 40}
 - Trials guard: OK (0 untracked)
-- Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=326)
-- radar-flags.json scan age: 4m
-- excluded from radar (pegged/tokenized equity): 48
+- Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=327)
+- radar-flags.json scan age: 2m
+- excluded from radar (pegged/tokenized equity): 50
