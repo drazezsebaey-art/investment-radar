@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-08 13:02 UTC
+# Radar digest - 2026-12-08 13:35 UTC
 
 ## Market
-- BTC scenario **C** | price 47825 | wk close 46416 vs 82800 | 50W 73072 (-34.55%) | 1h old
+- BTC scenario **C** | price 47460 | wk close 46416 vs 82800 | 50W 73072 (-35.05%) | 1m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 52.88% | ETH/BTC 0.03056 | breadth7d 90% | stables 30d -3.72%
 - Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 1.28pt | 7d -3.13pt | n=121
 - Gold: PAXG 1m 0.30% | real10y 2.90 (26bp 1m) | USD 1m 2.63% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 11
@@ -9,31 +9,35 @@
 - 10y 1m: 11bp = real 26 + breakeven -12 -> **MIXED**
 
 ## Coins in correction (entry_ready first)
-- ZETA: **ONGOING** | +390% impulse, retr 0.39 | OI dd 0% | fund -0.0073 | hold False | inval 0.02026 | OB 0.02075-0.02214
-- ALGO: **ONGOING** | +103% impulse, retr 0.46 | OI dd 12% | fund -0.0157 | hold False | inval 0.08810 | OB 0.07487-0.07712
+- ZETA: **ONGOING** | +390% impulse, retr 0.23 | OI dd 0% | fund -0.8112 | hold False | inval 0.02026 | OB 0.02075-0.02214
+- ALGO: **ONGOING** | +103% impulse, retr 0.50 | OI dd 12% | fund -0.0143 | hold False | inval 0.08810 | OB 0.07487-0.07712
 
 ## Pre-pump candidates
-- JUP: [D+E] 7d -19.3%
+- XRP: [A+B+E] 7d -16.3%
+- JUP: [D+E] 7d -19.7%
 - SOL: [A+E] 7d -18.6%
-- LTC: [A+E] 7d -18.1%
-- PUMP: [D+E] 7d -16.5%
-- XRP: [A+E] 7d -16.3%
+- LTC: [A+E] 7d -18.2%
+- PUMP: [D+E] 7d -16.7%
 - ETH: [D+E] 7d -15.1%
-- HYPE: [A+E] 7d -14.1%
+- HYPE: [A+E] 7d -15.0%
 - AVAX: [D+E] 7d -13.2%
 
 ## ETF pipeline (new this run)
-- none
+- ripple NEW: other - Key facts: XRP ETF Inflows $2.83M; $0.80 Risk; Quantum Priority 2027 - TradingView
+- zcash: other - Zcash (ZEC) Sees $4.51M ETF Inflows but Remains Below $800 - KuCoin
+- bitcoin-cash: other - 21Shares Bitcoin Cash ETP (ABCH.DE) Company Profile & Facts - Yahoo Finance - Yahoo! Finan
+- bitcoin-cash: other - 21Shares Bitcoin Cash ETP (ABCH.DE) Income Statement - Yahoo Finance - Yahoo! Finance Cana
+- bitcoin-cash: other - 21Shares Bitcoin Cash ETP (ABCH.DE) Stock Major Holders - Yahoo Finance - Yahoo! Finance C
 
 ## Derivatives flags (OKX)
-- ETH: SHORT_SQUEEZE_24H | OI/mc 0.69% | topPos 0.88 | taker 1.02
-- SOL: SHORT_SQUEEZE_24H | OI/mc 0.54% | topPos 0.84 | taker 0.98
-- AVAX: LONG_FLUSH_24H | OI/mc 0.37% | topPos 0.90 | taker 1.13
-- SEI: SHORT_SQUEEZE_24H | OI/mc 0.61% | topPos 0.77 | taker 0.86
-- TAO: LONG_FLUSH_24H | OI/mc 0.65% | topPos 0.91 | taker 1.08
-- WLD: LONG_FLUSH_24H | OI/mc 1.91% | topPos 0.86 | taker 0.94
-- ADA: LONG_FLUSH_24H | OI/mc 0.43% | topPos 0.86 | taker 1.01
-- LINK: LONG_FLUSH_24H | OI/mc 0.33% | topPos 1.01 | taker 0.95
+- BTC: LONG_FLUSH_24H | OI/mc 0.24% | topPos 0.95 | taker 1.02
+- ETH: LONG_FLUSH_24H | OI/mc 0.69% | topPos 0.88 | taker 1.02
+- AVAX: AGGRESSIVE_BUYING, LONG_FLUSH_24H | OI/mc 0.37% | topPos 0.90 | taker 1.20
+- XRP: SHORT_SQUEEZE_FUEL | OI/mc 0.16% | topPos 0.93 | taker 1.04
+- SEI: SHORT_SQUEEZE_24H | OI/mc 0.62% | topPos 0.77 | taker 0.90
+- TAO: LONG_FLUSH_24H | OI/mc 0.66% | topPos 0.90 | taker 1.10
+- ZEC: LONG_FLUSH_24H | OI/mc 1.04% | topPos 0.96 | taker 0.96
+- WLD: LONG_FLUSH_24H | OI/mc 1.91% | topPos 0.86 | taker 0.98
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -45,12 +49,12 @@
 - (35 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 9.5% (0.50R) | in profit 3 | older than 7d 2
-- worst: JUP -0.60R, ALGO 0.75R, NIGHT 0.90R | best: ALGO 0.75R, NIGHT 0.90R, SENT 0.94R
+- open 4 | mean 8.9% (0.46R) | in profit 3 | older than 7d 2
+- worst: JUP -0.62R, ALGO 0.66R, NIGHT 0.88R | best: ALGO 0.66R, NIGHT 0.88R, SENT 0.92R
 
 ## System
-- CoinGecko 2480/10000 used, month-end projection 10194 (102%), throttle level 2 | by script {'scan': 798, 'check_liquidity': 141, 'breakout_check': 1501, 'counterfactual_check': 40}
+- CoinGecko 2482/10000 used, month-end projection 10202 (102%), throttle level 2 | by script {'scan': 800, 'check_liquidity': 141, 'breakout_check': 1501, 'counterfactual_check': 40}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=326)
-- radar-flags.json scan age: 2m
+- radar-flags.json scan age: 5m
 - excluded from radar (pegged/tokenized equity): 48
