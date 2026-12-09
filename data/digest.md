@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-09 01:02 UTC
+# Radar digest - 2026-12-09 01:35 UTC
 
 ## Market
-- BTC scenario **C** | price 47446 | wk close 46416 vs 82800 | 50W 73072 (-35.07%) | 1h old
+- BTC scenario **C** | price 47531 | wk close 46416 vs 82800 | 50W 73072 (-34.95%) | 1m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 52.86% | ETH/BTC 0.03022 | breadth7d 87% | stables 30d -3.74%
 - Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 1.49pt | 7d -3.26pt | n=121
 - Gold: PAXG 1m 1.89% | real10y 2.89 (29bp 1m) | USD 1m 2.63% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 11
@@ -9,33 +9,32 @@
 - 10y 1m: 17bp = real 29 + breakeven -10 -> **REAL_YIELD_DRIVEN**
 
 ## Coins in correction (entry_ready first)
-- ZETA: **ONGOING** | +834% impulse, retr 0.13 | OI dd 0% | fund 0.0013 | hold False | inval 0.02026 | OB 0.02075-0.02214
-- STRK: **RESET_DONE** | +197% impulse, retr 0.50 | OI dd 49% | fund -0.0254 | hold True | inval 0.02761 | OB 0.03073-0.03369
-- ALGO: **RESET_DONE** | +103% impulse, retr 0.61 | OI dd 22% | fund -0.0115 | hold False | inval 0.08810 | OB 0.07487-0.07712
+- STRK: **RESET_DONE** ENTRY_READY | +197% impulse, retr 0.55 | OI dd 49% | fund -0.0340 | hold True | inval 0.02761 | OB 0.03073-0.03369
+- ZETA: **ONGOING** | +834% impulse, retr 0.50 | OI dd 0% | fund -0.0755 | hold False | inval 0.02026 | OB 0.02075-0.02214
+- ALGO: **RESET_DONE** | +103% impulse, retr 0.63 | OI dd 22% | fund -0.0160 | hold False | inval 0.08810 | OB 0.07487-0.07712
 
 ## Pre-pump candidates
-- LTC: [A+E] 7d -18.3%
+- LTC: [A+E] 7d -18.4%
 - SOL: [A+E] 7d -17.3%
 - XRP: [A+E] 7d -16.6%
 - ETH: [D+E] 7d -13.9%
 - AVAX: [D+E] 7d -12.6%
-- HYPE: [A+E] 7d -12.4%
-- BCH: [A+E] 7d -11.9%
-- ZEC: [A+E] 7d -7.3%
+- HYPE: [A+E] 7d -12.1%
+- BCH: [A+E] 7d -11.6%
+- VVV: [D+E] 7d -8.6%
 
 ## ETF pipeline (new this run)
-- solana NEW: other - Solana’s Slide Deepens as Bitwise ETF Sheds $6.9 Million - TipRanks
-- ondo-finance: other - Roundhill Memory ETF Tokenized ETF (Ondo) Price (DRAMon/USD) Today | Live Price, Market Ca
+- none
 
 ## Derivatives flags (OKX)
-- ETH: LONG_FLUSH_24H | OI/mc 0.69% | topPos 0.87 | taker 0.98
-- SOL: SHORT_SQUEEZE_24H | OI/mc 0.52% | topPos 0.84 | taker 1.01
-- AVAX: AGGRESSIVE_BUYING, SHORT_SQUEEZE_24H | OI/mc 0.34% | topPos 0.87 | taker 1.18
+- ETH: LONG_FLUSH_24H | OI/mc 0.69% | topPos 0.87 | taker 1.00
+- SOL: SHORT_SQUEEZE_24H | OI/mc 0.52% | topPos 0.84 | taker 1.02
+- AVAX: AGGRESSIVE_BUYING, SHORT_SQUEEZE_24H | OI/mc 0.34% | topPos 0.87 | taker 1.16
 - SUI: SHORT_SQUEEZE_24H | OI/mc 0.76% | topPos 0.85 | taker 0.90
-- SEI: AGGRESSIVE_SELLING, SHORT_SQUEEZE_24H | OI/mc 0.62% | topPos 0.75 | taker 0.82
+- SEI: SHORT_SQUEEZE_24H | OI/mc 0.63% | topPos 0.75 | taker 0.86
 - TAO: LONG_FLUSH_24H | OI/mc 0.65% | topPos 0.93 | taker 0.97
-- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.04% | topPos 0.99 | taker 1.00
-- WLD: SHORT_SQUEEZE_FUEL | OI/mc -% | topPos 0.86 | taker 1.00
+- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.04% | topPos 1.00 | taker 1.00
+- WLD: SHORT_SQUEEZE_FUEL | OI/mc -% | topPos 0.86 | taker 1.03
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -47,12 +46,12 @@
 - (35 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 6.4% (0.34R) | in profit 4 | older than 7d 2
-- worst: JUP -0.66R, ALGO 0.20R, ENA 0.21R | best: ENA 0.21R, SENT 0.93R, NIGHT 1.03R
+- open 5 | mean 5.5% (0.26R) | in profit 3 | older than 7d 2
+- worst: JUP -0.72R, ENA -0.02R, ALGO 0.12R | best: ALGO 0.12R, SENT 0.94R, NIGHT 0.97R
 
 ## System
-- CoinGecko 2587/10000 used, month-end projection 9973 (100%), throttle level 1 | by script {'scan': 846, 'check_liquidity': 150, 'breakout_check': 1547, 'counterfactual_check': 44}
+- CoinGecko 2589/10000 used, month-end projection 9980 (100%), throttle level 1 | by script {'scan': 848, 'check_liquidity': 150, 'breakout_check': 1547, 'counterfactual_check': 44}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=327)
-- radar-flags.json scan age: 2m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 5m
+- excluded from radar (pegged/tokenized equity): 49
