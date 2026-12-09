@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-09 06:34 UTC
+# Radar digest - 2026-12-09 07:02 UTC
 
 ## Market
 - BTC scenario **C** | price 47633 | wk close 46416 vs 82800 | 50W 73072 (-34.81%) | 1h old
@@ -37,12 +37,12 @@
 - (35 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 3.6% (0.10R) | in profit 2 | older than 7d 2
-- worst: JUP -0.76R, ENA -0.46R, ALGO -0.02R | best: ALGO -0.02R, SENT 0.82R, NIGHT 0.91R
+- open 5 | mean 3.7% (0.10R) | in profit 2 | older than 7d 2
+- worst: JUP -0.78R, ENA -0.45R, ALGO -0.02R | best: ALGO -0.02R, SENT 0.86R, NIGHT 0.89R
 
 ## System
-- CoinGecko 2672/10000 used, month-end projection 10040 (100%), throttle level 2 | by script {'scan': 876, 'check_liquidity': 153, 'breakout_check': 1599, 'counterfactual_check': 44}
+- CoinGecko 2674/10000 used, month-end projection 9997 (100%), throttle level 1 | by script {'scan': 878, 'check_liquidity': 153, 'breakout_check': 1599, 'counterfactual_check': 44}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=328)
-- radar-flags.json scan age: 4m
+- radar-flags.json scan age: 2m
 - excluded from radar (pegged/tokenized equity): 50
