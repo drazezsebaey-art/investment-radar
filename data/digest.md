@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-09 00:34 UTC
+# Radar digest - 2026-12-09 01:02 UTC
 
 ## Market
-- BTC scenario **C** | price 47446 | wk close 46416 vs 82800 | 50W 73072 (-35.07%) | 60m old
+- BTC scenario **C** | price 47446 | wk close 46416 vs 82800 | 50W 73072 (-35.07%) | 1h old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 52.86% | ETH/BTC 0.03022 | breadth7d 87% | stables 30d -3.74%
 - Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 1.49pt | 7d -3.26pt | n=121
 - Gold: PAXG 1m 1.89% | real10y 2.89 (29bp 1m) | USD 1m 2.63% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 11
@@ -15,13 +15,13 @@
 
 ## Pre-pump candidates
 - LTC: [A+E] 7d -18.3%
-- SOL: [A+E] 7d -17.6%
-- XRP: [A+E] 7d -16.7%
-- ETH: [D+E] 7d -14.1%
+- SOL: [A+E] 7d -17.3%
+- XRP: [A+E] 7d -16.6%
+- ETH: [D+E] 7d -13.9%
 - AVAX: [D+E] 7d -12.6%
 - HYPE: [A+E] 7d -12.4%
 - BCH: [A+E] 7d -11.9%
-- NEAR: [A+E] 7d -8.0%
+- ZEC: [A+E] 7d -7.3%
 
 ## ETF pipeline (new this run)
 - solana NEW: other - Solana’s Slide Deepens as Bitwise ETF Sheds $6.9 Million - TipRanks
@@ -47,12 +47,12 @@
 - (35 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 6.2% (0.33R) | in profit 4 | older than 7d 2
-- worst: JUP -0.66R, ENA 0.17R, ALGO 0.23R | best: ALGO 0.23R, SENT 0.92R, NIGHT 0.98R
+- open 5 | mean 6.4% (0.34R) | in profit 4 | older than 7d 2
+- worst: JUP -0.66R, ALGO 0.20R, ENA 0.21R | best: ENA 0.21R, SENT 0.93R, NIGHT 1.03R
 
 ## System
-- CoinGecko 2585/10000 used, month-end projection 10017 (100%), throttle level 2 | by script {'scan': 844, 'check_liquidity': 150, 'breakout_check': 1547, 'counterfactual_check': 44}
+- CoinGecko 2587/10000 used, month-end projection 9973 (100%), throttle level 1 | by script {'scan': 846, 'check_liquidity': 150, 'breakout_check': 1547, 'counterfactual_check': 44}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=327)
-- radar-flags.json scan age: 4m
+- radar-flags.json scan age: 2m
 - excluded from radar (pegged/tokenized equity): 50
