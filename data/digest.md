@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-09 21:36 UTC
+# Radar digest - 2026-12-09 22:02 UTC
 
 ## Market
-- BTC scenario **C** | price 50092 | wk close 46416 vs 82800 | 50W 73072 (-31.45%) | 1m old
+- BTC scenario **C** | price 50092 | wk close 46416 vs 82800 | 50W 73072 (-31.45%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 53.73% | ETH/BTC 0.02977 | breadth7d 69% | stables 30d -3.37%
 - Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 1.69pt | 7d -2.14pt | n=121
 - Gold: PAXG 1m 6.18% | real10y 2.89 (29bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_DESPITE_REAL_YIELD_UP', 'GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 11
@@ -13,9 +13,9 @@
 - ALGO: **ONGOING** | +103% impulse, retr 0.64 | OI dd 18% | fund -0.0423 | hold False | inval 0.08810 | OB 0.07487-0.07712
 
 ## Pre-pump candidates
+- NEAR: [A+E] 7d -17.1%
 - PUMP: [D+E] 7d -16.4%
 - JUP: [D+E] 7d -14.9%
-- NEAR: [A+E] 7d -11.3%
 - VVV: [D+E] 7d -0.9%
 
 ## ETF pipeline (new this run)
@@ -41,12 +41,12 @@
 - (36 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 6.9% (0.35R) | in profit 2 | older than 7d 2
-- worst: JUP -0.50R, ALGO -0.00R, SENT 0.88R | best: ALGO -0.00R, SENT 0.88R, NIGHT 1.03R
+- open 4 | mean 7.3% (0.38R) | in profit 2 | older than 7d 2
+- worst: JUP -0.43R, ALGO -0.01R, SENT 0.90R | best: ALGO -0.01R, SENT 0.90R, NIGHT 1.07R
 
 ## System
-- CoinGecko 2855/10000 used, month-end projection 9972 (100%), throttle level 1 | by script {'scan': 936, 'check_liquidity': 164, 'breakout_check': 1707, 'counterfactual_check': 48}
+- CoinGecko 2857/10000 used, month-end projection 9933 (99%), throttle level 1 | by script {'scan': 938, 'check_liquidity': 164, 'breakout_check': 1707, 'counterfactual_check': 48}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=330)
-- radar-flags.json scan age: 5m
-- excluded from radar (pegged/tokenized equity): 51
+- radar-flags.json scan age: 2m
+- excluded from radar (pegged/tokenized equity): 50
