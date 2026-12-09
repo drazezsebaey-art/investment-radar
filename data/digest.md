@@ -1,15 +1,15 @@
-# Radar digest - 2026-12-09 07:02 UTC
+# Radar digest - 2026-12-09 07:35 UTC
 
 ## Market
-- BTC scenario **C** | price 47633 | wk close 46416 vs 82800 | 50W 73072 (-34.81%) | 1h old
-- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.86% | ETH/BTC 0.02997 | breadth7d -% | stables 30d -3.40%
-- Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 1.14pt | 7d -3.04pt | n=121
+- BTC scenario **C** | price 48168 | wk close 46416 vs 82800 | 50W 73072 (-34.08%) | 1m old
+- Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 53.20% | ETH/BTC 0.02981 | breadth7d 86% | stables 30d -3.40%
+- Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 1.80pt | 7d -2.76pt | n=121
 - Gold: PAXG 1m 2.57% | real10y 2.89 (29bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_DESPITE_REAL_YIELD_UP', 'GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 11
 - 10y 1w: 8bp = real 11 + breakeven -5 -> **SMALL_MOVE**
 - 10y 1m: 17bp = real 29 + breakeven -10 -> **REAL_YIELD_DRIVEN**
 
 ## Coins in correction (entry_ready first)
-- STRK: **RESET_DONE** ENTRY_READY | +197% impulse, retr 0.55 | OI dd 49% | fund -0.0146 | hold True | inval 0.02761 | OB 0.03073-0.03369
+- STRK: **RESET_DONE** ENTRY_READY | +197% impulse, retr 0.58 | OI dd 49% | fund -0.0180 | hold True | inval 0.02761 | OB 0.03073-0.03369
 
 ## Pre-pump candidates
 - none
@@ -18,14 +18,14 @@
 - none
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.95 | taker 1.01
-- SOL: LONG_FLUSH_24H | OI/mc 0.52% | topPos 0.84 | taker 1.02
-- SUI: LONG_FLUSH_24H | OI/mc 0.77% | topPos 0.86 | taker 0.93
-- SEI: SHORT_SQUEEZE_24H | OI/mc 0.62% | topPos 0.77 | taker 0.96
-- TAO: LONG_FLUSH_24H | OI/mc 0.65% | topPos 0.92 | taker 0.94
-- ZEC: LONG_FLUSH_24H | OI/mc 1.02% | topPos 0.99 | taker 0.99
-- ADA: LONG_FLUSH_24H | OI/mc 0.43% | topPos 0.90 | taker 1.01
-- LINK: LONG_FLUSH_24H | OI/mc 0.33% | topPos 1.00 | taker 0.98
+- ETH: SHORT_SQUEEZE_24H | OI/mc 0.70% | topPos 0.87 | taker 0.96
+- SEI: SHORT_SQUEEZE_24H | OI/mc 0.62% | topPos 0.77 | taker 0.95
+- TAO: LONG_FLUSH_24H | OI/mc 0.64% | topPos 0.92 | taker 0.93
+- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.00% | topPos 1.00 | taker 0.99
+- ADA: LONG_FLUSH_24H | OI/mc 0.43% | topPos 0.90 | taker 0.99
+- LINK: LONG_FLUSH_24H | OI/mc 0.33% | topPos 0.98 | taker 0.97
+- XLM: LONG_FLUSH_24H | OI/mc 0.19% | topPos 0.88 | taker 1.01
+- ONDO: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.88 | taker 0.92
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -37,12 +37,12 @@
 - (35 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 3.7% (0.10R) | in profit 2 | older than 7d 2
-- worst: JUP -0.78R, ENA -0.45R, ALGO -0.02R | best: ALGO -0.02R, SENT 0.86R, NIGHT 0.89R
+- open 5 | mean 4.4% (0.14R) | in profit 2 | older than 7d 2
+- worst: JUP -0.67R, ENA -0.54R, ALGO -0.00R | best: ALGO -0.00R, SENT 0.93R, NIGHT 0.99R
 
 ## System
-- CoinGecko 2674/10000 used, month-end projection 9997 (100%), throttle level 1 | by script {'scan': 878, 'check_liquidity': 153, 'breakout_check': 1599, 'counterfactual_check': 44}
+- CoinGecko 2676/10000 used, month-end projection 10005 (100%), throttle level 2 | by script {'scan': 880, 'check_liquidity': 153, 'breakout_check': 1599, 'counterfactual_check': 44}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=328)
-- radar-flags.json scan age: 2m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 5m
+- excluded from radar (pegged/tokenized equity): 49
