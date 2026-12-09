@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-09 22:35 UTC
+# Radar digest - 2026-12-09 23:03 UTC
 
 ## Market
 - BTC scenario **C** | price 50092 | wk close 46416 vs 82800 | 50W 73072 (-31.45%) | 1h old
@@ -13,11 +13,10 @@
 - ALGO: **ONGOING** | +103% impulse, retr 0.64 | OI dd 18% | fund -0.0423 | hold False | inval 0.08810 | OB 0.07487-0.07712
 
 ## Pre-pump candidates
-- LIT: [B+E] 7d -32.0%
-- NEAR: [A+E] 7d -17.1%
-- PUMP: [D+E] 7d -15.9%
-- JUP: [D+E] 7d -13.9%
-- VVV: [D+E] 7d 1.2%
+- LIT: [B+E] 7d -29.9%
+- NEAR: [A+E] 7d -14.8%
+- HYPE: [A+E] 7d -2.7%
+- VVV: [D+E] 7d 3.8%
 
 ## ETF pipeline (new this run)
 - ripple NEW: institutional_backing - XRP's Custody and Lending Upgrades Sidelined Indefinitely as ETF Investors Pull $14 Millio
@@ -43,11 +42,11 @@
 
 ## Paper book (open trades, marked to last scan)
 - open 4 | mean 7.4% (0.38R) | in profit 3 | older than 7d 2
-- worst: JUP -0.50R, ALGO 0.06R, SENT 0.90R | best: ALGO 0.06R, SENT 0.90R, NIGHT 1.05R
+- worst: JUP -0.49R, ALGO 0.02R, SENT 0.93R | best: ALGO 0.02R, SENT 0.93R, NIGHT 1.07R
 
 ## System
-- CoinGecko 2859/10000 used, month-end projection 9940 (99%), throttle level 1 | by script {'scan': 940, 'check_liquidity': 164, 'breakout_check': 1707, 'counterfactual_check': 48}
+- CoinGecko 2862/10000 used, month-end projection 9904 (99%), throttle level 1 | by script {'scan': 942, 'check_liquidity': 165, 'breakout_check': 1707, 'counterfactual_check': 48}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=330)
-- radar-flags.json scan age: 5m
-- excluded from radar (pegged/tokenized equity): 51
+- radar-flags.json scan age: 2m
+- excluded from radar (pegged/tokenized equity): 50
