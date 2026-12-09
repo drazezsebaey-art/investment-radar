@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-09 04:34 UTC
+# Radar digest - 2026-12-09 05:02 UTC
 
 ## Market
 - BTC scenario **C** | price 46978 | wk close 46416 vs 82800 | 50W 73072 (-35.71%) | 1h old
@@ -13,14 +13,14 @@
 - ZETA: **ONGOING** | +834% impulse, retr 0.54 | OI dd 0% | fund -0.2915 | hold False | inval 0.02026 | OB 0.02075-0.02214
 
 ## Pre-pump candidates
-- SOL: [A+E] 7d -17.6%
+- SOL: [A+E] 7d -17.7%
 - XRP: [A+E] 7d -16.7%
-- ETH: [D+E] 7d -14.5%
+- ETH: [D+E] 7d -14.6%
 - KITE: [C+E] 7d -13.9%
 - BCH: [A+E] 7d -13.9%
-- AVAX: [D+E] 7d -13.0%
+- AVAX: [D+E] 7d -12.7%
 - HYPE: [A+E] 7d -11.2%
-- NEAR: [A+E] 7d -8.6%
+- NEAR: [A+E] 7d -8.8%
 
 ## ETF pipeline (new this run)
 - hyperliquid NEW: other - HYPE Spot ETF Sees $1.345M Net Inflow on December 8 - KuCoin
@@ -45,12 +45,12 @@
 - (35 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 3.5% (0.09R) | in profit 2 | older than 7d 2
-- worst: JUP -0.78R, ENA -0.47R, ALGO -0.07R | best: ALGO -0.07R, SENT 0.82R, NIGHT 0.94R
+- open 5 | mean 3.6% (0.10R) | in profit 2 | older than 7d 2
+- worst: JUP -0.75R, ENA -0.44R, ALGO -0.06R | best: ALGO -0.06R, SENT 0.82R, NIGHT 0.92R
 
 ## System
-- CoinGecko 2603/10000 used, month-end projection 9881 (99%), throttle level 1 | by script {'scan': 860, 'check_liquidity': 152, 'breakout_check': 1547, 'counterfactual_check': 44}
+- CoinGecko 2605/10000 used, month-end projection 9838 (98%), throttle level 1 | by script {'scan': 862, 'check_liquidity': 152, 'breakout_check': 1547, 'counterfactual_check': 44}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=328)
-- radar-flags.json scan age: 4m
+- radar-flags.json scan age: 2m
 - excluded from radar (pegged/tokenized equity): 50
