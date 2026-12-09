@@ -1,12 +1,48 @@
 {
-  "checked_at": "2026-12-09T05:31:49.094868+00:00",
+  "checked_at": "2026-12-09T06:15:20.320538+00:00",
   "n_errors": 0,
-  "n_warnings": 1,
+  "n_warnings": 7,
   "findings": [
     {
       "severity": "warning",
+      "category": "priority_review_pipeline",
+      "message": "FF: has a confidence_score but OI/funding data was never fetched for it",
+      "symbol": "FF"
+    },
+    {
+      "severity": "warning",
+      "category": "priority_review_pipeline",
+      "message": "BEAM: has a confidence_score but OI/funding data was never fetched for it",
+      "symbol": "BEAM"
+    },
+    {
+      "severity": "warning",
+      "category": "priority_review_pipeline",
+      "message": "KAIA: has a confidence_score but OI/funding data was never fetched for it",
+      "symbol": "KAIA"
+    },
+    {
+      "severity": "warning",
+      "category": "priority_review_pipeline",
+      "message": "JST: has a confidence_score but OI/funding data was never fetched for it",
+      "symbol": "JST"
+    },
+    {
+      "severity": "warning",
+      "category": "monitoring_gap",
+      "message": "[shadow] SYRUP (syrup-shadow-20261209T061402): monitored via current-spot-only fallback - no candle/snapshot data reaching it",
+      "trade_id": "syrup-shadow-20261209T061402"
+    },
+    {
+      "severity": "warning",
+      "category": "monitoring_gap",
+      "message": "[scalp] SYRUP (syrup-scalp-20261209T061404): monitored via current-spot-only fallback - no candle/snapshot data reaching it",
+      "trade_id": "syrup-scalp-20261209T061404"
+    },
+    {
+      "severity": "warning",
       "category": "unlock_coverage",
-      "message": "22/22 (100%) coins with an open trade have no researched unlock schedule at all"
+      "message": "24/24 (100%) coins with an open trade have no researched unlock schedule at all"
     }
   ]
 }
