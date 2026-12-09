@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-09 14:34 UTC
+# Radar digest - 2026-12-09 15:02 UTC
 
 ## Market
 - BTC scenario **C** | price 49639 | wk close 46416 vs 82800 | 50W 73072 (-32.07%) | 1h old
@@ -14,7 +14,7 @@
 
 ## Pre-pump candidates
 - ONDO: [A+B] 7d -16.6%
-- NEAR: [A+E] 7d -6.5%
+- NEAR: [A+E] 7d -3.9%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP posts record fourth-quarter loss as ETF outflows rise - finway.com.ua
@@ -40,12 +40,12 @@
 - (36 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 5.7% (0.26R) | in profit 3 | older than 7d 2
-- worst: JUP -0.39R, ENA -0.38R, ALGO 0.13R | best: ALGO 0.13R, NIGHT 0.96R, SENT 0.96R
+- open 5 | mean 7.0% (0.35R) | in profit 3 | older than 7d 2
+- worst: ENA -0.39R, JUP -0.25R, ALGO 0.21R | best: ALGO 0.21R, SENT 1.05R, NIGHT 1.11R
 
 ## System
-- CoinGecko 2770/10000 used, month-end projection 10004 (100%), throttle level 2 | by script {'scan': 908, 'check_liquidity': 159, 'breakout_check': 1656, 'counterfactual_check': 47}
+- CoinGecko 2773/10000 used, month-end projection 9967 (100%), throttle level 1 | by script {'scan': 910, 'check_liquidity': 160, 'breakout_check': 1656, 'counterfactual_check': 47}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=329)
-- radar-flags.json scan age: 4m
-- excluded from radar (pegged/tokenized equity): 51
+- radar-flags.json scan age: 2m
+- excluded from radar (pegged/tokenized equity): 49
