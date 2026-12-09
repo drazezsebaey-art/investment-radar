@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-09 17:35 UTC
+# Radar digest - 2026-12-09 18:15 UTC
 
 ## Market
-- BTC scenario **C** | price 50554 | wk close 46416 vs 82800 | 50W 73072 (-30.82%) | 1m old
+- BTC scenario **C** | price 50554 | wk close 46416 vs 82800 | 50W 73072 (-30.82%) | 42m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 53.80% | ETH/BTC 0.03020 | breadth7d 77% | stables 30d -3.38%
 - Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 1.48pt | 7d -2.14pt | n=121
 - Gold: PAXG 1m 6.18% | real10y 2.89 (29bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_DESPITE_REAL_YIELD_UP', 'GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 11
@@ -13,10 +13,10 @@
 - ALGO: **ONGOING** | +103% impulse, retr 0.65 | OI dd 18% | fund -0.0636 | hold False | inval 0.08810 | OB 0.07487-0.07712
 
 ## Pre-pump candidates
-- WLFI: [B+D] 7d -41.2%
-- JUP: [D+E] 7d -15.7%
-- PUMP: [D+E] 7d -14.6%
-- NEAR: [A+E] 7d -7.7%
+- WLFI: [B+D] 7d -41.0%
+- NEAR: [A+E] 7d -9.3%
+- HYPE: [A+E] 7d -4.8%
+- VVV: [D+E] 7d -4.6%
 
 ## ETF pipeline (new this run)
 - chainlink: other - Global X Chainlink ETP | GB00BM9JYJ86 | A3GZKF - extraETF
@@ -41,12 +41,12 @@
 - (36 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 7.0% (0.35R) | in profit 3 | older than 7d 2
-- worst: JUP -0.59R, ALGO 0.09R, SENT 0.88R | best: ALGO 0.09R, SENT 0.88R, NIGHT 1.02R
+- open 4 | mean 6.3% (0.30R) | in profit 3 | older than 7d 2
+- worst: JUP -0.62R, ALGO 0.01R, SENT 0.86R | best: ALGO 0.01R, SENT 0.86R, NIGHT 0.96R
 
 ## System
-- CoinGecko 2786/10000 used, month-end projection 9918 (99%), throttle level 1 | by script {'scan': 920, 'check_liquidity': 162, 'breakout_check': 1656, 'counterfactual_check': 48}
+- CoinGecko 2840/10000 used, month-end projection 10062 (101%), throttle level 2 | by script {'scan': 922, 'check_liquidity': 163, 'breakout_check': 1707, 'counterfactual_check': 48}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=330)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 15m
 - excluded from radar (pegged/tokenized equity): 50
