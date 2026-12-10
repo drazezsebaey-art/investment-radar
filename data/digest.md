@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-10 05:36 UTC
+# Radar digest - 2026-12-10 06:16 UTC
 
 ## Market
-- BTC scenario **C** | price 48655 | wk close 46416 vs 82800 | 50W 73072 (-33.42%) | 1m old
+- BTC scenario **C** | price 48655 | wk close 46416 vs 82800 | 50W 73072 (-33.42%) | 42m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 53.30% | ETH/BTC 0.03024 | breadth7d 80% | stables 30d -2.87%
 - Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 0.93pt | 7d -2.53pt | n=121
 - Gold: PAXG 1m 6.14% | real10y 2.88 (25bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_DESPITE_REAL_YIELD_UP', 'GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 11
@@ -15,10 +15,10 @@
 - ALGO: **RESET_DONE** | +103% impulse, retr 0.66 | OI dd 21% | fund -0.0161 | hold False | inval 0.08810 | OB 0.07487-0.07712
 
 ## Pre-pump candidates
-- LIT: [B+E] 7d -26.7%
-- NEAR: [A+E] 7d -14.2%
-- HYPE: [A+E] 7d -2.7%
-- VVV: [D+E] 7d 9.8%
+- LIT: [B+E] 7d -25.7%
+- NEAR: [A+E] 7d -13.7%
+- JUP: [D+E] 7d -11.5%
+- HYPE: [A+E] 7d -1.3%
 
 ## ETF pipeline (new this run)
 - none
@@ -43,12 +43,12 @@
 - (36 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 7.0% (0.37R) | in profit 2 | older than 7d 2
-- worst: JUP -0.34R, ALGO -0.02R, SENT 0.92R | best: ALGO -0.02R, SENT 0.92R, NIGHT 0.93R
+- open 4 | mean 6.8% (0.36R) | in profit 2 | older than 7d 2
+- worst: JUP -0.38R, ALGO -0.08R, SENT 0.94R | best: ALGO -0.08R, SENT 0.94R, NIGHT 0.95R
 
 ## System
-- CoinGecko 2956/10000 used, month-end projection 9951 (100%), throttle level 1 | by script {'scan': 976, 'check_liquidity': 169, 'breakout_check': 1762, 'counterfactual_check': 49}
+- CoinGecko 3009/10000 used, month-end projection 10084 (101%), throttle level 2 | by script {'scan': 978, 'check_liquidity': 172, 'breakout_check': 1810, 'counterfactual_check': 49}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=330)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 16m
 - excluded from radar (pegged/tokenized equity): 48
