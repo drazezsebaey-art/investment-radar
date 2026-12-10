@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-10 13:35 UTC
+# Radar digest - 2026-12-10 14:03 UTC
 
 ## Market
-- BTC scenario **C** | price 48049 | wk close 46416 vs 82800 | 50W 73072 (-34.24%) | 1m old
+- BTC scenario **C** | price 48049 | wk close 46416 vs 82800 | 50W 73072 (-34.24%) | 29m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.99% | ETH/BTC 0.03054 | breadth7d -% | stables 30d -2.88%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.32pt | 7d -2.30pt | n=121
 - Gold: PAXG 1m 5.72% | real10y 2.88 (25bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_DESPITE_REAL_YIELD_UP', 'GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 11
@@ -14,7 +14,8 @@
 
 ## Pre-pump candidates
 - FET: [B+E] 7d -19.3%
-- NEAR: [A+E] 7d -11.7%
+- NEAR: [A+E] 7d -11.1%
+- HYPE: [A+C] 7d 8.2%
 
 ## ETF pipeline (new this run)
 - zcash: other - Grayscale's Zcash ETF Pulls $221 Million in Net Inflows Since Late August - Cryptonews.net
@@ -42,11 +43,11 @@
 
 ## Paper book (open trades, marked to last scan)
 - open 4 | mean 6.3% (0.31R) | in profit 2 | older than 7d 2
-- worst: JUP -0.53R, ALGO -0.13R, NIGHT 0.93R | best: ALGO -0.13R, NIGHT 0.93R, SENT 0.95R
+- worst: JUP -0.50R, ALGO -0.15R, NIGHT 0.93R | best: ALGO -0.15R, NIGHT 0.93R, SENT 0.95R
 
 ## System
-- CoinGecko 3095/10000 used, month-end projection 10055 (101%), throttle level 2 | by script {'scan': 1008, 'check_liquidity': 176, 'breakout_check': 1862, 'counterfactual_check': 49}
+- CoinGecko 3097/10000 used, month-end projection 10018 (100%), throttle level 2 | by script {'scan': 1010, 'check_liquidity': 176, 'breakout_check': 1862, 'counterfactual_check': 49}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=333)
-- radar-flags.json scan age: 5m
-- excluded from radar (pegged/tokenized equity): 49
+- radar-flags.json scan age: 2m
+- excluded from radar (pegged/tokenized equity): 48
