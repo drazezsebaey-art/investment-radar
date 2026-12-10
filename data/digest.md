@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-10 10:35 UTC
+# Radar digest - 2026-12-10 11:03 UTC
 
 ## Market
 - BTC scenario **C** | price 47670 | wk close 46416 vs 82800 | 50W 73072 (-34.76%) | 1h old
@@ -15,8 +15,7 @@
 - ALGO: **RESET_DONE** | +103% impulse, retr 0.68 | OI dd 22% | fund -0.0206 | hold False | inval 0.08810 | OB 0.07487-0.07712
 
 ## Pre-pump candidates
-- FET: [B+E] 7d -24.7%
-- NEAR: [A+E] 7d -12.5%
+- none
 
 ## ETF pipeline (new this run)
 - cap-4 NEW: other - Direxion Semiconductor Bull 3X tokenized ETF (xStock) Price (SOXLx/USD) Today | Live Price
@@ -46,12 +45,12 @@
 - (37 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 4.4% (0.19R) | in profit 2 | older than 7d 2
-- worst: JUP -0.63R, ALGO -0.13R, SENT 0.71R | best: ALGO -0.13R, SENT 0.71R, NIGHT 0.80R
+- open 4 | mean 4.3% (0.19R) | in profit 2 | older than 7d 2
+- worst: JUP -0.56R, ALGO -0.17R, SENT 0.71R | best: ALGO -0.17R, SENT 0.71R, NIGHT 0.79R
 
 ## System
-- CoinGecko 3028/10000 used, month-end projection 9968 (100%), throttle level 1 | by script {'scan': 996, 'check_liquidity': 173, 'breakout_check': 1810, 'counterfactual_check': 49}
+- CoinGecko 3031/10000 used, month-end projection 9934 (99%), throttle level 1 | by script {'scan': 998, 'check_liquidity': 174, 'breakout_check': 1810, 'counterfactual_check': 49}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=331)
-- radar-flags.json scan age: 4m
+- radar-flags.json scan age: 2m
 - excluded from radar (pegged/tokenized equity): 49
