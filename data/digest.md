@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-10 09:36 UTC
+# Radar digest - 2026-12-10 10:03 UTC
 
 ## Market
-- BTC scenario **C** | price 47670 | wk close 46416 vs 82800 | 50W 73072 (-34.76%) | 1m old
+- BTC scenario **C** | price 47670 | wk close 46416 vs 82800 | 50W 73072 (-34.76%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 53.03% | ETH/BTC 0.03058 | breadth7d -% | stables 30d -2.88%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.20pt | 7d -2.88pt | n=121
 - Gold: PAXG 1m 6.14% | real10y 2.88 (25bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_DESPITE_REAL_YIELD_UP', 'GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 11
@@ -15,10 +15,7 @@
 - ALGO: **RESET_DONE** | +103% impulse, retr 0.68 | OI dd 22% | fund -0.0206 | hold False | inval 0.08810 | OB 0.07487-0.07712
 
 ## Pre-pump candidates
-- FET: [B+E] 7d -23.7%
-- NEAR: [A+E] 7d -11.5%
-- PUMP: [C+D] 7d -5.8%
-- HYPE: [A+C] 7d 1.9%
+- none
 
 ## ETF pipeline (new this run)
 - cap-4 NEW: other - Direxion Semiconductor Bull 3X tokenized ETF (xStock) Price (SOXLx/USD) Today | Live Price
@@ -48,12 +45,12 @@
 - (37 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 5.5% (0.26R) | in profit 2 | older than 7d 2
-- worst: JUP -0.55R, ALGO -0.12R, SENT 0.81R | best: ALGO -0.12R, SENT 0.81R, NIGHT 0.91R
+- open 4 | mean 4.3% (0.18R) | in profit 2 | older than 7d 2
+- worst: JUP -0.60R, ALGO -0.16R, SENT 0.74R | best: ALGO -0.16R, SENT 0.74R, NIGHT 0.76R
 
 ## System
-- CoinGecko 3024/10000 used, month-end projection 9999 (100%), throttle level 1 | by script {'scan': 992, 'check_liquidity': 173, 'breakout_check': 1810, 'counterfactual_check': 49}
+- CoinGecko 3026/10000 used, month-end projection 9962 (100%), throttle level 1 | by script {'scan': 994, 'check_liquidity': 173, 'breakout_check': 1810, 'counterfactual_check': 49}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=331)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 2m
 - excluded from radar (pegged/tokenized equity): 49
