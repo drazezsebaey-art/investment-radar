@@ -1,32 +1,33 @@
-# Radar digest - 2026-12-10 23:03 UTC
+# Radar digest - 2026-12-10 23:36 UTC
 
 ## Market
-- BTC scenario **C** | price 47506 | wk close 46416 vs 82800 | 50W 73072 (-34.99%) | 1h old
-- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.58% | ETH/BTC 0.03098 | breadth7d 58% | stables 30d -2.89%
-- Alt risk (BTC.D): **NORMAL**  | 3d 0.00pt | 7d -1.61pt | n=121
+- BTC scenario **C** | price 47052 | wk close 46416 vs 82800 | 50W 73072 (-35.61%) | 1m old
+- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.59% | ETH/BTC 0.03081 | breadth7d 64% | stables 30d -2.89%
+- Alt risk (BTC.D): **NORMAL**  | 3d -0.43pt | 7d -0.80pt | n=121
 - Gold: PAXG 1m 3.38% | real10y 2.81 (15bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_DESPITE_REAL_YIELD_UP', 'GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 11
 - 10y 1w: -15bp = real -10 + breakeven 0 -> **REAL_YIELD_DRIVEN**
 - 10y 1m: 4bp = real 15 + breakeven -7 -> **SMALL_MOVE**
 
 ## Coins in correction (entry_ready first)
-- KITE: **BROKEN** | +46% impulse, retr 0.60 | OI dd 38% | fund 0.0050 | hold False | inval 0.09028 | OB 0.09028-0.09272
-- VVV: **RESUMING** | +83% impulse, retr 0.46 | OI dd 14% | fund 0.0050 | hold False | inval 22.01000 | OB 22.01000-23.28000
+- KITE: **BROKEN** | +46% impulse, retr 0.61 | OI dd 38% | fund 0.0050 | hold False | inval 0.09028 | OB 0.09028-0.09272
 
 ## Pre-pump candidates
-- none
+- NEAR: [A+E] 7d -24.9%
+- PEARL: [C+E] 7d -6.0%
 
 ## ETF pipeline (new this run)
-- none
+- ripple NEW: other - XRP ETF Feels a $1.24 Million Pullback as Token Momentum Slumps - TipRanks
+- ripple NEW: other - XRP ETF Price Forecast — NYSEARCA:XRP ($8.82) $10.38 Upside Target on $1.76B Inflows and $
 
 ## Derivatives flags (OKX)
-- BTC: LONG_FLUSH_24H | OI/mc 0.23% | topPos 0.92 | taker 0.98
-- ETH: LONG_FLUSH_24H | OI/mc 0.68% | topPos 0.89 | taker 1.00
-- SOL: LONG_FLUSH_24H | OI/mc 0.53% | topPos 0.83 | taker 0.97
-- AVAX: LONG_FLUSH_24H | OI/mc 0.33% | topPos 0.83 | taker 1.01
-- XRP: LONG_FLUSH_24H | OI/mc 0.14% | topPos 0.92 | taker 0.94
-- SUI: LONG_FLUSH_24H | OI/mc 0.74% | topPos 0.83 | taker 0.91
-- SEI: LONG_FLUSH_24H | OI/mc 0.66% | topPos 0.76 | taker 0.97
-- TAO: LONG_FLUSH_24H | OI/mc 0.64% | topPos 0.90 | taker 0.96
+- ETH: LONG_FLUSH_24H | OI/mc 0.66% | topPos 0.88 | taker 0.97
+- SOL: LONG_FLUSH_24H | OI/mc 0.52% | topPos 0.83 | taker 0.93
+- NEAR: LONG_FLUSH_24H | OI/mc 1.11% | topPos 0.98 | taker 0.96
+- AVAX: LONG_FLUSH_24H | OI/mc 0.33% | topPos 0.84 | taker 0.99
+- XRP: LONG_FLUSH_24H | OI/mc 0.14% | topPos 0.93 | taker 0.92
+- SUI: LONG_FLUSH_24H | OI/mc 0.74% | topPos 0.83 | taker 0.90
+- SEI: LONG_FLUSH_24H | OI/mc 0.65% | topPos 0.76 | taker 0.96
+- TAO: LONG_FLUSH_24H | OI/mc 0.64% | topPos 0.91 | taker 0.93
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -39,11 +40,11 @@
 
 ## Paper book (open trades, marked to last scan)
 - open 4 | mean 4.0% (0.14R) | in profit 3 | older than 7d 2
-- worst: JUP -0.87R, ALGO 0.19R, NIGHT 0.40R | best: ALGO 0.19R, NIGHT 0.40R, SENT 0.85R
+- worst: JUP -0.86R, ALGO 0.14R, NIGHT 0.41R | best: ALGO 0.14R, NIGHT 0.41R, SENT 0.87R
 
 ## System
-- CoinGecko 3208/10000 used, month-end projection 9986 (100%), throttle level 1 | by script {'scan': 1054, 'check_liquidity': 183, 'breakout_check': 1920, 'counterfactual_check': 51}
+- CoinGecko 3210/10000 used, month-end projection 9993 (100%), throttle level 1 | by script {'scan': 1056, 'check_liquidity': 183, 'breakout_check': 1920, 'counterfactual_check': 51}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=336)
-- radar-flags.json scan age: 3m
+- radar-flags.json scan age: 5m
 - excluded from radar (pegged/tokenized equity): 49

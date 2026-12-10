@@ -1,130 +1,30 @@
 {
-  "updated_at": "2026-12-10T21:35:05.147782+00:00",
+  "updated_at": "2026-12-10T23:34:56.569845+00:00",
   "engine_version": "correction-v65.3",
   "btc_q4_scenario": {
     "scenario": "C",
     "reason": "testing the 50W SMA or deep drawdown from the 30d high",
-    "price": 47505.8,
+    "price": 47052.4,
     "last_weekly_close": 46415.9,
     "key_level": 82800.0,
     "sma_50w": 73072.0,
-    "dist_to_50w_pct": -34.99,
-    "drawdown_from_30d_high_pct": 36.49,
+    "dist_to_50w_pct": -35.61,
+    "drawdown_from_30d_high_pct": 37.1,
     "action": "no entries into the fall - wait for a daily bullish CHoCH"
   },
   "coins_in_correction": [
-    {
-      "coin": "venice-token",
-      "symbol": "VVV",
-      "reasons": [
-        "top_7d_mover"
-      ],
-      "price": 24.24,
-      "impulse_low": 16.76,
-      "impulse_peak": 30.69,
-      "impulse_gain_pct": 83.1,
-      "peak_date": "2026-11-25",
-      "retracement_now": 0.463,
-      "retracement_max": 0.743,
-      "fib_levels": {
-        "0.382": 25.36874,
-        "0.5": 23.725,
-        "0.618": 22.08126,
-        "0.786": 19.74102
-      },
-      "volume_ratio": 0.64,
-      "choch_up": true,
-      "last_internal_event": {
-        "type": "CHoCH",
-        "dir": "bull",
-        "level": 25.48,
-        "ts": 1796889600000
-      },
-      "internal_trend": 1,
-      "swing_trend": 0,
-      "nearest_bull_ob_below": {
-        "top": 23.28,
-        "bottom": 22.01,
-        "layer": "internal"
-      },
-      "nearest_bear_ob_above": {
-        "top": 27.38,
-        "bottom": 26.32,
-        "layer": "internal"
-      },
-      "trailing_extremes": {
-        "top": 30.69,
-        "top_label": "Weak High",
-        "bottom": 16.76,
-        "bottom_label": "Weak Low",
-        "equilibrium": 23.725
-      },
-      "premium_discount_luxalgo": "PREMIUM",
-      "structure_engine": "smc_structure-v65.4 (aligned to LuxAlgo SMC Pine source, CC BY-NC-SA 4.0)",
-      "levels": {
-        "recent_break_validations": [
-          {
-            "side": "high",
-            "level": 26.86,
-            "result": "SWEEP",
-            "ts": 1796904000000
-          },
-          {
-            "side": "high",
-            "level": 24.57,
-            "result": "SWEEP",
-            "ts": 1796630400000
-          },
-          {
-            "side": "low",
-            "level": 22.65,
-            "result": "SWEEP",
-            "ts": 1796745600000
-          },
-          {
-            "side": "high",
-            "level": 25.48,
-            "result": "SWEEP",
-            "ts": 1796860800000
-          }
-        ],
-        "bullish_hold_signal": false,
-        "last_low_sweep": null,
-        "premium_discount_impulse": {
-          "position": 0.537,
-          "zone": "PREMIUM",
-          "equilibrium": 23.725,
-          "range_low": 16.76,
-          "range_high": 30.69
-        },
-        "volume_profile_30d": {
-          "poc": 25.0309375,
-          "value_area_high": 26.9172916667,
-          "value_area_low": 20.8229166667,
-          "bars_used": 180
-        },
-        "long_invalidation_level": 22.01,
-        "swing_low_ts": 1796731200000,
-        "layer_len": 5
-      },
-      "oi_drawdown_pct": 14.1,
-      "funding_now_pct": 0.005,
-      "status": "RESUMING",
-      "entry_ready": false,
-      "entry_ready_rule": "status RESET_DONE/RESUMING + a hold signal (fresh low sweep or bullish internal CHoCH) + price at/below the impulse equilibrium - still needs gate + Agent Room + visual check"
-    },
     {
       "coin": "kite-2",
       "symbol": "KITE",
       "reasons": [
         "top_7d_mover"
       ],
-      "price": 0.11982,
+      "price": 0.1194,
       "impulse_low": 0.10143,
       "impulse_peak": 0.14777,
       "impulse_gain_pct": 45.7,
       "peak_date": "2026-11-24",
-      "retracement_now": 0.603,
+      "retracement_now": 0.612,
       "retracement_max": 1.296,
       "fib_levels": {
         "0.382": 0.130068,
@@ -179,7 +79,7 @@
         "bullish_hold_signal": false,
         "last_low_sweep": null,
         "premium_discount_impulse": {
-          "position": 0.397,
+          "position": 0.388,
           "zone": "DISCOUNT",
           "equilibrium": 0.1246,
           "range_low": 0.10143,
@@ -195,7 +95,7 @@
         "swing_low_ts": 1796601600000,
         "layer_len": 5
       },
-      "oi_drawdown_pct": 38.5,
+      "oi_drawdown_pct": 38.2,
       "funding_now_pct": 0.005,
       "status": "BROKEN",
       "entry_ready": false,
@@ -204,7 +104,7 @@
   ],
   "n_screened": 29,
   "status_counts": {
-    "RESUMING": 1,
+    "RESUMING": 0,
     "RESET_DONE": 0,
     "ONGOING": 0,
     "BROKEN": 1
@@ -213,13 +113,14 @@
   "errors": [
     "pieverse: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
     "hash-2: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
-    "prometeus: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
     "bittorrent: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
-    "o1-exchange: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
-    "bianrensheng: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
+    "bitway: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
     "rollbit-coin: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
-    "genius-3: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
+    "bianrensheng: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
+    "o1-exchange: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
+    "cap-4: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
     "rain: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
-    "bitcoin-cash-sv: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist."
+    "ozapay: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
+    "genius-3: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist."
   ]
 }
