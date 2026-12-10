@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-10 14:03 UTC
+# Radar digest - 2026-12-10 14:35 UTC
 
 ## Market
-- BTC scenario **C** | price 48049 | wk close 46416 vs 82800 | 50W 73072 (-34.24%) | 29m old
+- BTC scenario **C** | price 48049 | wk close 46416 vs 82800 | 50W 73072 (-34.24%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.99% | ETH/BTC 0.03054 | breadth7d -% | stables 30d -2.88%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.32pt | 7d -2.30pt | n=121
 - Gold: PAXG 1m 5.72% | real10y 2.88 (25bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_DESPITE_REAL_YIELD_UP', 'GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 11
@@ -15,7 +15,6 @@
 ## Pre-pump candidates
 - FET: [B+E] 7d -19.3%
 - NEAR: [A+E] 7d -11.1%
-- HYPE: [A+C] 7d 8.2%
 
 ## ETF pipeline (new this run)
 - zcash: other - Grayscale's Zcash ETF Pulls $221 Million in Net Inflows Since Late August - Cryptonews.net
@@ -23,14 +22,14 @@
 - zcash: other - Grayscale's Zcash ETF Pulls $221 Million in Net Inflows Since Late August - Cryptonews.net
 
 ## Derivatives flags (OKX)
-- BTC: LONG_FLUSH_24H | OI/mc -% | topPos 0.93 | taker 1.01
-- ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.88 | taker 1.00
-- NEAR: LONG_FLUSH_24H | OI/mc 1.10% | topPos 0.97 | taker 1.00
-- AVAX: LONG_FLUSH_24H | OI/mc 0.33% | topPos 0.85 | taker 1.01
-- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.83 | taker 0.95
-- SEI: LONG_FLUSH_24H | OI/mc 0.64% | topPos 0.74 | taker 1.00
-- TAO: LONG_FLUSH_24H | OI/mc 0.63% | topPos 0.89 | taker 0.96
-- ZEC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 1.02 | taker 1.07
+- BTC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.93 | taker 1.01
+- ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.88 | taker 1.00
+- NEAR: LONG_FLUSH_24H | OI/mc 1.10% | topPos 0.96 | taker 0.99
+- AVAX: LONG_FLUSH_24H | OI/mc 0.34% | topPos 0.84 | taker 1.02
+- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.84 | taker 0.95
+- SEI: LONG_FLUSH_24H | OI/mc 0.65% | topPos 0.74 | taker 0.98
+- TAO: LONG_FLUSH_24H | OI/mc 0.63% | topPos 0.88 | taker 0.97
+- ZEC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 1.01 | taker 1.08
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -42,12 +41,12 @@
 - (37 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 6.3% (0.31R) | in profit 2 | older than 7d 2
-- worst: JUP -0.50R, ALGO -0.15R, NIGHT 0.93R | best: ALGO -0.15R, NIGHT 0.93R, SENT 0.95R
+- open 4 | mean 6.4% (0.32R) | in profit 2 | older than 7d 2
+- worst: JUP -0.51R, ALGO -0.06R, SENT 0.92R | best: ALGO -0.06R, SENT 0.92R, NIGHT 0.93R
 
 ## System
-- CoinGecko 3097/10000 used, month-end projection 10018 (100%), throttle level 2 | by script {'scan': 1010, 'check_liquidity': 176, 'breakout_check': 1862, 'counterfactual_check': 49}
+- CoinGecko 3099/10000 used, month-end projection 10025 (100%), throttle level 2 | by script {'scan': 1012, 'check_liquidity': 176, 'breakout_check': 1862, 'counterfactual_check': 49}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=333)
-- radar-flags.json scan age: 2m
+- radar-flags.json scan age: 4m
 - excluded from radar (pegged/tokenized equity): 48
