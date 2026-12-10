@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-10 07:35 UTC
+# Radar digest - 2026-12-10 08:03 UTC
 
 ## Market
-- BTC scenario **C** | price 48537 | wk close 46416 vs 82800 | 50W 73072 (-33.58%) | 1m old
+- BTC scenario **C** | price 48537 | wk close 46416 vs 82800 | 50W 73072 (-33.58%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 53.03% | ETH/BTC 0.03058 | breadth7d -% | stables 30d -2.88%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.20pt | 7d -2.88pt | n=121
 - Gold: PAXG 1m 6.14% | real10y 2.88 (25bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_DESPITE_REAL_YIELD_UP', 'GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 11
@@ -15,8 +15,7 @@
 - ALGO: **RESET_DONE** | +103% impulse, retr 0.69 | OI dd 23% | fund -0.0141 | hold False | inval 0.08810 | OB 0.07487-0.07712
 
 ## Pre-pump candidates
-- FET: [B+E] 7d -24.3%
-- NEAR: [A+E] 7d -7.7%
+- ZRO: [B+C] 7d -24.8%
 
 ## ETF pipeline (new this run)
 - zcash: other - Grayscale Zcash ETF Draws $221 Million, Equal to 1.66% of ZEC Market Cap - TradingView
@@ -43,12 +42,12 @@
 - (36 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 7.0% (0.37R) | in profit 2 | older than 7d 2
-- worst: JUP -0.32R, ALGO -0.17R, SENT 0.94R | best: ALGO -0.17R, SENT 0.94R, NIGHT 1.03R
+- open 4 | mean 7.3% (0.39R) | in profit 2 | older than 7d 2
+- worst: JUP -0.29R, ALGO -0.14R, SENT 0.95R | best: ALGO -0.14R, SENT 0.95R, NIGHT 1.04R
 
 ## System
-- CoinGecko 3015/10000 used, month-end projection 10059 (101%), throttle level 2 | by script {'scan': 984, 'check_liquidity': 172, 'breakout_check': 1810, 'counterfactual_check': 49}
+- CoinGecko 3017/10000 used, month-end projection 10021 (100%), throttle level 2 | by script {'scan': 986, 'check_liquidity': 172, 'breakout_check': 1810, 'counterfactual_check': 49}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=330)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 2m
 - excluded from radar (pegged/tokenized equity): 48
