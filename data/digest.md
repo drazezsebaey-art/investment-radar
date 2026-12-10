@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-10 14:35 UTC
+# Radar digest - 2026-12-10 15:03 UTC
 
 ## Market
 - BTC scenario **C** | price 48049 | wk close 46416 vs 82800 | 50W 73072 (-34.24%) | 1h old
@@ -14,7 +14,7 @@
 
 ## Pre-pump candidates
 - FET: [B+E] 7d -19.3%
-- NEAR: [A+E] 7d -11.1%
+- NEAR: [A+E] 7d -16.7%
 
 ## ETF pipeline (new this run)
 - zcash: other - Grayscale's Zcash ETF Pulls $221 Million in Net Inflows Since Late August - Cryptonews.net
@@ -41,12 +41,12 @@
 - (37 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 6.4% (0.32R) | in profit 2 | older than 7d 2
-- worst: JUP -0.51R, ALGO -0.06R, SENT 0.92R | best: ALGO -0.06R, SENT 0.92R, NIGHT 0.93R
+- open 4 | mean 6.4% (0.31R) | in profit 2 | older than 7d 2
+- worst: JUP -0.54R, ALGO -0.11R, NIGHT 0.90R | best: ALGO -0.11R, NIGHT 0.90R, SENT 1.01R
 
 ## System
-- CoinGecko 3099/10000 used, month-end projection 10025 (100%), throttle level 2 | by script {'scan': 1012, 'check_liquidity': 176, 'breakout_check': 1862, 'counterfactual_check': 49}
+- CoinGecko 3101/10000 used, month-end projection 9988 (100%), throttle level 1 | by script {'scan': 1014, 'check_liquidity': 176, 'breakout_check': 1862, 'counterfactual_check': 49}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=333)
-- radar-flags.json scan age: 4m
+- radar-flags.json scan age: 2m
 - excluded from radar (pegged/tokenized equity): 48
