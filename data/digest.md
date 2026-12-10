@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-10 11:36 UTC
+# Radar digest - 2026-12-10 12:16 UTC
 
 ## Market
-- BTC scenario **C** | price 48159 | wk close 46416 vs 82800 | 50W 73072 (-34.09%) | 1m old
+- BTC scenario **C** | price 48159 | wk close 46416 vs 82800 | 50W 73072 (-34.09%) | 41m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.99% | ETH/BTC 0.03054 | breadth7d -% | stables 30d -2.88%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.32pt | 7d -2.30pt | n=121
 - Gold: PAXG 1m 5.72% | real10y 2.88 (25bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_DESPITE_REAL_YIELD_UP', 'GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 11
@@ -13,8 +13,7 @@
 - VVV: **RESUMING** | +83% impulse, retr 0.35 | OI dd 9% | fund 0.0050 | hold False | inval 22.01000 | OB 22.01000-23.28000
 
 ## Pre-pump candidates
-- FET: [B+E] 7d -22.4%
-- NEAR: [A+E] 7d -10.7%
+- none
 
 ## ETF pipeline (new this run)
 - none
@@ -40,11 +39,11 @@
 
 ## Paper book (open trades, marked to last scan)
 - open 4 | mean 4.5% (0.20R) | in profit 2 | older than 7d 2
-- worst: JUP -0.56R, ALGO -0.16R, SENT 0.71R | best: ALGO -0.16R, SENT 0.71R, NIGHT 0.82R
+- worst: JUP -0.56R, ALGO -0.13R, SENT 0.72R | best: ALGO -0.13R, SENT 0.72R, NIGHT 0.79R
 
 ## System
-- CoinGecko 3034/10000 used, month-end projection 9944 (99%), throttle level 1 | by script {'scan': 1000, 'check_liquidity': 175, 'breakout_check': 1810, 'counterfactual_check': 49}
+- CoinGecko 3089/10000 used, month-end projection 10080 (101%), throttle level 2 | by script {'scan': 1002, 'check_liquidity': 176, 'breakout_check': 1862, 'counterfactual_check': 49}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=332)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 16m
 - excluded from radar (pegged/tokenized equity): 48
