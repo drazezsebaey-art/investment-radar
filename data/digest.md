@@ -1,39 +1,33 @@
-# Radar digest - 2026-12-10 11:03 UTC
+# Radar digest - 2026-12-10 11:36 UTC
 
 ## Market
-- BTC scenario **C** | price 47670 | wk close 46416 vs 82800 | 50W 73072 (-34.76%) | 1h old
-- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 53.03% | ETH/BTC 0.03058 | breadth7d -% | stables 30d -2.88%
-- Alt risk (BTC.D): **NORMAL**  | 3d 0.20pt | 7d -2.88pt | n=121
+- BTC scenario **C** | price 48159 | wk close 46416 vs 82800 | 50W 73072 (-34.09%) | 1m old
+- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.99% | ETH/BTC 0.03054 | breadth7d -% | stables 30d -2.88%
+- Alt risk (BTC.D): **NORMAL**  | 3d 0.32pt | 7d -2.30pt | n=121
 - Gold: PAXG 1m 5.72% | real10y 2.88 (25bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_DESPITE_REAL_YIELD_UP', 'GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 11
 - 10y 1w: -5bp = real 0 + breakeven -5 -> **SMALL_MOVE**
 - 10y 1m: 15bp = real 25 + breakeven -11 -> **MIXED**
 
 ## Coins in correction (entry_ready first)
-- KITE: **BROKEN** | +46% impulse, retr 0.77 | OI dd 43% | fund 0.0050 | hold False | inval 0.09028 | OB 0.09028-0.09272
-- VVV: **ONGOING** | +83% impulse, retr 0.41 | OI dd 13% | fund 0.0087 | hold False | inval 22.01000 | OB 19.10000-20.53000
-- STRK: **RESET_DONE** | +197% impulse, retr 0.67 | OI dd 55% | fund -0.0187 | hold False | inval 0.02761 | OB 0.03144-0.03424
-- ALGO: **RESET_DONE** | +103% impulse, retr 0.68 | OI dd 22% | fund -0.0206 | hold False | inval 0.08810 | OB 0.07487-0.07712
+- KITE: **BROKEN** | +46% impulse, retr 0.75 | OI dd 43% | fund 0.0050 | hold False | inval 0.09028 | OB 0.09028-0.09272
+- VVV: **RESUMING** | +83% impulse, retr 0.35 | OI dd 9% | fund 0.0050 | hold False | inval 22.01000 | OB 22.01000-23.28000
 
 ## Pre-pump candidates
-- none
+- FET: [B+E] 7d -22.4%
+- NEAR: [A+E] 7d -10.7%
 
 ## ETF pipeline (new this run)
-- cap-4 NEW: other - Direxion Semiconductor Bull 3X tokenized ETF (xStock) Price (SOXLx/USD) Today | Live Price
-- cap-4 NEW: other - Live Leverage Shares 2x Short Anthropic Daily ETF (Derivatives) Price Today: ANDD to USD, 
-- cap-4 NEW: other - Live Leverage Shares 2x Long Anthropic Daily ETF (Derivatives) Price Today: ANUU to USD, M
-- cap-4 NEW: other - Live Defiance Daily Target 2X Short AMD ETF (Derivatives) Price Today: DAMD to USD, Market
-- cap-4 NEW: other - Live GraniteShares 2x Short NVDA Daily ETF (Derivatives) Price Today: NVD to USD, Market C
-- cap-4 NEW: other - Grayscale Zcash ETF Draws $221 Million, Equal to 1.66% of ZEC Market Cap - TradingView
+- none
 
 ## Derivatives flags (OKX)
 - BTC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.93 | taker 1.03
-- SOL: LONG_FLUSH_24H | OI/mc -% | topPos 0.84 | taker 0.99
-- NEAR: LONG_FLUSH_24H | OI/mc 1.10% | topPos 0.97 | taker 0.98
-- AVAX: LONG_FLUSH_24H | OI/mc 0.32% | topPos 0.85 | taker 1.00
-- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.83 | taker 0.95
-- SEI: LONG_FLUSH_24H | OI/mc 0.64% | topPos 0.78 | taker 1.00
+- ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.89 | taker 1.02
+- SOL: LONG_FLUSH_24H | OI/mc -% | topPos 0.83 | taker 1.01
+- NEAR: LONG_FLUSH_24H | OI/mc 1.10% | topPos 0.97 | taker 0.99
+- AVAX: LONG_FLUSH_24H | OI/mc 0.32% | topPos 0.86 | taker 0.99
+- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.83 | taker 0.96
+- SEI: LONG_FLUSH_24H | OI/mc 0.64% | topPos 0.79 | taker 1.02
 - TAO: LONG_FLUSH_24H | OI/mc 0.63% | topPos 0.91 | taker 0.96
-- ZEC: LONG_FLUSH_24H | OI/mc -% | topPos 1.02 | taker 1.07
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -45,12 +39,12 @@
 - (37 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 4.3% (0.19R) | in profit 2 | older than 7d 2
-- worst: JUP -0.56R, ALGO -0.17R, SENT 0.71R | best: ALGO -0.17R, SENT 0.71R, NIGHT 0.79R
+- open 4 | mean 4.5% (0.20R) | in profit 2 | older than 7d 2
+- worst: JUP -0.56R, ALGO -0.16R, SENT 0.71R | best: ALGO -0.16R, SENT 0.71R, NIGHT 0.82R
 
 ## System
-- CoinGecko 3031/10000 used, month-end projection 9934 (99%), throttle level 1 | by script {'scan': 998, 'check_liquidity': 174, 'breakout_check': 1810, 'counterfactual_check': 49}
+- CoinGecko 3034/10000 used, month-end projection 9944 (99%), throttle level 1 | by script {'scan': 1000, 'check_liquidity': 175, 'breakout_check': 1810, 'counterfactual_check': 49}
 - Trials guard: OK (0 untracked)
-- Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=331)
-- radar-flags.json scan age: 2m
-- excluded from radar (pegged/tokenized equity): 49
+- Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=332)
+- radar-flags.json scan age: 6m
+- excluded from radar (pegged/tokenized equity): 48
