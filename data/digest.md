@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-10 20:03 UTC
+# Radar digest - 2026-12-10 20:35 UTC
 
 ## Market
-- BTC scenario **C** | price 47441 | wk close 46416 vs 82800 | 50W 73072 (-35.08%) | 28m old
+- BTC scenario **C** | price 47441 | wk close 46416 vs 82800 | 50W 73072 (-35.08%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.58% | ETH/BTC 0.03098 | breadth7d 58% | stables 30d -2.89%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.00pt | 7d -1.61pt | n=121
 - Gold: PAXG 1m 4.84% | real10y 2.88 (25bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_DESPITE_REAL_YIELD_UP', 'GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 11
@@ -19,14 +19,14 @@
 - none
 
 ## Derivatives flags (OKX)
-- BTC: LONG_FLUSH_24H | OI/mc 0.23% | topPos 0.93 | taker 0.99
-- ETH: LONG_FLUSH_24H | OI/mc 0.68% | topPos 0.89 | taker 1.00
-- SOL: LONG_FLUSH_24H | OI/mc 0.53% | topPos 0.83 | taker 0.95
-- NEAR: LONG_FLUSH_24H | OI/mc 1.10% | topPos 0.97 | taker 1.02
-- AVAX: LONG_FLUSH_24H | OI/mc 0.33% | topPos 0.84 | taker 0.98
-- XRP: LONG_FLUSH_24H | OI/mc 0.15% | topPos 0.92 | taker 0.94
-- SUI: LONG_FLUSH_24H | OI/mc 0.75% | topPos 0.86 | taker 0.93
-- SEI: LONG_FLUSH_24H | OI/mc 0.66% | topPos 0.77 | taker 0.99
+- BTC: LONG_FLUSH_24H | OI/mc -% | topPos 0.93 | taker 0.99
+- SOL: LONG_FLUSH_24H | OI/mc -% | topPos 0.83 | taker 0.98
+- AVAX: LONG_FLUSH_24H | OI/mc 0.33% | topPos 0.83 | taker 0.99
+- XRP: LONG_FLUSH_24H | OI/mc 0.15% | topPos 0.92 | taker 0.96
+- SEI: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc -% | topPos 0.77 | taker 0.98
+- TAO: LONG_FLUSH_24H | OI/mc 0.64% | topPos 0.90 | taker 0.95
+- ZEC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.97 | taker 1.09
+- WLD: LONG_FLUSH_24H | OI/mc -% | topPos 0.83 | taker 1.04
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -38,12 +38,12 @@
 - (37 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 6.8% (0.33R) | in profit 3 | older than 7d 2
-- worst: JUP -0.65R, ALGO 0.32R, NIGHT 0.67R | best: ALGO 0.32R, NIGHT 0.67R, SENT 0.97R
+- open 4 | mean 6.5% (0.30R) | in profit 3 | older than 7d 2
+- worst: JUP -0.71R, ALGO 0.25R, NIGHT 0.70R | best: ALGO 0.25R, NIGHT 0.70R, SENT 0.96R
 
 ## System
-- CoinGecko 3185/10000 used, month-end projection 10041 (100%), throttle level 2 | by script {'scan': 1034, 'check_liquidity': 180, 'breakout_check': 1920, 'counterfactual_check': 51}
+- CoinGecko 3187/10000 used, month-end projection 10047 (100%), throttle level 2 | by script {'scan': 1036, 'check_liquidity': 180, 'breakout_check': 1920, 'counterfactual_check': 51}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=334)
-- radar-flags.json scan age: 2m
+- radar-flags.json scan age: 5m
 - excluded from radar (pegged/tokenized equity): 49
