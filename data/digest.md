@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-11 19:36 UTC
+# Radar digest - 2026-12-11 20:03 UTC
 
 ## Market
-- BTC scenario **C** | price 46668 | wk close 46416 vs 82800 | 50W 73072 (-36.13%) | 1m old
+- BTC scenario **C** | price 46668 | wk close 46416 vs 82800 | 50W 73072 (-36.13%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.58% | ETH/BTC 0.03088 | breadth7d -% | stables 30d -2.66%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.32pt | 7d -0.32pt | n=121
 - Gold: PAXG 1m 3.84% | real10y 2.81 (15bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_DESPITE_REAL_YIELD_UP', 'GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 11
@@ -17,11 +17,11 @@
 - COMP: [C+E] 7d -33.7%
 - ZEC: [A+E] 7d -22.6%
 - FET: [C+E] 7d -21.3%
-- NEAR: [A+E] 7d -19.4%
+- NEAR: [A+E] 7d -19.3%
 - VIRTUAL: [C+E] 7d -13.4%
-- CRV: [C+E] 7d -12.5%
 - UB: [C+E] 7d -9.3%
 - BCH: [A+C] 7d -3.1%
+- THETA: [C+E] 7d -2.8%
 
 ## ETF pipeline (new this run)
 - none
@@ -46,12 +46,12 @@
 - (28 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 9.0% (0.49R) | in profit 3 | older than 7d 2
-- worst: AERO -0.14R, NIGHT 0.25R, ALGO 0.50R | best: NIGHT 0.25R, ALGO 0.50R, SENT 1.37R
+- open 4 | mean 9.1% (0.50R) | in profit 3 | older than 7d 2
+- worst: AERO -0.17R, NIGHT 0.31R, ALGO 0.49R | best: NIGHT 0.31R, ALGO 0.49R, SENT 1.36R
 
 ## System
-- CoinGecko 3525/10000 used, month-end projection 10126 (101%), throttle level 2 | by script {'scan': 1144, 'check_liquidity': 194, 'breakout_check': 2135, 'counterfactual_check': 52}
+- CoinGecko 3527/10000 used, month-end projection 10093 (101%), throttle level 2 | by script {'scan': 1146, 'check_liquidity': 194, 'breakout_check': 2135, 'counterfactual_check': 52}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 NOT_SUPPORTED (n=340)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 2m
 - excluded from radar (pegged/tokenized equity): 50
