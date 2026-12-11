@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-11 17:36 UTC
+# Radar digest - 2026-12-11 18:16 UTC
 
 ## Market
-- BTC scenario **C** | price 46816 | wk close 46416 vs 82800 | 50W 73072 (-35.93%) | 1m old
+- BTC scenario **C** | price 46816 | wk close 46416 vs 82800 | 50W 73072 (-35.93%) | 41m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.27% | ETH/BTC 0.03088 | breadth7d 75% | stables 30d -2.65%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.43pt | 7d -1.24pt | n=121
 - Gold: PAXG 1m 3.84% | real10y 2.81 (15bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_DESPITE_REAL_YIELD_UP', 'GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 11
@@ -12,14 +12,14 @@
 - PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.53 | OI dd 2% | fund 0.0050 | hold False | inval 0.59790 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- COMP: [C+E] 7d -34.3%
-- FET: [C+E] 7d -25.0%
-- NEAR: [A+E] 7d -21.8%
-- VIRTUAL: [C+E] 7d -15.1%
-- UB: [C+E] 7d -10.4%
-- BCH: [A+C] 7d -5.7%
-- THETA: [C+E] 7d -4.9%
-- DCR: [C+E] 7d -4.3%
+- COMP: [C+E] 7d -34.2%
+- FET: [C+E] 7d -22.9%
+- NEAR: [A+E] 7d -20.7%
+- VIRTUAL: [C+E] 7d -14.9%
+- CRV: [C+E] 7d -13.1%
+- UB: [C+E] 7d -9.1%
+- PEARL: [C+E] 7d -4.7%
+- THETA: [C+E] 7d -4.2%
 
 ## ETF pipeline (new this run)
 - solana NEW: other - Solana Slips Under $60 as $6.8M ETF Inflow Fails to Halt Slide - BigGo Finance
@@ -44,12 +44,12 @@
 - (28 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 13.3% (0.75R) | in profit 3 | older than 7d 2
-- worst: NIGHT 0.27R, ALGO 0.48R, SENT 1.49R | best: NIGHT 0.27R, ALGO 0.48R, SENT 1.49R
+- open 4 | mean 11.4% (0.64R) | in profit 3 | older than 7d 2
+- worst: AERO 0.00R, NIGHT 0.31R, ALGO 0.63R | best: NIGHT 0.31R, ALGO 0.63R, SENT 1.64R
 
 ## System
-- CoinGecko 3462/10000 used, month-end projection 10022 (100%), throttle level 2 | by script {'scan': 1128, 'check_liquidity': 193, 'breakout_check': 2089, 'counterfactual_check': 52}
+- CoinGecko 3511/10000 used, month-end projection 10125 (101%), throttle level 2 | by script {'scan': 1130, 'check_liquidity': 194, 'breakout_check': 2135, 'counterfactual_check': 52}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 NOT_SUPPORTED (n=339)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 16m
 - excluded from radar (pegged/tokenized equity): 50
