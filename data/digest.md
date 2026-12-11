@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-11 15:36 UTC
+# Radar digest - 2026-12-11 16:03 UTC
 
 ## Market
-- BTC scenario **C** | price 46374 | wk close 46416 vs 82800 | 50W 73072 (-36.54%) | 1m old
+- BTC scenario **C** | price 46374 | wk close 46416 vs 82800 | 50W 73072 (-36.54%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.27% | ETH/BTC 0.03088 | breadth7d 75% | stables 30d -2.65%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.43pt | 7d -1.24pt | n=121
 - Gold: PAXG 1m 4.42% | real10y 2.81 (15bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_DESPITE_REAL_YIELD_UP', 'GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 11
@@ -14,12 +14,12 @@
 ## Pre-pump candidates
 - COMP: [C+E] 7d -36.9%
 - FET: [C+E] 7d -27.6%
-- NEAR: [A+E] 7d -24.1%
+- NEAR: [A+E] 7d -22.2%
 - UB: [C+E] 7d -11.9%
 - THETA: [C+E] 7d -7.5%
-- CAKE: [C+E] 7d -6.9%
 - TRX: [A+C] 7d -5.8%
 - DCR: [C+E] 7d -5.2%
+- PEARL: [C+E] 7d -4.5%
 
 ## ETF pipeline (new this run)
 - cap-4 NEW: other - Binance Will Support the Cash Dividend Distribution of Meta Platforms, Inc. (META), iShare
@@ -45,12 +45,12 @@
 - (28 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 13.0% (0.74R) | in profit 3 | older than 7d 2
-- worst: NIGHT 0.34R, ALGO 0.51R, SENT 1.36R | best: NIGHT 0.34R, ALGO 0.51R, SENT 1.36R
+- open 3 | mean 13.4% (0.76R) | in profit 3 | older than 7d 2
+- worst: NIGHT 0.33R, ALGO 0.58R, SENT 1.37R | best: NIGHT 0.33R, ALGO 0.58R, SENT 1.37R
 
 ## System
-- CoinGecko 3454/10000 used, month-end projection 10078 (101%), throttle level 2 | by script {'scan': 1120, 'check_liquidity': 193, 'breakout_check': 2089, 'counterfactual_check': 52}
+- CoinGecko 3456/10000 used, month-end projection 10044 (100%), throttle level 2 | by script {'scan': 1122, 'check_liquidity': 193, 'breakout_check': 2089, 'counterfactual_check': 52}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 NOT_SUPPORTED (n=339)
-- radar-flags.json scan age: 6m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 3m
+- excluded from radar (pegged/tokenized equity): 51
