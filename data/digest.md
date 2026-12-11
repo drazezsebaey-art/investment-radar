@@ -1,38 +1,40 @@
-# Radar digest - 2026-12-11 19:03 UTC
+# Radar digest - 2026-12-11 19:36 UTC
 
 ## Market
-- BTC scenario **C** | price 46816 | wk close 46416 vs 82800 | 50W 73072 (-35.93%) | 1h old
-- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.27% | ETH/BTC 0.03088 | breadth7d 75% | stables 30d -2.65%
-- Alt risk (BTC.D): **NORMAL**  | 3d -0.43pt | 7d -1.24pt | n=121
+- BTC scenario **C** | price 46668 | wk close 46416 vs 82800 | 50W 73072 (-36.13%) | 1m old
+- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.58% | ETH/BTC 0.03088 | breadth7d -% | stables 30d -2.66%
+- Alt risk (BTC.D): **NORMAL**  | 3d -0.32pt | 7d -0.32pt | n=121
 - Gold: PAXG 1m 3.84% | real10y 2.81 (15bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_DESPITE_REAL_YIELD_UP', 'GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 11
 - 10y 1w: -15bp = real -10 + breakeven 0 -> **REAL_YIELD_DRIVEN**
 - 10y 1m: 4bp = real 15 + breakeven -7 -> **SMALL_MOVE**
 
 ## Coins in correction (entry_ready first)
-- PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.53 | OI dd 2% | fund 0.0050 | hold False | inval 0.59790 | OB 0.51000-0.54800
+- STRK: **RESET_DONE** ENTRY_READY | +197% impulse, retr 0.67 | OI dd 52% | fund -0.0354 | hold True | inval 0.03965 | OB 0.03144-0.03424
+- PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.55 | OI dd 6% | fund 0.0050 | hold False | inval 0.59790 | OB 0.51000-0.54800
+- SENT: **RESET_DONE** | +81% impulse, retr 0.20 | OI dd 44% | fund -0.0020 | hold False | inval 0.02262 | OB 0.02262-0.02378
 
 ## Pre-pump candidates
-- COMP: [C+E] 7d -34.2%
-- FET: [C+E] 7d -22.9%
+- COMP: [C+E] 7d -33.7%
+- ZEC: [A+E] 7d -22.6%
+- FET: [C+E] 7d -21.3%
 - NEAR: [A+E] 7d -19.4%
-- VIRTUAL: [C+E] 7d -14.9%
-- CRV: [C+E] 7d -13.1%
-- UB: [C+E] 7d -9.1%
-- PEARL: [C+E] 7d -4.7%
-- THETA: [C+E] 7d -4.2%
+- VIRTUAL: [C+E] 7d -13.4%
+- CRV: [C+E] 7d -12.5%
+- UB: [C+E] 7d -9.3%
+- BCH: [A+C] 7d -3.1%
 
 ## ETF pipeline (new this run)
-- solana NEW: other - Solana Slips Under $60 as $6.8M ETF Inflow Fails to Halt Slide - BigGo Finance
+- none
 
 ## Derivatives flags (OKX)
-- SOL: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.81 | taker 0.92
+- BTC: LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 1.00
 - NEAR: LONG_FLUSH_24H | OI/mc 1.10% | topPos 0.97 | taker 0.93
-- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.88 | taker 1.03
-- XRP: LONG_FLUSH_24H | OI/mc 0.15% | topPos 0.92 | taker 0.94
+- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.87 | taker 1.03
+- XRP: LONG_FLUSH_24H | OI/mc 0.15% | topPos 0.92 | taker 0.95
 - SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.82 | taker 0.93
-- SEI: LONG_FLUSH_24H | OI/mc -% | topPos 0.74 | taker 0.91
-- TAO: LONG_FLUSH_24H | OI/mc 0.65% | topPos 0.90 | taker 0.98
-- WLD: LONG_FLUSH_24H | OI/mc 1.91% | topPos 0.82 | taker 0.85
+- SEI: LONG_FLUSH_24H | OI/mc -% | topPos 0.74 | taker 0.92
+- TAO: LONG_FLUSH_24H | OI/mc 0.65% | topPos 0.89 | taker 0.98
+- WLD: LONG_FLUSH_24H | OI/mc 1.90% | topPos 0.83 | taker 0.87
 
 ## Revenue / buyback flags
 - ethereum: REVENUE_ACCELERATING
@@ -44,12 +46,12 @@
 - (28 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 9.4% (0.52R) | in profit 3 | older than 7d 2
-- worst: AERO -0.09R, NIGHT 0.26R, ALGO 0.44R | best: NIGHT 0.26R, ALGO 0.44R, SENT 1.48R
+- open 4 | mean 9.0% (0.49R) | in profit 3 | older than 7d 2
+- worst: AERO -0.14R, NIGHT 0.25R, ALGO 0.50R | best: NIGHT 0.25R, ALGO 0.50R, SENT 1.37R
 
 ## System
-- CoinGecko 3523/10000 used, month-end projection 10120 (101%), throttle level 2 | by script {'scan': 1142, 'check_liquidity': 194, 'breakout_check': 2135, 'counterfactual_check': 52}
+- CoinGecko 3525/10000 used, month-end projection 10126 (101%), throttle level 2 | by script {'scan': 1144, 'check_liquidity': 194, 'breakout_check': 2135, 'counterfactual_check': 52}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 NOT_SUPPORTED (n=340)
-- radar-flags.json scan age: 3m
+- radar-flags.json scan age: 6m
 - excluded from radar (pegged/tokenized equity): 50
