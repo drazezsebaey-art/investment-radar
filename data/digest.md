@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-11 12:35 UTC
+# Radar digest - 2026-12-11 13:03 UTC
 
 ## Market
 - BTC scenario **C** | price 46951 | wk close 46416 vs 82800 | 50W 73072 (-35.75%) | 1h old
@@ -13,10 +13,7 @@
 - SENT: **RESUMING** | +81% impulse, retr 0.25 | OI dd 46% | fund -0.0106 | hold False | inval 0.02262 | OB 0.01919-0.01960
 
 ## Pre-pump candidates
-- FET: [C+E] 7d -26.1%
-- NEAR: [A+E] 7d -19.9%
-- THETA: [C+E] 7d -4.8%
-- PEARL: [C+E] 7d -3.8%
+- COMP: [C+E] 7d -36.9%
 
 ## ETF pipeline (new this run)
 - cap-4 NEW: other - Binance Will Support the Cash Dividend Distribution of Meta Platforms, Inc. (META), iShare
@@ -42,12 +39,12 @@
 - (28 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 3 | mean 10.2% (0.58R) | in profit 3 | older than 7d 2
-- worst: ALGO 0.21R, NIGHT 0.46R, SENT 1.06R | best: ALGO 0.21R, NIGHT 0.46R, SENT 1.06R
+- open 3 | mean 10.9% (0.61R) | in profit 3 | older than 7d 2
+- worst: ALGO 0.29R, NIGHT 0.42R, SENT 1.13R | best: ALGO 0.29R, NIGHT 0.42R, SENT 1.13R
 
 ## System
-- CoinGecko 3440/10000 used, month-end projection 10156 (102%), throttle level 2 | by script {'scan': 1108, 'check_liquidity': 191, 'breakout_check': 2089, 'counterfactual_check': 52}
+- CoinGecko 3442/10000 used, month-end projection 10122 (101%), throttle level 2 | by script {'scan': 1110, 'check_liquidity': 191, 'breakout_check': 2089, 'counterfactual_check': 52}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 NOT_SUPPORTED (n=339)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 2m
 - excluded from radar (pegged/tokenized equity): 49
