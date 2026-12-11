@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-11 03:36 UTC
+# Radar digest - 2026-12-11 04:03 UTC
 
 ## Market
-- BTC scenario **C** | price 46753 | wk close 46416 vs 82800 | 50W 73072 (-36.02%) | 1m old
+- BTC scenario **C** | price 46753 | wk close 46416 vs 82800 | 50W 73072 (-36.02%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.36% | ETH/BTC 0.03109 | breadth7d 56% | stables 30d -2.66%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.28pt | 7d -1.31pt | n=121
 - Gold: PAXG 1m 3.38% | real10y 2.81 (15bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_DESPITE_REAL_YIELD_UP', 'GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 11
@@ -12,7 +12,7 @@
 - KITE: **BROKEN** | +46% impulse, retr 0.69 | OI dd 41% | fund 0.0050 | hold False | inval 0.09028 | OB 0.09028-0.09272
 
 ## Pre-pump candidates
-- NEAR: [A+E] 7d -25.2%
+- NEAR: [A+E] 7d -23.0%
 
 ## ETF pipeline (new this run)
 - solana NEW: other - Solana Staking ETF Feels a $2.5 Million Investor Pullback - TipRanks
@@ -41,12 +41,12 @@
 - (37 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 4.0% (0.13R) | in profit 3 | older than 7d 2
-- worst: JUP -0.96R, ALGO 0.25R, NIGHT 0.43R | best: ALGO 0.25R, NIGHT 0.43R, SENT 0.82R
+- open 4 | mean 4.7% (0.18R) | in profit 3 | older than 7d 2
+- worst: JUP -0.94R, ALGO 0.34R, NIGHT 0.45R | best: ALGO 0.34R, NIGHT 0.45R, SENT 0.86R
 
 ## System
-- CoinGecko 3281/10000 used, month-end projection 10046 (100%), throttle level 2 | by script {'scan': 1072, 'check_liquidity': 184, 'breakout_check': 1973, 'counterfactual_check': 52}
+- CoinGecko 3284/10000 used, month-end projection 10014 (100%), throttle level 2 | by script {'scan': 1074, 'check_liquidity': 185, 'breakout_check': 1973, 'counterfactual_check': 52}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=336)
-- radar-flags.json scan age: 6m
-- excluded from radar (pegged/tokenized equity): 49
+- radar-flags.json scan age: 2m
+- excluded from radar (pegged/tokenized equity): 50
