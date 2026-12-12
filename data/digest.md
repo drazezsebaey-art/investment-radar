@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-12 16:35 UTC
+# Radar digest - 2026-12-12 17:03 UTC
 
 ## Market
 - BTC scenario **C** | price 48136 | wk close 46416 vs 82800 | 50W 73072 (-34.13%) | 1h old
@@ -12,10 +12,8 @@
 - none
 
 ## Pre-pump candidates
-- ZEC: [A+E] 7d -7.5%
-- NEAR: [A+E] 7d -4.7%
-- LINK: [A+B] 7d 1.7%
-- TAO: [B+E] 7d 4.6%
+- ZEC: [A+E] 7d -5.3%
+- LINK: [A+B] 7d 3.6%
 
 ## ETF pipeline (new this run)
 - trust-wallet-token NEW: other - USDD Joins Trust Wallet-Led Post-Quantum Security Declaration With Major Crypto Firms - Wi
@@ -38,12 +36,12 @@
 - (13 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 7.3% (0.39R) | in profit 4 | older than 7d 3
-- worst: THETA -0.18R, NIGHT 0.14R, AERO 0.18R | best: AERO 0.18R, ALGO 0.20R, SENT 1.59R
+- open 5 | mean 7.2% (0.37R) | in profit 4 | older than 7d 3
+- worst: THETA -0.20R, NIGHT 0.12R, AERO 0.12R | best: AERO 0.12R, ALGO 0.21R, SENT 1.62R
 
 ## System
-- CoinGecko 3777/10000 used, month-end projection 10036 (100%), throttle level 2 | by script {'scan': 1236, 'check_liquidity': 199, 'breakout_check': 2289, 'counterfactual_check': 53}
+- CoinGecko 3780/10000 used, month-end projection 10008 (100%), throttle level 2 | by script {'scan': 1238, 'check_liquidity': 200, 'breakout_check': 2289, 'counterfactual_check': 53}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=342)
-- radar-flags.json scan age: 5m
-- excluded from radar (pegged/tokenized equity): 49
+- radar-flags.json scan age: 3m
+- excluded from radar (pegged/tokenized equity): 48
