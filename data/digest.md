@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-12 03:36 UTC
+# Radar digest - 2026-12-12 04:03 UTC
 
 ## Market
-- BTC scenario **C** | price 47461 | wk close 46416 vs 82800 | 50W 73072 (-35.05%) | 1m old
+- BTC scenario **C** | price 47461 | wk close 46416 vs 82800 | 50W 73072 (-35.05%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.78% | ETH/BTC 0.03071 | breadth7d -% | stables 30d -2.41%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.08pt | 7d 0.88pt | n=121
 - Gold: PAXG 1m 4.24% | real10y 2.80 (2bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 11
@@ -13,9 +13,8 @@
 - SENT: **RESET_DONE** | +81% impulse, retr 0.20 | OI dd 46% | fund 0.0050 | hold False | inval 0.02262 | OB 0.02262-0.02378
 
 ## Pre-pump candidates
-- XPL: [B+C] 7d -1.9%
-- UB: [C+E] 7d 4.1%
-- COMP: [B+C] 7d 12.9%
+- COMP: [B+C+E] 7d 3.4%
+- XPL: [B+C] 7d -7.2%
 
 ## ETF pipeline (new this run)
 - ondo-finance: other - How to buy Global X US Infrastructure Development Tokenized ETF (Ondo) (PAVEon) in Vanuatu
@@ -40,12 +39,12 @@
 - (28 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 8.0% (0.43R) | in profit 3 | older than 7d 3
-- worst: AERO -0.13R, NIGHT 0.12R, ALGO 0.38R | best: NIGHT 0.12R, ALGO 0.38R, SENT 1.36R
+- open 4 | mean 8.2% (0.45R) | in profit 3 | older than 7d 3
+- worst: AERO -0.06R, NIGHT 0.12R, ALGO 0.38R | best: NIGHT 0.12R, ALGO 0.38R, SENT 1.37R
 
 ## System
-- CoinGecko 3618/10000 used, month-end projection 10082 (101%), throttle level 2 | by script {'scan': 1176, 'check_liquidity': 195, 'breakout_check': 2194, 'counterfactual_check': 53}
+- CoinGecko 3620/10000 used, month-end projection 10050 (100%), throttle level 2 | by script {'scan': 1178, 'check_liquidity': 195, 'breakout_check': 2194, 'counterfactual_check': 53}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=341)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 48
