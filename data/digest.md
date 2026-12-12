@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-11 23:36 UTC
+# Radar digest - 2026-12-12 00:16 UTC
 
 ## Market
-- BTC scenario **C** | price 46923 | wk close 46416 vs 82800 | 50W 73072 (-35.79%) | 1m old
+- BTC scenario **C** | price 46923 | wk close 46416 vs 82800 | 50W 73072 (-35.79%) | 42m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.60% | ETH/BTC 0.03084 | breadth7d -% | stables 30d -2.66%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.26pt | 7d 0.46pt | n=121
 - Gold: PAXG 1m 4.24% | real10y 2.80 (2bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 11
@@ -12,14 +12,14 @@
 - PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.51 | OI dd 5% | fund 0.0050 | hold False | inval 0.59790 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- COMP: [B+E] 7d -28.8%
+- COMP: [B+C+E] 7d -28.8%
 - FET: [C+E] 7d -19.7%
-- NEAR: [A+E] 7d -19.4%
 - UB: [C+E] 7d -6.6%
 - CAKE: [C+E] 7d -0.1%
 - BCH: [A+C] 7d 0.0%
 - THETA: [C+E] 7d 0.1%
 - DCR: [C+E] 7d 0.8%
+- Q: [C+E] 7d 9.3%
 
 ## ETF pipeline (new this run)
 - none
@@ -44,12 +44,12 @@
 - (28 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 9.3% (0.51R) | in profit 3 | older than 7d 2
-- worst: AERO -0.11R, NIGHT 0.21R, ALGO 0.49R | best: NIGHT 0.21R, ALGO 0.49R, SENT 1.45R
+- open 4 | mean 9.7% (0.53R) | in profit 3 | older than 7d 3
+- worst: AERO -0.13R, NIGHT 0.22R, ALGO 0.54R | best: NIGHT 0.22R, ALGO 0.54R, SENT 1.50R
 
 ## System
-- CoinGecko 3541/10000 used, month-end projection 10017 (100%), throttle level 2 | by script {'scan': 1160, 'check_liquidity': 194, 'breakout_check': 2135, 'counterfactual_check': 52}
+- CoinGecko 3604/10000 used, month-end projection 10157 (102%), throttle level 2 | by script {'scan': 1162, 'check_liquidity': 195, 'breakout_check': 2194, 'counterfactual_check': 53}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 NOT_SUPPORTED (n=340)
-- radar-flags.json scan age: 5m
-- excluded from radar (pegged/tokenized equity): 49
+- radar-flags.json scan age: 16m
+- excluded from radar (pegged/tokenized equity): 48
