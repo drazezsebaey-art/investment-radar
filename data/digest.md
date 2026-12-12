@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-12 11:36 UTC
+# Radar digest - 2026-12-12 12:16 UTC
 
 ## Market
-- BTC scenario **C** | price 47739 | wk close 46416 vs 82800 | 50W 73072 (-34.67%) | 1m old
+- BTC scenario **C** | price 47739 | wk close 46416 vs 82800 | 50W 73072 (-34.67%) | 41m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.89% | ETH/BTC 0.03067 | breadth7d -% | stables 30d -2.41%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.46pt | 7d 1.29pt | n=121
 - Gold: PAXG 1m 4.16% | real10y 2.80 (2bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 11
@@ -12,7 +12,8 @@
 - PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.58 | OI dd 14% | fund 0.0050 | hold False | inval 0.59790 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- none
+- ZEC: [A+E] 7d -7.5%
+- NEAR: [A+E] 7d -6.5%
 
 ## ETF pipeline (new this run)
 - cap-4 NEW: other - Tokenized ETF Market-Cap Growth Reaches $724.6M Across Three Hubs - www.tokenpost.com
@@ -36,12 +37,12 @@
 - (13 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 6.0% (0.27R) | in profit 4 | older than 7d 3
-- worst: THETA -0.45R, AERO 0.07R, NIGHT 0.10R | best: NIGHT 0.10R, ALGO 0.33R, SENT 1.30R
+- open 5 | mean 5.8% (0.26R) | in profit 4 | older than 7d 3
+- worst: THETA -0.41R, AERO 0.01R, NIGHT 0.12R | best: NIGHT 0.12R, ALGO 0.30R, SENT 1.26R
 
 ## System
-- CoinGecko 3699/10000 used, month-end projection 10007 (100%), throttle level 2 | by script {'scan': 1208, 'check_liquidity': 196, 'breakout_check': 2242, 'counterfactual_check': 53}
+- CoinGecko 3751/10000 used, month-end projection 10111 (101%), throttle level 2 | by script {'scan': 1210, 'check_liquidity': 199, 'breakout_check': 2289, 'counterfactual_check': 53}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=341)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 16m
 - excluded from radar (pegged/tokenized equity): 49
