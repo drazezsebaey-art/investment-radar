@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-12 04:35 UTC
+# Radar digest - 2026-12-12 05:03 UTC
 
 ## Market
-- BTC scenario **C** | price 47461 | wk close 46416 vs 82800 | 50W 73072 (-35.05%) | 60m old
+- BTC scenario **C** | price 47461 | wk close 46416 vs 82800 | 50W 73072 (-35.05%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.78% | ETH/BTC 0.03071 | breadth7d -% | stables 30d -2.41%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.08pt | 7d 0.88pt | n=121
 - Gold: PAXG 1m 4.28% | real10y 2.80 (2bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 11
@@ -13,7 +13,7 @@
 - SENT: **RESET_DONE** | +81% impulse, retr 0.20 | OI dd 46% | fund 0.0050 | hold False | inval 0.02262 | OB 0.02262-0.02378
 
 ## Pre-pump candidates
-- COMP: [C+E] 7d 3.4%
+- AVAX: [C+D] 7d 11.1%
 
 ## ETF pipeline (new this run)
 - ondo-finance: other - How to buy Global X US Infrastructure Development Tokenized ETF (Ondo) (PAVEon) in Vanuatu
@@ -38,12 +38,12 @@
 - (28 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 8.9% (0.49R) | in profit 3 | older than 7d 3
-- worst: AERO -0.08R, NIGHT 0.11R, ALGO 0.41R | best: NIGHT 0.11R, ALGO 0.41R, SENT 1.50R
+- open 4 | mean 8.9% (0.48R) | in profit 3 | older than 7d 3
+- worst: AERO -0.11R, NIGHT 0.19R, ALGO 0.39R | best: NIGHT 0.19R, ALGO 0.39R, SENT 1.47R
 
 ## System
-- CoinGecko 3622/10000 used, month-end projection 10055 (101%), throttle level 2 | by script {'scan': 1180, 'check_liquidity': 195, 'breakout_check': 2194, 'counterfactual_check': 53}
+- CoinGecko 3624/10000 used, month-end projection 10023 (100%), throttle level 2 | by script {'scan': 1182, 'check_liquidity': 195, 'breakout_check': 2194, 'counterfactual_check': 53}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=341)
-- radar-flags.json scan age: 4m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 48
