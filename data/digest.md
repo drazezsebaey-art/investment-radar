@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-12 14:35 UTC
+# Radar digest - 2026-12-12 15:03 UTC
 
 ## Market
 - BTC scenario **C** | price 47851 | wk close 46416 vs 82800 | 50W 73072 (-34.52%) | 1h old
@@ -12,11 +12,8 @@
 - SENT: **RESET_DONE** | +81% impulse, retr 0.20 | OI dd 49% | fund -0.0047 | hold False | inval 0.02262 | OB 0.02262-0.02378
 
 ## Pre-pump candidates
-- ZEC: [A+E] 7d -2.1%
-- NEAR: [A+E] 7d -1.5%
-- LINK: [A+B] 7d 2.5%
-- ONDO: [A+B] 7d 3.2%
-- TAO: [B+E] 7d 7.0%
+- LINK: [A+B] 7d 1.0%
+- ONDO: [A+B] 7d 1.4%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP News Today: BlackRock Names XRPL as 3x ETF Date Moves to 2027 - CoinGabbar
@@ -40,12 +37,12 @@
 - (13 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 5.8% (0.28R) | in profit 4 | older than 7d 3
-- worst: THETA -0.28R, NIGHT 0.05R, AERO 0.07R | best: AERO 0.07R, ALGO 0.20R, SENT 1.36R
+- open 5 | mean 5.9% (0.28R) | in profit 4 | older than 7d 3
+- worst: THETA -0.32R, AERO 0.02R, NIGHT 0.08R | best: NIGHT 0.08R, ALGO 0.21R, SENT 1.40R
 
 ## System
-- CoinGecko 3761/10000 used, month-end projection 10065 (101%), throttle level 2 | by script {'scan': 1220, 'check_liquidity': 199, 'breakout_check': 2289, 'counterfactual_check': 53}
+- CoinGecko 3771/10000 used, month-end projection 10056 (101%), throttle level 2 | by script {'scan': 1230, 'check_liquidity': 199, 'breakout_check': 2289, 'counterfactual_check': 53}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=342)
-- radar-flags.json scan age: 5m
-- excluded from radar (pegged/tokenized equity): 48
+- radar-flags.json scan age: 3m
+- excluded from radar (pegged/tokenized equity): 47
