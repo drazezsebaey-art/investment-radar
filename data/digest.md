@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-12 09:36 UTC
+# Radar digest - 2026-12-12 10:03 UTC
 
 ## Market
-- BTC scenario **C** | price 47679 | wk close 46416 vs 82800 | 50W 73072 (-34.75%) | 1m old
+- BTC scenario **C** | price 47679 | wk close 46416 vs 82800 | 50W 73072 (-34.75%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.80% | ETH/BTC 0.03074 | breadth7d -% | stables 30d -2.41%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.40pt | 7d 0.80pt | n=121
 - Gold: PAXG 1m 4.28% | real10y 2.80 (2bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 11
@@ -12,8 +12,10 @@
 - none
 
 ## Pre-pump candidates
-- ZEC: [A+E] 7d -11.4%
-- ALGO: [B+C] 7d -8.4%
+- NEAR: [A+E] 7d -10.3%
+- ZEC: [A+E] 7d -9.9%
+- ALGO: [B+C] 7d -5.4%
+- TAO: [B+E] 7d -1.4%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP ETF Price Forecast — NYSEARCA:XRP ($8.79) $10.38 Upside Target as XRP Holds $0.78 and 
@@ -42,12 +44,12 @@
 - (13 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 6.6% (0.31R) | in profit 3 | older than 7d 3
-- worst: THETA -0.28R, AERO -0.11R, NIGHT 0.12R | best: NIGHT 0.12R, ALGO 0.31R, SENT 1.51R
+- open 5 | mean 6.5% (0.31R) | in profit 3 | older than 7d 3
+- worst: THETA -0.25R, AERO -0.12R, NIGHT 0.09R | best: NIGHT 0.09R, ALGO 0.32R, SENT 1.52R
 
 ## System
-- CoinGecko 3691/10000 used, month-end projection 10059 (101%), throttle level 2 | by script {'scan': 1200, 'check_liquidity': 196, 'breakout_check': 2242, 'counterfactual_check': 53}
+- CoinGecko 3693/10000 used, month-end projection 10028 (100%), throttle level 2 | by script {'scan': 1202, 'check_liquidity': 196, 'breakout_check': 2242, 'counterfactual_check': 53}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=341)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 2m
 - excluded from radar (pegged/tokenized equity): 48
