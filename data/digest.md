@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-12 17:36 UTC
+# Radar digest - 2026-12-12 18:16 UTC
 
 ## Market
-- BTC scenario **C** | price 47952 | wk close 46416 vs 82800 | 50W 73072 (-34.38%) | 1m old
+- BTC scenario **C** | price 47952 | wk close 46416 vs 82800 | 50W 73072 (-34.38%) | 41m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 53.03% | ETH/BTC 0.03060 | breadth7d 16% | stables 30d -2.41%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.77pt | 7d 1.35pt | n=121
 - Gold: PAXG 1m 1.33% | real10y 2.80 (2bp 1m) | USD 1m 2.63% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 11
@@ -12,8 +12,7 @@
 - none
 
 ## Pre-pump candidates
-- ZEC: [A+E] 7d -5.3%
-- NEAR: [A+E] 7d -0.9%
+- ZEC: [A+E] 7d -9.4%
 
 ## ETF pipeline (new this run)
 - near: delay_or_rejection - Bitwise NEAR ETF - USD - Chart Delayed Quote | ETF | NRR | US0919521015 - www.marketscreen
@@ -36,12 +35,12 @@
 - (13 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 7.4% (0.40R) | in profit 4 | older than 7d 3
-- worst: THETA -0.06R, AERO 0.10R, NIGHT 0.12R | best: NIGHT 0.12R, ALGO 0.13R, SENT 1.73R
+- open 5 | mean 7.7% (0.43R) | in profit 4 | older than 7d 3
+- worst: THETA -0.04R, NIGHT 0.11R, AERO 0.15R | best: AERO 0.15R, ALGO 0.15R, SENT 1.77R
 
 ## System
-- CoinGecko 3782/10000 used, month-end projection 10014 (100%), throttle level 2 | by script {'scan': 1240, 'check_liquidity': 200, 'breakout_check': 2289, 'counterfactual_check': 53}
+- CoinGecko 3838/10000 used, month-end projection 10126 (101%), throttle level 2 | by script {'scan': 1242, 'check_liquidity': 201, 'breakout_check': 2342, 'counterfactual_check': 53}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=342)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 16m
 - excluded from radar (pegged/tokenized equity): 48

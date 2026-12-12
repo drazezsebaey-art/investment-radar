@@ -1,12 +1,42 @@
 {
-  "checked_at": "2026-12-12T17:32:30.398056+00:00",
+  "checked_at": "2026-12-12T18:15:46.780655+00:00",
   "n_errors": 0,
-  "n_warnings": 1,
+  "n_warnings": 6,
   "findings": [
     {
       "severity": "warning",
+      "category": "priority_review_pipeline",
+      "message": "KAIA: has a confidence_score but OI/funding data was never fetched for it",
+      "symbol": "KAIA"
+    },
+    {
+      "severity": "warning",
+      "category": "priority_review_pipeline",
+      "message": "CAKE: has a confidence_score but OI/funding data was never fetched for it",
+      "symbol": "CAKE"
+    },
+    {
+      "severity": "warning",
+      "category": "priority_review_pipeline",
+      "message": "SUN: has a confidence_score but OI/funding data was never fetched for it",
+      "symbol": "SUN"
+    },
+    {
+      "severity": "warning",
+      "category": "priority_review_pipeline",
+      "message": "NVDAB: has a confidence_score but OI/funding data was never fetched for it",
+      "symbol": "NVDAB"
+    },
+    {
+      "severity": "warning",
+      "category": "monitoring_gap",
+      "message": "[shadow] CAKE (cake-shadow-20261212T181405): monitored via current-spot-only fallback - no candle/snapshot data reaching it",
+      "trade_id": "cake-shadow-20261212T181405"
+    },
+    {
+      "severity": "warning",
       "category": "unlock_coverage",
-      "message": "37/37 (100%) coins with an open trade have no researched unlock schedule at all"
+      "message": "42/42 (100%) coins with an open trade have no researched unlock schedule at all"
     }
   ]
 }
