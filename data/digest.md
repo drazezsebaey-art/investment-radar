@@ -1,37 +1,32 @@
-# Radar digest - 2026-12-12 11:03 UTC
+# Radar digest - 2026-12-12 11:36 UTC
 
 ## Market
-- BTC scenario **C** | price 47679 | wk close 46416 vs 82800 | 50W 73072 (-34.75%) | 1h old
-- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.80% | ETH/BTC 0.03074 | breadth7d -% | stables 30d -2.41%
-- Alt risk (BTC.D): **NORMAL**  | 3d -0.40pt | 7d 0.80pt | n=121
+- BTC scenario **C** | price 47739 | wk close 46416 vs 82800 | 50W 73072 (-34.67%) | 1m old
+- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.89% | ETH/BTC 0.03067 | breadth7d -% | stables 30d -2.41%
+- Alt risk (BTC.D): **NORMAL**  | 3d -0.46pt | 7d 1.29pt | n=121
 - Gold: PAXG 1m 4.16% | real10y 2.80 (2bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 11
 - 10y 1w: -15bp = real -15 + breakeven -2 -> **REAL_YIELD_DRIVEN**
 - 10y 1m: -5bp = real 2 + breakeven -15 -> **SMALL_MOVE**
 
 ## Coins in correction (entry_ready first)
-- none
+- PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.58 | OI dd 14% | fund 0.0050 | hold False | inval 0.59790 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- NEAR: [A+E] 7d -9.2%
+- none
 
 ## ETF pipeline (new this run)
-- ripple NEW: other - XRP ETF Price Forecast — NYSEARCA:XRP ($8.79) $10.38 Upside Target as XRP Holds $0.78 and 
-- solana NEW: other - Solana, NEAR and Hyperliquid Test Critical Supports as ETF Outflows and Quantum Fears Weig
-- hyperliquid NEW: other - Solana, NEAR and Hyperliquid Test Critical Supports as ETF Outflows and Quantum Fears Weig
-- ripple NEW: other - XRP Price Forecast: ETF exodus hits hardest since March as XRP recovery runs out of steam 
-- ripple NEW: other - XRP Price Forecast: What next as the recovery stalls and ETF outflows reach their highest 
-- solana NEW: other - Are Solana ETF inflows pausing as SOL’s price sits at $57.93? - CoinGabbar
-- ondo-finance: other - How to Buy Vanguard Energy ETF Tokenized ETF (Ondo) (VDEon) in Gibraltar with Credit Card 
+- cap-4 NEW: other - Tokenized ETF Market-Cap Growth Reaches $724.6M Across Three Hubs - www.tokenpost.com
+- near: other - Bitwise NEAR ETF Raises Holdings 36.66% as Token Trades Near $2.56 - www.tokenpost.com
 
 ## Derivatives flags (OKX)
 - ETH: SHORT_SQUEEZE_24H | OI/mc 0.69% | topPos 0.88 | taker 1.04
-- SOL: SHORT_SQUEEZE_24H | OI/mc 0.55% | topPos 0.81 | taker 1.04
-- NEAR: LONG_FLUSH_24H | OI/mc 1.11% | topPos 0.96 | taker 0.96
-- AVAX: SHORT_SQUEEZE_24H | OI/mc 0.33% | topPos 0.86 | taker 1.05
-- XRP: LONG_FLUSH_24H | OI/mc 0.15% | topPos 0.91 | taker 1.00
-- SUI: LONG_FLUSH_24H | OI/mc 0.74% | topPos 0.84 | taker 0.96
-- SEI: LONG_FLUSH_24H | OI/mc 0.64% | topPos 0.76 | taker 0.96
-- TAO: LONG_FLUSH_24H | OI/mc 0.67% | topPos 0.91 | taker 1.13
+- SOL: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.81 | taker 1.02
+- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.96 | taker 0.97
+- AVAX: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.87 | taker 1.04
+- XRP: LONG_FLUSH_24H | OI/mc -% | topPos 0.91 | taker 0.99
+- SUI: LONG_FLUSH_24H | OI/mc 0.74% | topPos 0.83 | taker 0.95
+- SEI: LONG_FLUSH_24H | OI/mc 0.65% | topPos 0.76 | taker 0.99
+- TAO: AGGRESSIVE_BUYING, LONG_FLUSH_24H | OI/mc -% | topPos 0.91 | taker 1.16
 
 ## Revenue / buyback flags
 - ethereum: REVENUE_ACCELERATING
@@ -41,12 +36,12 @@
 - (13 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 6.1% (0.29R) | in profit 3 | older than 7d 3
-- worst: THETA -0.30R, AERO -0.02R, NIGHT 0.10R | best: NIGHT 0.10R, ALGO 0.30R, SENT 1.36R
+- open 5 | mean 6.0% (0.27R) | in profit 4 | older than 7d 3
+- worst: THETA -0.45R, AERO 0.07R, NIGHT 0.10R | best: NIGHT 0.10R, ALGO 0.33R, SENT 1.30R
 
 ## System
-- CoinGecko 3697/10000 used, month-end projection 10002 (100%), throttle level 2 | by script {'scan': 1206, 'check_liquidity': 196, 'breakout_check': 2242, 'counterfactual_check': 53}
+- CoinGecko 3699/10000 used, month-end projection 10007 (100%), throttle level 2 | by script {'scan': 1208, 'check_liquidity': 196, 'breakout_check': 2242, 'counterfactual_check': 53}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=341)
-- radar-flags.json scan age: 2m
-- excluded from radar (pegged/tokenized equity): 48
+- radar-flags.json scan age: 5m
+- excluded from radar (pegged/tokenized equity): 49
