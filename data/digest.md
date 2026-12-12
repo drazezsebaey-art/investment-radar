@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-12 05:03 UTC
+# Radar digest - 2026-12-12 05:36 UTC
 
 ## Market
-- BTC scenario **C** | price 47461 | wk close 46416 vs 82800 | 50W 73072 (-35.05%) | 1h old
+- BTC scenario **C** | price 47540 | wk close 46416 vs 82800 | 50W 73072 (-34.94%) | 1m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.78% | ETH/BTC 0.03071 | breadth7d -% | stables 30d -2.41%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.08pt | 7d 0.88pt | n=121
 - Gold: PAXG 1m 4.28% | real10y 2.80 (2bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 11
@@ -9,24 +9,24 @@
 - 10y 1m: -5bp = real 2 + breakeven -15 -> **SMALL_MOVE**
 
 ## Coins in correction (entry_ready first)
-- PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.54 | OI dd 8% | fund 0.0050 | hold False | inval 0.59790 | OB 0.51000-0.54800
-- SENT: **RESET_DONE** | +81% impulse, retr 0.20 | OI dd 46% | fund 0.0050 | hold False | inval 0.02262 | OB 0.02262-0.02378
+- PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.59 | OI dd 11% | fund 0.0050 | hold False | inval 0.59790 | OB 0.51000-0.54800
+- SENT: **RESET_DONE** | +81% impulse, retr 0.17 | OI dd 46% | fund 0.0029 | hold False | inval 0.02262 | OB 0.02262-0.02378
 
 ## Pre-pump candidates
-- AVAX: [C+D] 7d 11.1%
+- none
 
 ## ETF pipeline (new this run)
-- ondo-finance: other - How to buy Global X US Infrastructure Development Tokenized ETF (Ondo) (PAVEon) in Vanuatu
+- none
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.91 | taker 1.04
-- ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.87 | taker 1.04
-- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.96 | taker 0.96
-- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 1.05
-- XRP: LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 1.01
-- SUI: LONG_FLUSH_24H | OI/mc 0.73% | topPos 0.83 | taker 0.97
-- TAO: SHORT_SQUEEZE_FUEL, AGGRESSIVE_BUYING, LONG_FLUSH_24H | OI/mc 0.66% | topPos 0.89 | taker 1.17
-- ZEC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.89 | taker 0.93
+- BTC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.92 | taker 1.04
+- ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.87 | taker 1.03
+- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.97 | taker 0.99
+- AVAX: SHORT_SQUEEZE_FUEL, SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.86 | taker 1.08
+- XRP: LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 1.03
+- SUI: LONG_FLUSH_24H | OI/mc 0.73% | topPos 0.83 | taker 0.99
+- TAO: SHORT_SQUEEZE_FUEL, AGGRESSIVE_BUYING, LONG_FLUSH_24H | OI/mc 0.67% | topPos 0.89 | taker 1.18
+- ZEC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.90 | taker 0.93
 
 ## Revenue / buyback flags
 - ethereum: REVENUE_ACCELERATING
@@ -38,12 +38,12 @@
 - (28 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 4 | mean 8.9% (0.48R) | in profit 3 | older than 7d 3
-- worst: AERO -0.11R, NIGHT 0.19R, ALGO 0.39R | best: NIGHT 0.19R, ALGO 0.39R, SENT 1.47R
+- open 4 | mean 8.6% (0.47R) | in profit 3 | older than 7d 3
+- worst: AERO -0.14R, NIGHT 0.21R, ALGO 0.35R | best: NIGHT 0.21R, ALGO 0.35R, SENT 1.45R
 
 ## System
-- CoinGecko 3624/10000 used, month-end projection 10023 (100%), throttle level 2 | by script {'scan': 1182, 'check_liquidity': 195, 'breakout_check': 2194, 'counterfactual_check': 53}
+- CoinGecko 3626/10000 used, month-end projection 10029 (100%), throttle level 2 | by script {'scan': 1184, 'check_liquidity': 195, 'breakout_check': 2194, 'counterfactual_check': 53}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=341)
-- radar-flags.json scan age: 3m
+- radar-flags.json scan age: 6m
 - excluded from radar (pegged/tokenized equity): 48
