@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-11T23:34:58.558149+00:00",
+  "updated_at": "2026-12-12T01:35:17.066781+00:00",
   "engine_version": "correction-v65.3",
   "btc_q4_scenario": {
     "scenario": "C",
     "reason": "testing the 50W SMA or deep drawdown from the 30d high",
-    "price": 46922.9,
+    "price": 47521.2,
     "last_weekly_close": 46415.9,
     "key_level": 82800.0,
     "sma_50w": 73072.0,
-    "dist_to_50w_pct": -35.79,
-    "drawdown_from_30d_high_pct": 35.03,
+    "dist_to_50w_pct": -34.97,
+    "drawdown_from_30d_high_pct": 34.21,
     "action": "no entries into the fall - wait for a daily bullish CHoCH"
   },
   "coins_in_correction": [
@@ -19,12 +19,12 @@
       "reasons": [
         "top_7d_mover"
       ],
-      "price": 0.749,
+      "price": 0.7175,
       "impulse_low": 0.4318,
       "impulse_peak": 1.079,
       "impulse_gain_pct": 149.9,
       "peak_date": "2026-12-10",
-      "retracement_now": 0.51,
+      "retracement_now": 0.559,
       "retracement_max": 0.743,
       "fib_levels": {
         "0.382": 0.83177,
@@ -32,7 +32,7 @@
         "0.618": 0.67903,
         "0.786": 0.570301
       },
-      "volume_ratio": 0.3,
+      "volume_ratio": 0.48,
       "choch_up": true,
       "last_internal_event": {
         "type": "CHoCH",
@@ -87,7 +87,7 @@
         "bullish_hold_signal": false,
         "last_low_sweep": null,
         "premium_discount_impulse": {
-          "position": 0.49,
+          "position": 0.441,
           "zone": "DISCOUNT",
           "equilibrium": 0.7554,
           "range_low": 0.4318,
@@ -103,17 +103,208 @@
         "swing_low_ts": 1796918400000,
         "layer_len": 5
       },
-      "oi_drawdown_pct": 5.4,
+      "oi_drawdown_pct": 8.4,
       "funding_now_pct": 0.005,
       "status": "RESUMING",
       "entry_ready": true,
       "entry_ready_rule": "status RESET_DONE/RESUMING + a hold signal (fresh low sweep or bullish internal CHoCH) + price at/below the impulse equilibrium - still needs gate + Agent Room + visual check"
+    },
+    {
+      "coin": "starknet",
+      "symbol": "STRK",
+      "reasons": [
+        "top_7d_mover"
+      ],
+      "price": 0.04044,
+      "impulse_low": 0.02448,
+      "impulse_peak": 0.07273,
+      "impulse_gain_pct": 197.1,
+      "peak_date": "2026-12-05",
+      "retracement_now": 0.669,
+      "retracement_max": 0.693,
+      "fib_levels": {
+        "0.382": 0.054298,
+        "0.5": 0.048605,
+        "0.618": 0.042912,
+        "0.786": 0.034806
+      },
+      "volume_ratio": 0.49,
+      "choch_up": false,
+      "last_internal_event": {
+        "type": "CHoCH",
+        "dir": "bear",
+        "level": 0.04873,
+        "ts": 1796745600000
+      },
+      "internal_trend": -1,
+      "swing_trend": 1,
+      "nearest_bull_ob_below": {
+        "top": 0.03424,
+        "bottom": 0.03144,
+        "layer": "internal"
+      },
+      "nearest_bear_ob_above": {
+        "top": 0.05622,
+        "bottom": 0.05266,
+        "layer": "internal"
+      },
+      "trailing_extremes": {
+        "top": 0.07273,
+        "top_label": "Weak High",
+        "bottom": 0.02448,
+        "bottom_label": "Strong Low",
+        "equilibrium": 0.048605
+      },
+      "premium_discount_luxalgo": "DISCOUNT",
+      "structure_engine": "smc_structure-v65.4 (aligned to LuxAlgo SMC Pine source, CC BY-NC-SA 4.0)",
+      "levels": {
+        "recent_break_validations": [
+          {
+            "side": "low",
+            "level": 0.04873,
+            "result": "SWEEP",
+            "ts": 1796760000000
+          },
+          {
+            "side": "low",
+            "level": 0.03965,
+            "result": "SWEEP",
+            "ts": 1797004800000
+          }
+        ],
+        "bullish_hold_signal": true,
+        "last_low_sweep": {
+          "level": 0.03965,
+          "ts": 1797004800000
+        },
+        "premium_discount_impulse": {
+          "position": 0.331,
+          "zone": "DEEP_DISCOUNT",
+          "equilibrium": 0.048605,
+          "range_low": 0.02448,
+          "range_high": 0.07273
+        },
+        "volume_profile_30d": {
+          "poc": 0.0330242708,
+          "value_area_high": 0.0566466667,
+          "value_area_low": 0.027495625,
+          "bars_used": 180
+        },
+        "long_invalidation_level": 0.03965,
+        "swing_low_ts": 1796889600000,
+        "layer_len": 5
+      },
+      "oi_drawdown_pct": 50.4,
+      "funding_now_pct": -0.0445,
+      "reset_checks": {
+        "oi_reset": true,
+        "funding_neutral": true,
+        "volume_dried_up": true,
+        "healthy_depth": true
+      },
+      "status": "RESET_DONE",
+      "entry_ready": true,
+      "entry_ready_rule": "status RESET_DONE/RESUMING + a hold signal (fresh low sweep or bullish internal CHoCH) + price at/below the impulse equilibrium - still needs gate + Agent Room + visual check"
+    },
+    {
+      "coin": "sentient",
+      "symbol": "SENT",
+      "reasons": [
+        "top_7d_mover"
+      ],
+      "price": 0.02554,
+      "impulse_low": 0.01537,
+      "impulse_peak": 0.02781,
+      "impulse_gain_pct": 80.9,
+      "peak_date": "2026-12-01",
+      "retracement_now": 0.182,
+      "retracement_max": 0.693,
+      "fib_levels": {
+        "0.382": 0.023058,
+        "0.5": 0.02159,
+        "0.618": 0.020122,
+        "0.786": 0.018032
+      },
+      "volume_ratio": 0.56,
+      "choch_up": false,
+      "last_internal_event": {
+        "type": "BOS",
+        "dir": "bull",
+        "level": 0.02509,
+        "ts": 1796990400000
+      },
+      "internal_trend": 1,
+      "swing_trend": 1,
+      "nearest_bull_ob_below": {
+        "top": 0.02378,
+        "bottom": 0.02262,
+        "layer": "internal"
+      },
+      "nearest_bear_ob_above": {
+        "top": 0.02763,
+        "bottom": 0.02619,
+        "layer": "internal"
+      },
+      "trailing_extremes": {
+        "top": 0.02781,
+        "top_label": "Weak High",
+        "bottom": 0.01886,
+        "bottom_label": "Strong Low",
+        "equilibrium": 0.023335
+      },
+      "premium_discount_luxalgo": "PREMIUM",
+      "structure_engine": "smc_structure-v65.4 (aligned to LuxAlgo SMC Pine source, CC BY-NC-SA 4.0)",
+      "levels": {
+        "recent_break_validations": [
+          {
+            "side": "high",
+            "level": 0.02224,
+            "result": "CONFIRMED",
+            "ts": 1796702400000
+          },
+          {
+            "side": "high",
+            "level": 0.02509,
+            "result": "SWEEP",
+            "ts": 1796976000000
+          }
+        ],
+        "bullish_hold_signal": false,
+        "last_low_sweep": null,
+        "premium_discount_impulse": {
+          "position": 0.818,
+          "zone": "PREMIUM",
+          "equilibrium": 0.02159,
+          "range_low": 0.01537,
+          "range_high": 0.02781
+        },
+        "volume_profile_30d": {
+          "poc": 0.0240520833,
+          "value_area_high": 0.0254775,
+          "value_area_low": 0.020035,
+          "bars_used": 180
+        },
+        "long_invalidation_level": 0.02262,
+        "swing_low_ts": 1796889600000,
+        "layer_len": 5
+      },
+      "oi_drawdown_pct": 45.7,
+      "funding_now_pct": 0.005,
+      "reset_checks": {
+        "oi_reset": true,
+        "funding_neutral": true,
+        "volume_dried_up": true,
+        "healthy_depth": true
+      },
+      "status": "RESET_DONE",
+      "entry_ready": false,
+      "entry_ready_rule": "status RESET_DONE/RESUMING + a hold signal (fresh low sweep or bullish internal CHoCH) + price at/below the impulse equilibrium - still needs gate + Agent Room + visual check"
     }
   ],
-  "n_screened": 28,
+  "n_screened": 29,
   "status_counts": {
     "RESUMING": 1,
-    "RESET_DONE": 0,
+    "RESET_DONE": 2,
     "ONGOING": 0,
     "BROKEN": 0
   },
@@ -123,11 +314,9 @@
     "pieverse: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
     "bitway: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
     "cap-4: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
+    "rain: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
     "bittorrent: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
     "rollbit-coin: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
-    "bitcoin-cash-sv: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
-    "pearl-2: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
-    "ozapay: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
-    "bianrensheng: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist."
+    "ozapay: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist."
   ]
 }
