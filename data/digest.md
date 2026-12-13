@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-13 09:36 UTC
+# Radar digest - 2026-12-13 10:03 UTC
 
 ## Market
-- BTC scenario **C** | price 48262 | wk close 46416 vs 82800 | 50W 73072 (-33.95%) | 1m old
+- BTC scenario **C** | price 48262 | wk close 46416 vs 82800 | 50W 73072 (-33.95%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 53.03% | ETH/BTC 0.03074 | breadth7d 17% | stables 30d -2.03%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.00pt | 7d 1.63pt | n=121
 - Gold: PAXG 1m 1.28% | real10y 2.80 (2bp 1m) | USD 1m 2.63% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 19
@@ -12,7 +12,7 @@
 - PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.63 | OI dd 12% | fund -0.0102 | hold False | inval 0.59790 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- NEAR: [A+B+E] 7d -11.6%
+- NEAR: [A+B+E] 7d -11.4%
 
 ## ETF pipeline (new this run)
 - cap-4 NEW: other - iShares Future AI & Tech ETF Tokenized bStocks Price (ARTYB/USD) Today | Live Price, Marke
@@ -36,12 +36,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 6 | mean 5.1% (0.24R) | in profit 4 | older than 7d 3
-- worst: THETA -0.42R, ALGO -0.08R, NIGHT 0.04R | best: TRX 0.06R, AERO 0.16R, SENT 1.65R
+- open 6 | mean 5.4% (0.26R) | in profit 4 | older than 7d 3
+- worst: THETA -0.41R, ALGO -0.02R, NIGHT 0.04R | best: TRX 0.07R, AERO 0.21R, SENT 1.66R
 
 ## System
-- CoinGecko 4016/10000 used, month-end projection 10060 (101%), throttle level 2 | by script {'scan': 1304, 'check_liquidity': 206, 'breakout_check': 2451, 'counterfactual_check': 55}
+- CoinGecko 4018/10000 used, month-end projection 10032 (100%), throttle level 2 | by script {'scan': 1306, 'check_liquidity': 206, 'breakout_check': 2451, 'counterfactual_check': 55}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=342)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 48
