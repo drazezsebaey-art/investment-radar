@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-13 10:35 UTC
+# Radar digest - 2026-12-13 11:03 UTC
 
 ## Market
 - BTC scenario **C** | price 48262 | wk close 46416 vs 82800 | 50W 73072 (-33.95%) | 1h old
@@ -12,7 +12,7 @@
 - PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.63 | OI dd 12% | fund -0.0102 | hold False | inval 0.59790 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- NEAR: [A+E] 7d -11.4%
+- NEAR: [A+E] 7d -12.5%
 
 ## ETF pipeline (new this run)
 - cap-4 NEW: other - iShares Future AI & Tech ETF Tokenized bStocks Price (ARTYB/USD) Today | Live Price, Marke
@@ -36,12 +36,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 6 | mean 5.4% (0.26R) | in profit 4 | older than 7d 3
-- worst: THETA -0.44R, ALGO -0.03R, NIGHT 0.06R | best: TRX 0.07R, AERO 0.18R, SENT 1.69R
+- open 6 | mean 5.3% (0.23R) | in profit 4 | older than 7d 3
+- worst: THETA -0.49R, ALGO -0.00R, TRX 0.01R | best: NIGHT 0.04R, AERO 0.18R, SENT 1.67R
 
 ## System
-- CoinGecko 4020/10000 used, month-end projection 10037 (100%), throttle level 2 | by script {'scan': 1308, 'check_liquidity': 206, 'breakout_check': 2451, 'counterfactual_check': 55}
+- CoinGecko 4022/10000 used, month-end projection 10008 (100%), throttle level 2 | by script {'scan': 1310, 'check_liquidity': 206, 'breakout_check': 2451, 'counterfactual_check': 55}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=342)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 48
