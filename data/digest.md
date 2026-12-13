@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-12 23:36 UTC
+# Radar digest - 2026-12-13 00:17 UTC
 
 ## Market
-- BTC scenario **C** | price 47558 | wk close 46416 vs 82800 | 50W 73072 (-34.92%) | 1m old
+- BTC scenario **C** | price 47558 | wk close 46416 vs 82800 | 50W 73072 (-34.92%) | 42m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.86% | ETH/BTC 0.03064 | breadth7d 19% | stables 30d -2.40%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.94pt | 7d 1.49pt | n=121
 - Gold: PAXG 1m 1.31% | real10y 2.80 (2bp 1m) | USD 1m 2.63% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 19
@@ -12,8 +12,8 @@
 - PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.58 | OI dd 13% | fund 0.0050 | hold False | inval 0.59790 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- ZEC: [A+E] 7d -14.8%
-- NEAR: [A+E] 7d -12.3%
+- ZEC: [A+E] 7d -14.4%
+- NEAR: [A+E] 7d -11.4%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - Bitwise XRP ETF Feels the Pressure as Crypto’s Three-Month Slide Deepens - TipRanks
@@ -37,12 +37,12 @@
 - (13 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 5.4% (0.19R) | in profit 3 | older than 7d 3
-- worst: THETA -0.64R, ALGO -0.12R, NIGHT 0.04R | best: NIGHT 0.04R, AERO 0.04R, SENT 1.63R
+- open 5 | mean 5.7% (0.21R) | in profit 3 | older than 7d 3
+- worst: THETA -0.62R, ALGO -0.10R, NIGHT 0.02R | best: NIGHT 0.02R, AERO 0.05R, SENT 1.71R
 
 ## System
-- CoinGecko 3861/10000 used, month-end projection 10009 (100%), throttle level 2 | by script {'scan': 1264, 'check_liquidity': 202, 'breakout_check': 2342, 'counterfactual_check': 53}
+- CoinGecko 3922/10000 used, month-end projection 10132 (101%), throttle level 2 | by script {'scan': 1266, 'check_liquidity': 204, 'breakout_check': 2397, 'counterfactual_check': 55}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=342)
-- radar-flags.json scan age: 6m
-- excluded from radar (pegged/tokenized equity): 48
+- radar-flags.json scan age: 16m
+- excluded from radar (pegged/tokenized equity): 49

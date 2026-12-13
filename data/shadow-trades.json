@@ -28146,9 +28146,7 @@
       },
       "rejected_reason": "confidence_score 0 < AUTO_TRADE_MIN_SCORE 40",
       "last_check_source": "okx_candles",
-      "sector_tags": [
-        "yield-farming"
-      ]
+      "sector_tags": []
     },
     {
       "id": "bch-shadow-20261212T001401",
@@ -28190,7 +28188,9 @@
       },
       "rejected_reason": "confidence_score 15 < AUTO_TRADE_MIN_SCORE 40",
       "last_check_source": "okx_candles",
-      "sector_tags": []
+      "sector_tags": [
+        "layer-1"
+      ]
     },
     {
       "id": "link-shadow-20261212T001401",
@@ -28672,6 +28672,92 @@
       "rejected_reason": "confidence_score 10 < AUTO_TRADE_MIN_SCORE 40",
       "last_check_source": "price_history_snapshots",
       "sector_tags": []
+    },
+    {
+      "id": "strk-shadow-20261213T001417",
+      "asset_id": "starknet",
+      "symbol": "STRK",
+      "type": "paper",
+      "auto": true,
+      "triggered_by": "priority_review:rsi_divergence",
+      "entry_archetype": "rsi_divergence_reversal",
+      "engine_version": "auto_paper_trade-v62",
+      "decay_state_at_entry": "decayed",
+      "hours_since_flagged_at_entry": 31.5,
+      "funnel_stage_at_entry": "agent_room_priority",
+      "date_opened": "2026-12-13",
+      "status": "open",
+      "entry": 0.03733543,
+      "stop": 0.03384872,
+      "used_trend_following_stop": false,
+      "targets": [
+        0.0425655,
+        0.04605221,
+        0.05128227
+      ],
+      "created_at": "2026-12-13T00:14:17.084954+00:00",
+      "filled_at": "2026-12-13T00:00:47.187847+00:00",
+      "price_observed_at": "2026-12-13T00:00:47.187847+00:00",
+      "actual_entry": 0.03733543,
+      "targets_hit": [],
+      "confidence_score_at_entry": 15,
+      "signal_quality_at_entry": "beta_driven_or_cluster",
+      "market_regime_at_entry": {
+        "risk_state": "neutral",
+        "volatility_state": "compressed",
+        "btc_trend_recent_pct": 2.91,
+        "btc_trend_full_window_pct": -30.52,
+        "btc_volatility_now": 0.647,
+        "btc_volatility_baseline_avg": 1.481,
+        "breadth_pct_green": 41.7
+      },
+      "rejected_reason": "confidence_score 15 < AUTO_TRADE_MIN_SCORE 40",
+      "last_check_source": "okx_candles",
+      "sector_tags": []
+    },
+    {
+      "id": "qnt-shadow-20261213T001417",
+      "asset_id": "quant-network",
+      "symbol": "QNT",
+      "type": "paper",
+      "auto": true,
+      "triggered_by": "priority_review:choch_bullish",
+      "entry_archetype": "structure_shift",
+      "engine_version": "auto_paper_trade-v62",
+      "decay_state_at_entry": "fresh",
+      "hours_since_flagged_at_entry": 4.0,
+      "funnel_stage_at_entry": "agent_room_priority",
+      "date_opened": "2026-12-13",
+      "status": "open",
+      "entry": 122.93,
+      "stop": 117.1541412,
+      "used_trend_following_stop": false,
+      "targets": [
+        131.5937882,
+        137.369647,
+        146.0334352
+      ],
+      "created_at": "2026-12-13T00:14:17.084954+00:00",
+      "filled_at": "2026-12-13T00:00:47.187847+00:00",
+      "price_observed_at": "2026-12-13T00:00:47.187847+00:00",
+      "actual_entry": 122.93,
+      "targets_hit": [],
+      "confidence_score_at_entry": 20,
+      "signal_quality_at_entry": "beta_driven_or_cluster",
+      "market_regime_at_entry": {
+        "risk_state": "neutral",
+        "volatility_state": "compressed",
+        "btc_trend_recent_pct": 2.91,
+        "btc_trend_full_window_pct": -30.52,
+        "btc_volatility_now": 0.647,
+        "btc_volatility_baseline_avg": 1.481,
+        "breadth_pct_green": 41.7
+      },
+      "rejected_reason": "confidence_score 20 < AUTO_TRADE_MIN_SCORE 40",
+      "last_check_source": "current_spot_fallback",
+      "sector_tags": [
+        "real-world-assets-rwa"
+      ]
     }
   ]
 }
