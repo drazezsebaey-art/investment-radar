@@ -1,10 +1,10 @@
-# Radar digest - 2026-12-13 10:03 UTC
+# Radar digest - 2026-12-13 10:35 UTC
 
 ## Market
-- BTC scenario **C** | price 48262 | wk close 46416 vs 82800 | 50W 73072 (-33.95%) | 28m old
+- BTC scenario **C** | price 48262 | wk close 46416 vs 82800 | 50W 73072 (-33.95%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 53.03% | ETH/BTC 0.03074 | breadth7d 17% | stables 30d -2.03%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.00pt | 7d 1.63pt | n=121
-- Gold: PAXG 1m 1.28% | real10y 2.80 (2bp 1m) | USD 1m 2.63% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 19
+- Gold: PAXG 1m 1.22% | real10y 2.80 (2bp 1m) | USD 1m 2.63% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 19
 - 10y 1w: -15bp = real -15 + breakeven -2 -> **REAL_YIELD_DRIVEN**
 - 10y 1m: -5bp = real 2 + breakeven -15 -> **SMALL_MOVE**
 
@@ -12,21 +12,21 @@
 - PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.63 | OI dd 12% | fund -0.0102 | hold False | inval 0.59790 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- NEAR: [A+B+E] 7d -11.4%
+- NEAR: [A+E] 7d -11.4%
 
 ## ETF pipeline (new this run)
 - cap-4 NEW: other - iShares Future AI & Tech ETF Tokenized bStocks Price (ARTYB/USD) Today | Live Price, Marke
 - cap-4 NEW: other - South Korea Bull 3X ETF Tokenized bStocks Price (KORUB/USD) Today | Live Price, Market Cap
 
 ## Derivatives flags (OKX)
-- BTC: LONG_FLUSH_24H | OI/mc 0.24% | topPos 0.94 | taker 1.01
-- ETH: SHORT_SQUEEZE_FUEL | OI/mc 0.72% | topPos 0.91 | taker 1.06
-- SOL: SHORT_SQUEEZE_24H | OI/mc 0.55% | topPos 0.81 | taker 1.06
-- NEAR: SHORT_SQUEEZE_FUEL | OI/mc 1.18% | topPos 0.98 | taker 0.89
-- SEI: AGGRESSIVE_BUYING | OI/mc 0.65% | topPos 0.76 | taker 1.20
-- TAO: SHORT_SQUEEZE_24H | OI/mc 0.68% | topPos 0.86 | taker 1.02
-- ADA: LONG_FLUSH_24H | OI/mc 0.46% | topPos 0.90 | taker 1.00
-- LINK: LONG_FLUSH_24H | OI/mc -% | topPos 0.94 | taker 0.95
+- BTC: LONG_FLUSH_24H | OI/mc 0.24% | topPos 0.94 | taker 0.99
+- ETH: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc 0.72% | topPos 0.91 | taker 1.05
+- SEI: AGGRESSIVE_BUYING | OI/mc 0.65% | topPos 0.78 | taker 1.19
+- TAO: SHORT_SQUEEZE_24H | OI/mc 0.68% | topPos 0.86 | taker 1.01
+- ZEC: LONG_FLUSH_24H | OI/mc 1.02% | topPos 0.93 | taker 0.94
+- ADA: LONG_FLUSH_24H | OI/mc 0.46% | topPos 0.90 | taker 0.97
+- LINK: LONG_FLUSH_24H | OI/mc -% | topPos 0.94 | taker 1.01
+- XLM: SHORT_SQUEEZE_24H | OI/mc 0.16% | topPos 0.92 | taker 1.05
 
 ## Revenue / buyback flags
 - collector-crypt: CHEAP_VS_REVENUE
@@ -37,11 +37,11 @@
 
 ## Paper book (open trades, marked to last scan)
 - open 6 | mean 5.4% (0.26R) | in profit 4 | older than 7d 3
-- worst: THETA -0.41R, ALGO -0.02R, NIGHT 0.04R | best: TRX 0.07R, AERO 0.21R, SENT 1.66R
+- worst: THETA -0.44R, ALGO -0.03R, NIGHT 0.06R | best: TRX 0.07R, AERO 0.18R, SENT 1.69R
 
 ## System
-- CoinGecko 4018/10000 used, month-end projection 10032 (100%), throttle level 2 | by script {'scan': 1306, 'check_liquidity': 206, 'breakout_check': 2451, 'counterfactual_check': 55}
+- CoinGecko 4020/10000 used, month-end projection 10037 (100%), throttle level 2 | by script {'scan': 1308, 'check_liquidity': 206, 'breakout_check': 2451, 'counterfactual_check': 55}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=342)
-- radar-flags.json scan age: 3m
+- radar-flags.json scan age: 5m
 - excluded from radar (pegged/tokenized equity): 48
