@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-13 12:35 UTC
+# Radar digest - 2026-12-13 13:03 UTC
 
 ## Market
 - BTC scenario **C** | price 47798 | wk close 46416 vs 82800 | 50W 73072 (-34.59%) | 1h old
@@ -12,7 +12,7 @@
 - PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.62 | OI dd 12% | fund 0.0050 | hold False | inval 0.59790 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- NEAR: [A+E] 7d -14.9%
+- NEAR: [A+E] 7d -13.9%
 
 ## ETF pipeline (new this run)
 - none
@@ -35,12 +35,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 6 | mean 4.6% (0.18R) | in profit 3 | older than 7d 3
-- worst: THETA -0.59R, ALGO -0.09R, NIGHT -0.06R | best: TRX 0.03R, AERO 0.14R, SENT 1.67R
+- open 6 | mean 5.1% (0.22R) | in profit 3 | older than 7d 3
+- worst: THETA -0.57R, ALGO -0.09R, NIGHT -0.00R | best: TRX 0.05R, AERO 0.17R, SENT 1.75R
 
 ## System
-- CoinGecko 4092/10000 used, month-end projection 10148 (102%), throttle level 2 | by script {'scan': 1324, 'check_liquidity': 207, 'breakout_check': 2506, 'counterfactual_check': 55}
+- CoinGecko 4094/10000 used, month-end projection 10119 (101%), throttle level 2 | by script {'scan': 1326, 'check_liquidity': 207, 'breakout_check': 2506, 'counterfactual_check': 55}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=342)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 48
