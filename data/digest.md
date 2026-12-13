@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-13 00:35 UTC
+# Radar digest - 2026-12-13 01:03 UTC
 
 ## Market
-- BTC scenario **C** | price 47558 | wk close 46416 vs 82800 | 50W 73072 (-34.92%) | 60m old
+- BTC scenario **C** | price 47558 | wk close 46416 vs 82800 | 50W 73072 (-34.92%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.86% | ETH/BTC 0.03064 | breadth7d 19% | stables 30d -2.40%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.94pt | 7d 1.49pt | n=121
 - Gold: PAXG 1m 1.31% | real10y 2.80 (2bp 1m) | USD 1m 2.63% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 19
@@ -13,6 +13,8 @@
 
 ## Pre-pump candidates
 - ZEC: [A+E] 7d -14.4%
+- NEAR: [A+E] 7d -11.2%
+- COMP: [C+E] 7d 3.8%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - Bitwise XRP ETF Feels the Pressure as Crypto’s Three-Month Slide Deepens - TipRanks
@@ -36,12 +38,12 @@
 - (13 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 6.3% (0.29R) | in profit 3 | older than 7d 3
-- worst: THETA -0.38R, ALGO -0.09R, NIGHT 0.04R | best: NIGHT 0.04R, AERO 0.14R, SENT 1.74R
+- open 5 | mean 6.1% (0.28R) | in profit 3 | older than 7d 3
+- worst: THETA -0.38R, ALGO -0.13R, NIGHT 0.03R | best: NIGHT 0.03R, AERO 0.21R, SENT 1.69R
 
 ## System
-- CoinGecko 3924/10000 used, month-end projection 10137 (101%), throttle level 2 | by script {'scan': 1268, 'check_liquidity': 204, 'breakout_check': 2397, 'counterfactual_check': 55}
+- CoinGecko 3926/10000 used, month-end projection 10107 (101%), throttle level 2 | by script {'scan': 1270, 'check_liquidity': 204, 'breakout_check': 2397, 'counterfactual_check': 55}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=342)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 48
