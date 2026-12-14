@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-14 13:37 UTC
+# Radar digest - 2026-12-14 14:04 UTC
 
 ## Market
-- BTC scenario **C** | price 46965 | wk close 47861 vs 82800 | 50W 72273 (-35.02%) | 1m old
+- BTC scenario **C** | price 46965 | wk close 47861 vs 82800 | 50W 72273 (-35.02%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.51% | ETH/BTC 0.03106 | breadth7d -% | stables 30d -1.79%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.15pt | 7d -0.16pt | n=121
 - Gold: PAXG 1m 2.78% | real10y 2.80 (2bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 19
@@ -12,8 +12,9 @@
 - PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.59 | OI dd 12% | fund 0.0050 | hold False | inval 0.66320 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
+- PENDLE: [C+E] 7d -2.0%
+- HYPE: [A+C] 7d 1.0%
 - UNI: [C+E] 7d 1.3%
-- PUMP: [C+D] 7d 4.4%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - Crypto Today: Bitcoin, Ethereum, XRP broadly consolidate amid mixed ETF floors - www.tmgm.
@@ -36,12 +37,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 2.3% (0.17R) | in profit 3 | older than 7d 3
-- worst: NIGHT -0.16R, AERO -0.07R, ALGO 0.01R | best: ALGO 0.01R, TRX 0.36R, SENT 0.73R
+- open 5 | mean 2.0% (0.16R) | in profit 2 | older than 7d 3
+- worst: NIGHT -0.16R, AERO -0.04R, ALGO -0.02R | best: ALGO -0.02R, TRX 0.39R, SENT 0.64R
 
 ## System
-- CoinGecko 4376/10000 used, month-end projection 10018 (100%), throttle level 2 | by script {'scan': 1432, 'check_liquidity': 224, 'breakout_check': 2659, 'counterfactual_check': 61}
+- CoinGecko 4379/10000 used, month-end projection 9994 (100%), throttle level 1 | by script {'scan': 1434, 'check_liquidity': 225, 'breakout_check': 2659, 'counterfactual_check': 61}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=343)
-- radar-flags.json scan age: 7m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 4m
+- excluded from radar (pegged/tokenized equity): 49
