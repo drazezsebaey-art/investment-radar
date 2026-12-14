@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-14 20:04 UTC
+# Radar digest - 2026-12-14 20:36 UTC
 
 ## Market
-- BTC scenario **C** | price 46761 | wk close 47861 vs 82800 | 50W 72273 (-35.30%) | 29m old
+- BTC scenario **C** | price 46761 | wk close 47861 vs 82800 | 50W 72273 (-35.30%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.39% | ETH/BTC 0.03096 | breadth7d 49% | stables 30d -1.79%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.19pt | 7d -0.19pt | n=121
 - Gold: PAXG 1m 6.06% | real10y 2.80 (2bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 19
@@ -12,7 +12,8 @@
 - PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.59 | OI dd 12% | fund 0.0050 | hold False | inval 0.66320 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- HYPE: [A+C] 7d 7.1%
+- CRO: [B+C] 7d 6.3%
+- HYPE: [A+C] 7d 6.8%
 
 ## ETF pipeline (new this run)
 - hyperliquid NEW: other - Hashdex Crypto ETF Signs Figment Staking Deal for HYPE - kalkine.com
@@ -21,13 +22,13 @@
 
 ## Derivatives flags (OKX)
 - BTC: LONG_FLUSH_24H | OI/mc 0.24% | topPos 0.91 | taker 0.96
-- ETH: LONG_FLUSH_24H | OI/mc 0.71% | topPos 0.86 | taker 0.95
+- ETH: LONG_FLUSH_24H | OI/mc 0.70% | topPos 0.85 | taker 0.93
 - SOL: LONG_FLUSH_24H | OI/mc 0.55% | topPos 0.81 | taker 0.98
-- NEAR: LONG_FLUSH_24H | OI/mc 1.16% | topPos 0.97 | taker 0.97
-- AVAX: LONG_FLUSH_24H | OI/mc 0.33% | topPos 0.89 | taker 0.92
-- XRP: LONG_FLUSH_24H | OI/mc 0.14% | topPos 0.90 | taker 0.85
-- SUI: LONG_FLUSH_24H | OI/mc 0.76% | topPos 0.82 | taker 1.11
-- SEI: LONG_FLUSH_24H | OI/mc 0.64% | topPos 0.80 | taker 0.96
+- NEAR: LONG_FLUSH_24H | OI/mc 1.16% | topPos 0.97 | taker 0.96
+- AVAX: LONG_FLUSH_24H | OI/mc 0.33% | topPos 0.89 | taker 0.94
+- XRP: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.14% | topPos 0.90 | taker 0.85
+- SUI: LONG_FLUSH_24H | OI/mc 0.76% | topPos 0.83 | taker 1.08
+- SEI: LONG_FLUSH_24H | OI/mc 0.65% | topPos 0.80 | taker 0.94
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -36,12 +37,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean -0.3% (0.03R) | in profit 2 | older than 7d 3
-- worst: NIGHT -0.38R, AERO -0.13R, ALGO -0.03R | best: ALGO -0.03R, SENT 0.28R, TRX 0.43R
+- open 5 | mean -0.6% (0.00R) | in profit 2 | older than 7d 3
+- worst: NIGHT -0.46R, AERO -0.19R, ALGO -0.08R | best: ALGO -0.08R, SENT 0.35R, TRX 0.39R
 
 ## System
-- CoinGecko 4458/10000 used, month-end projection 9990 (100%), throttle level 1 | by script {'scan': 1458, 'check_liquidity': 230, 'breakout_check': 2704, 'counterfactual_check': 66}
+- CoinGecko 4460/10000 used, month-end projection 9995 (100%), throttle level 1 | by script {'scan': 1460, 'check_liquidity': 230, 'breakout_check': 2704, 'counterfactual_check': 66}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=344)
-- radar-flags.json scan age: 4m
+- radar-flags.json scan age: 6m
 - excluded from radar (pegged/tokenized equity): 49
