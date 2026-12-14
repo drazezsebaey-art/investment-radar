@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-14 14:04 UTC
+# Radar digest - 2026-12-14 14:36 UTC
 
 ## Market
-- BTC scenario **C** | price 46965 | wk close 47861 vs 82800 | 50W 72273 (-35.02%) | 28m old
+- BTC scenario **C** | price 46965 | wk close 47861 vs 82800 | 50W 72273 (-35.02%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.51% | ETH/BTC 0.03106 | breadth7d -% | stables 30d -1.79%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.15pt | 7d -0.16pt | n=121
 - Gold: PAXG 1m 2.78% | real10y 2.80 (2bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 19
@@ -12,23 +12,23 @@
 - PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.59 | OI dd 12% | fund 0.0050 | hold False | inval 0.66320 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- PENDLE: [C+E] 7d -2.0%
-- HYPE: [A+C] 7d 1.0%
-- UNI: [C+E] 7d 1.3%
+- CRO: [B+C] 7d 2.2%
+- UNI: [C+E] 7d 2.8%
+- PUMP: [C+D] 7d 7.5%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - Crypto Today: Bitcoin, Ethereum, XRP broadly consolidate amid mixed ETF floors - www.tmgm.
 - ripple NEW: other - XRP News Today: $31.69M ETF Outflows Put Investor Demand in Focus Now - CoinGabbar
 
 ## Derivatives flags (OKX)
-- BTC: LONG_FLUSH_24H | OI/mc -% | topPos 0.91 | taker 0.94
-- ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.92
-- SOL: LONG_FLUSH_24H | OI/mc 0.54% | topPos 0.80 | taker 0.99
-- AVAX: LONG_FLUSH_24H | OI/mc 0.33% | topPos 0.89 | taker 0.91
-- SUI: AGGRESSIVE_BUYING, LONG_FLUSH_24H | OI/mc 0.76% | topPos 0.82 | taker 1.16
-- TAO: SHORT_SQUEEZE_24H | OI/mc 0.73% | topPos 0.92 | taker 1.09
-- ZEC: LONG_FLUSH_24H | OI/mc 1.10% | topPos 0.89 | taker 0.90
-- ADA: LONG_FLUSH_24H | OI/mc 0.47% | topPos 0.90 | taker 0.99
+- BTC: SHORT_SQUEEZE_24H | OI/mc 0.24% | topPos 0.91 | taker 0.96
+- SOL: LONG_FLUSH_24H | OI/mc 0.55% | topPos 0.81 | taker 0.97
+- AVAX: LONG_FLUSH_24H | OI/mc 0.33% | topPos 0.90 | taker 0.91
+- SUI: LONG_FLUSH_24H | OI/mc 0.76% | topPos 0.83 | taker 1.13
+- TAO: SHORT_SQUEEZE_24H | OI/mc 0.76% | topPos 0.90 | taker 1.11
+- ZEC: LONG_FLUSH_24H | OI/mc 1.09% | topPos 0.87 | taker 0.90
+- ADA: LONG_FLUSH_24H | OI/mc 0.47% | topPos 0.90 | taker 0.97
+- LINK: LONG_FLUSH_24H | OI/mc -% | topPos 0.94 | taker 1.02
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -37,12 +37,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 2.0% (0.16R) | in profit 2 | older than 7d 3
-- worst: NIGHT -0.16R, AERO -0.04R, ALGO -0.02R | best: ALGO -0.02R, TRX 0.39R, SENT 0.64R
+- open 5 | mean 1.6% (0.14R) | in profit 2 | older than 7d 3
+- worst: NIGHT -0.23R, AERO -0.06R, ALGO -0.05R | best: ALGO -0.05R, TRX 0.41R, SENT 0.63R
 
 ## System
-- CoinGecko 4379/10000 used, month-end projection 9994 (100%), throttle level 1 | by script {'scan': 1434, 'check_liquidity': 225, 'breakout_check': 2659, 'counterfactual_check': 61}
+- CoinGecko 4382/10000 used, month-end projection 10001 (100%), throttle level 2 | by script {'scan': 1436, 'check_liquidity': 226, 'breakout_check': 2659, 'counterfactual_check': 61}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=343)
-- radar-flags.json scan age: 4m
+- radar-flags.json scan age: 6m
 - excluded from radar (pegged/tokenized equity): 49
