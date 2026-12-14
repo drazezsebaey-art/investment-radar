@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-14 16:36 UTC
+# Radar digest - 2026-12-14 17:04 UTC
 
 ## Market
-- BTC scenario **C** | price 47109 | wk close 47861 vs 82800 | 50W 72273 (-34.82%) | 60m old
+- BTC scenario **C** | price 47109 | wk close 47861 vs 82800 | 50W 72273 (-34.82%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.43% | ETH/BTC 0.03109 | breadth7d 45% | stables 30d -1.79%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.16pt | 7d -0.15pt | n=121
 - Gold: PAXG 1m 6.06% | real10y 2.80 (2bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 19
@@ -12,10 +12,8 @@
 - PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.59 | OI dd 12% | fund 0.0050 | hold False | inval 0.66320 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- UNI: [C+E] 7d 1.8%
-- HYPE: [A+C] 7d 5.0%
-- CRO: [B+C] 7d 5.5%
-- PUMP: [C+D] 7d 6.3%
+- CRO: [B+C] 7d 3.2%
+- HYPE: [A+C] 7d 4.6%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - Spot XRP (XRP) ETF Outflows Hit $31M in December, Near Worst Month Ever - Cryptonews.net
@@ -42,12 +40,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 1.0% (0.11R) | in profit 2 | older than 7d 3
-- worst: NIGHT -0.27R, AERO -0.07R, ALGO -0.03R | best: ALGO -0.03R, TRX 0.43R, SENT 0.51R
+- open 5 | mean 0.4% (0.07R) | in profit 2 | older than 7d 3
+- worst: NIGHT -0.34R, AERO -0.09R, ALGO -0.06R | best: ALGO -0.06R, TRX 0.37R, SENT 0.45R
 
 ## System
-- CoinGecko 4397/10000 used, month-end projection 9974 (100%), throttle level 1 | by script {'scan': 1444, 'check_liquidity': 228, 'breakout_check': 2659, 'counterfactual_check': 66}
+- CoinGecko 4399/10000 used, month-end projection 9948 (100%), throttle level 1 | by script {'scan': 1446, 'check_liquidity': 228, 'breakout_check': 2659, 'counterfactual_check': 66}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=344)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 4m
 - excluded from radar (pegged/tokenized equity): 49
