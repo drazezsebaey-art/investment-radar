@@ -1,32 +1,32 @@
-# Radar digest - 2026-12-14 03:04 UTC
+# Radar digest - 2026-12-14 03:37 UTC
 
 ## Market
-- BTC scenario **C** | price 47499 | wk close 47861 vs 82800 | 50W 72273 (-34.28%) | 1h old
-- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.78% | ETH/BTC 0.03086 | breadth7d 29% | stables 30d -2.04%
-- Alt risk (BTC.D): **NORMAL**  | 3d 0.19pt | 7d 0.54pt | n=121
+- BTC scenario **C** | price 47376 | wk close 47861 vs 82800 | 50W 72273 (-34.45%) | 1m old
+- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.63% | ETH/BTC 0.03106 | breadth7d -% | stables 30d -1.79%
+- Alt risk (BTC.D): **NORMAL**  | 3d 0.27pt | 7d 0.26pt | n=121
 - Gold: PAXG 1m 4.04% | real10y 2.80 (2bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 19
 - 10y 1w: -15bp = real -15 + breakeven -2 -> **REAL_YIELD_DRIVEN**
 - 10y 1m: -5bp = real 2 + breakeven -15 -> **SMALL_MOVE**
 
 ## Coins in correction (entry_ready first)
-- SENT: **RESET_DONE** | +81% impulse, retr 0.12 | OI dd 33% | fund 0.0050 | hold False | inval 0.02487 | OB 0.02487-0.02604
+- PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.62 | OI dd 13% | fund 0.0050 | hold False | inval 0.59790 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- none
+- UNI: [C+E] 7d -0.4%
+- VVV: [C+E] 7d 0.8%
 
 ## ETF pipeline (new this run)
-- ripple NEW: other - XRP Price Prediction: $0.78 price slips below short-term trend as ETF outflows and bearish
-- ondo-finance: other - Hanwha Asset Management Signs MOU with Ondo Finance to Explore ETF Tokenization - 아시아경제
+- none
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_24H | OI/mc 0.24% | topPos 0.93 | taker 0.99
-- SOL: LONG_FLUSH_24H | OI/mc 0.54% | topPos 0.81 | taker 1.01
-- NEAR: SHORT_SQUEEZE_24H | OI/mc 1.17% | topPos 0.96 | taker 0.97
-- SEI: SHORT_SQUEEZE_24H | OI/mc 0.66% | topPos 0.79 | taker 1.07
-- TAO: LONG_FLUSH_24H | OI/mc 0.68% | topPos 0.87 | taker 0.95
-- WLD: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.79 | taker 1.01
-- ADA: SHORT_SQUEEZE_FUEL | OI/mc 0.48% | topPos 0.90 | taker 1.03
-- UNI: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.95 | taker 0.97
+- BTC: LONG_FLUSH_24H | OI/mc -% | topPos 0.93 | taker 1.00
+- SOL: LONG_FLUSH_24H | OI/mc -% | topPos 0.81 | taker 1.00
+- NEAR: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.96 | taker 0.99
+- SEI: SHORT_SQUEEZE_24H | OI/mc 0.66% | topPos 0.79 | taker 1.05
+- TAO: LONG_FLUSH_24H | OI/mc -% | topPos 0.87 | taker 0.94
+- WLD: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.80 | taker 1.01
+- BCH: AGGRESSIVE_SELLING | OI/mc 0.51% | topPos 0.83 | taker 0.84
+- UNI: SHORT_SQUEEZE_24H | OI/mc 0.92% | topPos 0.95 | taker 0.97
 
 ## Revenue / buyback flags
 - collector-crypt: CHEAP_VS_REVENUE
@@ -36,12 +36,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 6.2% (0.38R) | in profit 4 | older than 7d 3
-- worst: NIGHT -0.01R, ALGO 0.05R, AERO 0.15R | best: AERO 0.15R, TRX 0.20R, SENT 1.51R
+- open 5 | mean 5.8% (0.35R) | in profit 5 | older than 7d 3
+- worst: NIGHT 0.01R, ALGO 0.01R, AERO 0.08R | best: AERO 0.08R, TRX 0.19R, SENT 1.46R
 
 ## System
-- CoinGecko 4216/10000 used, month-end projection 9958 (100%), throttle level 1 | by script {'scan': 1382, 'check_liquidity': 214, 'breakout_check': 2563, 'counterfactual_check': 57}
+- CoinGecko 4219/10000 used, month-end projection 9965 (100%), throttle level 1 | by script {'scan': 1384, 'check_liquidity': 215, 'breakout_check': 2563, 'counterfactual_check': 57}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=343)
-- radar-flags.json scan age: 3m
+- radar-flags.json scan age: 7m
 - excluded from radar (pegged/tokenized equity): 48
