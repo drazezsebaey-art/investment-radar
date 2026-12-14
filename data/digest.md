@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-14 07:37 UTC
+# Radar digest - 2026-12-14 08:04 UTC
 
 ## Market
-- BTC scenario **C** | price 47476 | wk close 47861 vs 82800 | 50W 72273 (-34.31%) | 1m old
+- BTC scenario **C** | price 47476 | wk close 47861 vs 82800 | 50W 72273 (-34.31%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.55% | ETH/BTC 0.03129 | breadth7d 48% | stables 30d -1.79%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.12pt | 7d -0.28pt | n=121
 - Gold: PAXG 1m 3.52% | real10y 2.80 (2bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 19
@@ -12,7 +12,7 @@
 - PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.58 | OI dd 12% | fund 0.0050 | hold False | inval 0.66320 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- NEAR: [A+E] 7d -11.0%
+- NEAR: [A+E] 7d -11.9%
 
 ## ETF pipeline (new this run)
 - near: other - NEAR Protocol (NEAR) Price Prediction: ETF inflows and a $2.52 pivot clash with bearish tr
@@ -37,12 +37,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 5.6% (0.36R) | in profit 4 | older than 7d 3
-- worst: NIGHT -0.07R, ALGO 0.06R, AERO 0.14R | best: AERO 0.14R, TRX 0.30R, SENT 1.37R
+- open 5 | mean 5.4% (0.35R) | in profit 4 | older than 7d 3
+- worst: NIGHT -0.06R, ALGO 0.06R, AERO 0.17R | best: AERO 0.17R, TRX 0.30R, SENT 1.29R
 
 ## System
-- CoinGecko 4290/10000 used, month-end projection 10006 (100%), throttle level 2 | by script {'scan': 1408, 'check_liquidity': 217, 'breakout_check': 2608, 'counterfactual_check': 57}
+- CoinGecko 4297/10000 used, month-end projection 9991 (100%), throttle level 1 | by script {'scan': 1410, 'check_liquidity': 218, 'breakout_check': 2608, 'counterfactual_check': 61}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=343)
-- radar-flags.json scan age: 7m
-- excluded from radar (pegged/tokenized equity): 48
+- radar-flags.json scan age: 4m
+- excluded from radar (pegged/tokenized equity): 49
