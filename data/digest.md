@@ -1,36 +1,33 @@
-# Radar digest - 2026-12-14 07:04 UTC
+# Radar digest - 2026-12-14 07:37 UTC
 
 ## Market
-- BTC scenario **C** | price 47304 | wk close 47861 vs 82800 | 50W 72273 (-34.55%) | 1h old
-- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.63% | ETH/BTC 0.03106 | breadth7d -% | stables 30d -1.79%
-- Alt risk (BTC.D): **NORMAL**  | 3d 0.27pt | 7d 0.26pt | n=121
+- BTC scenario **C** | price 47476 | wk close 47861 vs 82800 | 50W 72273 (-34.31%) | 1m old
+- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.55% | ETH/BTC 0.03129 | breadth7d 48% | stables 30d -1.79%
+- Alt risk (BTC.D): **NORMAL**  | 3d 0.12pt | 7d -0.28pt | n=121
 - Gold: PAXG 1m 3.52% | real10y 2.80 (2bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 19
 - 10y 1w: -15bp = real -15 + breakeven -2 -> **REAL_YIELD_DRIVEN**
 - 10y 1m: -5bp = real 2 + breakeven -15 -> **SMALL_MOVE**
 
 ## Coins in correction (entry_ready first)
-- PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.62 | OI dd 13% | fund 0.0050 | hold False | inval 0.66320 | OB 0.51000-0.54800
+- PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.58 | OI dd 12% | fund 0.0050 | hold False | inval 0.66320 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
 - NEAR: [A+E] 7d -11.0%
-- UNI: [C+E] 7d -1.7%
 
 ## ETF pipeline (new this run)
-- dogecoin NEW: other - Dogecoin (DOGE) Price Prediction: ETF assets slip to $7.21M as DOGE holds $0.05 and Binanc
-- zcash: other - Zcash Holds Near $700 as ETF Outflows Weigh on Momentum - www.tokenpost.com
-- ondo-finance: other - iShares J.P. Morgan EM Local Currency Bond Tokenized ETF (Ondo) USD Price (LEMBON-USD) - Y
-- ondo-finance: other - Hanwha Asset Management Teams With Ondo Finance on ETF Tokenization - Seoul Economic Daily
-- ondo-finance: other - Hanwha Asset Management Teams With Ondo Finance to Explore PLUS ETF Tokenization - 파이낸셜뉴스
+- near: other - NEAR Protocol (NEAR) Price Prediction: ETF inflows and a $2.52 pivot clash with bearish tr
+- chainlink: other - Bitcoin (BTC) Price: First Weekly Gain in 10 Weeks Arrives With $571 Million ETF Inflows -
+- near: other - NEAR Protocol (NEAR) Price Prediction: ETF inflows and a $2.52 pivot clash with bearish tr
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_24H | OI/mc 0.23% | topPos 0.92 | taker 0.96
-- AVAX: LONG_FLUSH_24H | OI/mc 0.33% | topPos 0.89 | taker 0.92
-- SUI: LONG_FLUSH_24H | OI/mc 0.78% | topPos 0.83 | taker 1.05
-- SEI: SHORT_SQUEEZE_24H | OI/mc 0.65% | topPos 0.78 | taker 1.02
+- BTC: LONG_FLUSH_24H | OI/mc 0.24% | topPos 0.92 | taker 0.94
+- ETH: SHORT_SQUEEZE_24H | OI/mc 0.73% | topPos 0.91 | taker 0.94
+- AVAX: LONG_FLUSH_24H | OI/mc 0.33% | topPos 0.89 | taker 0.91
+- SUI: LONG_FLUSH_24H | OI/mc 0.78% | topPos 0.83 | taker 0.99
+- SEI: SHORT_SQUEEZE_24H | OI/mc 0.65% | topPos 0.79 | taker 1.04
 - TAO: LONG_FLUSH_24H | OI/mc 0.69% | topPos 0.87 | taker 0.95
-- ADA: LONG_FLUSH_24H | OI/mc 0.47% | topPos 0.90 | taker 1.02
-- LINK: LONG_FLUSH_24H | OI/mc 0.36% | topPos 0.95 | taker 1.10
-- BCH: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.51% | topPos 0.84 | taker 0.85
+- ADA: LONG_FLUSH_24H | OI/mc 0.47% | topPos 0.90 | taker 1.01
+- XLM: LONG_FLUSH_24H | OI/mc 0.16% | topPos 0.94 | taker 0.98
 
 ## Revenue / buyback flags
 - collector-crypt: CHEAP_VS_REVENUE
@@ -40,12 +37,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 5.8% (0.38R) | in profit 5 | older than 7d 3
-- worst: NIGHT 0.01R, ALGO 0.03R, AERO 0.18R | best: AERO 0.18R, TRX 0.32R, SENT 1.38R
+- open 5 | mean 5.6% (0.36R) | in profit 4 | older than 7d 3
+- worst: NIGHT -0.07R, ALGO 0.06R, AERO 0.14R | best: AERO 0.14R, TRX 0.30R, SENT 1.37R
 
 ## System
-- CoinGecko 4280/10000 used, month-end projection 9982 (100%), throttle level 1 | by script {'scan': 1398, 'check_liquidity': 217, 'breakout_check': 2608, 'counterfactual_check': 57}
+- CoinGecko 4290/10000 used, month-end projection 10006 (100%), throttle level 2 | by script {'scan': 1408, 'check_liquidity': 217, 'breakout_check': 2608, 'counterfactual_check': 57}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=343)
-- radar-flags.json scan age: 4m
+- radar-flags.json scan age: 7m
 - excluded from radar (pegged/tokenized equity): 48
