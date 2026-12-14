@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-14 14:36 UTC
+# Radar digest - 2026-12-14 15:04 UTC
 
 ## Market
 - BTC scenario **C** | price 46965 | wk close 47861 vs 82800 | 50W 72273 (-35.02%) | 1h old
@@ -12,9 +12,11 @@
 - PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.59 | OI dd 12% | fund 0.0050 | hold False | inval 0.66320 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- CRO: [B+C] 7d 2.2%
+- PENDLE: [C+E] 7d 0.7%
 - UNI: [C+E] 7d 2.8%
-- PUMP: [C+D] 7d 7.5%
+- CRO: [B+C] 7d 3.6%
+- HYPE: [A+C] 7d 6.6%
+- PUMP: [C+D] 7d 7.3%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - Crypto Today: Bitcoin, Ethereum, XRP broadly consolidate amid mixed ETF floors - www.tmgm.
@@ -37,12 +39,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 1.6% (0.14R) | in profit 2 | older than 7d 3
-- worst: NIGHT -0.23R, AERO -0.06R, ALGO -0.05R | best: ALGO -0.05R, TRX 0.41R, SENT 0.63R
+- open 5 | mean 2.2% (0.18R) | in profit 2 | older than 7d 3
+- worst: NIGHT -0.17R, AERO -0.06R, ALGO -0.05R | best: ALGO -0.05R, TRX 0.43R, SENT 0.75R
 
 ## System
-- CoinGecko 4382/10000 used, month-end projection 10001 (100%), throttle level 2 | by script {'scan': 1436, 'check_liquidity': 226, 'breakout_check': 2659, 'counterfactual_check': 61}
+- CoinGecko 4385/10000 used, month-end projection 9977 (100%), throttle level 1 | by script {'scan': 1438, 'check_liquidity': 227, 'breakout_check': 2659, 'counterfactual_check': 61}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=343)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 4m
 - excluded from radar (pegged/tokenized equity): 49
