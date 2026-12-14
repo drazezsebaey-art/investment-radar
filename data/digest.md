@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-14 05:37 UTC
+# Radar digest - 2026-12-14 06:17 UTC
 
 ## Market
-- BTC scenario **C** | price 47304 | wk close 47861 vs 82800 | 50W 72273 (-34.55%) | 1m old
+- BTC scenario **C** | price 47304 | wk close 47861 vs 82800 | 50W 72273 (-34.55%) | 42m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.63% | ETH/BTC 0.03106 | breadth7d -% | stables 30d -1.79%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.27pt | 7d 0.26pt | n=121
 - Gold: PAXG 1m 3.52% | real10y 2.80 (2bp 1m) | USD 1m 2.63% | pillar6 **DEVIATING** ['GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 19
@@ -12,7 +12,7 @@
 - PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.62 | OI dd 13% | fund 0.0050 | hold False | inval 0.66320 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- NEAR: [A+E] 7d -10.0%
+- NEAR: [A+E] 7d -11.1%
 
 ## ETF pipeline (new this run)
 - dogecoin NEW: other - Dogecoin (DOGE) Price Prediction: ETF assets slip to $7.21M as DOGE holds $0.05 and Binanc
@@ -39,12 +39,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 6.4% (0.42R) | in profit 5 | older than 7d 3
-- worst: NIGHT 0.02R, ALGO 0.12R, AERO 0.19R | best: AERO 0.19R, TRX 0.32R, SENT 1.43R
+- open 5 | mean 6.2% (0.40R) | in profit 5 | older than 7d 3
+- worst: NIGHT 0.02R, ALGO 0.08R, AERO 0.17R | best: AERO 0.17R, TRX 0.30R, SENT 1.43R
 
 ## System
-- CoinGecko 4228/10000 used, month-end projection 9923 (99%), throttle level 1 | by script {'scan': 1392, 'check_liquidity': 216, 'breakout_check': 2563, 'counterfactual_check': 57}
+- CoinGecko 4276/10000 used, month-end projection 10004 (100%), throttle level 2 | by script {'scan': 1394, 'check_liquidity': 217, 'breakout_check': 2608, 'counterfactual_check': 57}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=343)
-- radar-flags.json scan age: 7m
+- radar-flags.json scan age: 17m
 - excluded from radar (pegged/tokenized equity): 48
