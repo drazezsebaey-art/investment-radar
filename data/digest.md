@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-14 02:35 UTC
+# Radar digest - 2026-12-14 03:04 UTC
 
 ## Market
 - BTC scenario **C** | price 47499 | wk close 47861 vs 82800 | 50W 72273 (-34.28%) | 1h old
@@ -12,7 +12,7 @@
 - SENT: **RESET_DONE** | +81% impulse, retr 0.12 | OI dd 33% | fund 0.0050 | hold False | inval 0.02487 | OB 0.02487-0.02604
 
 ## Pre-pump candidates
-- NEAR: [A+E] 7d -11.6%
+- none
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP Price Prediction: $0.78 price slips below short-term trend as ETF outflows and bearish
@@ -36,12 +36,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 5.7% (0.35R) | in profit 4 | older than 7d 3
-- worst: NIGHT -0.05R, ALGO 0.01R, AERO 0.13R | best: AERO 0.13R, TRX 0.21R, SENT 1.45R
+- open 5 | mean 6.2% (0.38R) | in profit 4 | older than 7d 3
+- worst: NIGHT -0.01R, ALGO 0.05R, AERO 0.15R | best: AERO 0.15R, TRX 0.20R, SENT 1.51R
 
 ## System
-- CoinGecko 4213/10000 used, month-end projection 9982 (100%), throttle level 1 | by script {'scan': 1380, 'check_liquidity': 213, 'breakout_check': 2563, 'counterfactual_check': 57}
+- CoinGecko 4216/10000 used, month-end projection 9958 (100%), throttle level 1 | by script {'scan': 1382, 'check_liquidity': 214, 'breakout_check': 2563, 'counterfactual_check': 57}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=343)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 48
