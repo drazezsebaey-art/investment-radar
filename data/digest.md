@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-14 06:36 UTC
+# Radar digest - 2026-12-14 07:04 UTC
 
 ## Market
 - BTC scenario **C** | price 47304 | wk close 47861 vs 82800 | 50W 72273 (-34.55%) | 1h old
@@ -12,8 +12,8 @@
 - PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.62 | OI dd 13% | fund 0.0050 | hold False | inval 0.66320 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- NEAR: [A+E] 7d -11.1%
-- VVV: [C+E] 7d -0.2%
+- NEAR: [A+E] 7d -11.0%
+- UNI: [C+E] 7d -1.7%
 
 ## ETF pipeline (new this run)
 - dogecoin NEW: other - Dogecoin (DOGE) Price Prediction: ETF assets slip to $7.21M as DOGE holds $0.05 and Binanc
@@ -40,12 +40,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 5.9% (0.38R) | in profit 5 | older than 7d 3
-- worst: ALGO 0.00R, NIGHT 0.06R, AERO 0.17R | best: AERO 0.17R, TRX 0.31R, SENT 1.38R
+- open 5 | mean 5.8% (0.38R) | in profit 5 | older than 7d 3
+- worst: NIGHT 0.01R, ALGO 0.03R, AERO 0.18R | best: AERO 0.18R, TRX 0.32R, SENT 1.38R
 
 ## System
-- CoinGecko 4278/10000 used, month-end projection 10009 (100%), throttle level 2 | by script {'scan': 1396, 'check_liquidity': 217, 'breakout_check': 2608, 'counterfactual_check': 57}
+- CoinGecko 4280/10000 used, month-end projection 9982 (100%), throttle level 1 | by script {'scan': 1398, 'check_liquidity': 217, 'breakout_check': 2608, 'counterfactual_check': 57}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 SUPPORTED (n=343)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 4m
 - excluded from radar (pegged/tokenized equity): 48
