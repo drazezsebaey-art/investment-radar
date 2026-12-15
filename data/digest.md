@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-15 15:37 UTC
+# Radar digest - 2026-12-15 16:04 UTC
 
 ## Market
-- BTC scenario **C** | price 45006 | wk close 47861 vs 82800 | 50W 72273 (-37.73%) | 1m old
+- BTC scenario **C** | price 45006 | wk close 47861 vs 82800 | 50W 72273 (-37.73%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 51.97% | ETH/BTC 0.03071 | breadth7d 64% | stables 30d -1.91%
 - Alt risk (BTC.D): **NORMAL**  | 3d -1.06pt | 7d -0.73pt | n=121
 - Gold: PAXG 1m 7.15% | real10y 2.79 (-7bp 1m) | USD 1m 2.14% | pillar6 **DEVIATING** ['GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 19
@@ -12,7 +12,7 @@
 - none
 
 ## Pre-pump candidates
-- HYPE: [A+C] 7d 4.2%
+- none
 
 ## ETF pipeline (new this run)
 - kucoin-shares NEW: other - BlackRock Stands by Bitcoin Thesis, Blames Hedge Funds for ETF Outflows - KuCoin
@@ -40,12 +40,12 @@
 - (6 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 1.2% (0.10R) | in profit 3 | older than 7d 3
-- worst: NIGHT -0.58R, AERO -0.45R, ALGO 0.38R | best: ALGO 0.38R, TRX 0.47R, SENT 0.68R
+- open 5 | mean 0.9% (0.09R) | in profit 3 | older than 7d 3
+- worst: NIGHT -0.58R, AERO -0.44R, ALGO 0.35R | best: ALGO 0.35R, TRX 0.48R, SENT 0.63R
 
 ## System
-- CoinGecko 4718/10000 used, month-end projection 10001 (100%), throttle level 2 | by script {'scan': 1544, 'check_liquidity': 244, 'breakout_check': 2862, 'counterfactual_check': 68}
+- CoinGecko 4723/10000 used, month-end projection 9983 (100%), throttle level 1 | by script {'scan': 1546, 'check_liquidity': 245, 'breakout_check': 2862, 'counterfactual_check': 70}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 NOT_SUPPORTED (n=347)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 4m
 - excluded from radar (pegged/tokenized equity): 49
