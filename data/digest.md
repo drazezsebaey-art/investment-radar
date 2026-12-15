@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-15 03:37 UTC
+# Radar digest - 2026-12-15 04:03 UTC
 
 ## Market
-- BTC scenario **C** | price 45257 | wk close 47861 vs 82800 | 50W 72273 (-37.38%) | 1m old
+- BTC scenario **C** | price 45257 | wk close 47861 vs 82800 | 50W 72273 (-37.38%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.12% | ETH/BTC 0.03054 | breadth7d 51% | stables 30d -1.89%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.66pt | 7d -0.52pt | n=121
 - Gold: PAXG 1m 5.92% | real10y 2.79 (-7bp 1m) | USD 1m 2.14% | pillar6 **DEVIATING** ['GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 19
@@ -12,7 +12,7 @@
 - PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.61 | OI dd 13% | fund 0.0039 | hold False | inval 0.66690 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- none
+- HYPE: [A+C] 7d 4.4%
 
 ## ETF pipeline (new this run)
 - ondo-finance: conversion - Convert Innovator ZNOV ETF (Ondo Tokenized ETF) to Us dollar (ZNOVON to USD) - BeInCrypto
@@ -37,12 +37,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean -0.4% (0.01R) | in profit 2 | older than 7d 3
-- worst: NIGHT -0.62R, AERO -0.53R, ALGO -0.08R | best: ALGO -0.08R, TRX 0.55R, SENT 0.74R
+- open 5 | mean -0.5% (-0.01R) | in profit 2 | older than 7d 3
+- worst: NIGHT -0.56R, AERO -0.55R, ALGO -0.09R | best: ALGO -0.09R, TRX 0.46R, SENT 0.68R
 
 ## System
-- CoinGecko 4562/10000 used, month-end projection 10012 (100%), throttle level 2 | by script {'scan': 1496, 'check_liquidity': 236, 'breakout_check': 2762, 'counterfactual_check': 68}
+- CoinGecko 4565/10000 used, month-end projection 9989 (100%), throttle level 1 | by script {'scan': 1498, 'check_liquidity': 237, 'breakout_check': 2762, 'counterfactual_check': 68}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 NOT_SUPPORTED (n=345)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 51
