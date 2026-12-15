@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-15 06:36 UTC
+# Radar digest - 2026-12-15 07:04 UTC
 
 ## Market
 - BTC scenario **C** | price 44442 | wk close 47861 vs 82800 | 50W 72273 (-38.51%) | 1h old
@@ -12,7 +12,7 @@
 - PROS: **RESUMING** ENTRY_READY | +150% impulse, retr 0.64 | OI dd 15% | fund 0.0050 | hold True | inval 0.66690 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- HYPE: [A+C] 7d 2.2%
+- HYPE: [A+C] 7d 0.9%
 
 ## ETF pipeline (new this run)
 - cap-4 NEW: other - Roundhill Memory ETF Tokenized ETF (Ondo) Price (DRAMon/USD) Today | Live Price, Market Ca
@@ -35,12 +35,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean -1.6% (-0.12R) | in profit 2 | older than 7d 3
-- worst: AERO -0.69R, NIGHT -0.67R, ALGO -0.08R | best: ALGO -0.08R, TRX 0.23R, SENT 0.59R
+- open 5 | mean -1.8% (-0.14R) | in profit 2 | older than 7d 3
+- worst: AERO -0.71R, NIGHT -0.69R, ALGO -0.12R | best: ALGO -0.12R, TRX 0.19R, SENT 0.62R
 
 ## System
-- CoinGecko 4627/10000 used, month-end projection 10066 (101%), throttle level 2 | by script {'scan': 1508, 'check_liquidity': 240, 'breakout_check': 2811, 'counterfactual_check': 68}
+- CoinGecko 4629/10000 used, month-end projection 10041 (100%), throttle level 2 | by script {'scan': 1510, 'check_liquidity': 240, 'breakout_check': 2811, 'counterfactual_check': 68}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 NOT_SUPPORTED (n=347)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 51
