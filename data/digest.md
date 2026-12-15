@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-15 17:36 UTC
+# Radar digest - 2026-12-15 18:16 UTC
 
 ## Market
-- BTC scenario **C** | price 44843 | wk close 47861 vs 82800 | 50W 72273 (-37.95%) | 1m old
+- BTC scenario **C** | price 44843 | wk close 47861 vs 82800 | 50W 72273 (-37.95%) | 41m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 51.97% | ETH/BTC 0.03071 | breadth7d 64% | stables 30d -1.91%
 - Alt risk (BTC.D): **NORMAL**  | 3d -1.06pt | 7d -0.73pt | n=121
 - Gold: PAXG 1m 3.41% | real10y 2.79 (-7bp 1m) | USD 1m 2.14% | pillar6 **DEVIATING** ['GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 19
@@ -12,7 +12,7 @@
 - none
 
 ## Pre-pump candidates
-- HYPE: [A+C] 7d 6.2%
+- HYPE: [A+C] 7d 6.9%
 
 ## ETF pipeline (new this run)
 - kucoin-shares NEW: other - Chainlink Integrates Real-Time NYSE Stock and ETF Data Across 70+ Blockchains - KuCoin
@@ -39,12 +39,12 @@
 - (6 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 0.3% (0.05R) | in profit 3 | older than 7d 3
-- worst: NIGHT -0.64R, AERO -0.48R, ALGO 0.32R | best: ALGO 0.32R, TRX 0.47R, SENT 0.58R
+- open 5 | mean 0.7% (0.09R) | in profit 3 | older than 7d 3
+- worst: NIGHT -0.61R, AERO -0.46R, ALGO 0.31R | best: ALGO 0.31R, TRX 0.59R, SENT 0.62R
 
 ## System
-- CoinGecko 4731/10000 used, month-end projection 9971 (100%), throttle level 1 | by script {'scan': 1552, 'check_liquidity': 247, 'breakout_check': 2862, 'counterfactual_check': 70}
+- CoinGecko 4786/10000 used, month-end projection 10059 (101%), throttle level 2 | by script {'scan': 1554, 'check_liquidity': 247, 'breakout_check': 2915, 'counterfactual_check': 70}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 NOT_SUPPORTED (n=347)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 16m
 - excluded from radar (pegged/tokenized equity): 50
