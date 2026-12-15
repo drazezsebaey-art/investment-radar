@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-15 19:37 UTC
+# Radar digest - 2026-12-15 20:04 UTC
 
 ## Market
-- BTC scenario **C** | price 45595 | wk close 47861 vs 82800 | 50W 72273 (-36.91%) | 1m old
+- BTC scenario **C** | price 45595 | wk close 47861 vs 82800 | 50W 72273 (-36.91%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.09% | ETH/BTC 0.03095 | breadth7d 56% | stables 30d -1.92%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.83pt | 7d -0.81pt | n=121
 - Gold: PAXG 1m 3.41% | real10y 2.79 (-7bp 1m) | USD 1m 2.14% | pillar6 **DEVIATING** ['GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 19
@@ -12,7 +12,7 @@
 - none
 
 ## Pre-pump candidates
-- HYPE: [A+C] 7d 8.2%
+- HYPE: [A+C] 7d 7.3%
 
 ## ETF pipeline (new this run)
 - ripple NEW: launch - XRP Price Forecast — XRP-USD ($0.7566) $0.83 Upside Target on Lending Launch and Record ET
@@ -36,12 +36,12 @@
 - (6 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 1.9% (0.18R) | in profit 3 | older than 7d 3
-- worst: NIGHT -0.57R, AERO -0.20R, ALGO 0.38R | best: ALGO 0.38R, TRX 0.59R, SENT 0.68R
+- open 5 | mean 1.9% (0.17R) | in profit 3 | older than 7d 3
+- worst: NIGHT -0.60R, AERO -0.32R, ALGO 0.45R | best: ALGO 0.45R, TRX 0.62R, SENT 0.73R
 
 ## System
-- CoinGecko 4792/10000 used, month-end projection 10043 (100%), throttle level 2 | by script {'scan': 1560, 'check_liquidity': 247, 'breakout_check': 2915, 'counterfactual_check': 70}
+- CoinGecko 4795/10000 used, month-end projection 10021 (100%), throttle level 2 | by script {'scan': 1562, 'check_liquidity': 248, 'breakout_check': 2915, 'counterfactual_check': 70}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 NOT_SUPPORTED (n=347)
-- radar-flags.json scan age: 7m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 50
