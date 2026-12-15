@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-15 21:03 UTC
+# Radar digest - 2026-12-15 21:36 UTC
 
 ## Market
-- BTC scenario **C** | price 45595 | wk close 47861 vs 82800 | 50W 72273 (-36.91%) | 1h old
+- BTC scenario **C** | price 45343 | wk close 47861 vs 82800 | 50W 72273 (-37.26%) | 1m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.09% | ETH/BTC 0.03095 | breadth7d 56% | stables 30d -1.92%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.83pt | 7d -0.81pt | n=121
 - Gold: PAXG 1m 3.41% | real10y 2.79 (-7bp 1m) | USD 1m 2.14% | pillar6 **DEVIATING** ['GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 19
@@ -12,22 +12,22 @@
 - none
 
 ## Pre-pump candidates
-- HYPE: [A+C] 7d 7.3%
+- HYPE: [A+C] 7d 6.6%
 
 ## ETF pipeline (new this run)
-- ripple NEW: launch - XRP Price Forecast — XRP-USD ($0.7566) $0.83 Upside Target on Lending Launch and Record ET
-- chainlink: other - Chainlink Integrates NYSE Stock and ETF Data Across 70 Blockchains - FXDailyReport.Com
-- chainlink: other - Chainlink Integrates NYSE Stock and ETF Data Across 70 Blockchains - FXDailyReport.Com
+- zcash: other - Zcash Price Forecast: ZEC plunges, bringing $500 into view as ETF outflows continue - www.
+- chainlink: other - Chainlink Connects NYSE Real-Time Quotes to 70+ Blockchains… $30 Trillion in US Stock and 
+- ondo-finance: other - Franklin US Core Bond ETF (Ondo Tokenized ETF) - CryptoRank
 
 ## Derivatives flags (OKX)
-- AVAX: LONG_FLUSH_24H | OI/mc 0.33% | topPos 0.87 | taker 0.96
-- XRP: SHORT_SQUEEZE_24H | OI/mc 0.14% | topPos 0.91 | taker 0.97
-- SUI: LONG_FLUSH_24H | OI/mc 0.76% | topPos 0.83 | taker 0.90
-- SEI: LONG_FLUSH_24H | OI/mc 0.67% | topPos 0.80 | taker 1.15
-- TAO: LONG_FLUSH_24H | OI/mc 0.70% | topPos 0.89 | taker 0.92
+- BTC: LONG_FLUSH_24H | OI/mc 0.23% | topPos 0.90 | taker 0.98
+- ETH: SHORT_SQUEEZE_24H | OI/mc 0.70% | topPos 0.85 | taker 1.02
+- AVAX: LONG_FLUSH_24H | OI/mc 0.33% | topPos 0.87 | taker 0.95
+- XRP: SHORT_SQUEEZE_24H | OI/mc 0.14% | topPos 0.91 | taker 0.98
+- SUI: LONG_FLUSH_24H | OI/mc 0.74% | topPos 0.82 | taker 0.87
+- SEI: LONG_FLUSH_24H | OI/mc 0.66% | topPos 0.82 | taker 1.10
+- TAO: LONG_FLUSH_24H | OI/mc 0.70% | topPos 0.89 | taker 0.93
 - ZEC: SHORT_SQUEEZE_24H | OI/mc 1.00% | topPos 0.89 | taker 0.94
-- ADA: LONG_FLUSH_24H | OI/mc 0.50% | topPos 0.91 | taker 1.13
-- XLM: LONG_FLUSH_24H | OI/mc 0.16% | topPos 0.91 | taker 1.02
 
 ## Revenue / buyback flags
 - world-liberty-financial: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -36,12 +36,12 @@
 - (6 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 5 | mean 1.6% (0.15R) | in profit 3 | older than 7d 3
-- worst: NIGHT -0.58R, AERO -0.35R, ALGO 0.34R | best: ALGO 0.34R, TRX 0.61R, SENT 0.75R
+- open 5 | mean 1.3% (0.14R) | in profit 3 | older than 7d 3
+- worst: NIGHT -0.60R, AERO -0.35R, ALGO 0.33R | best: ALGO 0.33R, TRX 0.60R, SENT 0.71R
 
 ## System
-- CoinGecko 4799/10000 used, month-end projection 10001 (100%), throttle level 2 | by script {'scan': 1566, 'check_liquidity': 248, 'breakout_check': 2915, 'counterfactual_check': 70}
+- CoinGecko 4801/10000 used, month-end projection 10005 (100%), throttle level 2 | by script {'scan': 1568, 'check_liquidity': 248, 'breakout_check': 2915, 'counterfactual_check': 70}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 NOT_SUPPORTED (n=347)
-- radar-flags.json scan age: 3m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 6m
+- excluded from radar (pegged/tokenized equity): 49
