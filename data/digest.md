@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-16 11:36 UTC
+# Radar digest - 2026-12-16 12:16 UTC
 
 ## Market
-- BTC scenario **C** | price 43945 | wk close 47861 vs 82800 | 50W 72273 (-39.20%) | 1m old
+- BTC scenario **C** | price 43945 | wk close 47861 vs 82800 | 50W 72273 (-39.20%) | 41m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 51.49% | ETH/BTC 0.03129 | breadth7d 86% | stables 30d -1.98%
 - Alt risk (BTC.D): **NORMAL**  | 3d -1.54pt | 7d -1.86pt | n=121
 - Gold: PAXG 1m 2.18% | real10y 2.78 (-13bp 1m) | USD 1m 2.14% | pillar6 **DEVIATING** ['GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 19
@@ -13,7 +13,6 @@
 
 ## Pre-pump candidates
 - HYPE: [A+C] 7d 6.1%
-- CFX: [B+C] 7d 8.4%
 
 ## ETF pipeline (new this run)
 - hyperliquid NEW: other - HYPE Price Prediction: Can ETF Buying Push Past $65.10? - CoinGabbar
@@ -35,12 +34,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 9 | mean -0.1% (0.02R) | in profit 4 | older than 7d 3
-- worst: NIGHT -0.67R, AERO -0.53R, TRUMP -0.15R | best: LTC 0.11R, SENT 0.74R, TRX 0.77R
+- open 11 | mean 0.2% (0.06R) | in profit 4 | older than 7d 3
+- worst: NIGHT -0.68R, AERO -0.55R, TRUMP -0.13R | best: CFX 0.50R, SENT 0.75R, TRX 0.87R
 
 ## System
-- CoinGecko 4981/10000 used, month-end projection 9989 (100%), throttle level 1 | by script {'scan': 1632, 'check_liquidity': 258, 'breakout_check': 3019, 'counterfactual_check': 72}
+- CoinGecko 5035/10000 used, month-end projection 10070 (101%), throttle level 2 | by script {'scan': 1634, 'check_liquidity': 260, 'breakout_check': 3069, 'counterfactual_check': 72}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 NOT_SUPPORTED (n=348)
-- radar-flags.json scan age: 6m
-- excluded from radar (pegged/tokenized equity): 49
+- radar-flags.json scan age: 16m
+- excluded from radar (pegged/tokenized equity): 50

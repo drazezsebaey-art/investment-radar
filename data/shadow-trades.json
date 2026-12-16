@@ -29943,7 +29943,7 @@
       "hours_since_flagged_at_entry": 28.0,
       "funnel_stage_at_entry": "agent_room_priority",
       "date_opened": "2026-12-15",
-      "status": "open",
+      "status": "superseded",
       "entry": 62.18,
       "stop": 59.66672015,
       "used_trend_following_stop": false,
@@ -29974,7 +29974,9 @@
       "sector_tags": [
         "decentralized-exchange",
         "layer-1"
-      ]
+      ],
+      "superseded_at": "2026-12-16T12:13:50.165847+00:00",
+      "superseded_reason": "promoted to a real auto trade at confidence_score 50"
     },
     {
       "id": "币安人生-shadow-20261215T181351",
@@ -30167,7 +30169,7 @@
       "hours_since_flagged_at_entry": 33.5,
       "funnel_stage_at_entry": "shortlist_10",
       "date_opened": "2026-12-16",
-      "status": "open",
+      "status": "superseded",
       "entry": 151.46,
       "stop": 144.11501485,
       "used_trend_following_stop": false,
@@ -30197,7 +30199,9 @@
       "sector_tags": [
         "layer-1",
         "artificial-intelligence"
-      ]
+      ],
+      "superseded_at": "2026-12-16T12:13:50.165847+00:00",
+      "superseded_reason": "promoted to a real auto trade at confidence_score 45"
     },
     {
       "id": "twt-shadow-20261216T061413",
@@ -30282,6 +30286,50 @@
       "rejected_reason": "confidence_score 15 < AUTO_TRADE_MIN_SCORE 40",
       "last_check_source": "okx_candles",
       "sector_tags": []
+    },
+    {
+      "id": "mon-shadow-20261216T121350",
+      "asset_id": "monad",
+      "symbol": "MON",
+      "type": "paper",
+      "auto": true,
+      "triggered_by": "priority_review:cluster_rotation_lag+relative_strength_consolidation",
+      "entry_archetype": "proactive_confluence",
+      "engine_version": "auto_paper_trade-v62",
+      "decay_state_at_entry": "developing",
+      "hours_since_flagged_at_entry": 39.5,
+      "funnel_stage_at_entry": "shortlist_20",
+      "date_opened": "2026-12-16",
+      "status": "open",
+      "entry": 0.00747809,
+      "stop": 0.00709378,
+      "used_trend_following_stop": false,
+      "targets": [
+        0.00805455,
+        0.00843886,
+        0.00901533
+      ],
+      "created_at": "2026-12-16T12:13:50.165847+00:00",
+      "filled_at": "2026-12-16T12:00:57.191816+00:00",
+      "price_observed_at": "2026-12-16T12:00:57.191816+00:00",
+      "actual_entry": 0.00747809,
+      "targets_hit": [],
+      "confidence_score_at_entry": 10,
+      "signal_quality_at_entry": "beta_driven_or_cluster",
+      "market_regime_at_entry": {
+        "risk_state": "risk_off",
+        "volatility_state": "normal",
+        "btc_trend_recent_pct": -6.17,
+        "btc_trend_full_window_pct": -32.5,
+        "btc_volatility_now": 1.583,
+        "btc_volatility_baseline_avg": 1.479,
+        "breadth_pct_green": 37.1
+      },
+      "rejected_reason": "confidence_score 10 < AUTO_TRADE_MIN_SCORE 40",
+      "last_check_source": "okx_candles",
+      "sector_tags": [
+        "layer-1"
+      ]
     }
   ]
 }
