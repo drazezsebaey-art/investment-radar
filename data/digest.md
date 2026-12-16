@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-16 19:36 UTC
+# Radar digest - 2026-12-16 20:03 UTC
 
 ## Market
-- BTC scenario **C** | price 43532 | wk close 47861 vs 82800 | 50W 72273 (-39.77%) | 1m old
+- BTC scenario **C** | price 43532 | wk close 47861 vs 82800 | 50W 72273 (-39.77%) | 28m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 51.52% | ETH/BTC 0.03089 | breadth7d 92% | stables 30d -1.98%
 - Alt risk (BTC.D): **NORMAL**  | 3d -1.36pt | 7d -2.21pt | n=121
 - Gold: PAXG 1m -0.31% | real10y 2.78 (-13bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 19
@@ -12,10 +12,7 @@
 - PROS: **RESET_DONE** | +150% impulse, retr 0.64 | OI dd 19% | fund 0.0050 | hold False | inval 0.59790 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- HYPE: [A+C+E] 7d -0.0%
-- CRV: [C+E] 7d -6.8%
-- ASTER: [C+E] 7d -3.4%
-- CAKE: [C+E] 7d -0.4%
+- HYPE: [A+C] 7d -0.3%
 
 ## ETF pipeline (new this run)
 - hyperliquid NEW: other - Hyperliquid price jumps 5% as whale buying and ETF inflows return - Crypto News
@@ -35,12 +32,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 10 | mean 1.8% (0.10R) | in profit 6 | older than 7d 2
-- worst: TRUMP -0.56R, AERO -0.39R, TAO -0.21R | best: CFX 0.44R, TRX 0.50R, SENT 1.14R
+- open 10 | mean 2.4% (0.15R) | in profit 6 | older than 7d 2
+- worst: TRUMP -0.53R, AERO -0.36R, HYPE -0.17R | best: CFX 0.53R, TRX 0.54R, SENT 1.33R
 
 ## System
-- CoinGecko 5123/10000 used, month-end projection 10057 (101%), throttle level 2 | by script {'scan': 1664, 'check_liquidity': 265, 'breakout_check': 3120, 'counterfactual_check': 74}
+- CoinGecko 5133/10000 used, month-end projection 10050 (100%), throttle level 2 | by script {'scan': 1674, 'check_liquidity': 265, 'breakout_check': 3120, 'counterfactual_check': 74}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=61), H2 SUPPORTED (n=351)
-- radar-flags.json scan age: 6m
-- excluded from radar (pegged/tokenized equity): 49
+- radar-flags.json scan age: 3m
+- excluded from radar (pegged/tokenized equity): 50
