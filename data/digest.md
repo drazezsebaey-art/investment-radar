@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-16 01:37 UTC
+# Radar digest - 2026-12-16 02:03 UTC
 
 ## Market
-- BTC scenario **C** | price 44650 | wk close 47861 vs 82800 | 50W 72273 (-38.22%) | 1m old
+- BTC scenario **C** | price 44650 | wk close 47861 vs 82800 | 50W 72273 (-38.22%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 51.65% | ETH/BTC 0.03120 | breadth7d 72% | stables 30d -1.93%
 - Alt risk (BTC.D): **NORMAL**  | 3d -1.21pt | 7d -1.21pt | n=121
 - Gold: PAXG 1m 3.54% | real10y 2.78 (-13bp 1m) | USD 1m 2.14% | pillar6 **DEVIATING** ['GOLD_UP_WITH_STRONGER_DOLLAR'] | COT pctl 19
@@ -12,8 +12,8 @@
 - none
 
 ## Pre-pump candidates
-- HYPE: [A+C] 7d 3.7%
-- LIT: [B+C] 7d 15.4%
+- HYPE: [A+C] 7d 4.4%
+- LIT: [B+C] 7d 16.8%
 
 ## ETF pipeline (new this run)
 - cash-4 NEW: other - Bitcoin Price Outlook for December: One Level Remains Critical as ETF Cash Returns - Crypt
@@ -36,12 +36,12 @@
 - (6 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 7 | mean 0.4% (0.06R) | in profit 4 | older than 7d 3
-- worst: NIGHT -0.61R, AERO -0.46R, 币安人生 -0.02R | best: ALGO 0.29R, TRX 0.60R, SENT 0.62R
+- open 7 | mean 0.8% (0.09R) | in profit 5 | older than 7d 3
+- worst: NIGHT -0.63R, AERO -0.47R, 币安人生 0.04R | best: ALGO 0.32R, TRX 0.55R, SENT 0.69R
 
 ## System
-- CoinGecko 4883/10000 used, month-end projection 10064 (101%), throttle level 2 | by script {'scan': 1592, 'check_liquidity': 252, 'breakout_check': 2967, 'counterfactual_check': 72}
+- CoinGecko 4885/10000 used, month-end projection 10040 (100%), throttle level 2 | by script {'scan': 1594, 'check_liquidity': 252, 'breakout_check': 2967, 'counterfactual_check': 72}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=60), H2 NOT_SUPPORTED (n=347)
-- radar-flags.json scan age: 6m
-- excluded from radar (pegged/tokenized equity): 47
+- radar-flags.json scan age: 3m
+- excluded from radar (pegged/tokenized equity): 49
