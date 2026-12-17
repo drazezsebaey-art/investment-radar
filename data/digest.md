@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-17 12:36 UTC
+# Radar digest - 2026-12-17 13:04 UTC
 
 ## Market
 - BTC scenario **C** | price 45712 | wk close 47861 vs 82800 | 50W 72273 (-36.75%) | 1h old
@@ -12,9 +12,9 @@
 - PROS: **RESET_DONE** | +150% impulse, retr 0.58 | OI dd 16% | fund 0.0050 | hold False | inval 0.62610 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
+- RAY: [C+E] 7d -2.3%
 - CRV: [C+E] 7d -0.9%
 - LINK: [A+C] 7d 1.5%
-- HYPE: [A+C] 7d 5.2%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP Price Forecast — XRP-USD ($0.7316) $0.80 Upside Target on Record $36M December ETF Out
@@ -35,12 +35,12 @@
 - (4 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 11 | mean 5.4% (0.49R) | in profit 10 | older than 7d 2
-- worst: AERO -0.03R, GENIUS 0.02R, TRUMP 0.02R | best: CFX 0.83R, TAO 1.15R, SENT 1.88R
+- open 11 | mean 5.2% (0.47R) | in profit 8 | older than 7d 2
+- worst: AERO -0.05R, TRUMP -0.04R, GENIUS -0.01R | best: CFX 0.67R, TAO 1.20R, SENT 1.86R
 
 ## System
-- CoinGecko 5375/10000 used, month-end projection 10098 (101%), throttle level 2 | by script {'scan': 1740, 'check_liquidity': 275, 'breakout_check': 3285, 'counterfactual_check': 75}
+- CoinGecko 5377/10000 used, month-end projection 10077 (101%), throttle level 2 | by script {'scan': 1742, 'check_liquidity': 275, 'breakout_check': 3285, 'counterfactual_check': 75}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=61), H2 SUPPORTED (n=352)
-- radar-flags.json scan age: 5m
-- excluded from radar (pegged/tokenized equity): 49
+- radar-flags.json scan age: 4m
+- excluded from radar (pegged/tokenized equity): 50
