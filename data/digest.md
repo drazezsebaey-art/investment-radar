@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-16 23:36 UTC
+# Radar digest - 2026-12-17 00:17 UTC
 
 ## Market
-- BTC scenario **C** | price 43912 | wk close 47861 vs 82800 | 50W 72273 (-39.24%) | 1m old
+- BTC scenario **C** | price 43912 | wk close 47861 vs 82800 | 50W 72273 (-39.24%) | 42m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 51.67% | ETH/BTC 0.03082 | breadth7d -% | stables 30d -1.98%
 - Alt risk (BTC.D): **NORMAL**  | 3d -1.21pt | 7d -2.13pt | n=121
 - Gold: PAXG 1m 0.85% | real10y 2.77 (-15bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 19
@@ -15,6 +15,7 @@
 ## Pre-pump candidates
 - HYPE: [A+C+E] 7d 0.4%
 - RAY: [C+E] 7d -8.2%
+- RUNE: [C+E] 7d -7.9%
 - CRV: [C+E] 7d -7.4%
 - PUMP: [C+E] 7d -2.7%
 - ASTER: [C+E] 7d -1.5%
@@ -38,12 +39,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 10 | mean 2.9% (0.16R) | in profit 5 | older than 7d 2
-- worst: TRUMP -0.58R, AERO -0.34R, HYPE -0.22R | best: CFX 0.39R, TRX 0.61R, SENT 1.82R
+- open 10 | mean 3.3% (0.22R) | in profit 5 | older than 7d 2
+- worst: TRUMP -0.52R, AERO -0.32R, TAO -0.08R | best: CFX 0.61R, TRX 0.62R, SENT 1.79R
 
 ## System
-- CoinGecko 5149/10000 used, month-end projection 10002 (100%), throttle level 2 | by script {'scan': 1688, 'check_liquidity': 267, 'breakout_check': 3120, 'counterfactual_check': 74}
+- CoinGecko 5206/10000 used, month-end projection 10087 (101%), throttle level 2 | by script {'scan': 1690, 'check_liquidity': 269, 'breakout_check': 3172, 'counterfactual_check': 75}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=61), H2 SUPPORTED (n=352)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 16m
 - excluded from radar (pegged/tokenized equity): 49
