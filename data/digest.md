@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-17 21:04 UTC
+# Radar digest - 2026-12-17 21:36 UTC
 
 ## Market
-- BTC scenario **C** | price 45942 | wk close 47861 vs 82800 | 50W 72273 (-36.43%) | 1h old
+- BTC scenario **C** | price 45966 | wk close 47861 vs 82800 | 50W 72273 (-36.40%) | 1m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 51.67% | ETH/BTC 0.03233 | breadth7d 84% | stables 30d -2.02%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.76pt | 7d -0.91pt | n=121
 - Gold: PAXG 1m 0.48% | real10y 2.77 (-15bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 29
@@ -9,37 +9,37 @@
 - 10y 1m: -28bp = real -15 + breakeven -12 -> **MIXED**
 
 ## Coins in correction (entry_ready first)
-- PROS: **RESET_DONE** | +150% impulse, retr 0.60 | OI dd 18% | fund 0.0050 | hold False | inval 0.62610 | OB 0.51000-0.54800
+- SENT: **RESUMING** | +85% impulse, retr 0.04 | OI dd 14% | fund 0.0050 | hold False | inval 0.02182 | OB 0.01919-0.01960
 
 ## Pre-pump candidates
-- AAVE: [C+E] 7d 1.3%
-- LINK: [A+C] 7d 4.5%
+- CRV: [C+E] 7d 3.4%
+- LINK: [A+C] 7d 4.3%
+- HYPE: [A+E] 7d 7.0%
 
 ## ETF pipeline (new this run)
-- ondo-finance: conversion - Innovator ZAPR ETF (Ondo Tokenized) to Euro Price Today | Live ZAPRon to EUR Converter & E
-- ondo-finance: other - Franklin US Core Bond ETF (Ondo Tokenized ETF) - CryptoRank
+- ondo-finance: other - Ondo picks Chainlink to price stock and ETF bets around the clock on weekdays - FinancialC
 
 ## Derivatives flags (OKX)
-- BTC: LONG_FLUSH_24H | OI/mc 0.24% | topPos 0.91 | taker 1.05
 - SOL: SHORT_SQUEEZE_24H | OI/mc 0.55% | topPos 0.82 | taker 1.09
-- NEAR: SHORT_SQUEEZE_24H | OI/mc 1.06% | topPos 0.98 | taker 1.02
-- AVAX: SHORT_SQUEEZE_24H | OI/mc 0.33% | topPos 0.87 | taker 1.08
-- SUI: SHORT_SQUEEZE_24H | OI/mc 0.81% | topPos 0.84 | taker 0.96
-- SEI: SHORT_SQUEEZE_24H | OI/mc 0.65% | topPos 0.85 | taker 0.91
-- ZEC: SHORT_SQUEEZE_24H | OI/mc 0.98% | topPos 0.95 | taker 1.05
-- WLD: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc 1.93% | topPos 0.88 | taker 1.01
+- AVAX: SHORT_SQUEEZE_24H | OI/mc 0.33% | topPos 0.87 | taker 1.07
+- SUI: SHORT_SQUEEZE_24H | OI/mc 0.80% | topPos 0.84 | taker 0.98
+- SEI: SHORT_SQUEEZE_24H | OI/mc 0.65% | topPos 0.84 | taker 0.91
+- ZEC: SHORT_SQUEEZE_24H | OI/mc 0.97% | topPos 0.96 | taker 1.05
+- WLD: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc 1.92% | topPos 0.87 | taker 1.01
+- ADA: SHORT_SQUEEZE_24H | OI/mc 0.51% | topPos 0.92 | taker 1.12
+- LINK: SHORT_SQUEEZE_24H | OI/mc 0.37% | topPos 0.94 | taker 1.09
 
 ## Revenue / buyback flags
 - world-liberty-financial: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
 - (4 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 11 | mean 7.2% (0.64R) | in profit 10 | older than 7d 2
-- worst: TRUMP -0.25R, LTC 0.16R, GENIUS 0.24R | best: CFX 0.85R, TAO 1.53R, SENT 2.06R
+- open 11 | mean 6.7% (0.59R) | in profit 9 | older than 7d 2
+- worst: TRUMP -0.27R, HYPE -0.06R, GENIUS 0.16R | best: CFX 0.84R, TAO 1.49R, SENT 2.00R
 
 ## System
-- CoinGecko 5419/10000 used, month-end projection 9955 (100%), throttle level 1 | by script {'scan': 1782, 'check_liquidity': 277, 'breakout_check': 3285, 'counterfactual_check': 75}
+- CoinGecko 5421/10000 used, month-end projection 9959 (100%), throttle level 1 | by script {'scan': 1784, 'check_liquidity': 277, 'breakout_check': 3285, 'counterfactual_check': 75}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=61), H2 SUPPORTED (n=353)
-- radar-flags.json scan age: 4m
+- radar-flags.json scan age: 6m
 - excluded from radar (pegged/tokenized equity): 48
