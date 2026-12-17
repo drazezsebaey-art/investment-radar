@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-17 16:36 UTC
+# Radar digest - 2026-12-17 17:04 UTC
 
 ## Market
 - BTC scenario **C** | price 45312 | wk close 47861 vs 82800 | 50W 72273 (-37.30%) | 1h old
@@ -12,7 +12,7 @@
 - PROS: **RESET_DONE** | +150% impulse, retr 0.59 | OI dd 18% | fund 0.0050 | hold False | inval 0.62610 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- none
+- HYPE: [A+C] 7d 3.5%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - Solana vs XRP ETF Flows: Why Monday’s Split Is Less Than It Looks - MEXC
@@ -37,12 +37,12 @@
 - (4 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 11 | mean 5.6% (0.51R) | in profit 9 | older than 7d 2
-- worst: TRUMP -0.16R, AERO -0.00R, LTC 0.09R | best: TRX 0.70R, TAO 1.15R, SENT 1.97R
+- open 11 | mean 6.0% (0.55R) | in profit 10 | older than 7d 2
+- worst: TRUMP -0.14R, AERO 0.05R, LTC 0.11R | best: TRX 0.73R, TAO 1.19R, SENT 2.00R
 
 ## System
-- CoinGecko 5399/10000 used, month-end projection 10042 (100%), throttle level 2 | by script {'scan': 1764, 'check_liquidity': 275, 'breakout_check': 3285, 'counterfactual_check': 75}
+- CoinGecko 5401/10000 used, month-end projection 10021 (100%), throttle level 2 | by script {'scan': 1766, 'check_liquidity': 275, 'breakout_check': 3285, 'counterfactual_check': 75}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=61), H2 SUPPORTED (n=353)
-- radar-flags.json scan age: 6m
-- excluded from radar (pegged/tokenized equity): 47
+- radar-flags.json scan age: 3m
+- excluded from radar (pegged/tokenized equity): 48
