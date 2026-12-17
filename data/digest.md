@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-17 21:36 UTC
+# Radar digest - 2026-12-17 22:04 UTC
 
 ## Market
-- BTC scenario **C** | price 45966 | wk close 47861 vs 82800 | 50W 72273 (-36.40%) | 1m old
+- BTC scenario **C** | price 45966 | wk close 47861 vs 82800 | 50W 72273 (-36.40%) | 28m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 51.67% | ETH/BTC 0.03233 | breadth7d 84% | stables 30d -2.02%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.76pt | 7d -0.91pt | n=121
 - Gold: PAXG 1m 0.48% | real10y 2.77 (-15bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 29
@@ -12,8 +12,6 @@
 - SENT: **RESUMING** | +85% impulse, retr 0.04 | OI dd 14% | fund 0.0050 | hold False | inval 0.02182 | OB 0.01919-0.01960
 
 ## Pre-pump candidates
-- CRV: [C+E] 7d 3.4%
-- LINK: [A+C] 7d 4.3%
 - HYPE: [A+E] 7d 7.0%
 
 ## ETF pipeline (new this run)
@@ -34,12 +32,12 @@
 - (4 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 11 | mean 6.7% (0.59R) | in profit 9 | older than 7d 2
-- worst: TRUMP -0.27R, HYPE -0.06R, GENIUS 0.16R | best: CFX 0.84R, TAO 1.49R, SENT 2.00R
+- open 11 | mean 6.8% (0.60R) | in profit 10 | older than 7d 2
+- worst: TRUMP -0.26R, HYPE 0.01R, GENIUS 0.13R | best: CFX 0.81R, TAO 1.55R, SENT 2.03R
 
 ## System
-- CoinGecko 5421/10000 used, month-end projection 9959 (100%), throttle level 1 | by script {'scan': 1784, 'check_liquidity': 277, 'breakout_check': 3285, 'counterfactual_check': 75}
+- CoinGecko 5424/10000 used, month-end projection 9940 (99%), throttle level 1 | by script {'scan': 1786, 'check_liquidity': 278, 'breakout_check': 3285, 'counterfactual_check': 75}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=61), H2 SUPPORTED (n=353)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 48
