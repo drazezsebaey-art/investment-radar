@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-17 20:35 UTC
+# Radar digest - 2026-12-17 21:04 UTC
 
 ## Market
 - BTC scenario **C** | price 45942 | wk close 47861 vs 82800 | 50W 72273 (-36.43%) | 1h old
@@ -12,7 +12,8 @@
 - PROS: **RESET_DONE** | +150% impulse, retr 0.60 | OI dd 18% | fund 0.0050 | hold False | inval 0.62610 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- none
+- AAVE: [C+E] 7d 1.3%
+- LINK: [A+C] 7d 4.5%
 
 ## ETF pipeline (new this run)
 - ondo-finance: conversion - Innovator ZAPR ETF (Ondo Tokenized) to Euro Price Today | Live ZAPRon to EUR Converter & E
@@ -33,12 +34,12 @@
 - (4 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 11 | mean 7.2% (0.65R) | in profit 10 | older than 7d 2
-- worst: TRUMP -0.23R, LTC 0.19R, GENIUS 0.25R | best: CFX 0.91R, TAO 1.61R, SENT 2.07R
+- open 11 | mean 7.2% (0.64R) | in profit 10 | older than 7d 2
+- worst: TRUMP -0.25R, LTC 0.16R, GENIUS 0.24R | best: CFX 0.85R, TAO 1.53R, SENT 2.06R
 
 ## System
-- CoinGecko 5417/10000 used, month-end projection 9976 (100%), throttle level 1 | by script {'scan': 1780, 'check_liquidity': 277, 'breakout_check': 3285, 'counterfactual_check': 75}
+- CoinGecko 5419/10000 used, month-end projection 9955 (100%), throttle level 1 | by script {'scan': 1782, 'check_liquidity': 277, 'breakout_check': 3285, 'counterfactual_check': 75}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=61), H2 SUPPORTED (n=353)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 4m
 - excluded from radar (pegged/tokenized equity): 48
