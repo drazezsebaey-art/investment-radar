@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-17 15:37 UTC
+# Radar digest - 2026-12-17 16:04 UTC
 
 ## Market
-- BTC scenario **C** | price 45312 | wk close 47861 vs 82800 | 50W 72273 (-37.30%) | 1m old
+- BTC scenario **C** | price 45312 | wk close 47861 vs 82800 | 50W 72273 (-37.30%) | 28m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 51.56% | ETH/BTC 0.03220 | breadth7d 83% | stables 30d -2.03%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.95pt | 7d -1.22pt | n=121
 - Gold: PAXG 1m 1.36% | real10y 2.77 (-15bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 29
@@ -12,8 +12,9 @@
 - PROS: **RESET_DONE** | +150% impulse, retr 0.59 | OI dd 18% | fund 0.0050 | hold False | inval 0.62610 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- WLFI: [C+D] 7d -8.3%
-- HYPE: [A+C] 7d 4.2%
+- ZEC: [B+C] 7d -16.2%
+- WLFI: [C+D] 7d -8.7%
+- HYPE: [A+C] 7d 3.5%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - Solana vs XRP ETF Flows: Why Monday’s Split Is Less Than It Looks - MEXC
@@ -38,12 +39,12 @@
 - (4 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 11 | mean 5.4% (0.49R) | in profit 9 | older than 7d 2
-- worst: TRUMP -0.14R, AERO -0.03R, LTC 0.06R | best: TRX 0.70R, TAO 0.99R, SENT 1.82R
+- open 11 | mean 5.4% (0.50R) | in profit 9 | older than 7d 2
+- worst: TRUMP -0.16R, AERO -0.01R, GENIUS 0.09R | best: TRX 0.66R, TAO 1.01R, SENT 1.81R
 
 ## System
-- CoinGecko 5387/10000 used, month-end projection 10045 (100%), throttle level 2 | by script {'scan': 1752, 'check_liquidity': 275, 'breakout_check': 3285, 'counterfactual_check': 75}
+- CoinGecko 5389/10000 used, month-end projection 10024 (100%), throttle level 2 | by script {'scan': 1754, 'check_liquidity': 275, 'breakout_check': 3285, 'counterfactual_check': 75}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=61), H2 SUPPORTED (n=353)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 4m
 - excluded from radar (pegged/tokenized equity): 48
