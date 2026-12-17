@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-17 19:36 UTC
+# Radar digest - 2026-12-17 20:04 UTC
 
 ## Market
-- BTC scenario **C** | price 45942 | wk close 47861 vs 82800 | 50W 72273 (-36.43%) | 1m old
+- BTC scenario **C** | price 45942 | wk close 47861 vs 82800 | 50W 72273 (-36.43%) | 29m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 51.67% | ETH/BTC 0.03233 | breadth7d 84% | stables 30d -2.02%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.76pt | 7d -0.91pt | n=121
 - Gold: PAXG 1m 0.48% | real10y 2.77 (-15bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 29
@@ -12,7 +12,7 @@
 - PROS: **RESET_DONE** | +150% impulse, retr 0.60 | OI dd 18% | fund 0.0050 | hold False | inval 0.62610 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- none
+- LINK: [A+C] 7d 3.6%
 
 ## ETF pipeline (new this run)
 - ondo-finance: conversion - Innovator ZAPR ETF (Ondo Tokenized) to Euro Price Today | Live ZAPRon to EUR Converter & E
@@ -33,12 +33,12 @@
 - (4 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 11 | mean 7.3% (0.65R) | in profit 10 | older than 7d 2
-- worst: TRUMP -0.27R, LTC 0.21R, 币安人生 0.22R | best: CFX 0.89R, TAO 1.59R, SENT 2.12R
+- open 11 | mean 7.0% (0.63R) | in profit 10 | older than 7d 2
+- worst: TRUMP -0.28R, LTC 0.14R, HYPE 0.21R | best: CFX 0.84R, TAO 1.65R, SENT 2.10R
 
 ## System
-- CoinGecko 5412/10000 used, month-end projection 9991 (100%), throttle level 1 | by script {'scan': 1776, 'check_liquidity': 276, 'breakout_check': 3285, 'counterfactual_check': 75}
+- CoinGecko 5415/10000 used, month-end projection 9972 (100%), throttle level 1 | by script {'scan': 1778, 'check_liquidity': 277, 'breakout_check': 3285, 'counterfactual_check': 75}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=61), H2 SUPPORTED (n=353)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 4m
 - excluded from radar (pegged/tokenized equity): 47
