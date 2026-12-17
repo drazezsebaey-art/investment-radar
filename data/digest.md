@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-17 05:03 UTC
+# Radar digest - 2026-12-17 05:36 UTC
 
 ## Market
-- BTC scenario **C** | price 44909 | wk close 47861 vs 82800 | 50W 72273 (-37.86%) | 1h old
+- BTC scenario **C** | price 45085 | wk close 47861 vs 82800 | 50W 72273 (-37.62%) | 1m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 51.81% | ETH/BTC 0.03104 | breadth7d 85% | stables 30d -2.04%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.97pt | 7d -1.49pt | n=121
 - Gold: PAXG 1m 1.41% | real10y 2.77 (-15bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 19
@@ -9,36 +9,36 @@
 - 10y 1m: -28bp = real -15 + breakeven -12 -> **MIXED**
 
 ## Coins in correction (entry_ready first)
-- SENT: **ONGOING** | +84% impulse, retr 0.09 | OI dd 13% | fund 0.0050 | hold False | inval 0.02182 | OB 0.01919-0.01960
-- PROS: **RESET_DONE** | +150% impulse, retr 0.60 | OI dd 17% | fund 0.0050 | hold False | inval 0.59790 | OB 0.51000-0.54800
+- SENT: **ONGOING** | +84% impulse, retr 0.10 | OI dd 14% | fund 0.0050 | hold False | inval 0.02182 | OB 0.01919-0.01960
+- PROS: **RESET_DONE** | +150% impulse, retr 0.61 | OI dd 17% | fund 0.0050 | hold False | inval 0.62610 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- LINK: [A+B] 7d -2.5%
+- LINK: [A+B] 7d -2.3%
 
 ## ETF pipeline (new this run)
-- ripple NEW: other - Bitcoin ETF Investors Are Pulling Out. Are XRP Investors Doing the Same? - 24/7 Wall St.
+- cash-4 NEW: other - Ether’s Double-Edged ETF Draws Fresh Cash as ETH Momentum Sours - TipRanks
 
 ## Derivatives flags (OKX)
 - BTC: SHORT_SQUEEZE_24H | OI/mc 0.24% | topPos 0.90 | taker 1.02
-- ETH: SHORT_SQUEEZE_24H | OI/mc 0.72% | topPos 0.87 | taker 0.97
-- SOL: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.81 | taker 1.02
-- AVAX: LONG_FLUSH_24H | OI/mc 0.33% | topPos 0.88 | taker 1.03
-- XRP: LONG_FLUSH_24H | OI/mc 0.14% | topPos 0.90 | taker 0.96
-- SUI: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc 0.82% | topPos 0.83 | taker 0.94
-- SEI: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 1.01
-- TAO: LONG_FLUSH_24H | OI/mc 0.70% | topPos 0.91 | taker 1.00
+- ETH: SHORT_SQUEEZE_24H | OI/mc 0.72% | topPos 0.87 | taker 0.98
+- SOL: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.81 | taker 1.03
+- AVAX: LONG_FLUSH_24H | OI/mc 0.34% | topPos 0.88 | taker 1.04
+- XRP: LONG_FLUSH_24H | OI/mc 0.14% | topPos 0.90 | taker 0.99
+- SUI: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc 0.82% | topPos 0.83 | taker 0.96
+- SEI: LONG_FLUSH_24H | OI/mc -% | topPos 0.85 | taker 1.04
+- TAO: LONG_FLUSH_24H | OI/mc 0.70% | topPos 0.93 | taker 1.01
 
 ## Revenue / buyback flags
 - world-liberty-financial: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 10 | mean 3.9% (0.30R) | in profit 6 | older than 7d 2
-- worst: 币安人生 -0.32R, AERO -0.14R, LTC -0.13R | best: HYPE 0.46R, TRX 0.57R, SENT 1.73R
+- open 10 | mean 4.0% (0.31R) | in profit 6 | older than 7d 2
+- worst: 币安人生 -0.17R, LTC -0.14R, AERO -0.11R | best: TRX 0.52R, TAO 0.53R, SENT 1.77R
 
 ## System
-- CoinGecko 5228/10000 used, month-end projection 9999 (100%), throttle level 1 | by script {'scan': 1710, 'check_liquidity': 271, 'breakout_check': 3172, 'counterfactual_check': 75}
+- CoinGecko 5230/10000 used, month-end projection 10003 (100%), throttle level 2 | by script {'scan': 1712, 'check_liquidity': 271, 'breakout_check': 3172, 'counterfactual_check': 75}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=61), H2 SUPPORTED (n=352)
-- radar-flags.json scan age: 3m
-- excluded from radar (pegged/tokenized equity): 49
+- radar-flags.json scan age: 6m
+- excluded from radar (pegged/tokenized equity): 48
