@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-17 00:35 UTC
+# Radar digest - 2026-12-17 01:03 UTC
 
 ## Market
 - BTC scenario **C** | price 43912 | wk close 47861 vs 82800 | 50W 72273 (-39.24%) | 1h old
@@ -14,11 +14,11 @@
 
 ## Pre-pump candidates
 - HYPE: [A+C+E] 7d -0.6%
+- FF: [C+E] 7d -22.6%
 - CRV: [C+E] 7d -7.9%
 - RUNE: [C+E] 7d -7.8%
 - RAY: [C+E] 7d -7.7%
 - PUMP: [C+E] 7d -2.1%
-- ASTER: [C+E] 7d -1.8%
 
 ## ETF pipeline (new this run)
 - zcash: other - Ongoing ETF outflows may deepen liquidation risk for Zcash as traders watch fund movement 
@@ -39,12 +39,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 10 | mean 3.6% (0.24R) | in profit 5 | older than 7d 2
-- worst: TRUMP -0.47R, AERO -0.31R, TAO -0.13R | best: TRX 0.63R, CFX 0.68R, SENT 1.94R
+- open 10 | mean 3.4% (0.22R) | in profit 5 | older than 7d 2
+- worst: TRUMP -0.58R, AERO -0.30R, LTC -0.15R | best: CFX 0.45R, TRX 0.61R, SENT 1.90R
 
 ## System
-- CoinGecko 5208/10000 used, month-end projection 10090 (101%), throttle level 2 | by script {'scan': 1692, 'check_liquidity': 269, 'breakout_check': 3172, 'counterfactual_check': 75}
+- CoinGecko 5210/10000 used, month-end projection 10068 (101%), throttle level 2 | by script {'scan': 1694, 'check_liquidity': 269, 'breakout_check': 3172, 'counterfactual_check': 75}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=61), H2 SUPPORTED (n=352)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 49
