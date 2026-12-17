@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-17 09:37 UTC
+# Radar digest - 2026-12-17 10:04 UTC
 
 ## Market
-- BTC scenario **C** | price 44984 | wk close 47861 vs 82800 | 50W 72273 (-37.76%) | 1m old
+- BTC scenario **C** | price 44984 | wk close 47861 vs 82800 | 50W 72273 (-37.76%) | 28m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 51.89% | ETH/BTC 0.03113 | breadth7d 80% | stables 30d -2.04%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.74pt | 7d -1.14pt | n=121
 - Gold: PAXG 1m 1.41% | real10y 2.77 (-15bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 19
@@ -12,7 +12,7 @@
 - PROS: **RESET_DONE** | +150% impulse, retr 0.59 | OI dd 16% | fund 0.0050 | hold False | inval 0.62610 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- HYPE: [A+C] 7d 3.2%
+- AAVE: [C+E] 7d -2.0%
 
 ## ETF pipeline (new this run)
 - solana NEW: other - Solana’s Slide Puts Bitwise’s Staking ETF on the Defensive - TipRanks
@@ -35,12 +35,12 @@
 - (4 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 10 | mean 4.5% (0.39R) | in profit 7 | older than 7d 2
-- worst: AERO -0.13R, LTC -0.12R, 币安人生 -0.02R | best: TRX 0.50R, TAO 0.81R, SENT 1.81R
+- open 10 | mean 4.4% (0.37R) | in profit 7 | older than 7d 2
+- worst: AERO -0.13R, 币安人生 -0.13R, LTC -0.10R | best: TRX 0.48R, TAO 0.81R, SENT 1.80R
 
 ## System
-- CoinGecko 5310/10000 used, month-end projection 10053 (100%), throttle level 2 | by script {'scan': 1728, 'check_liquidity': 273, 'breakout_check': 3234, 'counterfactual_check': 75}
+- CoinGecko 5312/10000 used, month-end projection 10031 (100%), throttle level 2 | by script {'scan': 1730, 'check_liquidity': 273, 'breakout_check': 3234, 'counterfactual_check': 75}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=61), H2 SUPPORTED (n=352)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 49
