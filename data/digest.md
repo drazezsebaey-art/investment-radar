@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-17 04:36 UTC
+# Radar digest - 2026-12-17 05:03 UTC
 
 ## Market
 - BTC scenario **C** | price 44909 | wk close 47861 vs 82800 | 50W 72273 (-37.86%) | 1h old
@@ -13,7 +13,7 @@
 - PROS: **RESET_DONE** | +150% impulse, retr 0.60 | OI dd 17% | fund 0.0050 | hold False | inval 0.59790 | OB 0.51000-0.54800
 
 ## Pre-pump candidates
-- LINK: [A+B+C] 7d -2.5%
+- LINK: [A+B] 7d -2.5%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - Bitcoin ETF Investors Are Pulling Out. Are XRP Investors Doing the Same? - 24/7 Wall St.
@@ -33,12 +33,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 10 | mean 3.6% (0.27R) | in profit 6 | older than 7d 2
-- worst: 币安人生 -0.57R, TRUMP -0.19R, AERO -0.11R | best: HYPE 0.49R, TRX 0.57R, SENT 1.72R
+- open 10 | mean 3.9% (0.30R) | in profit 6 | older than 7d 2
+- worst: 币安人生 -0.32R, AERO -0.14R, LTC -0.13R | best: HYPE 0.46R, TRX 0.57R, SENT 1.73R
 
 ## System
-- CoinGecko 5225/10000 used, month-end projection 10019 (100%), throttle level 2 | by script {'scan': 1708, 'check_liquidity': 270, 'breakout_check': 3172, 'counterfactual_check': 75}
+- CoinGecko 5228/10000 used, month-end projection 9999 (100%), throttle level 1 | by script {'scan': 1710, 'check_liquidity': 271, 'breakout_check': 3172, 'counterfactual_check': 75}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=61), H2 SUPPORTED (n=352)
-- radar-flags.json scan age: 6m
-- excluded from radar (pegged/tokenized equity): 48
+- radar-flags.json scan age: 3m
+- excluded from radar (pegged/tokenized equity): 49
