@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-17T05:35:47.613508+00:00",
+  "updated_at": "2026-12-17T07:35:52.450259+00:00",
   "engine_version": "correction-v65.3",
   "btc_q4_scenario": {
     "scenario": "C",
     "reason": "testing the 50W SMA or deep drawdown from the 30d high",
-    "price": 45085.1,
+    "price": 45224.9,
     "last_weekly_close": 47860.7,
     "key_level": 82800.0,
     "sma_50w": 72273.0,
-    "dist_to_50w_pct": -37.62,
-    "drawdown_from_30d_high_pct": 30.93,
+    "dist_to_50w_pct": -37.42,
+    "drawdown_from_30d_high_pct": 30.72,
     "action": "no entries into the fall - wait for a daily bullish CHoCH"
   },
   "coins_in_correction": [
@@ -19,12 +19,12 @@
       "reasons": [
         "top_7d_mover"
       ],
-      "price": 0.6855,
+      "price": 0.698,
       "impulse_low": 0.4318,
       "impulse_peak": 1.079,
       "impulse_gain_pct": 149.9,
       "peak_date": "2026-12-10",
-      "retracement_now": 0.608,
+      "retracement_now": 0.589,
       "retracement_max": 0.743,
       "fib_levels": {
         "0.382": 0.83177,
@@ -32,7 +32,7 @@
         "0.618": 0.67903,
         "0.786": 0.570301
       },
-      "volume_ratio": 0.45,
+      "volume_ratio": 0.48,
       "choch_up": false,
       "last_internal_event": {
         "type": "CHoCH",
@@ -66,16 +66,28 @@
             "ts": 1797307200000
           },
           {
+            "side": "high",
+            "level": 0.7095,
+            "result": "SWEEP",
+            "ts": 1797480000000
+          },
+          {
             "side": "low",
             "level": 0.6669,
             "result": "CONFIRMED",
             "ts": 1797307200000
+          },
+          {
+            "side": "high",
+            "level": 0.7083,
+            "result": "SWEEP",
+            "ts": 1797480000000
           }
         ],
         "bullish_hold_signal": false,
         "last_low_sweep": null,
         "premium_discount_impulse": {
-          "position": 0.392,
+          "position": 0.411,
           "zone": "DISCOUNT",
           "equilibrium": 0.7554,
           "range_low": 0.4318,
@@ -91,7 +103,7 @@
         "swing_low_ts": 1797408000000,
         "layer_len": 5
       },
-      "oi_drawdown_pct": 16.9,
+      "oi_drawdown_pct": 16.0,
       "funding_now_pct": 0.005,
       "reset_checks": {
         "oi_reset": false,
@@ -109,12 +121,12 @@
       "reasons": [
         "top_7d_mover"
       ],
-      "price": 0.02687,
+      "price": 0.02699,
       "impulse_low": 0.01537,
       "impulse_peak": 0.02822,
       "impulse_gain_pct": 83.6,
       "peak_date": "2026-12-16",
-      "retracement_now": 0.105,
+      "retracement_now": 0.096,
       "retracement_max": 0.371,
       "fib_levels": {
         "0.382": 0.023311,
@@ -178,7 +190,7 @@
         "bullish_hold_signal": false,
         "last_low_sweep": null,
         "premium_discount_impulse": {
-          "position": 0.895,
+          "position": 0.904,
           "zone": "PREMIUM",
           "equilibrium": 0.021795,
           "range_low": 0.01537,
@@ -194,7 +206,7 @@
         "swing_low_ts": 1797321600000,
         "layer_len": 5
       },
-      "oi_drawdown_pct": 14.5,
+      "oi_drawdown_pct": 15.1,
       "funding_now_pct": 0.005,
       "reset_checks": {
         "oi_reset": false,
@@ -216,9 +228,11 @@
   },
   "notes": "RESUMING still needs a visual check of the 4H chart before any entry; RESET_DONE = first-tranche zone at most. Gate + Agent Room always apply.",
   "errors": [
+    "bitway: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
+    "bedrock-token: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
+    "o1-exchange: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
     "ape-and-pepe: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
     "pearl-2: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
-    "bittorrent: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
-    "useless-3: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist."
+    "bittorrent: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist."
   ]
 }
