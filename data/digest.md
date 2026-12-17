@@ -1,9 +1,9 @@
-# Radar digest - 2026-12-17 19:04 UTC
+# Radar digest - 2026-12-17 19:36 UTC
 
 ## Market
-- BTC scenario **C** | price 46259 | wk close 47861 vs 82800 | 50W 72273 (-35.99%) | 1h old
-- Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 51.56% | ETH/BTC 0.03220 | breadth7d 83% | stables 30d -2.03%
-- Alt risk (BTC.D): **NORMAL**  | 3d -0.95pt | 7d -1.22pt | n=121
+- BTC scenario **C** | price 45942 | wk close 47861 vs 82800 | 50W 72273 (-36.43%) | 1m old
+- Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 51.67% | ETH/BTC 0.03233 | breadth7d 84% | stables 30d -2.02%
+- Alt risk (BTC.D): **NORMAL**  | 3d -0.76pt | 7d -0.91pt | n=121
 - Gold: PAXG 1m 0.48% | real10y 2.77 (-15bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 29
 - 10y 1w: -17bp = real -11 + breakeven -2 -> **REAL_YIELD_DRIVEN**
 - 10y 1m: -28bp = real -15 + breakeven -12 -> **MIXED**
@@ -15,31 +15,30 @@
 - none
 
 ## ETF pipeline (new this run)
-- ripple NEW: other - XRP Steadies Near $0.745 as Bullish Derivatives Bets Clash With $36 Million ETF Outflows -
-- ripple NEW: other - Key facts: XRP ETFs lose $31.7 million; Ledger upgrade lacks 7 votes; Bitwise ETP planned 
-- chainlink: other - Chainlink Connects NYSE Real-Time Quotes to 70+ Blockchains… $30 Trillion in US Stock and 
+- ondo-finance: conversion - Innovator ZAPR ETF (Ondo Tokenized) to Euro Price Today | Live ZAPRon to EUR Converter & E
+- ondo-finance: other - Franklin US Core Bond ETF (Ondo Tokenized ETF) - CryptoRank
 
 ## Derivatives flags (OKX)
-- ETH: LONG_FLUSH_24H | OI/mc 0.78% | topPos 0.92 | taker 1.08
+- BTC: LONG_FLUSH_24H | OI/mc 0.24% | topPos 0.92 | taker 1.04
+- ETH: LONG_FLUSH_24H | OI/mc 0.78% | topPos 0.93 | taker 1.08
 - SOL: SHORT_SQUEEZE_24H | OI/mc 0.55% | topPos 0.82 | taker 1.10
-- NEAR: SHORT_SQUEEZE_24H | OI/mc 1.06% | topPos 0.98 | taker 1.04
-- AVAX: SHORT_SQUEEZE_24H | OI/mc 0.33% | topPos 0.86 | taker 1.06
-- SUI: SHORT_SQUEEZE_24H | OI/mc 0.81% | topPos 0.84 | taker 0.94
-- SEI: SHORT_SQUEEZE_24H | OI/mc 0.66% | topPos 0.86 | taker 0.92
+- NEAR: SHORT_SQUEEZE_24H | OI/mc 1.06% | topPos 0.98 | taker 1.05
+- AVAX: SHORT_SQUEEZE_24H | OI/mc 0.33% | topPos 0.87 | taker 1.09
+- SUI: SHORT_SQUEEZE_24H | OI/mc 0.81% | topPos 0.83 | taker 0.95
+- SEI: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.84 | taker 0.91
 - ZEC: SHORT_SQUEEZE_24H | OI/mc 0.98% | topPos 0.96 | taker 1.06
-- WLD: SHORT_SQUEEZE_FUEL | OI/mc 1.85% | topPos 0.89 | taker 1.00
 
 ## Revenue / buyback flags
 - world-liberty-financial: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
 - (4 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 11 | mean 6.8% (0.61R) | in profit 10 | older than 7d 2
-- worst: TRUMP -0.22R, AERO 0.11R, LTC 0.14R | best: CFX 0.82R, TAO 1.52R, SENT 2.07R
+- open 11 | mean 7.3% (0.65R) | in profit 10 | older than 7d 2
+- worst: TRUMP -0.27R, LTC 0.21R, 币安人生 0.22R | best: CFX 0.89R, TAO 1.59R, SENT 2.12R
 
 ## System
-- CoinGecko 5410/10000 used, month-end projection 9988 (100%), throttle level 1 | by script {'scan': 1774, 'check_liquidity': 276, 'breakout_check': 3285, 'counterfactual_check': 75}
+- CoinGecko 5412/10000 used, month-end projection 9991 (100%), throttle level 1 | by script {'scan': 1776, 'check_liquidity': 276, 'breakout_check': 3285, 'counterfactual_check': 75}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=61), H2 SUPPORTED (n=353)
-- radar-flags.json scan age: 4m
+- radar-flags.json scan age: 6m
 - excluded from radar (pegged/tokenized equity): 47
