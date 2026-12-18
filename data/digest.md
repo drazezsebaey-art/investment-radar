@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-18 06:36 UTC
+# Radar digest - 2026-12-18 07:04 UTC
 
 ## Market
 - BTC scenario **C** | price 44818 | wk close 47861 vs 82800 | 50W 72273 (-37.99%) | 1h old
@@ -13,7 +13,7 @@
 - VVV: **RESUMING** | +83% impulse, retr 0.33 | OI dd 29% | fund 0.0208 | hold False | inval 20.42000 | OB 20.42000-21.59000
 
 ## Pre-pump candidates
-- CRV: [C+E] 7d 2.5%
+- HYPE: [A+E] 7d 6.9%
 
 ## ETF pipeline (new this run)
 - cap-4 NEW: other - iShares Silver Trust Tokenized (Hyperliquid) Price (SLV/USD) Today | Live Price, Market Ca
@@ -38,12 +38,12 @@
 - (4 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 12 | mean 4.4% (0.30R) | in profit 7 | older than 7d 2
-- worst: TRUMP -0.92R, SKY -0.66R, HYPE -0.17R | best: TRX 0.60R, TAO 1.11R, SENT 1.96R
+- open 12 | mean 4.5% (0.31R) | in profit 7 | older than 7d 2
+- worst: TRUMP -0.90R, SKY -0.64R, 币安人生 -0.05R | best: TRX 0.61R, TAO 1.06R, SENT 1.94R
 
 ## System
-- CoinGecko 5566/10000 used, month-end projection 10003 (100%), throttle level 2 | by script {'scan': 1820, 'check_liquidity': 285, 'breakout_check': 3384, 'counterfactual_check': 77}
+- CoinGecko 5569/10000 used, month-end projection 9984 (100%), throttle level 1 | by script {'scan': 1822, 'check_liquidity': 286, 'breakout_check': 3384, 'counterfactual_check': 77}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=61), H2 SUPPORTED (n=353)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 48
