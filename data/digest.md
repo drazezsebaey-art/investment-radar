@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-18 08:36 UTC
+# Radar digest - 2026-12-18 09:04 UTC
 
 ## Market
 - BTC scenario **C** | price 44909 | wk close 47861 vs 82800 | 50W 72273 (-37.86%) | 1h old
@@ -12,8 +12,7 @@
 - SENT: **RESUMING** | +85% impulse, retr 0.11 | OI dd 18% | fund 0.0050 | hold False | inval 0.02182 | OB 0.01919-0.01960
 
 ## Pre-pump candidates
-- WLFI: [C+D] 7d 0.0%
-- LINK: [A+C] 7d 8.2%
+- none
 
 ## ETF pipeline (new this run)
 - tron NEW: approval - TRON (TRX) Price Prediction: ETF effective date and spot compression keep $0.28 in focus -
@@ -40,12 +39,12 @@
 - (4 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 12 | mean 4.3% (0.28R) | in profit 7 | older than 7d 2
-- worst: TRUMP -0.87R, SKY -0.53R, HYPE -0.20R | best: ALGO 0.71R, TAO 0.90R, SENT 1.87R
+- open 11 | mean 5.2% (0.37R) | in profit 7 | older than 7d 2
+- worst: SKY -0.85R, HYPE -0.15R, LTC -0.05R | best: ALGO 0.73R, TAO 0.84R, SENT 1.86R
 
 ## System
-- CoinGecko 5576/10000 used, month-end projection 9972 (100%), throttle level 1 | by script {'scan': 1828, 'check_liquidity': 287, 'breakout_check': 3384, 'counterfactual_check': 77}
+- CoinGecko 5578/10000 used, month-end projection 9952 (100%), throttle level 1 | by script {'scan': 1830, 'check_liquidity': 287, 'breakout_check': 3384, 'counterfactual_check': 77}
 - Trials guard: OK (0 untracked)
-- Hypotheses: H1 NOT_SUPPORTED (n=61), H2 SUPPORTED (n=353)
-- radar-flags.json scan age: 6m
+- Hypotheses: H1 NOT_SUPPORTED (n=61), H2 SUPPORTED (n=354)
+- radar-flags.json scan age: 4m
 - excluded from radar (pegged/tokenized equity): 49
