@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-18 02:36 UTC
+# Radar digest - 2026-12-18 03:04 UTC
 
 ## Market
 - BTC scenario **C** | price 45401 | wk close 47861 vs 82800 | 50W 72273 (-37.18%) | 1h old
@@ -14,6 +14,7 @@
 ## Pre-pump candidates
 - WLFI: [C+D] 7d -4.5%
 - CRO: [B+C] 7d -0.3%
+- LINK: [A+C] 7d 4.5%
 
 ## ETF pipeline (new this run)
 - solana NEW: other - BlackRock sets high bar for XRP and Solana ETF expansion - scanx.trade
@@ -36,12 +37,12 @@
 - (4 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 12 | mean 4.1% (0.27R) | in profit 8 | older than 7d 2
-- worst: TRUMP -0.93R, SKY -0.47R, HYPE -0.31R | best: TRX 0.51R, TAO 1.03R, SENT 1.93R
+- open 12 | mean 4.0% (0.25R) | in profit 7 | older than 7d 2
+- worst: TRUMP -0.90R, SKY -0.46R, HYPE -0.36R | best: ALGO 0.48R, TAO 0.93R, SENT 1.92R
 
 ## System
-- CoinGecko 5505/10000 used, month-end projection 9990 (100%), throttle level 1 | by script {'scan': 1804, 'check_liquidity': 283, 'breakout_check': 3341, 'counterfactual_check': 77}
+- CoinGecko 5507/10000 used, month-end projection 9969 (100%), throttle level 1 | by script {'scan': 1806, 'check_liquidity': 283, 'breakout_check': 3341, 'counterfactual_check': 77}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=61), H2 SUPPORTED (n=353)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 49
