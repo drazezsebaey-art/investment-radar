@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-18 10:36 UTC
+# Radar digest - 2026-12-18 11:04 UTC
 
 ## Market
-- BTC scenario **C** | price 44702 | wk close 47861 vs 82800 | 50W 72273 (-38.15%) | 60m old
+- BTC scenario **C** | price 44702 | wk close 47861 vs 82800 | 50W 72273 (-38.15%) | 1h old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 51.55% | ETH/BTC 0.03189 | breadth7d 80% | stables 30d -1.89%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.16pt | 7d -0.88pt | n=121
 - Gold: PAXG 1m -0.52% | real10y 2.81 (-8bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 29
@@ -13,7 +13,7 @@
 - VVV: **RESUMING** | +83% impulse, retr 0.29 | OI dd 26% | fund 0.0050 | hold False | inval 20.42000 | OB 20.42000-21.59000
 
 ## Pre-pump candidates
-- LINK: [A+C] 7d 7.3%
+- none
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP price at risk as ETF outflows surge and XRP Ledger activity deteriorates - Invezz
@@ -36,12 +36,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 10 | mean 5.7% (0.45R) | in profit 8 | older than 7d 2
-- worst: HYPE -0.13R, LTC -0.06R, 币安人生 0.01R | best: TRX 0.71R, TAO 0.77R, SENT 1.83R
+- open 10 | mean 6.1% (0.49R) | in profit 7 | older than 7d 2
+- worst: HYPE -0.12R, LTC -0.05R, CFX -0.05R | best: TRX 0.73R, TAO 0.88R, SENT 1.85R
 
 ## System
-- CoinGecko 5585/10000 used, month-end projection 9941 (99%), throttle level 1 | by script {'scan': 1836, 'check_liquidity': 288, 'breakout_check': 3384, 'counterfactual_check': 77}
+- CoinGecko 5587/10000 used, month-end projection 9921 (99%), throttle level 1 | by script {'scan': 1838, 'check_liquidity': 288, 'breakout_check': 3384, 'counterfactual_check': 77}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=61), H2 SUPPORTED (n=354)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 3m
 - excluded from radar (pegged/tokenized equity): 49
