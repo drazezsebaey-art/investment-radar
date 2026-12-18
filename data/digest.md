@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-17 23:37 UTC
+# Radar digest - 2026-12-18 00:17 UTC
 
 ## Market
-- BTC scenario **C** | price 44842 | wk close 47861 vs 82800 | 50W 72273 (-37.95%) | 1m old
+- BTC scenario **C** | price 44842 | wk close 47861 vs 82800 | 50W 72273 (-37.95%) | 42m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 51.58% | ETH/BTC 0.03211 | breadth7d 85% | stables 30d -2.01%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.72pt | 7d -1.01pt | n=121
 - Gold: PAXG 1m 0.97% | real10y 2.81 (-8bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 29
@@ -12,7 +12,7 @@
 - SENT: **RESUMING** | +85% impulse, retr 0.09 | OI dd 14% | fund 0.0024 | hold False | inval 0.02182 | OB 0.01919-0.01960
 
 ## Pre-pump candidates
-- none
+- LINK: [A+C] 7d 4.5%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP ETF Price Forecast — XRP ($8.14), XRPR, XRPI $9.26 Upside Target on XRP's 4.4% Bounce 
@@ -35,12 +35,12 @@
 - (4 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 11 | mean 5.7% (0.46R) | in profit 9 | older than 7d 2
-- worst: TRUMP -0.42R, HYPE -0.15R, 币安人生 0.04R | best: CFX 0.81R, TAO 1.10R, SENT 1.95R
+- open 12 | mean 4.4% (0.32R) | in profit 8 | older than 7d 2
+- worst: TRUMP -0.91R, HYPE -0.31R, 币安人生 -0.02R | best: CFX 0.67R, TAO 0.91R, SENT 1.89R
 
 ## System
-- CoinGecko 5432/10000 used, month-end projection 9930 (99%), throttle level 1 | by script {'scan': 1792, 'check_liquidity': 280, 'breakout_check': 3285, 'counterfactual_check': 75}
+- CoinGecko 5493/10000 used, month-end projection 10017 (100%), throttle level 2 | by script {'scan': 1794, 'check_liquidity': 281, 'breakout_check': 3341, 'counterfactual_check': 77}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=61), H2 SUPPORTED (n=353)
-- radar-flags.json scan age: 7m
+- radar-flags.json scan age: 17m
 - excluded from radar (pegged/tokenized equity): 48
