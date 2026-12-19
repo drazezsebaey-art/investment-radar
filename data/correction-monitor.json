@@ -1,118 +1,29 @@
 {
-  "updated_at": "2026-12-19T13:37:18.539680+00:00",
+  "updated_at": "2026-12-19T15:37:07.908774+00:00",
   "engine_version": "correction-v65.3",
   "btc_q4_scenario": {
     "scenario": "C",
     "reason": "testing the 50W SMA or deep drawdown from the 30d high",
-    "price": 47226.1,
+    "price": 47387.0,
     "last_weekly_close": 47860.7,
     "key_level": 82800.0,
     "sma_50w": 72273.0,
-    "dist_to_50w_pct": -34.66,
-    "drawdown_from_30d_high_pct": 26.89,
+    "dist_to_50w_pct": -34.43,
+    "drawdown_from_30d_high_pct": 26.65,
     "action": "no entries into the fall - wait for a daily bullish CHoCH"
   },
-  "coins_in_correction": [
-    {
-      "coin": "starknet",
-      "symbol": "STRK",
-      "reasons": [
-        "top_7d_mover"
-      ],
-      "price": 0.04633,
-      "impulse_low": 0.02448,
-      "impulse_peak": 0.07273,
-      "impulse_gain_pct": 197.1,
-      "peak_date": "2026-12-05",
-      "retracement_now": 0.547,
-      "retracement_max": 0.755,
-      "fib_levels": {
-        "0.382": 0.054298,
-        "0.5": 0.048605,
-        "0.618": 0.042912,
-        "0.786": 0.034806
-      },
-      "volume_ratio": 0.36,
-      "choch_up": true,
-      "last_internal_event": {
-        "type": "CHoCH",
-        "dir": "bull",
-        "level": 0.04422,
-        "ts": 1797624000000
-      },
-      "internal_trend": 1,
-      "swing_trend": 1,
-      "nearest_bull_ob_below": {
-        "top": 0.04325,
-        "bottom": 0.04042,
-        "layer": "internal"
-      },
-      "nearest_bear_ob_above": {
-        "top": 0.05622,
-        "bottom": 0.05266,
-        "layer": "internal"
-      },
-      "trailing_extremes": {
-        "top": 0.07273,
-        "top_label": "Weak High",
-        "bottom": 0.02448,
-        "bottom_label": "Strong Low",
-        "equilibrium": 0.048605
-      },
-      "premium_discount_luxalgo": "DISCOUNT",
-      "structure_engine": "smc_structure-v65.4 (aligned to LuxAlgo SMC Pine source, CC BY-NC-SA 4.0)",
-      "levels": {
-        "recent_break_validations": [
-          {
-            "side": "high",
-            "level": 0.04664,
-            "result": "SWEEP",
-            "ts": 1797336000000
-          },
-          {
-            "side": "high",
-            "level": 0.04422,
-            "result": "SWEEP",
-            "ts": 1797609600000
-          }
-        ],
-        "bullish_hold_signal": false,
-        "last_low_sweep": null,
-        "premium_discount_impulse": {
-          "position": 0.453,
-          "zone": "DISCOUNT",
-          "equilibrium": 0.048605,
-          "range_low": 0.02448,
-          "range_high": 0.07273
-        },
-        "volume_profile_30d": {
-          "poc": 0.0420711458,
-          "value_area_high": 0.05463625,
-          "value_area_low": 0.027495625,
-          "bars_used": 180
-        },
-        "long_invalidation_level": 0.04042,
-        "swing_low_ts": 1797537600000,
-        "layer_len": 5
-      },
-      "oi_drawdown_pct": 38.3,
-      "funding_now_pct": -0.0135,
-      "status": "RESUMING",
-      "entry_ready": true,
-      "entry_ready_rule": "status RESET_DONE/RESUMING + a hold signal (fresh low sweep or bullish internal CHoCH) + price at/below the impulse equilibrium - still needs gate + Agent Room + visual check"
-    }
-  ],
+  "coins_in_correction": [],
   "n_screened": 27,
   "status_counts": {
-    "RESUMING": 1,
+    "RESUMING": 0,
     "RESET_DONE": 0,
     "ONGOING": 0,
     "BROKEN": 0
   },
   "notes": "RESUMING still needs a visual check of the 4H chart before any entry; RESET_DONE = first-tranche zone at most. Gate + Agent Room always apply.",
   "errors": [
-    "impossible-cloud-network-token: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
-    "falcon-finance-ff: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
-    "bedrock-token: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist."
+    "useless-3: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
+    "bedrock-token: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
+    "derive: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist."
   ]
 }
