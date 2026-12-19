@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-19 02:04 UTC
+# Radar digest - 2026-12-19 02:36 UTC
 
 ## Market
-- BTC scenario **C** | price 47056 | wk close 47861 vs 82800 | 50W 72273 (-34.89%) | 28m old
+- BTC scenario **C** | price 47056 | wk close 47861 vs 82800 | 50W 72273 (-34.89%) | 60m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 51.45% | ETH/BTC 0.03314 | breadth7d -% | stables 30d -1.85%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.20pt | 7d -1.15pt | n=121
 - Gold: PAXG 1m -0.63% | real10y 2.86 (-2bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 29
@@ -12,7 +12,10 @@
 - none
 
 ## Pre-pump candidates
-- none
+- PI: [B+E] 7d 1.0%
+- RUNE: [D+E] 7d 1.8%
+- XRP: [A+E] 7d 2.2%
+- TRX: [A+E] 7d 4.8%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP ETF Price Forecast — XRP ($8.56), XRPR, XRPI $9.26 Upside Target on XRP's Reclaim of $
@@ -22,14 +25,14 @@
 - ondo-finance: other - How to Buy iShares China Large-Cap Tokenized ETF (Ondo) (FXIon) in Guam with Credit Card O
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_24H | OI/mc 0.23% | topPos 0.91 | taker 1.04
-- ETH: SHORT_SQUEEZE_24H | OI/mc 0.73% | topPos 0.92 | taker 1.04
-- SOL: SHORT_SQUEEZE_24H | OI/mc 0.55% | topPos 0.82 | taker 1.05
-- NEAR: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.97 | taker 1.13
-- AVAX: SHORT_SQUEEZE_24H | OI/mc 0.32% | topPos 0.86 | taker 1.08
-- XRP: SHORT_SQUEEZE_24H | OI/mc 0.15% | topPos 0.93 | taker 1.03
-- SEI: SHORT_SQUEEZE_24H | OI/mc 0.66% | topPos 0.87 | taker 1.09
-- TAO: SHORT_SQUEEZE_24H | OI/mc 0.70% | topPos 0.94 | taker 1.07
+- BTC: SHORT_SQUEEZE_24H | OI/mc 0.23% | topPos 0.91 | taker 1.05
+- ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.93 | taker 1.06
+- SOL: SHORT_SQUEEZE_24H | OI/mc 0.55% | topPos 0.82 | taker 1.07
+- NEAR: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.97 | taker 1.12
+- AVAX: SHORT_SQUEEZE_24H | OI/mc 0.32% | topPos 0.86 | taker 1.07
+- XRP: SHORT_SQUEEZE_24H | OI/mc 0.15% | topPos 0.93 | taker 1.04
+- SEI: SHORT_SQUEEZE_24H | OI/mc 0.66% | topPos 0.85 | taker 1.07
+- TAO: SHORT_SQUEEZE_24H | OI/mc 0.70% | topPos 0.94 | taker 1.09
 
 ## Revenue / buyback flags
 - collector-crypt: CHEAP_VS_REVENUE
@@ -37,12 +40,12 @@
 - (5 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 12 | mean 8.1% (0.75R) | in profit 11 | older than 7d 3
-- worst: SKY -0.22R, CFX 0.06R, 币安人生 0.08R | best: AERO 1.19R, SENT 1.85R, TAO 2.33R
+- open 12 | mean 8.0% (0.73R) | in profit 11 | older than 7d 3
+- worst: SKY -0.40R, CFX 0.01R, 币安人生 0.03R | best: AERO 1.29R, SENT 1.84R, TAO 2.31R
 
 ## System
-- CoinGecko 5816/10000 used, month-end projection 9970 (100%), throttle level 1 | by script {'scan': 1904, 'check_liquidity': 303, 'breakout_check': 3531, 'counterfactual_check': 78}
+- CoinGecko 5818/10000 used, month-end projection 9974 (100%), throttle level 1 | by script {'scan': 1906, 'check_liquidity': 303, 'breakout_check': 3531, 'counterfactual_check': 78}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=61), H2 SUPPORTED (n=358)
-- radar-flags.json scan age: 4m
-- excluded from radar (pegged/tokenized equity): 47
+- radar-flags.json scan age: 5m
+- excluded from radar (pegged/tokenized equity): 48
