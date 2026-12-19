@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-19 18:37 UTC
+# Radar digest - 2026-12-19 19:05 UTC
 
 ## Market
 - BTC scenario **C** | price 46726 | wk close 47861 vs 82800 | 50W 72273 (-35.35%) | 1h old
@@ -12,7 +12,7 @@
 - none
 
 ## Pre-pump candidates
-- M: [C+E] 7d 4.0%
+- none
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now
@@ -37,12 +37,12 @@
 - (4 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 13 | mean 7.5% (0.56R) | in profit 10 | older than 7d 3
-- worst: THETA -0.81R, CFX -0.30R, FLOKI -0.03R | best: TRX 0.98R, AERO 1.62R, SENT 1.89R
+- open 13 | mean 7.5% (0.54R) | in profit 10 | older than 7d 3
+- worst: THETA -0.96R, CFX -0.33R, FLOKI -0.01R | best: ENA 1.03R, AERO 1.64R, SENT 1.89R
 
 ## System
-- CoinGecko 6059/10000 used, month-end projection 10018 (100%), throttle level 2 | by script {'scan': 1978, 'check_liquidity': 312, 'breakout_check': 3688, 'counterfactual_check': 81}
+- CoinGecko 6062/10000 used, month-end projection 10000 (100%), throttle level 1 | by script {'scan': 1980, 'check_liquidity': 313, 'breakout_check': 3688, 'counterfactual_check': 81}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=61), H2 SUPPORTED (n=363)
-- radar-flags.json scan age: 7m
+- radar-flags.json scan age: 4m
 - excluded from radar (pegged/tokenized equity): 48
