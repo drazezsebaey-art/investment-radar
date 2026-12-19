@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-19 21:05 UTC
+# Radar digest - 2026-12-19 21:38 UTC
 
 ## Market
-- BTC scenario **C** | price 47059 | wk close 47861 vs 82800 | 50W 72273 (-34.89%) | 1h old
+- BTC scenario **C** | price 47181 | wk close 47861 vs 82800 | 50W 72273 (-34.72%) | 1m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 51.80% | ETH/BTC 0.03294 | breadth7d 76% | stables 30d -1.97%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.28pt | 7d -1.12pt | n=121
 - Gold: PAXG 1m -0.01% | real10y 2.86 (-2bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 28
@@ -15,18 +15,18 @@
 - none
 
 ## ETF pipeline (new this run)
-- ripple NEW: other - An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now
-- ripple NEW: other - An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now
+- polkadot NEW: other - Polkadot Price Prediction: DOT Eyes a 22% Rally Despite Weak ETF Demand and Futures Delist
+- ondo-finance: conversion - Convert iShares TIPS Bond Tokenized ETF (Ondo) (TIPon) to Korean Won (KRW) - Crypto.com
 
 ## Derivatives flags (OKX)
 - BTC: SHORT_SQUEEZE_24H | OI/mc 0.24% | topPos 0.94 | taker 1.00
-- ETH: SHORT_SQUEEZE_24H | OI/mc 0.74% | topPos 0.95 | taker 1.01
-- SOL: LONG_FLUSH_24H | OI/mc 0.56% | topPos 0.86 | taker 1.01
-- AVAX: SHORT_SQUEEZE_24H | OI/mc 0.33% | topPos 0.85 | taker 1.08
-- SEI: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.65% | topPos 0.87 | taker 0.83
-- TAO: SHORT_SQUEEZE_24H | OI/mc 0.74% | topPos 0.97 | taker 1.05
-- WLD: SHORT_SQUEEZE_FUEL | OI/mc 2.06% | topPos 0.87 | taker 0.99
-- ADA: SHORT_SQUEEZE_24H | OI/mc 0.50% | topPos 0.93 | taker 0.99
+- ETH: SHORT_SQUEEZE_24H | OI/mc 0.73% | topPos 0.94 | taker 1.00
+- AVAX: SHORT_SQUEEZE_24H | OI/mc 0.33% | topPos 0.85 | taker 1.06
+- SEI: LONG_FLUSH_24H | OI/mc 0.65% | topPos 0.87 | taker 0.86
+- TAO: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.96 | taker 1.06
+- ZEC: SHORT_SQUEEZE_24H | OI/mc 0.99% | topPos 0.95 | taker 0.99
+- WLD: SHORT_SQUEEZE_FUEL | OI/mc 2.03% | topPos 0.86 | taker 0.99
+- ADA: SHORT_SQUEEZE_24H | OI/mc 0.50% | topPos 0.94 | taker 0.98
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -35,12 +35,12 @@
 - (4 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 12 | mean 8.6% (0.70R) | in profit 9 | older than 7d 3
-- worst: CFX -0.34R, SKY -0.09R, FLOKI -0.07R | best: ENA 1.23R, AERO 1.79R, SENT 1.90R
+- open 12 | mean 9.0% (0.72R) | in profit 9 | older than 7d 3
+- worst: SKY -0.32R, CFX -0.30R, FLOKI -0.06R | best: ENA 1.47R, SENT 1.92R, AERO 1.94R
 
 ## System
-- CoinGecko 6072/10000 used, month-end projection 9973 (100%), throttle level 1 | by script {'scan': 1988, 'check_liquidity': 315, 'breakout_check': 3688, 'counterfactual_check': 81}
+- CoinGecko 6074/10000 used, month-end projection 9976 (100%), throttle level 1 | by script {'scan': 1990, 'check_liquidity': 315, 'breakout_check': 3688, 'counterfactual_check': 81}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=61), H2 SUPPORTED (n=364)
-- radar-flags.json scan age: 5m
+- radar-flags.json scan age: 7m
 - excluded from radar (pegged/tokenized equity): 49
