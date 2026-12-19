@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-19 09:37 UTC
+# Radar digest - 2026-12-19 10:04 UTC
 
 ## Market
-- BTC scenario **C** | price 46999 | wk close 47861 vs 82800 | 50W 72273 (-34.97%) | 1m old
+- BTC scenario **C** | price 46999 | wk close 47861 vs 82800 | 50W 72273 (-34.97%) | 28m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 51.76% | ETH/BTC 0.03324 | breadth7d 76% | stables 30d -1.99%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.20pt | 7d -1.02pt | n=121
 - Gold: PAXG 1m -0.60% | real10y 2.86 (-2bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 29
@@ -12,7 +12,9 @@
 - none
 
 ## Pre-pump candidates
-- none
+- XRP: [A+E] 7d 2.2%
+- TRX: [A+E] 7d 4.7%
+- RUNE: [D+E] 7d 4.8%
 
 ## ETF pipeline (new this run)
 - none
@@ -34,12 +36,12 @@
 - (4 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 12 | mean 9.8% (0.94R) | in profit 11 | older than 7d 3
-- worst: THETA -0.24R, CFX 0.07R, 币安人生 0.20R | best: AERO 1.41R, SENT 1.91R, TAO 3.50R
+- open 12 | mean 9.7% (0.95R) | in profit 11 | older than 7d 3
+- worst: THETA -0.30R, CFX 0.02R, 币安人生 0.23R | best: AERO 1.48R, SENT 1.83R, TAO 3.73R
 
 ## System
-- CoinGecko 5919/10000 used, month-end projection 9986 (100%), throttle level 1 | by script {'scan': 1942, 'check_liquidity': 307, 'breakout_check': 3591, 'counterfactual_check': 79}
+- CoinGecko 5921/10000 used, month-end projection 9967 (100%), throttle level 1 | by script {'scan': 1944, 'check_liquidity': 307, 'breakout_check': 3591, 'counterfactual_check': 79}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=61), H2 SUPPORTED (n=361)
-- radar-flags.json scan age: 7m
+- radar-flags.json scan age: 4m
 - excluded from radar (pegged/tokenized equity): 47
