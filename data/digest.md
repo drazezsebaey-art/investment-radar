@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-20 22:38 UTC
+# Radar digest - 2026-12-20 23:06 UTC
 
 ## Market
 - BTC scenario **C** | price 46244 | wk close 46381 vs 82800 | 50W 71374 (-35.21%) | 1h old
@@ -13,7 +13,7 @@
 - STRK: **RESUMING** | +197% impulse, retr 0.42 | OI dd 28% | fund -0.0698 | hold False | inval 0.04042 | OB 0.04042-0.04325
 
 ## Pre-pump candidates
-- none
+- ONDO: [A+B] 7d -11.4%
 
 ## ETF pipeline (new this run)
 - ripple NEW: institutional_backing - Wells Fargo Discloses $9.18 Million Stake in Bitwise XRP ETF - BigGo Finance
@@ -36,12 +36,12 @@
 - (12 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 14 | mean 4.8% (0.35R) | in profit 9 | older than 7d 3
-- worst: SKY -0.81R, CFX -0.75R, MORPHO -0.35R | best: ALGO 0.93R, SENT 1.32R, AERO 1.93R
+- open 13 | mean 4.5% (0.34R) | in profit 9 | older than 7d 3
+- worst: CFX -0.91R, MORPHO -0.42R, TAO -0.37R | best: ALGO 0.80R, SENT 1.27R, AERO 1.80R
 
 ## System
-- CoinGecko 6419/10000 used, month-end projection 9991 (100%), throttle level 1 | by script {'scan': 2098, 'check_liquidity': 341, 'breakout_check': 3894, 'counterfactual_check': 86}
+- CoinGecko 6421/10000 used, month-end projection 9973 (100%), throttle level 1 | by script {'scan': 2100, 'check_liquidity': 341, 'breakout_check': 3894, 'counterfactual_check': 86}
 - Trials guard: OK (0 untracked)
-- Hypotheses: H1 NOT_SUPPORTED (n=63), H2 SUPPORTED (n=370)
-- radar-flags.json scan age: 8m
+- Hypotheses: H1 NOT_SUPPORTED (n=64), H2 SUPPORTED (n=371)
+- radar-flags.json scan age: 5m
 - excluded from radar (pegged/tokenized equity): 48
