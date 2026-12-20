@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-20 01:05 UTC
+# Radar digest - 2026-12-20 01:38 UTC
 
 ## Market
-- BTC scenario **C** | price 47111 | wk close 47861 vs 82800 | 50W 72273 (-34.81%) | 1h old
+- BTC scenario **C** | price 47026 | wk close 47861 vs 82800 | 50W 72273 (-34.93%) | 1m old
 - Alts: **ROTATION_BUILDING** [BTC_DOM_BELOW_55, BREADTH_75] | BTC.D 51.78% | ETH/BTC 0.03320 | breadth7d 81% | stables 30d -1.97%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.11pt | 7d -1.08pt | n=121
 - Gold: PAXG 1m -0.05% | real10y 2.86 (-2bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 28
@@ -12,23 +12,23 @@
 - none
 
 ## Pre-pump candidates
-- none
+- TRUMP: [A+E] 7d 4.3%
 
 ## ETF pipeline (new this run)
-- kucoin-shares NEW: other - ZEC Spot ETF Sees $1.58M Net Inflow on December 18 - KuCoin
-- ondo-finance: conversion - NEARON/EUR Price: Convert iShares Short Duration Bond Active Tokenized ETF (Ondo) to Euro 
-- zcash: other - Datos clave: Zcash incorporó firmas poscuánticas; los ETF de ZEC captaron $1.5848 millones
-- ondo-finance: other - 1 FBEQON to EUR - Franklin US Equity Bitcoin DRIP Index ETF (Ondo Tokenized ETF) to Euro L
+- aave NEW: filing - Aave Price Prediction: ETF registration takes effect as price reclaims $92.62 and Binance 
+- official-trump NEW: institutional_backing - $TRUMP Regulated Custody Move Follows Futures and ETF Inquiries - CoinGabbar
+- ripple NEW: other - An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now
+- blockstack NEW: other - Binance Will Support the Cash Dividend Distribution of Invesco QQQ Trust (QQQ), VanEck Sem
 
 ## Derivatives flags (OKX)
-- AVAX: SHORT_SQUEEZE_24H | OI/mc 0.34% | topPos 0.86 | taker 1.01
-- SEI: LONG_FLUSH_24H | OI/mc 0.65% | topPos 0.86 | taker 0.99
-- TAO: SHORT_SQUEEZE_24H | OI/mc 0.73% | topPos 0.95 | taker 1.06
-- ZEC: SHORT_SQUEEZE_24H | OI/mc 0.98% | topPos 0.97 | taker 0.97
-- LINK: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.35% | topPos 0.94 | taker 0.80
-- XLM: LONG_FLUSH_24H | OI/mc 0.15% | topPos 0.85 | taker 0.98
-- UNI: SHORT_SQUEEZE_24H | OI/mc 1.00% | topPos 1.03 | taker 1.01
-- ONDO: LONG_FLUSH_24H | OI/mc 0.73% | topPos 0.84 | taker 0.97
+- AVAX: SHORT_SQUEEZE_24H | OI/mc 0.34% | topPos 0.87 | taker 0.96
+- SEI: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 1.01
+- TAO: SHORT_SQUEEZE_24H | OI/mc 0.73% | topPos 0.97 | taker 1.06
+- ZEC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.97 | taker 0.96
+- ADA: LONG_FLUSH_24H | OI/mc -% | topPos 0.93 | taker 0.90
+- LINK: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.35% | topPos 0.94 | taker 0.73
+- XLM: LONG_FLUSH_24H | OI/mc -% | topPos 0.84 | taker 1.01
+- UNI: SHORT_SQUEEZE_24H | OI/mc -% | topPos 1.03 | taker 0.99
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -37,12 +37,12 @@
 - (4 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 13 | mean 8.8% (0.72R) | in profit 12 | older than 7d 3
-- worst: CFX -0.42R, TAO 0.00R, FLOKI 0.01R | best: ENA 1.46R, SENT 1.96R, AERO 2.14R
+- open 13 | mean 8.3% (0.67R) | in profit 11 | older than 7d 3
+- worst: CFX -0.52R, TAO -0.03R, FLOKI 0.04R | best: ENA 1.35R, SENT 1.94R, AERO 2.08R
 
 ## System
-- CoinGecko 6147/10000 used, month-end projection 10007 (100%), throttle level 2 | by script {'scan': 2004, 'check_liquidity': 320, 'breakout_check': 3740, 'counterfactual_check': 83}
+- CoinGecko 6149/10000 used, month-end projection 10011 (100%), throttle level 2 | by script {'scan': 2006, 'check_liquidity': 320, 'breakout_check': 3740, 'counterfactual_check': 83}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=61), H2 SUPPORTED (n=364)
-- radar-flags.json scan age: 4m
-- excluded from radar (pegged/tokenized equity): 47
+- radar-flags.json scan age: 8m
+- excluded from radar (pegged/tokenized equity): 48
