@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-20 21:39 UTC
+# Radar digest - 2026-12-20 22:06 UTC
 
 ## Market
-- BTC scenario **C** | price 46244 | wk close 46381 vs 82800 | 50W 71374 (-35.21%) | 1m old
+- BTC scenario **C** | price 46244 | wk close 46381 vs 82800 | 50W 71374 (-35.21%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 51.74% | ETH/BTC 0.03313 | breadth7d -% | stables 30d -1.26%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.07pt | 7d -1.14pt | n=121
 - Gold: PAXG 1m 0.86% | real10y 2.86 (-2bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 28
@@ -13,7 +13,7 @@
 - STRK: **RESUMING** | +197% impulse, retr 0.42 | OI dd 28% | fund -0.0698 | hold False | inval 0.04042 | OB 0.04042-0.04325
 
 ## Pre-pump candidates
-- ONDO: [A+B] 7d -10.0%
+- none
 
 ## ETF pipeline (new this run)
 - ripple NEW: institutional_backing - Wells Fargo Discloses $9.18 Million Stake in Bitwise XRP ETF - BigGo Finance
@@ -36,12 +36,12 @@
 - (12 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 14 | mean 5.7% (0.44R) | in profit 9 | older than 7d 3
-- worst: SKY -0.76R, CFX -0.66R, TAO -0.24R | best: ALGO 1.12R, SENT 1.34R, AERO 2.01R
+- open 14 | mean 5.1% (0.38R) | in profit 9 | older than 7d 3
+- worst: SKY -0.81R, CFX -0.79R, MORPHO -0.35R | best: ALGO 1.03R, SENT 1.33R, AERO 1.90R
 
 ## System
-- CoinGecko 6413/10000 used, month-end projection 10003 (100%), throttle level 2 | by script {'scan': 2094, 'check_liquidity': 339, 'breakout_check': 3894, 'counterfactual_check': 86}
+- CoinGecko 6416/10000 used, month-end projection 9986 (100%), throttle level 1 | by script {'scan': 2096, 'check_liquidity': 340, 'breakout_check': 3894, 'counterfactual_check': 86}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=63), H2 SUPPORTED (n=369)
-- radar-flags.json scan age: 9m
+- radar-flags.json scan age: 5m
 - excluded from radar (pegged/tokenized equity): 48
