@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-20 06:37 UTC
+# Radar digest - 2026-12-20 07:05 UTC
 
 ## Market
-- BTC scenario **C** | price 46322 | wk close 47861 vs 82800 | 50W 72273 (-35.91%) | 60m old
+- BTC scenario **C** | price 46322 | wk close 47861 vs 82800 | 50W 72273 (-35.91%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 51.65% | ETH/BTC 0.03328 | breadth7d -% | stables 30d -1.27%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.16pt | 7d -1.30pt | n=121
 - Gold: PAXG 1m -0.18% | real10y 2.86 (-2bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 28
@@ -12,7 +12,7 @@
 - none
 
 ## Pre-pump candidates
-- none
+- NEAR: [A+E] 7d -5.7%
 
 ## ETF pipeline (new this run)
 - uniswap: other - 21shares Uniswap ETP (AUNI.PA) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Can
@@ -34,12 +34,12 @@
 - (4 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 13 | mean 7.5% (0.60R) | in profit 9 | older than 7d 3
-- worst: CFX -0.66R, SKY -0.21R, TAO -0.10R | best: ENA 1.13R, SENT 1.83R, AERO 2.17R
+- open 13 | mean 7.2% (0.56R) | in profit 9 | older than 7d 3
+- worst: CFX -0.72R, SKY -0.21R, TAO -0.14R | best: ENA 1.07R, SENT 1.83R, AERO 2.13R
 
 ## System
-- CoinGecko 6233/10000 used, month-end projection 10038 (100%), throttle level 2 | by script {'scan': 2034, 'check_liquidity': 325, 'breakout_check': 3791, 'counterfactual_check': 83}
+- CoinGecko 6235/10000 used, month-end projection 10019 (100%), throttle level 2 | by script {'scan': 2036, 'check_liquidity': 325, 'breakout_check': 3791, 'counterfactual_check': 83}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=62), H2 SUPPORTED (n=365)
-- radar-flags.json scan age: 7m
+- radar-flags.json scan age: 5m
 - excluded from radar (pegged/tokenized equity): 48
