@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-20 16:37 UTC
+# Radar digest - 2026-12-20 17:05 UTC
 
 ## Market
-- BTC scenario **C** | price 46364 | wk close 47861 vs 82800 | 50W 72273 (-35.85%) | 60m old
+- BTC scenario **C** | price 46364 | wk close 47861 vs 82800 | 50W 72273 (-35.85%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 51.63% | ETH/BTC 0.03303 | breadth7d -% | stables 30d -1.26%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.07pt | 7d -1.20pt | n=121
 - Gold: PAXG 1m 0.86% | real10y 2.86 (-2bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 28
@@ -13,7 +13,7 @@
 - STRK: **RESUMING** | +197% impulse, retr 0.46 | OI dd 36% | fund -0.0271 | hold False | inval 0.04042 | OB 0.04042-0.04325
 
 ## Pre-pump candidates
-- NEAR: [A+E] 7d -8.0%
+- NEAR: [A+E] 7d -8.4%
 
 ## ETF pipeline (new this run)
 - hyperliquid NEW: other - Bitwise Hyperliquid ETF (BHYP) Options Chain - Yahoo Finance - Yahoo! Finance Canada
@@ -35,12 +35,12 @@
 - (12 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 14 | mean 5.5% (0.41R) | in profit 9 | older than 7d 3
-- worst: CFX -0.72R, SKY -0.67R, TAO -0.23R | best: ALGO 0.96R, SENT 1.29R, AERO 2.00R
+- open 14 | mean 5.5% (0.42R) | in profit 9 | older than 7d 3
+- worst: CFX -0.77R, SKY -0.68R, TAO -0.24R | best: ALGO 0.95R, SENT 1.28R, AERO 2.08R
 
 ## System
-- CoinGecko 6339/10000 used, month-end projection 9992 (100%), throttle level 1 | by script {'scan': 2074, 'check_liquidity': 335, 'breakout_check': 3844, 'counterfactual_check': 86}
+- CoinGecko 6342/10000 used, month-end projection 9976 (100%), throttle level 1 | by script {'scan': 2076, 'check_liquidity': 336, 'breakout_check': 3844, 'counterfactual_check': 86}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=63), H2 SUPPORTED (n=369)
-- radar-flags.json scan age: 7m
+- radar-flags.json scan age: 5m
 - excluded from radar (pegged/tokenized equity): 48
