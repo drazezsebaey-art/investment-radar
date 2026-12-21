@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-21 08:37 UTC
+# Radar digest - 2026-12-21 09:06 UTC
 
 ## Market
-- BTC scenario **C** | price 46073 | wk close 46381 vs 82800 | 50W 71374 (-35.45%) | 59m old
+- BTC scenario **C** | price 46073 | wk close 46381 vs 82800 | 50W 71374 (-35.45%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 51.60% | ETH/BTC 0.03306 | breadth7d -% | stables 30d -0.90%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.05pt | 7d -0.95pt | n=121
 - Gold: PAXG 1m 1.03% | real10y 2.86 (-2bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 28
@@ -12,7 +12,7 @@
 - VVV: **ONGOING** | +95% impulse, retr 0.12 | OI dd 5% | fund 0.0050 | hold False | inval 27.69000 | OB 20.34000-22.77000
 
 ## Pre-pump candidates
-- ONDO: [A+B] 7d -15.1%
+- ONDO: [A+B] 7d -14.9%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP Price Prediction: $0.77 holds above $0.76 as ETF outflows and a December Fed event fra
@@ -34,12 +34,12 @@
 - (12 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 12 | mean 4.2% (0.34R) | in profit 9 | older than 7d 4
-- worst: MORPHO -0.84R, TAO -0.33R, FLOKI -0.30R | best: ENA 0.74R, SENT 1.09R, AERO 1.67R
+- open 12 | mean 3.9% (0.32R) | in profit 9 | older than 7d 4
+- worst: MORPHO -0.90R, FLOKI -0.37R, TAO -0.34R | best: ENA 0.72R, SENT 1.08R, AERO 1.59R
 
 ## System
-- CoinGecko 6527/10000 used, month-end projection 9951 (100%), throttle level 1 | by script {'scan': 2144, 'check_liquidity': 351, 'breakout_check': 3944, 'counterfactual_check': 88}
+- CoinGecko 6529/10000 used, month-end projection 9934 (99%), throttle level 1 | by script {'scan': 2146, 'check_liquidity': 351, 'breakout_check': 3944, 'counterfactual_check': 88}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=64), H2 SUPPORTED (n=373)
-- radar-flags.json scan age: 7m
-- excluded from radar (pegged/tokenized equity): 49
+- radar-flags.json scan age: 6m
+- excluded from radar (pegged/tokenized equity): 50
