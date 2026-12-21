@@ -1,49 +1,44 @@
-# Radar digest - 2026-12-21 03:06 UTC
+# Radar digest - 2026-12-21 03:38 UTC
 
 ## Market
-- BTC scenario **C** | price 45958 | wk close 46381 vs 82800 | 50W 71374 (-35.61%) | 1h old
-- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 51.62% | ETH/BTC 0.03319 | breadth7d -% | stables 30d -1.26%
-- Alt risk (BTC.D): **NORMAL**  | 3d 0.04pt | 7d -1.16pt | n=121
+- BTC scenario **C** | price 45633 | wk close 46381 vs 82800 | 50W 71374 (-36.06%) | 1m old
+- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 51.45% | ETH/BTC 0.03300 | breadth7d -% | stables 30d -0.90%
+- Alt risk (BTC.D): **NORMAL**  | 3d 0.04pt | 7d -1.18pt | n=121
 - Gold: PAXG 1m 0.87% | real10y 2.86 (-2bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 28
 - 10y 1w: 6bp = real 6 + breakeven 5 -> **SMALL_MOVE**
 - 10y 1m: -8bp = real -2 + breakeven -2 -> **SMALL_MOVE**
 
 ## Coins in correction (entry_ready first)
-- VVV: **ONGOING** | +95% impulse, retr 0.14 | OI dd 7% | fund 0.0280 | hold False | inval 27.69000 | OB 20.34000-22.77000
-- STRK: **RESUMING** | +197% impulse, retr 0.41 | OI dd 28% | fund -0.0763 | hold False | inval 0.04042 | OB 0.04042-0.04325
+- VVV: **ONGOING** | +95% impulse, retr 0.13 | OI dd 6% | fund 0.0129 | hold False | inval 27.69000 | OB 20.34000-22.77000
+- STRK: **RESUMING** | +197% impulse, retr 0.38 | OI dd 27% | fund -0.0289 | hold False | inval 0.04042 | OB 0.04042-0.04325
 
 ## Pre-pump candidates
-- ONDO: [A+B] 7d -14.3%
+- ONDO: [A+B] 7d -10.9%
 
 ## ETF pipeline (new this run)
-- ripple NEW: launch - Teucrium's Short XRP ETF Hits Another Snag as Launch Date Slips Again - BigGo Finance
-- hedera-hashgraph NEW: other - Grayscale Abruptly Pulls Cardano, Hedera and Polkadot ETF Filings in 190-Second Sweep - Bi
-- polkadot NEW: other - Grayscale Abruptly Pulls Cardano, Hedera and Polkadot ETF Filings in 190-Second Sweep - Bi
 - ripple NEW: other - XRP price at risk as ETF outflows surge and XRP Ledger activity deteriorates - Invezz
-- ripple NEW: other - Spot XRP ETF Outflows Hit $57.65 Million as December Sets a Record - Cryptonews.net
-- cardano: other - Grayscale Abruptly Pulls Cardano, Hedera and Polkadot ETF Filings in 190-Second Sweep - Bi
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.91 | taker 0.99
-- ETH: LONG_FLUSH_24H | OI/mc 0.71% | topPos 0.90 | taker 0.96
-- SOL: LONG_FLUSH_24H | OI/mc -% | topPos 0.83 | taker 0.99
-- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.96 | taker 0.94
-- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 1.04
-- XRP: LONG_FLUSH_24H | OI/mc 0.15% | topPos 0.94 | taker 0.95
-- SUI: LONG_FLUSH_24H | OI/mc 0.79% | topPos 0.88 | taker 1.03
-- SEI: LONG_FLUSH_24H | OI/mc 0.65% | topPos 0.84 | taker 0.93
+- BTC: LONG_FLUSH_24H | OI/mc -% | topPos 0.90 | taker 0.98
+- SOL: LONG_FLUSH_24H | OI/mc -% | topPos 0.83 | taker 1.02
+- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.96 | taker 0.93
+- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 1.03
+- XRP: LONG_FLUSH_24H | OI/mc 0.15% | topPos 0.94 | taker 0.94
+- SUI: LONG_FLUSH_24H | OI/mc 0.79% | topPos 0.89 | taker 1.04
+- SEI: LONG_FLUSH_24H | OI/mc 0.65% | topPos 0.85 | taker 0.92
+- WLD: LONG_FLUSH_24H | OI/mc 1.91% | topPos 0.87 | taker 0.98
 
 ## Revenue / buyback flags
 - collector-crypt: CHEAP_VS_REVENUE
 - (12 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 13 | mean 4.5% (0.34R) | in profit 9 | older than 7d 4
-- worst: CFX -0.87R, MORPHO -0.70R, TAO -0.35R | best: ENA 0.87R, SENT 1.21R, AERO 1.57R
+- open 13 | mean 4.8% (0.38R) | in profit 9 | older than 7d 4
+- worst: CFX -0.80R, MORPHO -0.56R, TAO -0.34R | best: ALGO 0.92R, SENT 1.23R, AERO 1.62R
 
 ## System
-- CoinGecko 6448/10000 used, month-end projection 9932 (99%), throttle level 1 | by script {'scan': 2122, 'check_liquidity': 346, 'breakout_check': 3894, 'counterfactual_check': 86}
+- CoinGecko 6450/10000 used, month-end projection 9935 (99%), throttle level 1 | by script {'scan': 2124, 'check_liquidity': 346, 'breakout_check': 3894, 'counterfactual_check': 86}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=64), H2 SUPPORTED (n=372)
-- radar-flags.json scan age: 5m
-- excluded from radar (pegged/tokenized equity): 48
+- radar-flags.json scan age: 8m
+- excluded from radar (pegged/tokenized equity): 49
