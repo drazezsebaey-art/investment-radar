@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-21 10:38 UTC
+# Radar digest - 2026-12-21 11:06 UTC
 
 ## Market
 - BTC scenario **C** | price 45419 | wk close 46381 vs 82800 | 50W 71374 (-36.36%) | 1h old
@@ -12,7 +12,7 @@
 - VVV: **ONGOING** | +95% impulse, retr 0.15 | OI dd 1% | fund 0.0050 | hold False | inval 27.69000 | OB 20.34000-22.77000
 
 ## Pre-pump candidates
-- ONDO: [A+B] 7d -16.4%
+- ONDO: [A+B] 7d -16.9%
 
 ## ETF pipeline (new this run)
 - avalanche-2: approval - Avalanche Trades at $5.93 as ETF Registration Reaches Effective Date - www.tokenpost.com
@@ -34,12 +34,12 @@
 - (16 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 12 | mean 4.3% (0.36R) | in profit 9 | older than 7d 4
-- worst: MORPHO -0.84R, FLOKI -0.40R, TAO -0.34R | best: ENA 0.65R, SENT 1.34R, AERO 1.56R
+- open 12 | mean 4.2% (0.35R) | in profit 9 | older than 7d 4
+- worst: MORPHO -0.84R, FLOKI -0.42R, TAO -0.34R | best: ENA 0.65R, SENT 1.33R, AERO 1.56R
 
 ## System
-- CoinGecko 6536/10000 used, month-end projection 9924 (99%), throttle level 1 | by script {'scan': 2152, 'check_liquidity': 352, 'breakout_check': 3944, 'counterfactual_check': 88}
+- CoinGecko 6538/10000 used, month-end projection 9907 (99%), throttle level 1 | by script {'scan': 2154, 'check_liquidity': 352, 'breakout_check': 3944, 'counterfactual_check': 88}
 - Trials guard: OK (0 untracked)
-- Hypotheses: H1 NOT_SUPPORTED (n=64), H2 SUPPORTED (n=373)
-- radar-flags.json scan age: 8m
-- excluded from radar (pegged/tokenized equity): 50
+- Hypotheses: H1 NOT_SUPPORTED (n=64), H2 SUPPORTED (n=374)
+- radar-flags.json scan age: 6m
+- excluded from radar (pegged/tokenized equity): 51
