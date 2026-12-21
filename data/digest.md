@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-21 15:39 UTC
+# Radar digest - 2026-12-21 16:06 UTC
 
 ## Market
-- BTC scenario **C** | price 45033 | wk close 46381 vs 82800 | 50W 71374 (-36.91%) | 1m old
+- BTC scenario **C** | price 45033 | wk close 46381 vs 82800 | 50W 71374 (-36.91%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 51.33% | ETH/BTC 0.03281 | breadth7d 72% | stables 30d -0.91%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.07pt | 7d -1.10pt | n=121
 - Gold: PAXG 1m 0.68% | real10y 2.86 (-2bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 28
@@ -13,7 +13,6 @@
 - STRK: **RESUMING** | +197% impulse, retr 0.48 | OI dd 34% | fund -0.0016 | hold False | inval 0.04042 | OB 0.04042-0.04325
 
 ## Pre-pump candidates
-- HYPE: [A+C] 7d 6.3%
 - 币安人生: [C+E] 7d 6.8%
 
 ## ETF pipeline (new this run)
@@ -37,12 +36,12 @@
 - (16 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 11 | mean 5.5% (0.50R) | in profit 9 | older than 7d 4
-- worst: FLOKI -0.45R, TAO -0.41R, WLD 0.05R | best: 币安人生 0.90R, AERO 1.42R, SENT 1.54R
+- open 11 | mean 5.2% (0.47R) | in profit 9 | older than 7d 4
+- worst: FLOKI -0.46R, TAO -0.43R, WLD 0.03R | best: 币安人生 0.88R, AERO 1.43R, SENT 1.57R
 
 ## System
-- CoinGecko 6612/10000 used, month-end projection 9938 (99%), throttle level 1 | by script {'scan': 2172, 'check_liquidity': 357, 'breakout_check': 3995, 'counterfactual_check': 88}
+- CoinGecko 6616/10000 used, month-end projection 9924 (99%), throttle level 1 | by script {'scan': 2174, 'check_liquidity': 358, 'breakout_check': 3995, 'counterfactual_check': 89}
 - Trials guard: OK (0 untracked)
-- Hypotheses: H1 NOT_SUPPORTED (n=64), H2 SUPPORTED (n=379)
-- radar-flags.json scan age: 9m
-- excluded from radar (pegged/tokenized equity): 51
+- Hypotheses: H1 NOT_SUPPORTED (n=64), H2 SUPPORTED (n=380)
+- radar-flags.json scan age: 5m
+- excluded from radar (pegged/tokenized equity): 49
