@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-21 12:37 UTC
+# Radar digest - 2026-12-21 13:05 UTC
 
 ## Market
-- BTC scenario **C** | price 45065 | wk close 46381 vs 82800 | 50W 71374 (-36.86%) | 59m old
+- BTC scenario **C** | price 45065 | wk close 46381 vs 82800 | 50W 71374 (-36.86%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 51.33% | ETH/BTC 0.03316 | breadth7d 70% | stables 30d -0.90%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.02pt | 7d -1.18pt | n=121
 - Gold: PAXG 1m 0.68% | real10y 2.86 (-2bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 28
@@ -13,6 +13,7 @@
 
 ## Pre-pump candidates
 - ONDO: [A+B] 7d -17.7%
+- STABLE: [B+C] 7d -1.9%
 
 ## ETF pipeline (new this run)
 - ripple NEW: launch - AI predicts XRP price if BlackRock launches a spot ETF for the token - Finbold
@@ -35,11 +36,11 @@
 
 ## Paper book (open trades, marked to last scan)
 - open 12 | mean 4.6% (0.36R) | in profit 9 | older than 7d 4
-- worst: MORPHO -0.90R, FLOKI -0.41R, TAO -0.35R | best: ENA 0.65R, SENT 1.57R, AERO 1.62R
+- worst: MORPHO -0.84R, FLOKI -0.43R, TAO -0.38R | best: ENA 0.57R, AERO 1.63R, SENT 1.74R
 
 ## System
-- CoinGecko 6596/10000 used, month-end projection 9974 (100%), throttle level 1 | by script {'scan': 2160, 'check_liquidity': 353, 'breakout_check': 3995, 'counterfactual_check': 88}
+- CoinGecko 6598/10000 used, month-end projection 9957 (100%), throttle level 1 | by script {'scan': 2162, 'check_liquidity': 353, 'breakout_check': 3995, 'counterfactual_check': 88}
 - Trials guard: OK (0 untracked)
-- Hypotheses: H1 NOT_SUPPORTED (n=64), H2 SUPPORTED (n=376)
-- radar-flags.json scan age: 7m
-- excluded from radar (pegged/tokenized equity): 52
+- Hypotheses: H1 NOT_SUPPORTED (n=64), H2 SUPPORTED (n=377)
+- radar-flags.json scan age: 5m
+- excluded from radar (pegged/tokenized equity): 51
