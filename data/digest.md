@@ -1,10 +1,10 @@
-# Radar digest - 2026-12-21 16:06 UTC
+# Radar digest - 2026-12-21 16:38 UTC
 
 ## Market
-- BTC scenario **C** | price 45033 | wk close 46381 vs 82800 | 50W 71374 (-36.91%) | 28m old
+- BTC scenario **C** | price 45033 | wk close 46381 vs 82800 | 50W 71374 (-36.91%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 51.33% | ETH/BTC 0.03281 | breadth7d 72% | stables 30d -0.91%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.07pt | 7d -1.10pt | n=121
-- Gold: PAXG 1m 0.68% | real10y 2.86 (-2bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 28
+- Gold: PAXG 1m -0.88% | real10y 2.86 (-2bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 28
 - 10y 1w: 6bp = real 6 + breakeven 5 -> **SMALL_MOVE**
 - 10y 1m: -8bp = real -2 + breakeven -2 -> **SMALL_MOVE**
 
@@ -13,7 +13,8 @@
 - STRK: **RESUMING** | +197% impulse, retr 0.48 | OI dd 34% | fund -0.0016 | hold False | inval 0.04042 | OB 0.04042-0.04325
 
 ## Pre-pump candidates
-- 币安人生: [C+E] 7d 6.8%
+- ONDO: [A+B] 7d -26.7%
+- 币安人生: [C+E] 7d 8.1%
 
 ## ETF pipeline (new this run)
 - tron NEW: filing - TRON (TRX) Price Prediction: Price pinned at $0.28 as spot volume thins and ETF registrati
@@ -21,14 +22,14 @@
 - sui: other - Sui Price Prediction: $0.58 holds near the 20-day average as post-quantum and ETF headline
 
 ## Derivatives flags (OKX)
-- SOL: LONG_FLUSH_24H | OI/mc 0.56% | topPos 0.82 | taker 0.96
-- NEAR: LONG_FLUSH_24H | OI/mc 1.05% | topPos 0.96 | taker 0.94
-- AVAX: LONG_FLUSH_24H | OI/mc 0.35% | topPos 0.92 | taker 0.88
+- SOL: LONG_FLUSH_24H | OI/mc 0.57% | topPos 0.82 | taker 0.97
+- NEAR: LONG_FLUSH_24H | OI/mc 1.05% | topPos 0.96 | taker 0.92
+- AVAX: LONG_FLUSH_24H | OI/mc 0.36% | topPos 0.93 | taker 0.86
 - XRP: LONG_FLUSH_24H | OI/mc 0.16% | topPos 0.93 | taker 0.88
 - SUI: LONG_FLUSH_24H | OI/mc 0.82% | topPos 0.89 | taker 0.94
-- SEI: LONG_FLUSH_24H | OI/mc 0.63% | topPos 0.86 | taker 1.13
-- TAO: LONG_FLUSH_24H | OI/mc 0.73% | topPos 0.91 | taker 0.91
-- ZEC: LONG_FLUSH_24H | OI/mc 0.98% | topPos 0.89 | taker 0.96
+- SEI: LONG_FLUSH_24H | OI/mc 0.63% | topPos 0.86 | taker 1.10
+- TAO: LONG_FLUSH_24H | OI/mc 0.73% | topPos 0.92 | taker 0.88
+- ZEC: LONG_FLUSH_24H | OI/mc 1.01% | topPos 0.88 | taker 0.94
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -36,12 +37,12 @@
 - (16 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 11 | mean 5.2% (0.47R) | in profit 9 | older than 7d 4
-- worst: FLOKI -0.46R, TAO -0.43R, WLD 0.03R | best: 币安人生 0.88R, AERO 1.43R, SENT 1.57R
+- open 11 | mean 4.9% (0.45R) | in profit 8 | older than 7d 4
+- worst: FLOKI -0.46R, TAO -0.44R, WLD -0.02R | best: 币安人生 0.90R, AERO 1.42R, SENT 1.51R
 
 ## System
-- CoinGecko 6616/10000 used, month-end projection 9924 (99%), throttle level 1 | by script {'scan': 2174, 'check_liquidity': 358, 'breakout_check': 3995, 'counterfactual_check': 89}
+- CoinGecko 6618/10000 used, month-end projection 9927 (99%), throttle level 1 | by script {'scan': 2176, 'check_liquidity': 358, 'breakout_check': 3995, 'counterfactual_check': 89}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=64), H2 SUPPORTED (n=380)
-- radar-flags.json scan age: 5m
-- excluded from radar (pegged/tokenized equity): 49
+- radar-flags.json scan age: 8m
+- excluded from radar (pegged/tokenized equity): 50
