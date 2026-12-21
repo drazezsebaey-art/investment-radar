@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-21 16:38 UTC
+# Radar digest - 2026-12-21 17:06 UTC
 
 ## Market
 - BTC scenario **C** | price 45033 | wk close 46381 vs 82800 | 50W 71374 (-36.91%) | 1h old
@@ -13,8 +13,8 @@
 - STRK: **RESUMING** | +197% impulse, retr 0.48 | OI dd 34% | fund -0.0016 | hold False | inval 0.04042 | OB 0.04042-0.04325
 
 ## Pre-pump candidates
-- ONDO: [A+B] 7d -26.7%
-- 币安人生: [C+E] 7d 8.1%
+- ONDO: [A+B] 7d -28.5%
+- 币安人生: [C+E] 7d 8.3%
 
 ## ETF pipeline (new this run)
 - tron NEW: filing - TRON (TRX) Price Prediction: Price pinned at $0.28 as spot volume thins and ETF registrati
@@ -37,12 +37,12 @@
 - (16 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 11 | mean 4.9% (0.45R) | in profit 8 | older than 7d 4
-- worst: FLOKI -0.46R, TAO -0.44R, WLD -0.02R | best: 币安人生 0.90R, AERO 1.42R, SENT 1.51R
+- open 11 | mean 4.7% (0.43R) | in profit 8 | older than 7d 4
+- worst: FLOKI -0.45R, TAO -0.44R, WLD -0.09R | best: 币安人生 0.89R, AERO 1.43R, SENT 1.48R
 
 ## System
-- CoinGecko 6618/10000 used, month-end projection 9927 (99%), throttle level 1 | by script {'scan': 2176, 'check_liquidity': 358, 'breakout_check': 3995, 'counterfactual_check': 89}
+- CoinGecko 6620/10000 used, month-end projection 9910 (99%), throttle level 1 | by script {'scan': 2178, 'check_liquidity': 358, 'breakout_check': 3995, 'counterfactual_check': 89}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=64), H2 SUPPORTED (n=380)
-- radar-flags.json scan age: 8m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 5m
+- excluded from radar (pegged/tokenized equity): 51
