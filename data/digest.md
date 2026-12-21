@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-21 18:37 UTC
+# Radar digest - 2026-12-21 19:06 UTC
 
 ## Market
-- BTC scenario **C** | price 45082 | wk close 46381 vs 82800 | 50W 71374 (-36.84%) | 59m old
+- BTC scenario **C** | price 45082 | wk close 46381 vs 82800 | 50W 71374 (-36.84%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 51.33% | ETH/BTC 0.03281 | breadth7d 72% | stables 30d -0.91%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.07pt | 7d -1.10pt | n=121
 - Gold: PAXG 1m -0.88% | real10y 2.86 (-2bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 28
@@ -13,8 +13,8 @@
 - VVV: **ONGOING** | +95% impulse, retr 0.22 | OI dd 6% | fund 0.0155 | hold False | inval 27.69000 | OB 20.34000-22.77000
 
 ## Pre-pump candidates
-- ONDO: [A+B] 7d -27.2%
-- 币安人生: [C+E] 7d 8.2%
+- ONDO: [A+B] 7d -25.0%
+- 币安人生: [C+E] 7d 8.7%
 
 ## ETF pipeline (new this run)
 - ripple NEW: launch - Bitwise Targets January 11 Launch of XRP ETP for Italian Retail Investors - Blockonomi
@@ -37,12 +37,12 @@
 - (16 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 11 | mean 4.6% (0.42R) | in profit 8 | older than 7d 4
-- worst: FLOKI -0.46R, TAO -0.44R, WLD -0.08R | best: 币安人生 0.91R, SENT 1.41R, AERO 1.43R
+- open 11 | mean 4.4% (0.39R) | in profit 8 | older than 7d 4
+- worst: FLOKI -0.45R, TAO -0.43R, WLD -0.09R | best: 币安人生 0.81R, AERO 1.37R, SENT 1.41R
 
 ## System
-- CoinGecko 6680/10000 used, month-end projection 9980 (100%), throttle level 1 | by script {'scan': 2184, 'check_liquidity': 358, 'breakout_check': 4049, 'counterfactual_check': 89}
+- CoinGecko 6683/10000 used, month-end projection 9964 (100%), throttle level 1 | by script {'scan': 2186, 'check_liquidity': 359, 'breakout_check': 4049, 'counterfactual_check': 89}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=64), H2 SUPPORTED (n=380)
-- radar-flags.json scan age: 7m
+- radar-flags.json scan age: 6m
 - excluded from radar (pegged/tokenized equity): 51
