@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-21 22:38 UTC
+# Radar digest - 2026-12-21 23:06 UTC
 
 ## Market
 - BTC scenario **C** | price 44782 | wk close 46381 vs 82800 | 50W 71374 (-37.26%) | 1h old
@@ -14,8 +14,8 @@
 - VVV: **ONGOING** | +95% impulse, retr 0.21 | OI dd 6% | fund 0.0113 | hold False | inval 27.69000 | OB 20.34000-22.77000
 
 ## Pre-pump candidates
-- ONDO: [A+B] 7d -26.0%
-- 币安人生: [C+E] 7d 8.3%
+- ONDO: [A+B] 7d -25.8%
+- 币安人生: [C+E] 7d 6.5%
 
 ## ETF pipeline (new this run)
 - zcash: other - Zcash Price: ZEC Holds $650, Grayscale ETF Sees Inflows – Funds Buying While Traders Sell?
@@ -36,12 +36,12 @@
 - (16 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 11 | mean 4.3% (0.39R) | in profit 8 | older than 7d 4
-- worst: FLOKI -0.44R, TAO -0.43R, WLD -0.05R | best: 币安人生 0.86R, AERO 1.28R, SENT 1.31R
+- open 11 | mean 4.7% (0.42R) | in profit 9 | older than 7d 4
+- worst: FLOKI -0.40R, TAO -0.39R, WLD 0.08R | best: 币安人生 0.95R, AERO 1.28R, SENT 1.33R
 
 ## System
-- CoinGecko 6709/10000 used, month-end projection 9943 (99%), throttle level 1 | by script {'scan': 2208, 'check_liquidity': 363, 'breakout_check': 4049, 'counterfactual_check': 89}
+- CoinGecko 6711/10000 used, month-end projection 9926 (99%), throttle level 1 | by script {'scan': 2210, 'check_liquidity': 363, 'breakout_check': 4049, 'counterfactual_check': 89}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=64), H2 SUPPORTED (n=380)
-- radar-flags.json scan age: 8m
+- radar-flags.json scan age: 5m
 - excluded from radar (pegged/tokenized equity): 51
