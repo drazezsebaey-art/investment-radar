@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-21 00:38 UTC
+# Radar digest - 2026-12-21 01:06 UTC
 
 ## Market
-- BTC scenario **C** | price 46301 | wk close 46381 vs 82800 | 50W 71374 (-35.13%) | 58m old
+- BTC scenario **C** | price 46301 | wk close 46381 vs 82800 | 50W 71374 (-35.13%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 51.62% | ETH/BTC 0.03319 | breadth7d -% | stables 30d -1.26%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.04pt | 7d -1.16pt | n=121
 - Gold: PAXG 1m 0.87% | real10y 2.86 (-2bp 1m) | USD 1m 2.14% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 28
@@ -13,7 +13,7 @@
 - STRK: **RESUMING** | +197% impulse, retr 0.39 | OI dd 30% | fund -0.0546 | hold False | inval 0.04042 | OB 0.04042-0.04325
 
 ## Pre-pump candidates
-- ONDO: [A+B] 7d -12.0%
+- ONDO: [A+B] 7d -13.6%
 
 ## ETF pipeline (new this run)
 - none
@@ -33,12 +33,12 @@
 - (12 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 13 | mean 5.3% (0.42R) | in profit 9 | older than 7d 4
-- worst: CFX -0.71R, MORPHO -0.42R, TAO -0.36R | best: ALGO 0.84R, SENT 1.31R, AERO 1.86R
+- open 13 | mean 4.8% (0.37R) | in profit 9 | older than 7d 4
+- worst: CFX -0.77R, MORPHO -0.49R, TAO -0.40R | best: ALGO 0.93R, SENT 1.25R, AERO 1.77R
 
 ## System
-- CoinGecko 6427/10000 used, month-end projection 9962 (100%), throttle level 1 | by script {'scan': 2104, 'check_liquidity': 343, 'breakout_check': 3894, 'counterfactual_check': 86}
+- CoinGecko 6430/10000 used, month-end projection 9946 (100%), throttle level 1 | by script {'scan': 2106, 'check_liquidity': 344, 'breakout_check': 3894, 'counterfactual_check': 86}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=64), H2 SUPPORTED (n=371)
-- radar-flags.json scan age: 8m
+- radar-flags.json scan age: 5m
 - excluded from radar (pegged/tokenized equity): 48
