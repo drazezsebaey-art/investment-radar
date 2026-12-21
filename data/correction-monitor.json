@@ -1,114 +1,30 @@
 {
-  "updated_at": "2026-12-21T05:38:15.788603+00:00",
+  "updated_at": "2026-12-21T07:38:04.809456+00:00",
   "engine_version": "correction-v65.3",
   "btc_q4_scenario": {
     "scenario": "C",
     "reason": "testing the 50W SMA or deep drawdown from the 30d high",
-    "price": 45547.2,
+    "price": 46072.7,
     "last_weekly_close": 46381.3,
     "key_level": 82800.0,
     "sma_50w": 71374.0,
-    "dist_to_50w_pct": -36.18,
-    "drawdown_from_30d_high_pct": 29.49,
+    "dist_to_50w_pct": -35.45,
+    "drawdown_from_30d_high_pct": 28.68,
     "action": "no entries into the fall - wait for a daily bullish CHoCH"
   },
   "coins_in_correction": [
-    {
-      "coin": "starknet",
-      "symbol": "STRK",
-      "reasons": [
-        "top_7d_mover"
-      ],
-      "price": 0.05288,
-      "impulse_low": 0.02448,
-      "impulse_peak": 0.07273,
-      "impulse_gain_pct": 197.1,
-      "peak_date": "2026-12-05",
-      "retracement_now": 0.411,
-      "retracement_max": 0.755,
-      "fib_levels": {
-        "0.382": 0.054298,
-        "0.5": 0.048605,
-        "0.618": 0.042912,
-        "0.786": 0.034806
-      },
-      "volume_ratio": 0.34,
-      "choch_up": true,
-      "last_internal_event": {
-        "type": "CHoCH",
-        "dir": "bull",
-        "level": 0.04422,
-        "ts": 1797624000000
-      },
-      "internal_trend": 1,
-      "swing_trend": 1,
-      "nearest_bull_ob_below": {
-        "top": 0.04325,
-        "bottom": 0.04042,
-        "layer": "internal"
-      },
-      "nearest_bear_ob_above": null,
-      "trailing_extremes": {
-        "top": 0.07273,
-        "top_label": "Weak High",
-        "bottom": 0.02448,
-        "bottom_label": "Strong Low",
-        "equilibrium": 0.048605
-      },
-      "premium_discount_luxalgo": "PREMIUM",
-      "structure_engine": "smc_structure-v65.4 (aligned to LuxAlgo SMC Pine source, CC BY-NC-SA 4.0)",
-      "levels": {
-        "recent_break_validations": [
-          {
-            "side": "high",
-            "level": 0.05013,
-            "result": "SWEEP",
-            "ts": 1797753600000
-          },
-          {
-            "side": "high",
-            "level": 0.04422,
-            "result": "SWEEP",
-            "ts": 1797609600000
-          }
-        ],
-        "bullish_hold_signal": false,
-        "last_low_sweep": null,
-        "premium_discount_impulse": {
-          "position": 0.589,
-          "zone": "PREMIUM",
-          "equilibrium": 0.048605,
-          "range_low": 0.02448,
-          "range_high": 0.07273
-        },
-        "volume_profile_30d": {
-          "poc": 0.0420711458,
-          "value_area_high": 0.0556414583,
-          "value_area_low": 0.03051125,
-          "bars_used": 180
-        },
-        "long_invalidation_level": 0.04042,
-        "swing_low_ts": 1797537600000,
-        "layer_len": 5
-      },
-      "oi_drawdown_pct": 27.8,
-      "funding_now_pct": -0.0364,
-      "status": "RESUMING",
-      "entry_ready": false,
-      "entry_ready_rule": "status RESET_DONE/RESUMING + a hold signal (fresh low sweep or bullish internal CHoCH) + price at/below the impulse equilibrium - still needs gate + Agent Room + visual check"
-    },
     {
       "coin": "venice-token",
       "symbol": "VVV",
       "reasons": [
         "top_7d_mover"
       ],
-      "price": 30.85,
+      "price": 30.7,
       "impulse_low": 16.76,
       "impulse_peak": 32.67,
       "impulse_gain_pct": 94.9,
       "peak_date": "2026-12-19",
-      "retracement_now": 0.114,
+      "retracement_now": 0.124,
       "retracement_max": 0.306,
       "fib_levels": {
         "0.382": 26.59238,
@@ -116,7 +32,7 @@
         "0.618": 22.83762,
         "0.786": 20.16474
       },
-      "volume_ratio": 1.17,
+      "volume_ratio": 1.22,
       "choch_up": false,
       "last_internal_event": {
         "type": "BOS",
@@ -183,7 +99,7 @@
         "bullish_hold_signal": false,
         "last_low_sweep": null,
         "premium_discount_impulse": {
-          "position": 0.886,
+          "position": 0.876,
           "zone": "PREMIUM",
           "equilibrium": 24.715,
           "range_low": 16.76,
@@ -199,7 +115,7 @@
         "swing_low_ts": 1797667200000,
         "layer_len": 5
       },
-      "oi_drawdown_pct": 5.7,
+      "oi_drawdown_pct": 5.0,
       "funding_now_pct": 0.005,
       "reset_checks": {
         "oi_reset": false,
@@ -214,7 +130,7 @@
   ],
   "n_screened": 28,
   "status_counts": {
-    "RESUMING": 1,
+    "RESUMING": 0,
     "RESET_DONE": 0,
     "ONGOING": 1,
     "BROKEN": 0
@@ -223,8 +139,8 @@
   "errors": [
     "skyai: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
     "wemix-token: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
-    "useless-3: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
     "impossible-cloud-network-token: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
+    "aioz-network: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
     "falcon-finance-ff: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist."
   ]
 }
