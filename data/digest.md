@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-22 02:37 UTC
+# Radar digest - 2026-12-22 03:06 UTC
 
 ## Market
-- BTC scenario **C** | price 44859 | wk close 46381 vs 82800 | 50W 71374 (-37.15%) | 60m old
+- BTC scenario **C** | price 44859 | wk close 46381 vs 82800 | 50W 71374 (-37.15%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 51.29% | ETH/BTC 0.03301 | breadth7d -% | stables 30d -0.91%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.16pt | 7d -1.01pt | n=121
 - Gold: PAXG 1m -1.05% | real10y 2.84 (-4bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 28
@@ -14,7 +14,7 @@
 - STRK: **RESUMING** | +197% impulse, retr 0.50 | OI dd 39% | fund -0.0080 | hold False | inval 0.04042 | OB 0.04042-0.04325
 
 ## Pre-pump candidates
-- PIEVERSE: [C+E] 7d -22.2%
+- none
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP fell sharply in 2026 as ETF outflows grew, despite continued growth in XRP Ledger acti
@@ -38,12 +38,12 @@
 - (16 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 11 | mean 5.3% (0.51R) | in profit 9 | older than 7d 4
-- worst: FLOKI -0.43R, TAO -0.41R, WLD 0.06R | best: AERO 1.34R, SENT 1.36R, 币安人生 2.11R
+- open 11 | mean 5.5% (0.53R) | in profit 9 | older than 7d 4
+- worst: FLOKI -0.44R, TAO -0.37R, WLD 0.08R | best: SENT 1.33R, AERO 1.39R, 币安人生 2.23R
 
 ## System
-- CoinGecko 6789/10000 used, month-end projection 9982 (100%), throttle level 1 | by script {'scan': 2224, 'check_liquidity': 366, 'breakout_check': 4108, 'counterfactual_check': 91}
+- CoinGecko 6791/10000 used, month-end projection 9965 (100%), throttle level 1 | by script {'scan': 2226, 'check_liquidity': 366, 'breakout_check': 4108, 'counterfactual_check': 91}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=64), H2 SUPPORTED (n=380)
-- radar-flags.json scan age: 7m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 6m
+- excluded from radar (pegged/tokenized equity): 51
