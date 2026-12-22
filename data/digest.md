@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-21 23:39 UTC
+# Radar digest - 2026-12-22 00:18 UTC
 
 ## Market
-- BTC scenario **C** | price 44963 | wk close 46381 vs 82800 | 50W 71374 (-37.00%) | 1m old
+- BTC scenario **C** | price 44963 | wk close 46381 vs 82800 | 50W 71374 (-37.00%) | 41m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 51.29% | ETH/BTC 0.03301 | breadth7d -% | stables 30d -0.91%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.16pt | 7d -1.01pt | n=121
 - Gold: PAXG 1m -1.05% | real10y 2.84 (-4bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 28
@@ -13,7 +13,7 @@
 - VVV: **ONGOING** | +95% impulse, retr 0.22 | OI dd 6% | fund 0.0050 | hold False | inval 27.69000 | OB 20.34000-22.77000
 
 ## Pre-pump candidates
-- 币安人生: [C+E] 7d 6.5%
+- 币安人生: [C+E] 7d 6.3%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP ETF Price Forecast — XRP ($8.34), XRPR, XRPI $9.71 Upside Target on Record $36M Decemb
@@ -35,12 +35,12 @@
 - (16 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 11 | mean 4.5% (0.40R) | in profit 9 | older than 7d 4
-- worst: FLOKI -0.41R, TAO -0.41R, WLD 0.09R | best: 币安人生 0.98R, AERO 1.25R, SENT 1.33R
+- open 11 | mean 4.6% (0.42R) | in profit 9 | older than 7d 4
+- worst: FLOKI -0.42R, TAO -0.41R, ALGO 0.15R | best: 币安人生 1.09R, AERO 1.30R, SENT 1.32R
 
 ## System
-- CoinGecko 6713/10000 used, month-end projection 9929 (99%), throttle level 1 | by script {'scan': 2212, 'check_liquidity': 363, 'breakout_check': 4049, 'counterfactual_check': 89}
+- CoinGecko 6777/10000 used, month-end projection 10004 (100%), throttle level 2 | by script {'scan': 2214, 'check_liquidity': 364, 'breakout_check': 4108, 'counterfactual_check': 91}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=64), H2 SUPPORTED (n=380)
-- radar-flags.json scan age: 9m
+- radar-flags.json scan age: 18m
 - excluded from radar (pegged/tokenized equity): 51
