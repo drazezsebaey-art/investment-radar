@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-22 03:39 UTC
+# Radar digest - 2026-12-22 04:06 UTC
 
 ## Market
-- BTC scenario **C** | price 45770 | wk close 46381 vs 82800 | 50W 71374 (-35.87%) | 1m old
+- BTC scenario **C** | price 45770 | wk close 46381 vs 82800 | 50W 71374 (-35.87%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 51.52% | ETH/BTC 0.03296 | breadth7d -% | stables 30d -0.97%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.21pt | 7d -0.60pt | n=121
 - Gold: PAXG 1m -1.05% | real10y 2.84 (-4bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 28
@@ -36,12 +36,12 @@
 - (16 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 11 | mean 5.6% (0.53R) | in profit 9 | older than 7d 4
-- worst: FLOKI -0.42R, TAO -0.37R, WLD 0.13R | best: AERO 1.36R, SENT 1.39R, 币安人生 2.09R
+- open 11 | mean 5.4% (0.52R) | in profit 9 | older than 7d 4
+- worst: FLOKI -0.42R, TAO -0.35R, WLD 0.11R | best: AERO 1.31R, SENT 1.35R, 币安人生 2.12R
 
 ## System
-- CoinGecko 6794/10000 used, month-end projection 9970 (100%), throttle level 1 | by script {'scan': 2228, 'check_liquidity': 367, 'breakout_check': 4108, 'counterfactual_check': 91}
+- CoinGecko 6797/10000 used, month-end projection 9955 (100%), throttle level 1 | by script {'scan': 2230, 'check_liquidity': 368, 'breakout_check': 4108, 'counterfactual_check': 91}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=64), H2 SUPPORTED (n=380)
-- radar-flags.json scan age: 9m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 5m
+- excluded from radar (pegged/tokenized equity): 51
