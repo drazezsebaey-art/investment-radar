@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-23 19:40 UTC
+# Radar digest - 2026-12-23 20:06 UTC
 
 ## Market
-- BTC scenario **C** | price 47142 | wk close 46381 vs 82800 | 50W 71374 (-33.95%) | 1m old
+- BTC scenario **C** | price 47142 | wk close 46381 vs 82800 | 50W 71374 (-33.95%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.09% | ETH/BTC 0.03221 | breadth7d -% | stables 30d -1.19%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.35pt | 7d 0.57pt | n=121
 - Gold: PAXG 1m -3.81% | real10y 2.87 (10bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 28
@@ -13,7 +13,7 @@
 - STRK: **RESET_DONE** | +197% impulse, retr 0.37 | OI dd 37% | fund 0.0050 | hold False | inval 0.04568 | OB 0.04578-0.04850
 
 ## Pre-pump candidates
-- ONDO: [A+E] 7d -17.4%
+- none
 
 ## ETF pipeline (new this run)
 - ripple NEW: approval - XRP ETF News: 2X Long and Short Daily ETFs to Go Effective Today - CryptoRank
@@ -39,12 +39,12 @@
 - (15 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 11 | mean 7.9% (0.77R) | in profit 9 | older than 7d 4
-- worst: FLOKI -0.45R, TAO -0.42R, LTC 0.31R | best: AERO 1.08R, SENT 1.43R, 币安人生 1.89R
+- open 11 | mean 8.1% (0.78R) | in profit 9 | older than 7d 4
+- worst: FLOKI -0.44R, TAO -0.39R, LTC 0.32R | best: ENA 1.07R, SENT 1.45R, 币安人生 1.92R
 
 ## System
-- CoinGecko 7379/10000 used, month-end projection 10037 (100%), throttle level 2 | by script {'scan': 2404, 'check_liquidity': 402, 'breakout_check': 4469, 'counterfactual_check': 104}
+- CoinGecko 7381/10000 used, month-end projection 10021 (100%), throttle level 2 | by script {'scan': 2406, 'check_liquidity': 402, 'breakout_check': 4469, 'counterfactual_check': 104}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=65), H2 SUPPORTED (n=384)
-- radar-flags.json scan age: 9m
+- radar-flags.json scan age: 6m
 - excluded from radar (pegged/tokenized equity): 50
