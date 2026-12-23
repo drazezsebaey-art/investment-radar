@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-23 06:19 UTC
+# Radar digest - 2026-12-23 06:38 UTC
 
 ## Market
-- BTC scenario **C** | price 47079 | wk close 46381 vs 82800 | 50W 71374 (-34.04%) | 42m old
+- BTC scenario **C** | price 47079 | wk close 46381 vs 82800 | 50W 71374 (-34.04%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.11% | ETH/BTC 0.03225 | breadth7d 27% | stables 30d -1.19%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.46pt | 7d 0.40pt | n=121
 - Gold: PAXG 1m -4.30% | real10y 2.87 (10bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 28
@@ -21,13 +21,13 @@
 - chainlink: other - C2FO Brings Invoice Financing to XRP Ledger as XRPI ETF Confirms 1-for-10 Reverse Split - 
 
 ## Derivatives flags (OKX)
-- AVAX: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.90 | taker 1.10
-- XRP: SHORT_SQUEEZE_24H | OI/mc 0.14% | topPos 0.93 | taker 1.03
+- BTC: LONG_FLUSH_24H | OI/mc -% | topPos 0.91 | taker 1.05
+- AVAX: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.90 | taker 1.09
+- XRP: SHORT_SQUEEZE_24H | OI/mc 0.14% | topPos 0.93 | taker 1.05
 - SEI: SHORT_SQUEEZE_24H | OI/mc 0.63% | topPos 0.85 | taker 0.93
-- ZEC: LONG_FLUSH_24H | OI/mc 1.14% | topPos 1.05 | taker 0.99
-- XLM: LONG_FLUSH_24H | OI/mc 0.16% | topPos 0.87 | taker 1.03
-- BCH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.83 | taker 1.07
-- ATOM: SHORT_SQUEEZE_24H | OI/mc 0.59% | topPos 0.90 | taker 0.89
+- XLM: LONG_FLUSH_24H | OI/mc 0.15% | topPos 0.87 | taker 1.06
+- BCH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.82 | taker 1.09
+- COMP: LONG_FLUSH_24H | OI/mc 0.77% | topPos 1.00 | taker 0.97
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -37,12 +37,12 @@
 - (14 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 11 | mean 6.2% (0.56R) | in profit 9 | older than 7d 4
-- worst: TAO -0.58R, FLOKI -0.46R, LTC 0.13R | best: AERO 1.02R, 币安人生 1.07R, SENT 1.73R
+- open 11 | mean 6.3% (0.59R) | in profit 9 | older than 7d 4
+- worst: TAO -0.57R, FLOKI -0.44R, LTC 0.18R | best: TRX 1.07R, 币安人生 1.28R, SENT 1.73R
 
 ## System
-- CoinGecko 7212/10000 used, month-end projection 10048 (100%), throttle level 2 | by script {'scan': 2342, 'check_liquidity': 395, 'breakout_check': 4373, 'counterfactual_check': 102}
+- CoinGecko 7214/10000 used, month-end projection 10051 (100%), throttle level 2 | by script {'scan': 2344, 'check_liquidity': 395, 'breakout_check': 4373, 'counterfactual_check': 102}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=65), H2 SUPPORTED (n=384)
-- radar-flags.json scan age: 19m
+- radar-flags.json scan age: 8m
 - excluded from radar (pegged/tokenized equity): 51
