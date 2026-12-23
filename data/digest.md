@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-23 18:39 UTC
+# Radar digest - 2026-12-23 19:06 UTC
 
 ## Market
 - BTC scenario **C** | price 46920 | wk close 46381 vs 82800 | 50W 71374 (-34.26%) | 1h old
@@ -13,7 +13,7 @@
 - STRK: **RESET_DONE** | +197% impulse, retr 0.36 | OI dd 37% | fund 0.0050 | hold False | inval 0.04568 | OB 0.04578-0.04850
 
 ## Pre-pump candidates
-- SUI: [A+B] 7d 9.8%
+- SUI: [A+B] 7d 10.7%
 
 ## ETF pipeline (new this run)
 - chainlink: other - Chainlink Price Prediction: LINK Falls Below $8 as ETF Outflows Hit Record – Is $7 Next? -
@@ -36,12 +36,12 @@
 - (15 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 11 | mean 9.0% (0.86R) | in profit 9 | older than 7d 4
-- worst: FLOKI -0.42R, TAO -0.40R, LTC 0.34R | best: SENT 1.43R, ENA 1.50R, 币安人生 1.90R
+- open 11 | mean 8.5% (0.82R) | in profit 9 | older than 7d 4
+- worst: FLOKI -0.43R, TAO -0.39R, LTC 0.36R | best: AERO 1.18R, SENT 1.45R, 币安人生 1.89R
 
 ## System
-- CoinGecko 7375/10000 used, month-end projection 10049 (100%), throttle level 2 | by script {'scan': 2400, 'check_liquidity': 402, 'breakout_check': 4469, 'counterfactual_check': 104}
+- CoinGecko 7377/10000 used, month-end projection 10034 (100%), throttle level 2 | by script {'scan': 2402, 'check_liquidity': 402, 'breakout_check': 4469, 'counterfactual_check': 104}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=65), H2 SUPPORTED (n=384)
-- radar-flags.json scan age: 8m
-- excluded from radar (pegged/tokenized equity): 52
+- radar-flags.json scan age: 6m
+- excluded from radar (pegged/tokenized equity): 50
