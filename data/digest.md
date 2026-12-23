@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-23 05:06 UTC
+# Radar digest - 2026-12-23 05:39 UTC
 
 ## Market
-- BTC scenario **C** | price 47062 | wk close 46381 vs 82800 | 50W 71374 (-34.06%) | 1h old
+- BTC scenario **C** | price 47079 | wk close 46381 vs 82800 | 50W 71374 (-34.04%) | 1m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.11% | ETH/BTC 0.03225 | breadth7d 27% | stables 30d -1.19%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.46pt | 7d 0.40pt | n=121
 - Gold: PAXG 1m -4.30% | real10y 2.87 (10bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 28
@@ -9,23 +9,25 @@
 - 10y 1m: 10bp = real 10 + breakeven 3 -> **REAL_YIELD_DRIVEN**
 
 ## Coins in correction (entry_ready first)
-- STRK: **RESET_DONE** | +197% impulse, retr 0.38 | OI dd 30% | fund 0.0050 | hold False | inval 0.04042 | OB 0.04578-0.04850
+- VVV: **ONGOING** | +95% impulse, retr 0.20 | OI dd 12% | fund 0.0078 | hold True | inval 28.37000 | OB 20.34000-22.77000
+- STRK: **RESET_DONE** | +197% impulse, retr 0.40 | OI dd 34% | fund 0.0050 | hold False | inval 0.04042 | OB 0.04578-0.04850
 
 ## Pre-pump candidates
 - none
 
 ## ETF pipeline (new this run)
-- chainlink: other - Chainlink (LINK) ETF Outflows Hit $1.98M in Their Worst Month Yet - Cryptonews.net
-- ondo-finance: other - IEFAON-USD Interactive Stock Chart | iShares Core MSCI EAFE Tokenized ETF (Ondo) USD Stock
-- chainlink: other - Chainlink (LINK) ETF Outflows Hit $1.98M in Their Worst Month Yet - Cryptonews.net
+- ripple NEW: other - C2FO Brings Invoice Financing to XRP Ledger as XRPI ETF Confirms 1-for-10 Reverse Split - 
+- ripple NEW: other - XRP News Today: $2.5T Invoice Giant Eyes XRPL as XRPI ETF Split Nears - CoinGabbar
+- chainlink: other - C2FO Brings Invoice Financing to XRP Ledger as XRPI ETF Confirms 1-for-10 Reverse Split - 
 
 ## Derivatives flags (OKX)
-- ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.88 | taker 1.03
-- XRP: SHORT_SQUEEZE_24H | OI/mc 0.14% | topPos 0.93 | taker 0.98
-- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.13% | topPos 1.04 | taker 0.99
-- XLM: LONG_FLUSH_24H | OI/mc 0.16% | topPos 0.87 | taker 1.01
-- STRK: LONG_FLUSH_24H | OI/mc 3.51% | topPos 0.97 | taker 0.96
-- CAP: SHORT_SQUEEZE_24H | OI/mc 2.93% | topPos 1.08 | taker 1.00
+- AVAX: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.90 | taker 1.10
+- XRP: SHORT_SQUEEZE_24H | OI/mc 0.14% | topPos 0.93 | taker 1.03
+- SEI: SHORT_SQUEEZE_24H | OI/mc 0.63% | topPos 0.85 | taker 0.93
+- ZEC: LONG_FLUSH_24H | OI/mc 1.14% | topPos 1.05 | taker 0.99
+- XLM: LONG_FLUSH_24H | OI/mc 0.16% | topPos 0.87 | taker 1.03
+- BCH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.83 | taker 1.07
+- ATOM: SHORT_SQUEEZE_24H | OI/mc 0.59% | topPos 0.90 | taker 0.89
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -35,12 +37,12 @@
 - (14 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 11 | mean 6.5% (0.60R) | in profit 9 | older than 7d 4
-- worst: TAO -0.59R, FLOKI -0.43R, LTC 0.13R | best: TRX 1.09R, 币安人生 1.32R, SENT 1.78R
+- open 11 | mean 5.7% (0.52R) | in profit 9 | older than 7d 4
+- worst: TAO -0.62R, FLOKI -0.47R, LTC 0.08R | best: 币安人生 1.04R, TRX 1.04R, SENT 1.74R
 
 ## System
-- CoinGecko 7154/10000 used, month-end projection 9986 (100%), throttle level 1 | by script {'scan': 2338, 'check_liquidity': 395, 'breakout_check': 4319, 'counterfactual_check': 102}
+- CoinGecko 7156/10000 used, month-end projection 9989 (100%), throttle level 1 | by script {'scan': 2340, 'check_liquidity': 395, 'breakout_check': 4319, 'counterfactual_check': 102}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=65), H2 SUPPORTED (n=384)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 8m
 - excluded from radar (pegged/tokenized equity): 51
