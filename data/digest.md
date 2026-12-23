@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-23 20:06 UTC
+# Radar digest - 2026-12-23 20:39 UTC
 
 ## Market
-- BTC scenario **C** | price 47142 | wk close 46381 vs 82800 | 50W 71374 (-33.95%) | 28m old
+- BTC scenario **C** | price 47142 | wk close 46381 vs 82800 | 50W 71374 (-33.95%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.09% | ETH/BTC 0.03221 | breadth7d -% | stables 30d -1.19%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.35pt | 7d 0.57pt | n=121
 - Gold: PAXG 1m -3.81% | real10y 2.87 (10bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 28
@@ -23,14 +23,14 @@
 - ondo-finance: other - Ondo Teams Up With Asset Management One to Tap Japan’s $843B ETF Market - Coin Edition
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.90 | taker 1.07
-- ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.86 | taker 1.03
-- NEAR: LONG_FLUSH_24H | OI/mc 1.07% | topPos 0.95 | taker 1.02
-- AVAX: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.91 | taker 1.05
-- SEI: SHORT_SQUEEZE_24H | OI/mc 0.63% | topPos 0.83 | taker 0.93
-- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.15% | topPos 0.94 | taker 1.03
-- WLD: SHORT_SQUEEZE_FUEL | OI/mc 2.04% | topPos 0.83 | taker 0.96
-- ADA: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.94 | taker 1.10
+- BTC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.90 | taker 1.06
+- ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.86 | taker 1.02
+- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.95 | taker 0.99
+- AVAX: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.91 | taker 1.07
+- SEI: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.83 | taker 0.93
+- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.14% | topPos 0.94 | taker 1.03
+- WLD: SHORT_SQUEEZE_FUEL | OI/mc 2.04% | topPos 0.84 | taker 0.95
+- ADA: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.94 | taker 1.09
 
 ## Revenue / buyback flags
 - cow-protocol: REVENUE_ACCELERATING
@@ -39,12 +39,12 @@
 - (15 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 11 | mean 8.1% (0.78R) | in profit 9 | older than 7d 4
-- worst: FLOKI -0.44R, TAO -0.39R, LTC 0.32R | best: ENA 1.07R, SENT 1.45R, 币安人生 1.92R
+- open 11 | mean 7.6% (0.73R) | in profit 9 | older than 7d 4
+- worst: FLOKI -0.45R, TAO -0.41R, LTC 0.26R | best: AERO 1.10R, SENT 1.44R, 币安人生 1.66R
 
 ## System
-- CoinGecko 7381/10000 used, month-end projection 10021 (100%), throttle level 2 | by script {'scan': 2406, 'check_liquidity': 402, 'breakout_check': 4469, 'counterfactual_check': 104}
+- CoinGecko 7383/10000 used, month-end projection 10024 (100%), throttle level 2 | by script {'scan': 2408, 'check_liquidity': 402, 'breakout_check': 4469, 'counterfactual_check': 104}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=65), H2 SUPPORTED (n=384)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 8m
 - excluded from radar (pegged/tokenized equity): 50
