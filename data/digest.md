@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-23 02:06 UTC
+# Radar digest - 2026-12-23 02:37 UTC
 
 ## Market
-- BTC scenario **C** | price 47238 | wk close 46381 vs 82800 | 50W 71374 (-33.82%) | 28m old
+- BTC scenario **C** | price 47238 | wk close 46381 vs 82800 | 50W 71374 (-33.82%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.29% | ETH/BTC 0.03219 | breadth7d 39% | stables 30d -0.97%
 - Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 0.51pt | 7d 0.64pt | n=121
 - Gold: PAXG 1m -3.94% | real10y 2.87 (10bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 28
@@ -19,13 +19,13 @@
 - ondo-finance: other - How to buy iShares Floating Rate Loan Active ETF Tokenized ETF (Ondo) (BRLNon) in Gibralta
 
 ## Derivatives flags (OKX)
-- BTC: LONG_FLUSH_24H | OI/mc 0.23% | topPos 0.92 | taker 1.04
-- ETH: LONG_FLUSH_24H | OI/mc 0.67% | topPos 0.89 | taker 1.03
-- SOL: LONG_FLUSH_24H | OI/mc -% | topPos 0.84 | taker 0.95
-- XRP: SHORT_SQUEEZE_24H | OI/mc 0.14% | topPos 0.94 | taker 0.98
-- WLD: LONG_FLUSH_24H | OI/mc -% | topPos 0.85 | taker 0.96
-- XLM: LONG_FLUSH_24H | OI/mc 0.16% | topPos 0.87 | taker 0.96
-- BAT: LONG_FLUSH_24H | OI/mc 1.00% | topPos 1.02 | taker 1.14
+- BTC: LONG_FLUSH_24H | OI/mc 0.23% | topPos 0.92 | taker 1.03
+- ETH: LONG_FLUSH_24H | OI/mc 0.68% | topPos 0.89 | taker 1.01
+- SOL: LONG_FLUSH_24H | OI/mc -% | topPos 0.83 | taker 0.95
+- XRP: SHORT_SQUEEZE_24H | OI/mc 0.14% | topPos 0.92 | taker 0.97
+- ZEC: LONG_FLUSH_24H | OI/mc 1.16% | topPos 1.08 | taker 0.98
+- XLM: LONG_FLUSH_24H | OI/mc 0.16% | topPos 0.88 | taker 0.97
+- BAT: LONG_FLUSH_24H | OI/mc 1.00% | topPos 1.01 | taker 1.13
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -35,12 +35,12 @@
 - (14 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 11 | mean 6.5% (0.60R) | in profit 9 | older than 7d 4
-- worst: TAO -0.58R, FLOKI -0.40R, LTC 0.14R | best: TRX 1.03R, AERO 1.19R, SENT 1.71R
+- open 11 | mean 5.4% (0.49R) | in profit 9 | older than 7d 4
+- worst: TAO -0.68R, FLOKI -0.45R, LTC 0.13R | best: TRX 1.01R, AERO 1.07R, SENT 1.69R
 
 ## System
-- CoinGecko 7141/10000 used, month-end projection 10024 (100%), throttle level 2 | by script {'scan': 2326, 'check_liquidity': 394, 'breakout_check': 4319, 'counterfactual_check': 102}
+- CoinGecko 7143/10000 used, month-end projection 10027 (100%), throttle level 2 | by script {'scan': 2328, 'check_liquidity': 394, 'breakout_check': 4319, 'counterfactual_check': 102}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=65), H2 SUPPORTED (n=384)
-- radar-flags.json scan age: 5m
-- excluded from radar (pegged/tokenized equity): 51
+- radar-flags.json scan age: 7m
+- excluded from radar (pegged/tokenized equity): 52
