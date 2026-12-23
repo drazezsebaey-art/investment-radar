@@ -1,34 +1,32 @@
-# Radar digest - 2026-12-23 23:07 UTC
+# Radar digest - 2026-12-23 23:40 UTC
 
 ## Market
-- BTC scenario **C** | price 46956 | wk close 46381 vs 82800 | 50W 71374 (-34.21%) | 1h old
-- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.09% | ETH/BTC 0.03221 | breadth7d -% | stables 30d -1.19%
-- Alt risk (BTC.D): **NORMAL**  | 3d 0.35pt | 7d 0.57pt | n=121
+- BTC scenario **C** | price 47048 | wk close 46381 vs 82800 | 50W 71374 (-34.08%) | 1m old
+- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.02% | ETH/BTC 0.03238 | breadth7d -% | stables 30d -1.19%
+- Alt risk (BTC.D): **NORMAL**  | 3d 0.28pt | 7d 0.35pt | n=121
 - Gold: PAXG 1m -2.99% | real10y 2.86 (7bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
 - 10y 1w: 18bp = real 9 + breakeven 8 -> **MIXED**
 - 10y 1m: 10bp = real 7 + breakeven 5 -> **MIXED**
 
 ## Coins in correction (entry_ready first)
-- VVV: **ONGOING** | +95% impulse, retr 0.04 | OI dd 0% | fund 0.0361 | hold False | inval 28.54000 | OB 28.54000-29.60000
-- STRK: **RESET_DONE** | +197% impulse, retr 0.37 | OI dd 37% | fund 0.0050 | hold False | inval 0.04568 | OB 0.04578-0.04850
+- NIGHT: **BROKEN** | +50% impulse, retr 1.13 | OI dd 58% | fund 0.0050 | hold False | inval 0.03192 | OB 0.03192-0.03309
+- VVV: **ONGOING** | +96% impulse, retr 0.03 | OI dd 0% | fund 0.0062 | hold False | inval 28.54000 | OB 28.54000-29.60000
 
 ## Pre-pump candidates
 - none
 
 ## ETF pipeline (new this run)
-- avalanche-2: other - VanEck Announces Significant Staking Update for Its Avalanche (AVAX) ETF - Kriptofoni
-- avalanche-2: other - VanEck Announces Significant Staking Update for Its Avalanche (AVAX) ETF - Kriptofoni
-- ondo-finance: other - Ondo Teams Up With Asset Management One to Tap Japan’s $843B ETF Market - Cryptonews.net
+- zcash: amendment - Form S-1/A Winklevoss Zcash ETF - StreetInsider
 
 ## Derivatives flags (OKX)
-- ETH: SHORT_SQUEEZE_24H | OI/mc 0.66% | topPos 0.86 | taker 0.99
-- NEAR: LONG_FLUSH_24H | OI/mc 1.05% | topPos 0.95 | taker 1.01
-- AVAX: LONG_FLUSH_24H | OI/mc 0.34% | topPos 0.90 | taker 1.00
-- SUI: LONG_FLUSH_24H | OI/mc 0.82% | topPos 0.86 | taker 0.97
-- SEI: AGGRESSIVE_BUYING, LONG_FLUSH_24H | OI/mc 0.64% | topPos 0.84 | taker 1.28
-- TAO: LONG_FLUSH_24H | OI/mc 0.68% | topPos 0.89 | taker 0.98
-- WLD: SHORT_SQUEEZE_FUEL | OI/mc -% | topPos 0.83 | taker 0.94
-- LINK: LONG_FLUSH_24H | OI/mc 0.35% | topPos 0.95 | taker 0.88
+- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.96 | taker 1.02
+- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.90 | taker 1.03
+- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.97
+- SEI: AGGRESSIVE_BUYING | OI/mc -% | topPos 0.84 | taker 1.34
+- TAO: LONG_FLUSH_24H | OI/mc -% | topPos 0.90 | taker 0.99
+- WLD: SHORT_SQUEEZE_FUEL | OI/mc 2.06% | topPos 0.83 | taker 0.95
+- LINK: LONG_FLUSH_24H | OI/mc 0.35% | topPos 0.95 | taker 0.94
+- XLM: SHORT_SQUEEZE_24H | OI/mc 0.15% | topPos 0.86 | taker 0.89
 
 ## Revenue / buyback flags
 - cow-protocol: REVENUE_ACCELERATING
@@ -37,12 +35,12 @@
 - (15 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 11 | mean 8.4% (0.79R) | in profit 9 | older than 7d 4
-- worst: FLOKI -0.41R, TAO -0.35R, LTC 0.22R | best: TRX 1.15R, SENT 1.71R, 币安人生 1.73R
+- open 11 | mean 8.5% (0.79R) | in profit 9 | older than 7d 4
+- worst: FLOKI -0.40R, TAO -0.37R, LTC 0.27R | best: TRX 1.15R, 币安人生 1.62R, SENT 1.74R
 
 ## System
-- CoinGecko 7395/10000 used, month-end projection 9985 (100%), throttle level 1 | by script {'scan': 2418, 'check_liquidity': 404, 'breakout_check': 4469, 'counterfactual_check': 104}
+- CoinGecko 7397/10000 used, month-end projection 9988 (100%), throttle level 1 | by script {'scan': 2420, 'check_liquidity': 404, 'breakout_check': 4469, 'counterfactual_check': 104}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=65), H2 SUPPORTED (n=384)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 9m
 - excluded from radar (pegged/tokenized equity): 50
