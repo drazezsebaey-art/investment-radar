@@ -1,10 +1,10 @@
-# Radar digest - 2026-12-23 10:06 UTC
+# Radar digest - 2026-12-23 10:38 UTC
 
 ## Market
-- BTC scenario **C** | price 47230 | wk close 46381 vs 82800 | 50W 71374 (-33.83%) | 29m old
+- BTC scenario **C** | price 47230 | wk close 46381 vs 82800 | 50W 71374 (-33.83%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.16% | ETH/BTC 0.03220 | breadth7d -% | stables 30d -1.19%
 - Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 0.55pt | 7d 0.60pt | n=121
-- Gold: PAXG 1m -4.30% | real10y 2.87 (10bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 28
+- Gold: PAXG 1m -3.94% | real10y 2.87 (10bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 28
 - 10y 1w: 16bp = real 9 + breakeven 9 -> **MIXED**
 - 10y 1m: 10bp = real 10 + breakeven 3 -> **REAL_YIELD_DRIVEN**
 
@@ -21,11 +21,14 @@
 - ondo-finance: other - Asset Management One Signs MOU on ETF Tokenization with US Ondo Finance, Eyeing 2027 Sales
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.92 | taker 1.06
-- AVAX: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.89 | taker 1.08
-- SEI: SHORT_SQUEEZE_24H | OI/mc 0.63% | topPos 0.86 | taker 0.99
-- BCH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.82 | taker 1.02
-- COMP: LONG_FLUSH_24H | OI/mc 0.78% | topPos 1.00 | taker 0.95
+- BTC: LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 1.05
+- ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.87 | taker 1.05
+- AVAX: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.90 | taker 1.07
+- SEI: SHORT_SQUEEZE_24H | OI/mc 0.63% | topPos 0.85 | taker 0.97
+- BCH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.82 | taker 1.01
+- STRK: LONG_FLUSH_24H | OI/mc 3.53% | topPos 0.97 | taker 0.98
+- COMP: LONG_FLUSH_24H | OI/mc 0.79% | topPos 0.99 | taker 0.92
+- BTW: LONG_FLUSH_24H | OI/mc 0.77% | topPos 0.85 | taker 0.98
 
 ## Revenue / buyback flags
 - cow-protocol: REVENUE_ACCELERATING
@@ -34,12 +37,12 @@
 - (15 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 11 | mean 6.8% (0.62R) | in profit 9 | older than 7d 4
-- worst: TAO -0.53R, FLOKI -0.41R, LTC 0.23R | best: TRX 1.09R, 币安人生 1.36R, SENT 1.88R
+- open 11 | mean 6.7% (0.63R) | in profit 9 | older than 7d 4
+- worst: TAO -0.51R, FLOKI -0.41R, LTC 0.20R | best: TRX 1.04R, 币安人生 1.60R, SENT 1.72R
 
 ## System
-- CoinGecko 7229/10000 used, month-end projection 9997 (100%), throttle level 1 | by script {'scan': 2358, 'check_liquidity': 396, 'breakout_check': 4373, 'counterfactual_check': 102}
+- CoinGecko 7231/10000 used, month-end projection 10000 (100%), throttle level 1 | by script {'scan': 2360, 'check_liquidity': 396, 'breakout_check': 4373, 'counterfactual_check': 102}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=65), H2 SUPPORTED (n=384)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 8m
 - excluded from radar (pegged/tokenized equity): 50
