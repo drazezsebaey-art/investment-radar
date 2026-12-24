@@ -1,37 +1,36 @@
-# Radar digest - 2026-12-24 11:06 UTC
+# Radar digest - 2026-12-24 11:40 UTC
 
 ## Market
-- BTC scenario **C** | price 48237 | wk close 46381 vs 82800 | 50W 71374 (-32.42%) | 1h old
-- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.17% | ETH/BTC 0.03245 | breadth7d -% | stables 30d -1.48%
-- Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 0.57pt | 7d 0.28pt | n=121
+- BTC scenario **C** | price 48358 | wk close 46381 vs 82800 | 50W 71374 (-32.25%) | 1m old
+- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.31% | ETH/BTC 0.03234 | breadth7d -% | stables 30d -1.47%
+- Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 0.98pt | 7d 0.35pt | n=121
 - Gold: PAXG 1m -2.43% | real10y 2.86 (7bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
 - 10y 1w: 18bp = real 9 + breakeven 8 -> **MIXED**
 - 10y 1m: 10bp = real 7 + breakeven 5 -> **MIXED**
 
 ## Coins in correction (entry_ready first)
-- NIGHT: **BROKEN** | +50% impulse, retr 1.07 | OI dd 57% | fund -0.0120 | hold False | inval 0.03192 | OB 0.03192-0.03309
-- VVV: **ONGOING** | +105% impulse, retr 0.01 | OI dd 0% | fund -0.0147 | hold False | inval 28.54000 | OB 28.54000-29.60000
+- NIGHT: **BROKEN** | +50% impulse, retr 1.11 | OI dd 58% | fund -0.0067 | hold False | inval 0.03192 | OB 0.03192-0.03309
+- VVV: **ONGOING** | +105% impulse, retr 0.01 | OI dd 0% | fund -0.0106 | hold False | inval 28.54000 | OB 28.54000-29.60000
+- STRK: **RESET_DONE** | +197% impulse, retr 0.27 | OI dd 28% | fund 0.0050 | hold False | inval 0.05219 | OB 0.05219-0.05645
 
 ## Pre-pump candidates
-- ONDO: [A+B] 7d -20.1%
-- PEPE: [B+E] 7d 4.5%
+- ONDO: [A+B] 7d -20.6%
 
 ## ETF pipeline (new this run)
-- zcash: other - Grayscale’s Zcash ETF Sees Highest Daily Net Inflow Since October - Bitcoin Sistemi
-- ondo-finance: other - Ondo Finance and Asset Management One explore Japanese ETF tokenization - Traders Union
-- ondo-finance: other - Ondo Finance and Mizuho Affiliate Explore Japanese ETF Tokenization - www.tokenpost.com
-- ondo-finance: other - Ondo Courts Japan's $843B ETF Market With Asset Management One - Altcoin Buzz
-- zcash: other - Grayscale’s Zcash ETF Sees Highest Daily Net Inflow Since October - Cryptonews.net
+- ondo-finance: other - Can Ondo ETF Tokenization Open Japan’s Funds to Global Buyers? - CoinGabbar
+- chainlink: other - Chainlink Price Prediction: LINK Falls Below $8 as ETF Outflows Hit Record – Is $7 Next? -
+- ondo-finance: other - Ondo Finance and $554 billion Mizuho-backed asset manager explore Japanese ETF tokenizatio
+- ondo-finance: other - Can Ondo ETF Tokenization Open Japan’s Funds to Global Buyers? - CoinGabbar
 
 ## Derivatives flags (OKX)
-- SOL: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.83 | taker 1.04
-- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.96 | taker 1.01
+- BTC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.93 | taker 1.03
+- SOL: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.83 | taker 1.02
+- NEAR: LONG_FLUSH_24H | OI/mc 1.06% | topPos 0.96 | taker 1.01
 - AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 0.96
-- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.94
-- SEI: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.81 | taker 1.07
-- ZEC: LONG_FLUSH_24H | OI/mc -% | topPos 1.01 | taker 1.05
-- WLD: SHORT_SQUEEZE_FUEL | OI/mc 2.10% | topPos 0.81 | taker 0.96
-- ADA: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.95 | taker 1.08
+- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.87 | taker 0.96
+- SEI: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.80 | taker 1.05
+- WLD: SHORT_SQUEEZE_FUEL | OI/mc 2.12% | topPos 0.82 | taker 0.96
+- ADA: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.95 | taker 1.07
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -42,12 +41,12 @@
 - (17 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 13 | mean 9.9% (0.91R) | in profit 11 | older than 7d 7
-- worst: FLOKI -0.31R, TAO -0.30R, ZEC 0.23R | best: AERO 1.43R, 币安人生 1.85R, SENT 2.20R
+- open 13 | mean 10.0% (0.91R) | in profit 11 | older than 7d 7
+- worst: FLOKI -0.31R, TAO -0.29R, ZEC 0.20R | best: ENA 1.46R, 币安人生 1.83R, SENT 2.25R
 
 ## System
-- CoinGecko 7568/10000 used, month-end projection 10001 (100%), throttle level 2 | by script {'scan': 2474, 'check_liquidity': 410, 'breakout_check': 4573, 'counterfactual_check': 111}
+- CoinGecko 7570/10000 used, month-end projection 10004 (100%), throttle level 2 | by script {'scan': 2476, 'check_liquidity': 410, 'breakout_check': 4573, 'counterfactual_check': 111}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=65), H2 SUPPORTED (n=385)
-- radar-flags.json scan age: 6m
-- excluded from radar (pegged/tokenized equity): 49
+- radar-flags.json scan age: 10m
+- excluded from radar (pegged/tokenized equity): 50
