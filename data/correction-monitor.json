@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-23T23:38:59.608375+00:00",
+  "updated_at": "2026-12-24T01:39:13.903842+00:00",
   "engine_version": "correction-v65.3",
   "btc_q4_scenario": {
     "scenario": "C",
     "reason": "testing the 50W SMA or deep drawdown from the 30d high",
-    "price": 47047.5,
+    "price": 47113.2,
     "last_weekly_close": 46381.3,
     "key_level": 82800.0,
     "sma_50w": 71374.0,
-    "dist_to_50w_pct": -34.08,
-    "drawdown_from_30d_high_pct": 24.4,
+    "dist_to_50w_pct": -33.99,
+    "drawdown_from_30d_high_pct": 24.3,
     "action": "no entries into the fall - wait for a daily bullish CHoCH"
   },
   "coins_in_correction": [
@@ -19,12 +19,12 @@
       "reasons": [
         "top_7d_mover"
       ],
-      "price": 32.24,
+      "price": 32.62,
       "impulse_low": 16.76,
       "impulse_peak": 32.78,
       "impulse_gain_pct": 95.6,
       "peak_date": "2026-12-23",
-      "retracement_now": 0.034,
+      "retracement_now": 0.01,
       "retracement_max": 0.202,
       "fib_levels": {
         "0.382": 26.66036,
@@ -67,12 +67,6 @@
           },
           {
             "side": "high",
-            "level": 27.38,
-            "result": "CONFIRMED",
-            "ts": 1797624000000
-          },
-          {
-            "side": "high",
             "level": 29.5,
             "result": "WEAK",
             "ts": 1797724800000
@@ -99,7 +93,7 @@
         "bullish_hold_signal": false,
         "last_low_sweep": null,
         "premium_discount_impulse": {
-          "position": 0.966,
+          "position": 0.99,
           "zone": "PREMIUM",
           "equilibrium": 24.77,
           "range_low": 16.76,
@@ -116,10 +110,10 @@
         "layer_len": 5
       },
       "oi_drawdown_pct": 0.0,
-      "funding_now_pct": 0.0062,
+      "funding_now_pct": 0.005,
       "reset_checks": {
         "oi_reset": false,
-        "funding_neutral": false,
+        "funding_neutral": true,
         "volume_dried_up": false,
         "healthy_depth": false
       },
@@ -133,12 +127,12 @@
       "reasons": [
         "top_7d_mover"
       ],
-      "price": 0.036506,
+      "price": 0.036349,
       "impulse_low": 0.039124,
       "impulse_peak": 0.058791,
       "impulse_gain_pct": 50.3,
       "peak_date": "2026-11-28",
-      "retracement_now": 1.133,
+      "retracement_now": 1.141,
       "retracement_max": 1.366,
       "fib_levels": {
         "0.382": 0.051278,
@@ -199,7 +193,7 @@
         "bullish_hold_signal": false,
         "last_low_sweep": null,
         "premium_discount_impulse": {
-          "position": -0.133,
+          "position": -0.141,
           "zone": "DEEP_DISCOUNT",
           "equilibrium": 0.0489575,
           "range_low": 0.039124,
@@ -207,7 +201,7 @@
         },
         "volume_profile_30d": {
           "poc": 0.0484336979,
-          "value_area_high": 0.055431875,
+          "value_area_high": 0.0559917292,
           "value_area_low": 0.041995375,
           "bars_used": 180
         },
@@ -215,14 +209,14 @@
         "swing_low_ts": 1797436800000,
         "layer_len": 5
       },
-      "oi_drawdown_pct": 58.4,
+      "oi_drawdown_pct": 58.9,
       "funding_now_pct": 0.005,
       "status": "BROKEN",
       "entry_ready": false,
       "entry_ready_rule": "status RESET_DONE/RESUMING + a hold signal (fresh low sweep or bullish internal CHoCH) + price at/below the impulse equilibrium - still needs gate + Agent Room + visual check"
     }
   ],
-  "n_screened": 26,
+  "n_screened": 27,
   "status_counts": {
     "RESUMING": 0,
     "RESET_DONE": 0,
@@ -232,6 +226,8 @@
   "notes": "RESUMING still needs a visual check of the 4H chart before any entry; RESET_DONE = first-tranche zone at most. Gate + Agent Room always apply.",
   "errors": [
     "skyai: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
+    "diem: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
+    "bianrensheng: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
     "quack-ai: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist."
   ]
 }
