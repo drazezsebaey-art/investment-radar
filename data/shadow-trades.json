@@ -28457,9 +28457,7 @@
       },
       "rejected_reason": "confidence_score 0 < AUTO_TRADE_MIN_SCORE 40",
       "last_check_source": "okx_candles",
-      "sector_tags": [
-        "layer-1"
-      ],
+      "sector_tags": [],
       "coverage_gap": true
     },
     {
@@ -30815,7 +30813,7 @@
       "hours_since_flagged_at_entry": 4.5,
       "funnel_stage_at_entry": "shortlist_10",
       "date_opened": "2026-12-17",
-      "status": "open",
+      "status": "superseded",
       "entry": 90.43,
       "stop": 86.08633908,
       "used_trend_following_stop": false,
@@ -30850,7 +30848,9 @@
       "coverage_gap": true,
       "sector_tags": [
         "yield-farming"
-      ]
+      ],
+      "superseded_at": "2026-12-24T06:13:52.213609+00:00",
+      "superseded_reason": "promoted to a real auto trade at confidence_score 40"
     },
     {
       "id": "gno-shadow-20261217T061325",
@@ -31050,9 +31050,7 @@
       },
       "rejected_reason": "confidence_score 10 < AUTO_TRADE_MIN_SCORE 40",
       "last_check_source": "okx_candles",
-      "sector_tags": [
-        "layer-1"
-      ]
+      "sector_tags": []
     },
     {
       "id": "uni-shadow-20261217T121354",
@@ -33637,7 +33635,9 @@
       },
       "rejected_reason": "confidence_score 35 < AUTO_TRADE_MIN_SCORE 40",
       "last_check_source": "okx_candles",
-      "sector_tags": []
+      "sector_tags": [
+        "decentralized-exchange"
+      ]
     },
     {
       "id": "kite-shadow-20261224T001403",
@@ -33683,6 +33683,48 @@
         "layer-1",
         "artificial-intelligence"
       ]
+    },
+    {
+      "id": "morpho-shadow-20261224T061352",
+      "asset_id": "morpho",
+      "symbol": "MORPHO",
+      "type": "paper",
+      "auto": true,
+      "triggered_by": "priority_review:triangle",
+      "entry_archetype": "chart_pattern_triangle",
+      "engine_version": "auto_paper_trade-v62",
+      "decay_state_at_entry": "fresh",
+      "hours_since_flagged_at_entry": 2.0,
+      "funnel_stage_at_entry": "shortlist_10",
+      "date_opened": "2026-12-24",
+      "status": "open",
+      "entry": 1.54,
+      "stop": 1.23106569,
+      "used_trend_following_stop": false,
+      "targets": [
+        2.00340147,
+        2.31233577,
+        2.77573724
+      ],
+      "created_at": "2026-12-24T06:13:52.213609+00:00",
+      "filled_at": "2026-12-24T06:00:50.605998+00:00",
+      "price_observed_at": "2026-12-24T06:00:50.605998+00:00",
+      "actual_entry": 1.54,
+      "targets_hit": [],
+      "confidence_score_at_entry": 35,
+      "signal_quality_at_entry": "beta_driven_or_cluster",
+      "market_regime_at_entry": {
+        "risk_state": "risk_on",
+        "volatility_state": "expanded",
+        "btc_trend_recent_pct": 5.36,
+        "btc_trend_full_window_pct": -21.05,
+        "btc_volatility_now": 1.882,
+        "btc_volatility_baseline_avg": 1.209,
+        "breadth_pct_green": 74.1
+      },
+      "rejected_reason": "confidence_score 35 < AUTO_TRADE_MIN_SCORE 40",
+      "last_check_source": "okx_candles",
+      "sector_tags": []
     }
   ]
 }
