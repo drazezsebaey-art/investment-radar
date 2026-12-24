@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-24 11:40 UTC
+# Radar digest - 2026-12-24 12:20 UTC
 
 ## Market
-- BTC scenario **C** | price 48358 | wk close 46381 vs 82800 | 50W 71374 (-32.25%) | 1m old
+- BTC scenario **C** | price 48358 | wk close 46381 vs 82800 | 50W 71374 (-32.25%) | 41m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.31% | ETH/BTC 0.03234 | breadth7d -% | stables 30d -1.47%
 - Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 0.98pt | 7d 0.35pt | n=121
 - Gold: PAXG 1m -2.43% | real10y 2.86 (7bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -15,6 +15,8 @@
 
 ## Pre-pump candidates
 - ONDO: [A+B] 7d -20.6%
+- TRUMP: [A+E] 7d -7.5%
+- DOGE: [A+E] 7d 9.9%
 
 ## ETF pipeline (new this run)
 - ondo-finance: other - Can Ondo ETF Tokenization Open Japan’s Funds to Global Buyers? - CoinGabbar
@@ -41,12 +43,12 @@
 - (17 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 13 | mean 10.0% (0.91R) | in profit 11 | older than 7d 7
-- worst: FLOKI -0.31R, TAO -0.29R, ZEC 0.20R | best: ENA 1.46R, 币安人生 1.83R, SENT 2.25R
+- open 15 | mean 8.8% (0.80R) | in profit 11 | older than 7d 7
+- worst: FLOKI -0.29R, TAO -0.28R, PUMP 0.00R | best: ENA 1.58R, 币安人生 1.80R, SENT 2.24R
 
 ## System
-- CoinGecko 7570/10000 used, month-end projection 10004 (100%), throttle level 2 | by script {'scan': 2476, 'check_liquidity': 410, 'breakout_check': 4573, 'counterfactual_check': 111}
+- CoinGecko 7620/10000 used, month-end projection 10052 (100%), throttle level 2 | by script {'scan': 2478, 'check_liquidity': 411, 'breakout_check': 4620, 'counterfactual_check': 111}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=65), H2 SUPPORTED (n=385)
-- radar-flags.json scan age: 10m
+- radar-flags.json scan age: 20m
 - excluded from radar (pegged/tokenized equity): 50
