@@ -1,37 +1,38 @@
-# Radar digest - 2026-12-24 15:06 UTC
+# Radar digest - 2026-12-24 15:39 UTC
 
 ## Market
-- BTC scenario **C** | price 48680 | wk close 46381 vs 82800 | 50W 71374 (-31.80%) | 1h old
-- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.31% | ETH/BTC 0.03234 | breadth7d -% | stables 30d -1.47%
-- Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 0.98pt | 7d 0.35pt | n=121
+- BTC scenario **C** | price 49358 | wk close 46381 vs 82800 | 50W 71374 (-30.85%) | 1m old
+- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.66% | ETH/BTC 0.03207 | breadth7d 16% | stables 30d -1.48%
+- Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 1.33pt | 7d 1.10pt | n=121
 - Gold: PAXG 1m -2.43% | real10y 2.86 (7bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
 - 10y 1w: 18bp = real 9 + breakeven 8 -> **MIXED**
 - 10y 1m: 10bp = real 7 + breakeven 5 -> **MIXED**
 
 ## Coins in correction (entry_ready first)
-- VVV: **ONGOING** | +106% impulse, retr 0.01 | OI dd 0% | fund -0.0087 | hold False | inval 28.54000 | OB 28.54000-29.60000
-- STRK: **RESET_DONE** | +197% impulse, retr 0.25 | OI dd 26% | fund -0.0081 | hold False | inval 0.05219 | OB 0.05219-0.05645
+- VVV: **ONGOING** | +106% impulse, retr 0.06 | OI dd 0% | fund -0.0022 | hold False | inval 28.54000 | OB 28.54000-29.60000
+- STRK: **RESET_DONE** | +197% impulse, retr 0.18 | OI dd 22% | fund -0.0141 | hold False | inval 0.05219 | OB 0.05219-0.05645
+- ALGO: **RESUMING** | +103% impulse, retr 0.41 | OI dd 18% | fund -0.0029 | hold False | inval 0.10564 | OB 0.10496-0.11150
 
 ## Pre-pump candidates
-- ONDO: [A+B] 7d -21.2%
-- DOGE: [A+E] 7d 9.2%
+- none
 
 ## ETF pipeline (new this run)
-- dogecoin NEW: filing - TDOG: SEC Form 424I filed by 21Shares Dogecoin ETF - Quantisnow
-- dogecoin NEW: filing - TDOG: SEC Form 424B3 filed by 21Shares Dogecoin ETF - Quantisnow
-- dogecoin NEW: other - 21Shares Dogecoin ETF FY 2026: Net loss ($818.67K) — 10-K Summary - TradingView
-- ondo-finance: other - Key facts: Ondo-Cboe explore onchain stocks; Hanwha tokenization pact; Asset Management On
-- zcash: other - Grayscale’s Zcash ETF draws $20.5 million after two days of zero flows - Crypto News
+- solana NEW: approval - Bitwise Solana Staking ETF Files Post-Effective Amendment No. 3 - kalkine.com
+- tron NEW: filing - TRON (TRX) Price Prediction: ETF registration is live, but $0.29 is still the ceiling - Bl
+- solana NEW: other - Solana ETF Feels the Pressure as Investors Pull $6.5 Million - TipRanks
+- litecoin NEW: other - Litecoin (LTC) ETF Among Two-Thirds of Crypto ETFs Under $300K - Cryptonews.net
+- polkadot NEW: other - Polkadot (DOT) Price Prediction: Binance price sits at $0.54 as ETF effectiveness and futu
+- ondo-finance: institutional_backing - Ondo Finance partners with Asset Management One to explore Japanese ETF tokenization - ind
 
 ## Derivatives flags (OKX)
-- BTC: LONG_FLUSH_24H | OI/mc 0.25% | topPos 0.95 | taker 1.03
-- ETH: LONG_FLUSH_24H | OI/mc 0.73% | topPos 0.94 | taker 1.02
-- SOL: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.84 | taker 1.01
-- AVAX: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.94 | taker 1.08
-- XRP: AGGRESSIVE_BUYING | OI/mc -% | topPos 0.96 | taker 1.18
-- SUI: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.87 | taker 1.01
-- SEI: SHORT_SQUEEZE_24H | OI/mc 0.62% | topPos 0.84 | taker 1.05
-- TAO: SHORT_SQUEEZE_FUEL, SHORT_SQUEEZE_24H | OI/mc 0.68% | topPos 0.90 | taker 1.01
+- BTC: SHORT_SQUEEZE_24H | OI/mc 0.24% | topPos 0.96 | taker 1.07
+- SOL: SHORT_SQUEEZE_24H | OI/mc 0.56% | topPos 0.85 | taker 1.03
+- NEAR: SHORT_SQUEEZE_24H | OI/mc 1.07% | topPos 0.96 | taker 0.98
+- AVAX: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.94 | taker 1.09
+- XRP: AGGRESSIVE_BUYING, SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.96 | taker 1.17
+- SUI: SHORT_SQUEEZE_24H | OI/mc 0.83% | topPos 0.88 | taker 1.01
+- SEI: SHORT_SQUEEZE_24H | OI/mc 0.61% | topPos 0.81 | taker 1.01
+- TAO: SHORT_SQUEEZE_24H | OI/mc 0.67% | topPos 0.92 | taker 1.06
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -42,12 +43,12 @@
 - (17 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 15 | mean 8.9% (0.81R) | in profit 13 | older than 7d 7
-- worst: TAO -0.24R, FLOKI -0.21R, PUMP 0.05R | best: AERO 1.52R, 币安人生 1.73R, SENT 2.13R
+- open 15 | mean 9.4% (0.90R) | in profit 13 | older than 7d 7
+- worst: TAO -0.25R, FLOKI -0.17R, LTC 0.26R | best: AERO 1.59R, 币安人生 1.75R, SENT 2.14R
 
 ## System
-- CoinGecko 7632/10000 used, month-end projection 10014 (100%), throttle level 2 | by script {'scan': 2490, 'check_liquidity': 411, 'breakout_check': 4620, 'counterfactual_check': 111}
+- CoinGecko 7635/10000 used, month-end projection 10018 (100%), throttle level 2 | by script {'scan': 2492, 'check_liquidity': 412, 'breakout_check': 4620, 'counterfactual_check': 111}
 - Trials guard: OK (0 untracked)
-- Hypotheses: H1 NOT_SUPPORTED (n=65), H2 SUPPORTED (n=385)
-- radar-flags.json scan age: 6m
-- excluded from radar (pegged/tokenized equity): 51
+- Hypotheses: H1 NOT_SUPPORTED (n=65), H2 SUPPORTED (n=386)
+- radar-flags.json scan age: 9m
+- excluded from radar (pegged/tokenized equity): 50
