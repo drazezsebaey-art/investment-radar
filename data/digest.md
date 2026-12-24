@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-24 13:40 UTC
+# Radar digest - 2026-12-24 14:07 UTC
 
 ## Market
-- BTC scenario **C** | price 48680 | wk close 46381 vs 82800 | 50W 71374 (-31.80%) | 1m old
+- BTC scenario **C** | price 48680 | wk close 46381 vs 82800 | 50W 71374 (-31.80%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.31% | ETH/BTC 0.03234 | breadth7d -% | stables 30d -1.47%
 - Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 0.98pt | 7d 0.35pt | n=121
 - Gold: PAXG 1m -2.43% | real10y 2.86 (7bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -13,7 +13,7 @@
 - STRK: **RESET_DONE** | +197% impulse, retr 0.25 | OI dd 26% | fund -0.0081 | hold False | inval 0.05219 | OB 0.05219-0.05645
 
 ## Pre-pump candidates
-- none
+- ONDO: [A+B] 7d -21.5%
 
 ## ETF pipeline (new this run)
 - dogecoin NEW: filing - TDOG: SEC Form 424I filed by 21Shares Dogecoin ETF - Quantisnow
@@ -41,12 +41,12 @@
 - (17 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 15 | mean 8.8% (0.80R) | in profit 12 | older than 7d 7
-- worst: TAO -0.32R, FLOKI -0.26R, PUMP -0.08R | best: AERO 1.60R, 币安人生 1.83R, SENT 2.10R
+- open 15 | mean 8.5% (0.77R) | in profit 11 | older than 7d 7
+- worst: TAO -0.31R, FLOKI -0.26R, PUMP -0.14R | best: AERO 1.50R, 币安人生 1.83R, SENT 2.10R
 
 ## System
-- CoinGecko 7626/10000 used, month-end projection 10042 (100%), throttle level 2 | by script {'scan': 2484, 'check_liquidity': 411, 'breakout_check': 4620, 'counterfactual_check': 111}
+- CoinGecko 7628/10000 used, month-end projection 10027 (100%), throttle level 2 | by script {'scan': 2486, 'check_liquidity': 411, 'breakout_check': 4620, 'counterfactual_check': 111}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=65), H2 SUPPORTED (n=385)
-- radar-flags.json scan age: 10m
-- excluded from radar (pegged/tokenized equity): 51
+- radar-flags.json scan age: 7m
+- excluded from radar (pegged/tokenized equity): 50
