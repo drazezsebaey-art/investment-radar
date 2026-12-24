@@ -1,33 +1,40 @@
-# Radar digest - 2026-12-24 07:07 UTC
+# Radar digest - 2026-12-24 07:40 UTC
 
 ## Market
-- BTC scenario **C** | price 47435 | wk close 46381 vs 82800 | 50W 71374 (-33.54%) | 1h old
-- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52% | ETH/BTC 0.03248 | breadth7d 37% | stables 30d -1.47%
-- Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 0.55pt | 7d 0.19pt | n=121
+- BTC scenario **C** | price 47866 | wk close 46381 vs 82800 | 50W 71374 (-32.94%) | 1m old
+- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.17% | ETH/BTC 0.03245 | breadth7d -% | stables 30d -1.48%
+- Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 0.57pt | 7d 0.28pt | n=121
 - Gold: PAXG 1m -2.60% | real10y 2.86 (7bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
 - 10y 1w: 18bp = real 9 + breakeven 8 -> **MIXED**
 - 10y 1m: 10bp = real 7 + breakeven 5 -> **MIXED**
 
 ## Coins in correction (entry_ready first)
-- NIGHT: **BROKEN** | +50% impulse, retr 1.12 | OI dd 58% | fund 0.0050 | hold False | inval 0.03192 | OB 0.03192-0.03309
-- VVV: **ONGOING** | +96% impulse, retr 0.03 | OI dd 0% | fund -0.0116 | hold False | inval 28.54000 | OB 28.54000-29.60000
-- STRK: **RESET_DONE** | +197% impulse, retr 0.35 | OI dd 35% | fund 0.0050 | hold False | inval 0.05219 | OB 0.04578-0.04850
+- NIGHT: **BROKEN** | +50% impulse, retr 1.06 | OI dd 57% | fund 0.0030 | hold False | inval 0.03192 | OB 0.03192-0.03309
+- VVV: **ONGOING** | +99% impulse, retr 0.00 | OI dd 0% | fund -0.0101 | hold False | inval 28.54000 | OB 28.54000-29.60000
+- STRK: **RESET_DONE** | +197% impulse, retr 0.37 | OI dd 35% | fund 0.0050 | hold False | inval 0.05219 | OB 0.04578-0.04850
 
 ## Pre-pump candidates
-- ONDO: [A+B] 7d -19.7%
+- ONDO: [A+B] 7d -20.5%
 
 ## ETF pipeline (new this run)
-- zcash: other - U.S. ETF Express | The Zcash ETF Was the Top Gainer, Rising 17.78% - Moomoo
+- hyperliquid NEW: other - Hyperliquid's HYPE holds near $66 as ETF inflows run six sessions straight - Startup Fortu
+- hyperliquid NEW: other - Hyperliquid Price Eyes $81 as ETF Inflows and Whale Gains Mount - The Coin Republic
+- zcash: approval - zcash spot ETF approval drives cryptocurrency hedge demand - Startup Fortune
+- near: other - NEAR Protocol (NEAR) Price Prediction: ETF inflows and a 200-day EMA defense clash with a 
+- zcash: other - Grayscale’s Zcash ETF draws $20.5 million after two days of zero flows - Crypto News
+- zcash: other - Grayscale Zcash ETF takes in $20.5 million after two flat sessions - PrimeXBT
+- zcash: other - Grayscale’s Zcash ETF drew $20.5 million in net inflows on Wednesday, its largest daily in
+- zcash: other - Grayscale Zcash ETF Draws $20.5 Million in a Single Session - TOKENPOST
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.91 | taker 1.06
-- ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.89 | taker 1.01
-- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.96 | taker 1.01
-- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.91 | taker 0.95
-- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.93
-- SEI: AGGRESSIVE_BUYING, SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.82 | taker 1.35
-- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.18% | topPos 0.98 | taker 1.05
-- WLD: SHORT_SQUEEZE_FUEL | OI/mc 2.10% | topPos 0.82 | taker 0.95
+- ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.89 | taker 1.00
+- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.96 | taker 0.99
+- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.91 | taker 0.93
+- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.92
+- SEI: AGGRESSIVE_BUYING, SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.82 | taker 1.25
+- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.20% | topPos 1.00 | taker 1.04
+- WLD: SHORT_SQUEEZE_FUEL | OI/mc 2.13% | topPos 0.82 | taker 0.95
+- ADA: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.94 | taker 1.10
 
 ## Revenue / buyback flags
 - cow-protocol: REVENUE_ACCELERATING
@@ -36,12 +43,12 @@
 - (15 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 13 | mean 7.7% (0.71R) | in profit 9 | older than 7d 7
-- worst: FLOKI -0.39R, TAO -0.29R, AAVE -0.06R | best: TRX 1.27R, 币安人生 1.66R, SENT 1.94R
+- open 13 | mean 8.3% (0.76R) | in profit 11 | older than 7d 7
+- worst: FLOKI -0.38R, TAO -0.27R, AAVE 0.00R | best: TRX 1.28R, 币安人生 1.64R, SENT 2.02R
 
 ## System
-- CoinGecko 7542/10000 used, month-end projection 10038 (100%), throttle level 2 | by script {'scan': 2450, 'check_liquidity': 408, 'breakout_check': 4573, 'counterfactual_check': 111}
+- CoinGecko 7544/10000 used, month-end projection 10041 (100%), throttle level 2 | by script {'scan': 2452, 'check_liquidity': 408, 'breakout_check': 4573, 'counterfactual_check': 111}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=65), H2 SUPPORTED (n=384)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 9m
 - excluded from radar (pegged/tokenized equity): 49
