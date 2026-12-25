@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-25 02:07 UTC
+# Radar digest - 2026-12-25 02:39 UTC
 
 ## Market
-- BTC scenario **C** | price 49420 | wk close 46381 vs 82800 | 50W 71374 (-30.76%) | 28m old
+- BTC scenario **C** | price 49420 | wk close 46381 vs 82800 | 50W 71374 (-30.76%) | 60m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.62% | ETH/BTC 0.03170 | breadth7d -% | stables 30d -1.45%
 - Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 1.33pt | 7d 1.04pt | n=121
 - Gold: PAXG 1m -3.74% | real10y 2.86 (7bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -20,13 +20,13 @@
 
 ## Derivatives flags (OKX)
 - BTC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.96 | taker 1.02
-- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.97 | taker 1.06
-- AVAX: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.95 | taker 1.09
-- SEI: AGGRESSIVE_SELLING | OI/mc 0.63% | topPos 0.85 | taker 0.81
+- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.96 | taker 1.06
+- AVAX: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.94 | taker 1.07
+- SEI: AGGRESSIVE_SELLING | OI/mc 0.64% | topPos 0.84 | taker 0.79
 - TAO: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.92 | taker 0.97
-- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.11% | topPos 1.08 | taker 1.07
-- WLD: LONG_FLUSH_24H | OI/mc -% | topPos 0.81 | taker 0.93
-- LINK: SHORT_SQUEEZE_24H | OI/mc 0.35% | topPos 0.95 | taker 1.00
+- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.12% | topPos 1.09 | taker 1.07
+- WLD: LONG_FLUSH_24H | OI/mc -% | topPos 0.80 | taker 0.94
+- LINK: SHORT_SQUEEZE_24H | OI/mc 0.35% | topPos 0.95 | taker 0.99
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -37,12 +37,12 @@
 - (17 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 15 | mean 10.0% (0.98R) | in profit 13 | older than 7d 7
-- worst: FLOKI -0.38R, TAO -0.36R, AR 0.16R | best: AERO 1.94R, 币安人生 2.00R, SENT 2.18R
+- open 15 | mean 10.0% (0.97R) | in profit 13 | older than 7d 7
+- worst: TAO -0.36R, FLOKI -0.35R, AR 0.08R | best: AERO 1.90R, 币安人生 1.93R, SENT 2.19R
 
 ## System
-- CoinGecko 7787/10000 used, month-end projection 10023 (100%), throttle level 2 | by script {'scan': 2534, 'check_liquidity': 419, 'breakout_check': 4721, 'counterfactual_check': 113}
+- CoinGecko 7789/10000 used, month-end projection 10026 (100%), throttle level 2 | by script {'scan': 2536, 'check_liquidity': 419, 'breakout_check': 4721, 'counterfactual_check': 113}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=65), H2 SUPPORTED (n=386)
-- radar-flags.json scan age: 7m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 9m
+- excluded from radar (pegged/tokenized equity): 49
