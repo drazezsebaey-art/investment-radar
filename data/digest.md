@@ -1,32 +1,31 @@
-# Radar digest - 2026-12-25 15:07 UTC
+# Radar digest - 2026-12-25 15:40 UTC
 
 ## Market
-- BTC scenario **C** | price 49613 | wk close 46381 vs 82800 | 50W 71374 (-30.49%) | 1h old
-- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.85% | ETH/BTC 0.03199 | breadth7d -% | stables 30d -1.00%
-- Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 1.19pt | 7d 1.50pt | n=121
+- BTC scenario **C** | price 49309 | wk close 46381 vs 82800 | 50W 71374 (-30.91%) | 1m old
+- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.71% | ETH/BTC 0.03183 | breadth7d -% | stables 30d -0.99%
+- Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 1.04pt | 7d 1.31pt | n=121
 - Gold: PAXG 1m -3.74% | real10y 2.86 (7bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
 - 10y 1w: 18bp = real 9 + breakeven 4 -> **MIXED**
 - 10y 1m: 10bp = real 7 + breakeven 5 -> **MIXED**
 
 ## Coins in correction (entry_ready first)
-- NIGHT: **BROKEN** | +50% impulse, retr 1.03 | OI dd 55% | fund -0.0123 | hold True | inval 0.03577 | OB 0.03577-0.03753
-- VVV: **ONGOING** | +106% impulse, retr 0.12 | OI dd 9% | fund -0.0082 | hold False | inval 28.54000 | OB 28.54000-29.60000
+- NIGHT: **BROKEN** | +50% impulse, retr 1.07 | OI dd 56% | fund 0.0009 | hold True | inval 0.03577 | OB 0.03577-0.03753
 
 ## Pre-pump candidates
 - none
 
 ## ETF pipeline (new this run)
-- zcash: other - XRP and Solana Dominate Altcoin ETF Flows in 2026 as Zcash and Hyperliquid Emerge as New C
+- zcash: other - Grayscale’s Zcash ETF draws $20.5 million after two days of zero flows - Crypto News
 
 ## Derivatives flags (OKX)
-- BTC: LONG_FLUSH_24H | OI/mc -% | topPos 0.98 | taker 1.01
-- ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.94 | taker 0.99
-- SOL: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.86 | taker 0.94
-- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.96 | taker 0.98
-- SEI: AGGRESSIVE_SELLING | OI/mc 0.66% | topPos 0.86 | taker 0.78
-- TAO: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.94 | taker 0.98
-- WLD: LONG_FLUSH_24H | OI/mc -% | topPos 0.82 | taker 0.89
-- ADA: LONG_FLUSH_24H | OI/mc -% | topPos 0.95 | taker 0.93
+- BTC: LONG_FLUSH_24H | OI/mc -% | topPos 0.98 | taker 0.99
+- ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.94 | taker 0.98
+- SOL: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.90
+- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.96 | taker 0.96
+- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.94 | taker 1.10
+- XRP: LONG_FLUSH_24H | OI/mc -% | topPos 0.96 | taker 0.92
+- SEI: AGGRESSIVE_SELLING | OI/mc 0.67% | topPos 0.86 | taker 0.78
+- TAO: LONG_FLUSH_24H | OI/mc -% | topPos 0.94 | taker 0.96
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -38,12 +37,12 @@
 - (12 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 15 | mean 8.4% (0.81R) | in profit 13 | older than 7d 7
-- worst: TAO -0.36R, FLOKI -0.31R, AR 0.24R | best: 币安人生 1.84R, SENT 1.88R, AERO 1.88R
+- open 15 | mean 8.4% (0.80R) | in profit 13 | older than 7d 7
+- worst: TAO -0.35R, FLOKI -0.32R, AR 0.08R | best: 币安人生 1.84R, AERO 1.89R, SENT 1.90R
 
 ## System
-- CoinGecko 7960/10000 used, month-end projection 10021 (100%), throttle level 2 | by script {'scan': 2594, 'check_liquidity': 425, 'breakout_check': 4828, 'counterfactual_check': 113}
+- CoinGecko 7962/10000 used, month-end projection 10023 (100%), throttle level 2 | by script {'scan': 2596, 'check_liquidity': 425, 'breakout_check': 4828, 'counterfactual_check': 113}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=65), H2 SUPPORTED (n=389)
-- radar-flags.json scan age: 7m
-- excluded from radar (pegged/tokenized equity): 52
+- radar-flags.json scan age: 9m
+- excluded from radar (pegged/tokenized equity): 53
