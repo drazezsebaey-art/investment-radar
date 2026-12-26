@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-26 13:09 UTC
+# Radar digest - 2026-12-26 13:41 UTC
 
 ## Market
-- BTC scenario **C** | price 49282 | wk close 46381 vs 82800 | 50W 71374 (-30.95%) | 1h old
+- BTC scenario **C** | price 49383 | wk close 46381 vs 82800 | 50W 71374 (-30.81%) | 1m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.68% | ETH/BTC 0.03193 | breadth7d 9% | stables 30d -0.86%
 - Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 0.52pt | 7d 0.91pt | n=121
 - Gold: PAXG 1m -3.86% | real10y 2.86 (7bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -15,24 +15,17 @@
 - none
 
 ## ETF pipeline (new this run)
-- sei-network NEW: other - Sei ANG Research Enhanced U.S. Large Cap Growth ETF (ANGG) cash flow - Yahoo Finance Austr
-- cap-4 NEW: other - Sei ANG Research Enhanced U.S. Large Cap Growth ETF (ANGG) cash flow - Yahoo Finance Austr
-- ripple NEW: other - XRP ETF price today, XRPETF to USD live price, marketcap and chart - CoinMarketCap
-- ripple NEW: other - XRP Price Prediction: $0.79 price tests $0.80 resistance as ETF outflows and seller pressu
-- ripple NEW: other - XRP, Solana Lead Altcoin ETF Inflows as Zcash, Hyperliquid Surge - bloomingbit
-- solana NEW: other - XRP, Solana Lead Altcoin ETF Inflows as Zcash, Hyperliquid Surge - bloomingbit
-- zcash: other - Crypto: Zcash Crushes XRP and Solana in ETF Inflows - Cointribune
-- chainlink: other - Chainlink Price Prediction: LINK Falls Below $8 as ETF Outflows Hit Record – Is $7 Next? -
+- ripple NEW: approval - XRP ETF News: 2X Long and Short Daily ETFs to Go Effective Today - Cryptonews.net
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_24H | OI/mc 0.24% | topPos 0.97 | taker 0.97
-- ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.90 | taker 0.95
-- SOL: LONG_FLUSH_24H | OI/mc 0.57% | topPos 0.84 | taker 0.93
-- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.94 | taker 0.94
-- AVAX: LONG_FLUSH_24H | OI/mc 0.37% | topPos 0.94 | taker 0.93
-- SEI: LONG_FLUSH_24H | OI/mc 0.65% | topPos 0.85 | taker 1.02
-- TAO: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.94 | taker 1.01
-- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.15% | topPos 1.11 | taker 1.00
+- BTC: SHORT_SQUEEZE_24H | OI/mc 0.24% | topPos 0.97 | taker 0.98
+- ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.90 | taker 0.96
+- SOL: LONG_FLUSH_24H | OI/mc 0.57% | topPos 0.83 | taker 0.93
+- AVAX: LONG_FLUSH_24H | OI/mc 0.37% | topPos 0.94 | taker 0.97
+- SEI: LONG_FLUSH_24H | OI/mc 0.66% | topPos 0.84 | taker 1.14
+- TAO: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.94 | taker 1.05
+- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.15% | topPos 1.11 | taker 1.01
+- WLD: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.83 | taker 0.98
 
 ## Revenue / buyback flags
 - collector-crypt: CHEAP_VS_REVENUE
@@ -43,12 +36,12 @@
 - (12 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 15 | mean 8.4% (0.80R) | in profit 12 | older than 7d 8
-- worst: FLOKI -0.45R, AR -0.16R, TAO -0.08R | best: SENT 1.75R, AERO 1.93R, 币安人生 2.05R
+- open 15 | mean 8.7% (0.83R) | in profit 12 | older than 7d 8
+- worst: FLOKI -0.43R, AR -0.08R, TAO -0.03R | best: SENT 1.75R, AERO 2.00R, 币安人生 2.10R
 
 ## System
-- CoinGecko 8269/10000 used, month-end projection 10036 (100%), throttle level 2 | by script {'scan': 2690, 'check_liquidity': 437, 'breakout_check': 5027, 'counterfactual_check': 115}
+- CoinGecko 8271/10000 used, month-end projection 10039 (100%), throttle level 2 | by script {'scan': 2692, 'check_liquidity': 437, 'breakout_check': 5027, 'counterfactual_check': 115}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=65), H2 SUPPORTED (n=391)
-- radar-flags.json scan age: 8m
+- radar-flags.json scan age: 11m
 - excluded from radar (pegged/tokenized equity): 51
