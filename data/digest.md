@@ -1,9 +1,9 @@
-# Radar digest - 2026-12-26 11:08 UTC
+# Radar digest - 2026-12-26 11:40 UTC
 
 ## Market
-- BTC scenario **C** | price 49018 | wk close 46381 vs 82800 | 50W 71374 (-31.32%) | 1h old
-- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.64% | ETH/BTC 0.03182 | breadth7d -% | stables 30d -0.85%
-- Alt risk (BTC.D): **NORMAL**  | 3d 0.48pt | 7d 0.88pt | n=121
+- BTC scenario **C** | price 49282 | wk close 46381 vs 82800 | 50W 71374 (-30.95%) | 1m old
+- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.68% | ETH/BTC 0.03193 | breadth7d 9% | stables 30d -0.86%
+- Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 0.52pt | 7d 0.91pt | n=121
 - Gold: PAXG 1m -3.86% | real10y 2.86 (7bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
 - 10y 1w: 18bp = real 9 + breakeven 4 -> **MIXED**
 - 10y 1m: 10bp = real 7 + breakeven 5 -> **MIXED**
@@ -15,24 +15,24 @@
 - none
 
 ## ETF pipeline (new this run)
-- ripple NEW: approval - XRP ETF News: 2X Long and Short Daily ETFs to Go Effective Today - TradingView
-- ripple NEW: approval - XRP ETF News: 2X Long and Short Daily ETFs to Go Effective Today - Coinpedia
-- ripple NEW: other - XRP ETF Price Forecast — XRP ($9.13), XRPR, XRPI $9.98 Upside Target on 6% Jump and $0.81 
-- ripple NEW: other - XRP's Chart Clears Neither Hurdle as Bitwise Draws the Only Fresh ETF Money - AD HOC NEWS
-- ripple NEW: other - XRP's ETF Tape Turns Positive While the Chart Still Waits for a Dollar - AD HOC NEWS
-- ripple NEW: other - Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet
-- ripple NEW: other - Crypto Today: Mixed ETF flows accompany recovery in Bitcoin, Ethereum, XRP - www.tmgm.com
-- ripple NEW: other - Crypto Today: Mixed ETF flows accompany Bitcoin, Ethereum, XRP recovery - www.tmgm.com
+- sei-network NEW: other - Sei ANG Research Enhanced U.S. Large Cap Growth ETF (ANGG) cash flow - Yahoo Finance Austr
+- cap-4 NEW: other - Sei ANG Research Enhanced U.S. Large Cap Growth ETF (ANGG) cash flow - Yahoo Finance Austr
+- ripple NEW: other - XRP ETF price today, XRPETF to USD live price, marketcap and chart - CoinMarketCap
+- ripple NEW: other - XRP Price Prediction: $0.79 price tests $0.80 resistance as ETF outflows and seller pressu
+- ripple NEW: other - XRP, Solana Lead Altcoin ETF Inflows as Zcash, Hyperliquid Surge - bloomingbit
+- solana NEW: other - XRP, Solana Lead Altcoin ETF Inflows as Zcash, Hyperliquid Surge - bloomingbit
+- zcash: other - Crypto: Zcash Crushes XRP and Solana in ETF Inflows - Cointribune
+- chainlink: other - Chainlink Price Prediction: LINK Falls Below $8 as ETF Outflows Hit Record – Is $7 Next? -
 
 ## Derivatives flags (OKX)
+- BTC: SHORT_SQUEEZE_24H | OI/mc 0.24% | topPos 0.97 | taker 0.96
+- ETH: SHORT_SQUEEZE_24H | OI/mc 0.68% | topPos 0.90 | taker 0.94
 - SOL: LONG_FLUSH_24H | OI/mc 0.57% | topPos 0.84 | taker 0.92
-- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.94 | taker 0.93
-- AVAX: LONG_FLUSH_24H | OI/mc 0.37% | topPos 0.94 | taker 0.98
-- SEI: LONG_FLUSH_24H | OI/mc 0.66% | topPos 0.87 | taker 1.07
-- TAO: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.92 | taker 1.01
-- ADA: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.49% | topPos 0.94 | taker 0.77
-- LINK: LONG_FLUSH_24H | OI/mc 0.35% | topPos 0.95 | taker 0.97
-- XLM: LONG_FLUSH_24H | OI/mc 0.14% | topPos 0.90 | taker 0.93
+- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.94 | taker 0.94
+- AVAX: LONG_FLUSH_24H | OI/mc 0.37% | topPos 0.94 | taker 0.94
+- SEI: LONG_FLUSH_24H | OI/mc 0.65% | topPos 0.85 | taker 1.08
+- TAO: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.91 | taker 1.01
+- ZEC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 1.11 | taker 0.99
 
 ## Revenue / buyback flags
 - collector-crypt: CHEAP_VS_REVENUE
@@ -43,12 +43,12 @@
 - (12 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 15 | mean 8.8% (0.86R) | in profit 12 | older than 7d 8
-- worst: FLOKI -0.44R, TAO -0.18R, AR 0.00R | best: SENT 1.81R, AERO 2.03R, 币安人生 2.08R
+- open 15 | mean 8.5% (0.82R) | in profit 12 | older than 7d 8
+- worst: FLOKI -0.44R, TAO -0.20R, AR -0.08R | best: SENT 1.75R, AERO 1.96R, 币安人生 2.07R
 
 ## System
-- CoinGecko 8207/10000 used, month-end projection 9993 (100%), throttle level 1 | by script {'scan': 2682, 'check_liquidity': 436, 'breakout_check': 4974, 'counterfactual_check': 115}
+- CoinGecko 8209/10000 used, month-end projection 9996 (100%), throttle level 1 | by script {'scan': 2684, 'check_liquidity': 436, 'breakout_check': 4974, 'counterfactual_check': 115}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=65), H2 SUPPORTED (n=391)
-- radar-flags.json scan age: 8m
+- radar-flags.json scan age: 10m
 - excluded from radar (pegged/tokenized equity): 51
