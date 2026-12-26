@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-26 14:40 UTC
+# Radar digest - 2026-12-26 15:08 UTC
 
 ## Market
 - BTC scenario **C** | price 49383 | wk close 46381 vs 82800 | 50W 71374 (-30.81%) | 1h old
@@ -12,7 +12,7 @@
 - none
 
 ## Pre-pump candidates
-- AVAX: [A+B] 7d -7.1%
+- AVAX: [A+B] 7d -6.8%
 
 ## ETF pipeline (new this run)
 - ripple NEW: approval - XRP ETF News: 2X Long and Short Daily ETFs to Go Effective Today - Cryptonews.net
@@ -37,11 +37,11 @@
 
 ## Paper book (open trades, marked to last scan)
 - open 15 | mean 8.6% (0.83R) | in profit 12 | older than 7d 8
-- worst: FLOKI -0.45R, AR -0.08R, TAO -0.01R | best: SENT 1.73R, AERO 1.95R, 币安人生 1.99R
+- worst: FLOKI -0.45R, AR -0.08R, TAO -0.03R | best: SENT 1.71R, AERO 1.88R, 币安人生 2.04R
 
 ## System
-- CoinGecko 8275/10000 used, month-end projection 10027 (100%), throttle level 2 | by script {'scan': 2696, 'check_liquidity': 437, 'breakout_check': 5027, 'counterfactual_check': 115}
+- CoinGecko 8277/10000 used, month-end projection 10013 (100%), throttle level 2 | by script {'scan': 2698, 'check_liquidity': 437, 'breakout_check': 5027, 'counterfactual_check': 115}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=65), H2 SUPPORTED (n=391)
-- radar-flags.json scan age: 10m
-- excluded from radar (pegged/tokenized equity): 51
+- radar-flags.json scan age: 8m
+- excluded from radar (pegged/tokenized equity): 50
