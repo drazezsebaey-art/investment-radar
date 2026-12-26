@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-26 10:40 UTC
+# Radar digest - 2026-12-26 11:08 UTC
 
 ## Market
 - BTC scenario **C** | price 49018 | wk close 46381 vs 82800 | 50W 71374 (-31.32%) | 1h old
@@ -43,12 +43,12 @@
 - (12 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 15 | mean 8.1% (0.78R) | in profit 12 | older than 7d 8
-- worst: FLOKI -0.47R, TAO -0.19R, AR -0.16R | best: SENT 1.77R, AERO 1.89R, 币安人生 2.06R
+- open 15 | mean 8.8% (0.86R) | in profit 12 | older than 7d 8
+- worst: FLOKI -0.44R, TAO -0.18R, AR 0.00R | best: SENT 1.81R, AERO 2.03R, 币安人生 2.08R
 
 ## System
-- CoinGecko 8203/10000 used, month-end projection 10005 (100%), throttle level 2 | by script {'scan': 2680, 'check_liquidity': 434, 'breakout_check': 4974, 'counterfactual_check': 115}
+- CoinGecko 8207/10000 used, month-end projection 9993 (100%), throttle level 1 | by script {'scan': 2682, 'check_liquidity': 436, 'breakout_check': 4974, 'counterfactual_check': 115}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=65), H2 SUPPORTED (n=391)
-- radar-flags.json scan age: 10m
-- excluded from radar (pegged/tokenized equity): 52
+- radar-flags.json scan age: 8m
+- excluded from radar (pegged/tokenized equity): 51
