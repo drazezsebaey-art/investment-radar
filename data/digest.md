@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-26 22:08 UTC
+# Radar digest - 2026-12-26 22:40 UTC
 
 ## Market
-- BTC scenario **C** | price 49190 | wk close 46381 vs 82800 | 50W 71374 (-31.08%) | 29m old
+- BTC scenario **C** | price 49190 | wk close 46381 vs 82800 | 50W 71374 (-31.08%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.76% | ETH/BTC 0.03194 | breadth7d 6% | stables 30d -0.86%
 - Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 0.67pt | 7d 0.96pt | n=121
 - Gold: PAXG 1m -3.15% | real10y 2.86 (7bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -22,14 +22,14 @@
 - zcash: other - Winklevoss Zcash ETF Names CoinDesk Benchmark and Keeps 0.25% Fee - Blockchainreporter
 
 ## Derivatives flags (OKX)
-- BTC: LONG_FLUSH_24H | OI/mc 0.24% | topPos 0.97 | taker 0.95
+- BTC: LONG_FLUSH_24H | OI/mc 0.24% | topPos 0.98 | taker 0.95
 - ETH: LONG_FLUSH_24H | OI/mc 0.68% | topPos 0.92 | taker 0.93
-- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.91 | taker 0.96
-- XRP: LONG_FLUSH_24H | OI/mc 0.16% | topPos 0.96 | taker 0.94
-- SEI: LONG_FLUSH_24H | OI/mc 0.68% | topPos 0.84 | taker 0.89
-- TAO: SHORT_SQUEEZE_24H | OI/mc 0.75% | topPos 0.96 | taker 1.06
-- ADA: LONG_FLUSH_24H | OI/mc 0.49% | topPos 0.94 | taker 0.94
-- LINK: AGGRESSIVE_BUYING, LONG_FLUSH_24H | OI/mc -% | topPos 0.97 | taker 1.21
+- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 0.94
+- XRP: LONG_FLUSH_24H | OI/mc 0.16% | topPos 0.96 | taker 0.93
+- SUI: LONG_FLUSH_24H | OI/mc 0.84% | topPos 0.86 | taker 0.90
+- SEI: LONG_FLUSH_24H | OI/mc 0.68% | topPos 0.85 | taker 0.90
+- TAO: SHORT_SQUEEZE_24H | OI/mc 0.75% | topPos 0.94 | taker 1.06
+- ZEC: LONG_FLUSH_24H | OI/mc 1.12% | topPos 1.10 | taker 0.95
 
 ## Revenue / buyback flags
 - collector-crypt: CHEAP_VS_REVENUE
@@ -40,12 +40,12 @@
 - (12 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 15 | mean 8.9% (0.85R) | in profit 13 | older than 7d 8
-- worst: FLOKI -0.44R, AR -0.16R, TAO 0.19R | best: AERO 1.83R, SENT 1.93R, 币安人生 2.05R
+- open 15 | mean 8.8% (0.84R) | in profit 13 | older than 7d 8
+- worst: FLOKI -0.45R, AR -0.16R, TAO 0.13R | best: AERO 1.90R, SENT 1.93R, 币安人生 2.05R
 
 ## System
-- CoinGecko 8364/10000 used, month-end projection 10005 (100%), throttle level 2 | by script {'scan': 2726, 'check_liquidity': 442, 'breakout_check': 5081, 'counterfactual_check': 115}
+- CoinGecko 8366/10000 used, month-end projection 10007 (100%), throttle level 2 | by script {'scan': 2728, 'check_liquidity': 442, 'breakout_check': 5081, 'counterfactual_check': 115}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=65), H2 SUPPORTED (n=391)
-- radar-flags.json scan age: 8m
+- radar-flags.json scan age: 9m
 - excluded from radar (pegged/tokenized equity): 51
