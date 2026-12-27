@@ -1,34 +1,142 @@
 {
-  "updated_at": "2026-12-27T15:41:28.386521+00:00",
+  "updated_at": "2026-12-27T17:43:36.150038+00:00",
   "engine_version": "correction-v65.3",
   "btc_q4_scenario": {
     "scenario": "C",
     "reason": "testing the 50W SMA or deep drawdown from the 30d high",
-    "price": 49899.4,
-    "last_weekly_close": 46381.3,
+    "price": 49976.4,
+    "last_weekly_close": 49944.2,
     "key_level": 82800.0,
-    "sma_50w": 71374.0,
-    "dist_to_50w_pct": -30.09,
-    "drawdown_from_30d_high_pct": 18.86,
+    "sma_50w": 70555.0,
+    "dist_to_50w_pct": -29.17,
+    "drawdown_from_30d_high_pct": 18.74,
     "action": "no entries into the fall - wait for a daily bullish CHoCH"
   },
-  "coins_in_correction": [],
-  "n_screened": 27,
+  "coins_in_correction": [
+    {
+      "coin": "zcash",
+      "symbol": "ZEC",
+      "reasons": [
+        "etf_watch",
+        "top_7d_mover"
+      ],
+      "price": 812.05,
+      "impulse_low": 662.74,
+      "impulse_peak": 984.26,
+      "impulse_gain_pct": 48.5,
+      "peak_date": "2026-12-04",
+      "retracement_now": 0.536,
+      "retracement_max": 1.232,
+      "fib_levels": {
+        "0.382": 861.43936,
+        "0.5": 823.5,
+        "0.618": 785.56064,
+        "0.786": 731.54528
+      },
+      "volume_ratio": 0.6,
+      "choch_up": true,
+      "last_internal_event": {
+        "type": "CHoCH",
+        "dir": "bull",
+        "level": 709.0,
+        "ts": 1797969600000
+      },
+      "internal_trend": 1,
+      "swing_trend": -1,
+      "nearest_bull_ob_below": {
+        "top": 622.28,
+        "bottom": 595.54,
+        "layer": "internal"
+      },
+      "nearest_bear_ob_above": {
+        "top": 984.26,
+        "bottom": 858.68,
+        "layer": "swing"
+      },
+      "trailing_extremes": {
+        "top": 984.26,
+        "top_label": "Strong High",
+        "bottom": 588.27,
+        "bottom_label": "Weak Low",
+        "equilibrium": 786.265
+      },
+      "premium_discount_luxalgo": "PREMIUM",
+      "structure_engine": "smc_structure-v65.4 (aligned to LuxAlgo SMC Pine source, CC BY-NC-SA 4.0)",
+      "levels": {
+        "recent_break_validations": [
+          {
+            "side": "high",
+            "level": 817.9,
+            "result": "SWEEP",
+            "ts": 1797969600000
+          },
+          {
+            "side": "high",
+            "level": 749.5,
+            "result": "CONFIRMED",
+            "ts": 1797969600000
+          },
+          {
+            "side": "high",
+            "level": 738.3,
+            "result": "CONFIRMED",
+            "ts": 1797969600000
+          },
+          {
+            "side": "low",
+            "level": 592.11,
+            "result": "SWEEP",
+            "ts": 1797955200000
+          },
+          {
+            "side": "high",
+            "level": 709.0,
+            "result": "CONFIRMED",
+            "ts": 1797969600000
+          }
+        ],
+        "bullish_hold_signal": false,
+        "last_low_sweep": null,
+        "premium_discount_impulse": {
+          "position": 0.464,
+          "zone": "DISCOUNT",
+          "equilibrium": 823.5,
+          "range_low": 662.74,
+          "range_high": 984.26
+        },
+        "volume_profile_30d": {
+          "poc": 773.8903125,
+          "value_area_high": 852.2633333333,
+          "value_area_low": 679.0177083333,
+          "bars_used": 180
+        },
+        "long_invalidation_level": 788.93,
+        "swing_low_ts": 1798257600000,
+        "layer_len": 5
+      },
+      "oi_drawdown_pct": 31.9,
+      "funding_now_pct": -0.0153,
+      "status": "BROKEN",
+      "entry_ready": false,
+      "entry_ready_rule": "status RESET_DONE/RESUMING + a hold signal (fresh low sweep or bullish internal CHoCH) + price at/below the impulse equilibrium - still needs gate + Agent Room + visual check"
+    }
+  ],
+  "n_screened": 28,
   "status_counts": {
     "RESUMING": 0,
     "RESET_DONE": 0,
     "ONGOING": 0,
-    "BROKEN": 0
+    "BROKEN": 1
   },
   "notes": "RESUMING still needs a visual check of the 4H chart before any entry; RESET_DONE = first-tranche zone at most. Gate + Agent Room always apply.",
   "errors": [
+    "magma-finance: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
+    "celium: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
     "pieverse: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
-    "kinesis-gold: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
-    "rollbit-coin: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
     "kaspa: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
-    "just: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
-    "origintrail: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
+    "rollbit-coin: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
     "backpack: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
-    "thorchain: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist."
+    "thorchain: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
+    "spx6900: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist."
   ]
 }
