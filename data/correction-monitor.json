@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-27T21:41:10.810769+00:00",
+  "updated_at": "2026-12-27T23:41:17.624163+00:00",
   "engine_version": "correction-v65.3",
   "btc_q4_scenario": {
     "scenario": "C",
     "reason": "testing the 50W SMA or deep drawdown from the 30d high",
-    "price": 49549.9,
+    "price": 49204.3,
     "last_weekly_close": 49944.2,
     "key_level": 82800.0,
     "sma_50w": 70555.0,
-    "dist_to_50w_pct": -29.77,
-    "drawdown_from_30d_high_pct": 19.43,
+    "dist_to_50w_pct": -30.26,
+    "drawdown_from_30d_high_pct": 19.99,
     "action": "no entries into the fall - wait for a daily bullish CHoCH"
   },
   "coins_in_correction": [
@@ -17,14 +17,15 @@
       "coin": "zcash",
       "symbol": "ZEC",
       "reasons": [
-        "etf_watch"
+        "etf_watch",
+        "top_7d_mover"
       ],
-      "price": 802.9,
+      "price": 795.69,
       "impulse_low": 662.74,
       "impulse_peak": 984.26,
       "impulse_gain_pct": 48.5,
       "peak_date": "2026-12-04",
-      "retracement_now": 0.564,
+      "retracement_now": 0.586,
       "retracement_max": 1.232,
       "fib_levels": {
         "0.382": 861.43936,
@@ -86,12 +87,21 @@
             "level": 709.0,
             "result": "CONFIRMED",
             "ts": 1797969600000
+          },
+          {
+            "side": "low",
+            "level": 788.93,
+            "result": "SWEEP",
+            "ts": 1798401600000
           }
         ],
-        "bullish_hold_signal": false,
-        "last_low_sweep": null,
+        "bullish_hold_signal": true,
+        "last_low_sweep": {
+          "level": 788.93,
+          "ts": 1798401600000
+        },
         "premium_discount_impulse": {
-          "position": 0.436,
+          "position": 0.414,
           "zone": "DISCOUNT",
           "equilibrium": 823.5,
           "range_low": 662.74,
@@ -107,8 +117,8 @@
         "swing_low_ts": 1798257600000,
         "layer_len": 5
       },
-      "oi_drawdown_pct": 34.4,
-      "funding_now_pct": 0.0067,
+      "oi_drawdown_pct": 36.5,
+      "funding_now_pct": -0.0002,
       "status": "BROKEN",
       "entry_ready": false,
       "entry_ready_rule": "status RESET_DONE/RESUMING + a hold signal (fresh low sweep or bullish internal CHoCH) + price at/below the impulse equilibrium - still needs gate + Agent Room + visual check"
@@ -125,10 +135,10 @@
   "errors": [
     "magma-finance: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
     "kaspa: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
-    "spx6900: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
     "backpack: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
-    "just: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
     "origintrail: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
-    "thorchain: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist."
+    "just: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
+    "thorchain: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
+    "figure-heloc: RuntimeError: OKX /market/candles code=51001 msg=Instrument ID, Instrument ID code, or Spread ID doesn't exist."
   ]
 }
