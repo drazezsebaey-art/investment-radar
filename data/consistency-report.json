@@ -1,12 +1,30 @@
 {
-  "checked_at": "2026-12-27T11:38:34.046005+00:00",
+  "checked_at": "2026-12-27T12:21:35.738656+00:00",
   "n_errors": 0,
-  "n_warnings": 1,
+  "n_warnings": 4,
   "findings": [
     {
       "severity": "warning",
+      "category": "priority_review_pipeline",
+      "message": "JST: has a confidence_score but OI/funding data was never fetched for it",
+      "symbol": "JST"
+    },
+    {
+      "severity": "warning",
+      "category": "priority_review_pipeline",
+      "message": "RUNE: has a confidence_score but OI/funding data was never fetched for it",
+      "symbol": "RUNE"
+    },
+    {
+      "severity": "warning",
+      "category": "monitoring_gap",
+      "message": "[shadow] RUNE (rune-shadow-20261227T121440): monitored via current-spot-only fallback - no candle/snapshot data reaching it",
+      "trade_id": "rune-shadow-20261227T121440"
+    },
+    {
+      "severity": "warning",
       "category": "unlock_coverage",
-      "message": "72/73 (99%) coins with an open trade have no researched unlock schedule at all"
+      "message": "76/77 (99%) coins with an open trade have no researched unlock schedule at all"
     }
   ]
 }
