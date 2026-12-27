@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-27 22:41 UTC
+# Radar digest - 2026-12-27 23:08 UTC
 
 ## Market
 - BTC scenario **C** | price 49550 | wk close 49944 vs 82800 | 50W 70555 (-29.77%) | 1h old
@@ -12,8 +12,7 @@
 - ZEC: **BROKEN** | +48% impulse, retr 0.56 | OI dd 34% | fund 0.0067 | hold False | inval 788.93000 | OB 595.54000-622.28000
 
 ## Pre-pump candidates
-- PUMP: [B+C+D] 7d 17.5%
-- ONDO: [A+B] 7d -20.3%
+- PUMP: [B+C+D] 7d 19.7%
 
 ## ETF pipeline (new this run)
 - zcash: other - Zcash ETF Beats Bitcoin and Ethereum Funds: Can ZEC Reach $1,000? - Coinpaper
@@ -38,12 +37,12 @@
 - (11 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 15 | mean 9.7% (1.03R) | in profit 14 | older than 7d 10
-- worst: FLOKI -0.45R, TAO 0.16R, AR 0.16R | best: SENT 2.05R, 币安人生 2.37R, PUMP 2.96R
+- open 15 | mean 9.3% (0.99R) | in profit 13 | older than 7d 10
+- worst: FLOKI -0.47R, AR -0.08R, TAO 0.12R | best: SENT 2.03R, 币安人生 2.36R, PUMP 3.02R
 
 ## System
-- CoinGecko 8696/10000 used, month-end projection 10015 (100%), throttle level 2 | by script {'scan': 2840, 'check_liquidity': 452, 'breakout_check': 5287, 'counterfactual_check': 117}
+- CoinGecko 8698/10000 used, month-end projection 10002 (100%), throttle level 2 | by script {'scan': 2842, 'check_liquidity': 452, 'breakout_check': 5287, 'counterfactual_check': 117}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=66), H2 SUPPORTED (n=393)
-- radar-flags.json scan age: 11m
+- radar-flags.json scan age: 8m
 - excluded from radar (pegged/tokenized equity): 50
