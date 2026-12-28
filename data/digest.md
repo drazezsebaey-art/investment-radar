@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-28 02:40 UTC
+# Radar digest - 2026-12-28 03:10 UTC
 
 ## Market
 - BTC scenario **C** | price 48947 | wk close 49944 vs 82800 | 50W 70555 (-30.63%) | 1h old
@@ -13,7 +13,7 @@
 - STRK: **RESET_DONE** | +197% impulse, retr 0.32 | OI dd 28% | fund 0.0050 | hold False | inval 0.05219 | OB 0.05219-0.05645
 
 ## Pre-pump candidates
-- VVV: [D+E] 7d 4.1%
+- VVV: [D+E] 7d 6.8%
 
 ## ETF pipeline (new this run)
 - chainlink: other - Technical Analysis of Virtune Chainlink ETP (XETR:VRTL) - TradingView
@@ -38,12 +38,12 @@
 - (11 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 15 | mean 8.5% (0.88R) | in profit 13 | older than 7d 11
-- worst: FLOKI -0.51R, AR -0.16R, TAO 0.09R | best: PUMP 2.04R, SENT 2.15R, 币安人生 2.42R
+- open 15 | mean 8.0% (0.81R) | in profit 13 | older than 7d 11
+- worst: FLOKI -0.56R, AR -0.33R, TAO 0.05R | best: PUMP 1.91R, SENT 2.16R, 币安人生 2.39R
 
 ## System
-- CoinGecko 8769/10000 used, month-end projection 10037 (100%), throttle level 2 | by script {'scan': 2856, 'check_liquidity': 454, 'breakout_check': 5339, 'counterfactual_check': 120}
+- CoinGecko 8771/10000 used, month-end projection 10024 (100%), throttle level 2 | by script {'scan': 2858, 'check_liquidity': 454, 'breakout_check': 5339, 'counterfactual_check': 120}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=66), H2 SUPPORTED (n=393)
-- radar-flags.json scan age: 10m
-- excluded from radar (pegged/tokenized equity): 51
+- radar-flags.json scan age: 9m
+- excluded from radar (pegged/tokenized equity): 50
