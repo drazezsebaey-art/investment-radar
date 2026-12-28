@@ -1,12 +1,12 @@
-# Radar digest - 2026-12-28 22:08 UTC
+# Radar digest - 2026-12-28 22:40 UTC
 
 ## Market
-- BTC scenario **C** | price 48750 | wk close 49944 vs 82800 | 50W 70555 (-30.91%) | 29m old
+- BTC scenario **C** | price 48750 | wk close 49944 vs 82800 | 50W 70555 (-30.91%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.67% | ETH/BTC 0.03188 | breadth7d -% | stables 30d -0.79%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.04pt | 7d 1.39pt | n=121
-- Gold: PAXG 1m -5.55% | real10y 2.86 (7bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
-- 10y 1w: 18bp = real 9 + breakeven 4 -> **MIXED**
-- 10y 1m: 10bp = real 7 + breakeven 5 -> **MIXED**
+- Gold: PAXG 1m -5.33% | real10y 2.87 (14bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
+- 10y 1w: 5bp = real 1 + breakeven 3 -> **SMALL_MOVE**
+- 10y 1m: 19bp = real 14 + breakeven 2 -> **REAL_YIELD_DRIVEN**
 
 ## Coins in correction (entry_ready first)
 - ZEC: **BROKEN** | +48% impulse, retr 0.55 | OI dd 35% | fund 0.0100 | hold True | inval 683.56000 | OB 595.54000-622.28000
@@ -23,14 +23,14 @@
 - ondo-finance: other - iShares J.P. Morgan EM Local Currency Bond Tokenized ETF (Ondo) USD Price (LEMBON-USD) - Y
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.94 | taker 0.99
-- ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.86 | taker 0.96
-- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 0.92
+- BTC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.95 | taker 0.98
+- ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.87 | taker 0.95
+- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 0.91
 - AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.89 | taker 0.87
-- XRP: LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 0.94
-- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 1.03
-- SEI: LONG_FLUSH_24H | OI/mc -% | topPos 0.80 | taker 0.98
-- TAO: LONG_FLUSH_24H | OI/mc -% | topPos 0.89 | taker 0.92
+- XRP: LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 0.96
+- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.99
+- SEI: LONG_FLUSH_24H | OI/mc -% | topPos 0.80 | taker 1.00
+- TAO: LONG_FLUSH_24H | OI/mc -% | topPos 0.89 | taker 0.89
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -40,12 +40,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 14 | mean 6.3% (0.57R) | in profit 10 | older than 7d 11
-- worst: FLOKI -0.79R, AR -0.41R, LTC -0.19R | best: AERO 1.32R, SENT 1.93R, 币安人生 1.94R
+- open 14 | mean 6.4% (0.58R) | in profit 10 | older than 7d 11
+- worst: FLOKI -0.76R, AR -0.41R, LTC -0.19R | best: AERO 1.32R, 币安人生 1.91R, SENT 1.94R
 
 ## System
-- CoinGecko 9017/10000 used, month-end projection 10013 (100%), throttle level 2 | by script {'scan': 2942, 'check_liquidity': 461, 'breakout_check': 5494, 'counterfactual_check': 120}
+- CoinGecko 9019/10000 used, month-end projection 10015 (100%), throttle level 2 | by script {'scan': 2944, 'check_liquidity': 461, 'breakout_check': 5494, 'counterfactual_check': 120}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=396)
-- radar-flags.json scan age: 8m
+- radar-flags.json scan age: 9m
 - excluded from radar (pegged/tokenized equity): 52
