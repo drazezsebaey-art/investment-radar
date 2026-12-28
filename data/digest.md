@@ -1,32 +1,33 @@
-# Radar digest - 2026-12-28 03:10 UTC
+# Radar digest - 2026-12-28 03:41 UTC
 
 ## Market
-- BTC scenario **C** | price 48947 | wk close 49944 vs 82800 | 50W 70555 (-30.63%) | 1h old
-- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.74% | ETH/BTC 0.03202 | breadth7d 11% | stables 30d -0.70%
-- Alt risk (BTC.D): **NORMAL**  | 3d 0.12pt | 7d 1.12pt | n=121
+- BTC scenario **C** | price 48520 | wk close 49944 vs 82800 | 50W 70555 (-31.23%) | 1m old
+- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.52% | ETH/BTC 0.03218 | breadth7d 19% | stables 30d -0.77%
+- Alt risk (BTC.D): **NORMAL**  | 3d -0.15pt | 7d 1.07pt | n=121
 - Gold: PAXG 1m -3.64% | real10y 2.86 (7bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
 - 10y 1w: 18bp = real 9 + breakeven 4 -> **MIXED**
 - 10y 1m: 10bp = real 7 + breakeven 5 -> **MIXED**
 
 ## Coins in correction (entry_ready first)
-- ZEC: **BROKEN** | +48% impulse, retr 0.60 | OI dd 36% | fund 0.0036 | hold True | inval 788.93000 | OB 595.54000-622.28000
-- STRK: **RESET_DONE** | +197% impulse, retr 0.32 | OI dd 28% | fund 0.0050 | hold False | inval 0.05219 | OB 0.05219-0.05645
+- ZEC: **BROKEN** | +48% impulse, retr 0.59 | OI dd 36% | fund 0.0080 | hold True | inval 788.93000 | OB 595.54000-622.28000
+- VVV: **ONGOING** | +106% impulse, retr 0.12 | OI dd 16% | fund 0.0050 | hold True | inval 31.97000 | OB 28.54000-29.60000
+- STRK: **RESET_DONE** | +197% impulse, retr 0.33 | OI dd 32% | fund 0.0031 | hold False | inval 0.05219 | OB 0.05219-0.05645
 
 ## Pre-pump candidates
 - VVV: [D+E] 7d 6.8%
 
 ## ETF pipeline (new this run)
-- chainlink: other - Technical Analysis of Virtune Chainlink ETP (XETR:VRTL) - TradingView
+- none
 
 ## Derivatives flags (OKX)
-- BTC: LONG_FLUSH_24H | OI/mc 0.24% | topPos 0.96 | taker 1.01
-- ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.91 | taker 1.01
-- SOL: LONG_FLUSH_24H | OI/mc -% | topPos 0.84 | taker 1.04
-- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.94 | taker 0.98
-- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.90 | taker 0.97
+- BTC: LONG_FLUSH_24H | OI/mc 0.24% | topPos 0.95 | taker 1.01
+- ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.90 | taker 1.02
+- SOL: LONG_FLUSH_24H | OI/mc -% | topPos 0.84 | taker 1.03
+- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.93 | taker 0.97
+- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.90 | taker 0.96
 - XRP: LONG_FLUSH_24H | OI/mc -% | topPos 0.95 | taker 0.97
-- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.87 | taker 1.11
-- SEI: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc -% | topPos 0.80 | taker 0.78
+- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 1.12
+- SEI: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc -% | topPos 0.80 | taker 0.73
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -38,12 +39,12 @@
 - (11 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 15 | mean 8.0% (0.81R) | in profit 13 | older than 7d 11
-- worst: FLOKI -0.56R, AR -0.33R, TAO 0.05R | best: PUMP 1.91R, SENT 2.16R, 币安人生 2.39R
+- open 15 | mean 8.0% (0.82R) | in profit 13 | older than 7d 11
+- worst: FLOKI -0.55R, AR -0.24R, TAO 0.05R | best: PUMP 1.97R, SENT 2.10R, 币安人生 2.41R
 
 ## System
-- CoinGecko 8771/10000 used, month-end projection 10024 (100%), throttle level 2 | by script {'scan': 2858, 'check_liquidity': 454, 'breakout_check': 5339, 'counterfactual_check': 120}
+- CoinGecko 8773/10000 used, month-end projection 10026 (100%), throttle level 2 | by script {'scan': 2860, 'check_liquidity': 454, 'breakout_check': 5339, 'counterfactual_check': 120}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=66), H2 SUPPORTED (n=393)
-- radar-flags.json scan age: 9m
+- radar-flags.json scan age: 11m
 - excluded from radar (pegged/tokenized equity): 50
