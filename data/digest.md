@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-28 17:09 UTC
+# Radar digest - 2026-12-28 17:41 UTC
 
 ## Market
-- BTC scenario **C** | price 48742 | wk close 49944 vs 82800 | 50W 70555 (-30.92%) | 1h old
+- BTC scenario **C** | price 48621 | wk close 49944 vs 82800 | 50W 70555 (-31.09%) | 1m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.77% | ETH/BTC 0.03168 | breadth7d 12% | stables 30d -0.78%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.06pt | 7d 1.44pt | n=121
 - Gold: PAXG 1m -5.55% | real10y 2.86 (7bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -9,32 +9,28 @@
 - 10y 1m: 10bp = real 7 + breakeven 5 -> **MIXED**
 
 ## Coins in correction (entry_ready first)
-- ZEC: **BROKEN** | +48% impulse, retr 0.60 | OI dd 34% | fund 0.0100 | hold True | inval 683.56000 | OB 595.54000-622.28000
-- VVV: **ONGOING** | +106% impulse, retr 0.05 | OI dd 12% | fund 0.0050 | hold True | inval 31.97000 | OB 28.54000-29.60000
-- CC: **ONGOING** | +52% impulse, retr 0.20 | OI dd 31% | fund -0.0533 | hold True | inval 0.07746 | OB 0.07746-0.08032
+- ZEC: **BROKEN** | +48% impulse, retr 0.60 | OI dd 34% | fund 0.0097 | hold True | inval 683.56000 | OB 595.54000-622.28000
+- VVV: **ONGOING** | +106% impulse, retr 0.01 | OI dd 9% | fund 0.0050 | hold False | inval 31.97000 | OB 31.21000-33.00000
+- PUMP: **ONGOING** | +78% impulse, retr 0.23 | OI dd 66% | fund -0.0170 | hold True | inval 0.00302 | OB 0.00197-0.00248
+- STRK: **RESET_DONE** | +197% impulse, retr 0.38 | OI dd 36% | fund -0.0309 | hold False | inval 0.05219 | OB 0.04578-0.04850
+- WLD: **RESET_DONE** | +61% impulse, retr 0.31 | OI dd 61% | fund -0.0173 | hold False | inval 0.23380 | OB 0.16960-0.21770
+- CC: **RESET_DONE** | +52% impulse, retr 0.31 | OI dd 34% | fund -0.0638 | hold True | inval 0.07746 | OB 0.07746-0.08032
 
 ## Pre-pump candidates
-- PUMP: [C+D] 7d 18.0%
+- none
 
 ## ETF pipeline (new this run)
-- ripple NEW: other - Wall Street bought XRP again onChristmas Eve - first spot XRP ETF inflow since Dec 3, all 
-- ripple NEW: other - XRP ETF Inflows Return After Weeks: Can XRP Price Break Its Downtrend? - CryptoRank
-- solana NEW: other - Solana ETF Attracts Fresh Cash as SOL’s Three-Month Slide Deepens - TipRanks
-- ripple NEW: other - XRP Price Falls Below $0.77, Worse Than Bitcoin. Record ETF Exits Explain Why - The Crypto
-- ripple NEW: other - XRP ETF Inflows Return After Weeks: Can XRP Price Break Its Downtrend? - TradingView
-- zcash: other - Zcash Price Rally Gains Steam as ETF Inflows Hit $20.5M: Is $840 Next? - TradingView
-- zcash: other - Zcash Price Surges 20% as Grayscale ZCSH ETF Leads Inflows - Altcoin Buzz
-- zcash: other - Zcash Price Rally Gains Steam as ETF Inflows Hit $20.5M: Is $840 Next? - TradingView
+- zcash: other - Zcash Outpaces XRP and Solana in Average Monthly Net Inflows per Spot ETF - index.vn
 
 ## Derivatives flags (OKX)
-- BTC: LONG_FLUSH_24H | OI/mc 0.25% | topPos 0.94 | taker 0.98
-- ETH: LONG_FLUSH_24H | OI/mc 0.69% | topPos 0.86 | taker 0.95
-- NEAR: LONG_FLUSH_24H | OI/mc 1.06% | topPos 0.93 | taker 0.93
-- AVAX: LONG_FLUSH_24H | OI/mc 0.36% | topPos 0.89 | taker 0.88
-- XRP: LONG_FLUSH_24H | OI/mc 0.15% | topPos 0.92 | taker 0.94
-- SUI: LONG_FLUSH_24H | OI/mc 0.86% | topPos 0.87 | taker 1.03
-- SEI: LONG_FLUSH_24H | OI/mc 0.72% | topPos 0.78 | taker 0.96
-- TAO: LONG_FLUSH_24H | OI/mc -% | topPos 0.88 | taker 0.92
+- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.93 | taker 0.91
+- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.89 | taker 0.86
+- XRP: LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 0.92
+- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 1.02
+- SEI: LONG_FLUSH_24H | OI/mc -% | topPos 0.78 | taker 0.94
+- TAO: LONG_FLUSH_24H | OI/mc 0.73% | topPos 0.89 | taker 0.91
+- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.10% | topPos 1.07 | taker 1.01
+- WLD: LONG_FLUSH_24H | OI/mc -% | topPos 0.84 | taker 0.88
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -44,12 +40,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 15 | mean 6.2% (0.60R) | in profit 10 | older than 7d 11
-- worst: FLOKI -0.80R, AR -0.49R, LTC -0.17R | best: PUMP 1.39R, 币安人生 1.75R, SENT 2.01R
+- open 15 | mean 6.0% (0.59R) | in profit 10 | older than 7d 11
+- worst: FLOKI -0.81R, AR -0.57R, LTC -0.17R | best: AERO 1.32R, 币安人生 1.75R, SENT 2.03R
 
 ## System
-- CoinGecko 8942/10000 used, month-end projection 10004 (100%), throttle level 2 | by script {'scan': 2922, 'check_liquidity': 460, 'breakout_check': 5440, 'counterfactual_check': 120}
+- CoinGecko 8944/10000 used, month-end projection 10007 (100%), throttle level 2 | by script {'scan': 2924, 'check_liquidity': 460, 'breakout_check': 5440, 'counterfactual_check': 120}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=396)
-- radar-flags.json scan age: 8m
+- radar-flags.json scan age: 11m
 - excluded from radar (pegged/tokenized equity): 52
