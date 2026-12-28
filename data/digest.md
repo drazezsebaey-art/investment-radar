@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-28 20:09 UTC
+# Radar digest - 2026-12-28 20:39 UTC
 
 ## Market
-- BTC scenario **C** | price 48550 | wk close 49944 vs 82800 | 50W 70555 (-31.19%) | 29m old
+- BTC scenario **C** | price 48550 | wk close 49944 vs 82800 | 50W 70555 (-31.19%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.67% | ETH/BTC 0.03188 | breadth7d -% | stables 30d -0.79%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.04pt | 7d 1.39pt | n=121
 - Gold: PAXG 1m -5.55% | real10y 2.86 (7bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -16,20 +16,21 @@
 - CC: **RESET_DONE** | +52% impulse, retr 0.26 | OI dd 32% | fund -0.0551 | hold True | inval 0.07746 | OB 0.07746-0.08032
 
 ## Pre-pump candidates
-- none
+- MON: [B+C] 7d 22.0%
+- PUMP: [C+D] 7d 23.1%
 
 ## ETF pipeline (new this run)
 - none
 
 ## Derivatives flags (OKX)
-- NEAR: LONG_FLUSH_24H | OI/mc 1.05% | topPos 0.92 | taker 0.90
-- AVAX: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc -% | topPos 0.89 | taker 0.84
-- XRP: LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 0.92
-- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.87 | taker 1.02
-- SEI: LONG_FLUSH_24H | OI/mc -% | topPos 0.78 | taker 0.94
-- TAO: LONG_FLUSH_24H | OI/mc 0.73% | topPos 0.88 | taker 0.87
-- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.09% | topPos 1.07 | taker 1.01
-- WLD: LONG_FLUSH_24H | OI/mc 1.96% | topPos 0.84 | taker 0.87
+- BTC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.94 | taker 0.98
+- ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.86 | taker 0.95
+- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.93 | taker 0.93
+- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.89 | taker 0.87
+- XRP: LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 0.94
+- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.87 | taker 1.03
+- SEI: LONG_FLUSH_24H | OI/mc -% | topPos 0.78 | taker 0.96
+- TAO: LONG_FLUSH_24H | OI/mc -% | topPos 0.89 | taker 0.89
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -39,12 +40,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 15 | mean 5.7% (0.59R) | in profit 10 | older than 7d 11
-- worst: FLOKI -0.84R, AR -0.57R, LTC -0.27R | best: PUMP 1.62R, 币安人生 1.84R, SENT 1.92R
+- open 15 | mean 6.6% (0.68R) | in profit 11 | older than 7d 11
+- worst: FLOKI -0.80R, AR -0.24R, LTC -0.20R | best: PUMP 1.80R, SENT 1.92R, 币安人生 1.94R
 
 ## System
-- CoinGecko 9009/10000 used, month-end projection 10034 (100%), throttle level 2 | by script {'scan': 2934, 'check_liquidity': 461, 'breakout_check': 5494, 'counterfactual_check': 120}
+- CoinGecko 9011/10000 used, month-end projection 10036 (100%), throttle level 2 | by script {'scan': 2936, 'check_liquidity': 461, 'breakout_check': 5494, 'counterfactual_check': 120}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=396)
-- radar-flags.json scan age: 8m
-- excluded from radar (pegged/tokenized equity): 51
+- radar-flags.json scan age: 9m
+- excluded from radar (pegged/tokenized equity): 52
