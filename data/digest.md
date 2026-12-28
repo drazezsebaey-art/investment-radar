@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-28 17:41 UTC
+# Radar digest - 2026-12-28 18:22 UTC
 
 ## Market
-- BTC scenario **C** | price 48621 | wk close 49944 vs 82800 | 50W 70555 (-31.09%) | 1m old
+- BTC scenario **C** | price 48621 | wk close 49944 vs 82800 | 50W 70555 (-31.09%) | 42m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.77% | ETH/BTC 0.03168 | breadth7d 12% | stables 30d -0.78%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.06pt | 7d 1.44pt | n=121
 - Gold: PAXG 1m -5.55% | real10y 2.86 (7bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -17,7 +17,7 @@
 - CC: **RESET_DONE** | +52% impulse, retr 0.31 | OI dd 34% | fund -0.0638 | hold True | inval 0.07746 | OB 0.07746-0.08032
 
 ## Pre-pump candidates
-- none
+- VVV: [C+D] 7d 20.1%
 
 ## ETF pipeline (new this run)
 - zcash: other - Zcash Outpaces XRP and Solana in Average Monthly Net Inflows per Spot ETF - index.vn
@@ -40,12 +40,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 15 | mean 6.0% (0.59R) | in profit 10 | older than 7d 11
-- worst: FLOKI -0.81R, AR -0.57R, LTC -0.17R | best: AERO 1.32R, 币安人生 1.75R, SENT 2.03R
+- open 15 | mean 5.9% (0.58R) | in profit 10 | older than 7d 11
+- worst: FLOKI -0.82R, AR -0.49R, LTC -0.16R | best: AERO 1.30R, 币安人生 1.84R, SENT 2.00R
 
 ## System
-- CoinGecko 8944/10000 used, month-end projection 10007 (100%), throttle level 2 | by script {'scan': 2924, 'check_liquidity': 460, 'breakout_check': 5440, 'counterfactual_check': 120}
+- CoinGecko 9001/10000 used, month-end projection 10055 (101%), throttle level 2 | by script {'scan': 2926, 'check_liquidity': 461, 'breakout_check': 5494, 'counterfactual_check': 120}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=396)
-- radar-flags.json scan age: 11m
+- radar-flags.json scan age: 22m
 - excluded from radar (pegged/tokenized equity): 52
