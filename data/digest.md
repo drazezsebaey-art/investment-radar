@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-28 19:41 UTC
+# Radar digest - 2026-12-28 20:09 UTC
 
 ## Market
-- BTC scenario **C** | price 48550 | wk close 49944 vs 82800 | 50W 70555 (-31.19%) | 1m old
+- BTC scenario **C** | price 48550 | wk close 49944 vs 82800 | 50W 70555 (-31.19%) | 29m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.67% | ETH/BTC 0.03188 | breadth7d -% | stables 30d -0.79%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.04pt | 7d 1.39pt | n=121
 - Gold: PAXG 1m -5.55% | real10y 2.86 (7bp 1m) | USD 1m 1.91% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -16,7 +16,7 @@
 - CC: **RESET_DONE** | +52% impulse, retr 0.26 | OI dd 32% | fund -0.0551 | hold True | inval 0.07746 | OB 0.07746-0.08032
 
 ## Pre-pump candidates
-- PUMP: [C+D] 7d 21.6%
+- none
 
 ## ETF pipeline (new this run)
 - none
@@ -39,12 +39,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 15 | mean 5.8% (0.60R) | in profit 10 | older than 7d 11
-- worst: FLOKI -0.84R, AR -0.57R, LTC -0.24R | best: PUMP 1.67R, 币安人生 1.84R, SENT 1.98R
+- open 15 | mean 5.7% (0.59R) | in profit 10 | older than 7d 11
+- worst: FLOKI -0.84R, AR -0.57R, LTC -0.27R | best: PUMP 1.62R, 币安人生 1.84R, SENT 1.92R
 
 ## System
-- CoinGecko 9007/10000 used, month-end projection 10047 (100%), throttle level 2 | by script {'scan': 2932, 'check_liquidity': 461, 'breakout_check': 5494, 'counterfactual_check': 120}
+- CoinGecko 9009/10000 used, month-end projection 10034 (100%), throttle level 2 | by script {'scan': 2934, 'check_liquidity': 461, 'breakout_check': 5494, 'counterfactual_check': 120}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=396)
-- radar-flags.json scan age: 10m
-- excluded from radar (pegged/tokenized equity): 52
+- radar-flags.json scan age: 8m
+- excluded from radar (pegged/tokenized equity): 51
