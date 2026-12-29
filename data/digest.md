@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-29 01:09 UTC
+# Radar digest - 2026-12-29 01:41 UTC
 
 ## Market
-- BTC scenario **C** | price 48978 | wk close 49944 vs 82800 | 50W 70555 (-30.58%) | 1h old
+- BTC scenario **C** | price 49026 | wk close 49944 vs 82800 | 50W 70555 (-30.51%) | 1m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.69% | ETH/BTC 0.03207 | breadth7d -% | stables 30d -0.79%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.13pt | 7d 1.40pt | n=121
 - Gold: PAXG 1m -5.33% | real10y 2.87 (14bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -9,30 +9,28 @@
 - 10y 1m: 19bp = real 14 + breakeven 2 -> **REAL_YIELD_DRIVEN**
 
 ## Coins in correction (entry_ready first)
-- ZEC: **BROKEN** | +48% impulse, retr 0.52 | OI dd 36% | fund 0.0100 | hold True | inval 683.56000 | OB 595.54000-622.28000
-- VVV: **ONGOING** | +124% impulse, retr 0.05 | OI dd 2% | fund 0.0050 | hold False | inval 31.21000 | OB 31.21000-33.00000
-- PUMP: **ONGOING** | +80% impulse, retr 0.01 | OI dd 63% | fund 0.0100 | hold True | inval 0.00302 | OB 0.00303-0.00312
-- STRK: **RESET_DONE** | +197% impulse, retr 0.39 | OI dd 38% | fund -0.0168 | hold False | inval 0.05219 | OB 0.04578-0.04850
-- WLD: **RESET_DONE** | +61% impulse, retr 0.29 | OI dd 61% | fund -0.0206 | hold False | inval 0.23380 | OB 0.16960-0.21770
+- ZEC: **BROKEN** | +48% impulse, retr 0.53 | OI dd 32% | fund 0.0100 | hold False | inval 766.58000 | OB 595.54000-622.28000
+- VVV: **ONGOING** | +124% impulse, retr 0.01 | OI dd 0% | fund 0.0050 | hold False | inval 31.21000 | OB 31.21000-33.00000
+- PUMP: **ONGOING** | +81% impulse, retr 0.02 | OI dd 62% | fund 0.0100 | hold True | inval 0.00301 | OB 0.00303-0.00312
+- ALGO: **RESET_DONE** | +103% impulse, retr 0.44 | OI dd 23% | fund 0.0100 | hold False | inval 0.10170 | OB 0.09123-0.09685
+- WLD: **RESET_DONE** | +61% impulse, retr 0.24 | OI dd 61% | fund -0.0153 | hold False | inval 0.23380 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
 - none
 
 ## ETF pipeline (new this run)
-- sui: filing - TSUI: SEC Form 10-K filed by 21Shares Sui Staking ETF - Quantisnow
-- sui: filing - TSUI: SEC Form 10-K filed by 21Shares Sui Staking ETF - Quantisnow
-- zcash: other - One day of Zcash ETF net inflows beat a whole Christmas week for Bitcoin ETFs - CryptoSlat
-- zcash: other - One day of Zcash ETF net inflows beat a whole Christmas week for Bitcoin ETFs - CryptoSlat
+- zcash: other - Grayscale Zcash ETF Draws $20.5 Million in Christmas Week, Surpassing Bitcoin and Ether ET
+- cardano: other - 2x Cardano ETF (CRDX) ETF Price and Holdings - Business Insider
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.95 | taker 1.00
+- BTC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.95 | taker 1.01
 - ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.89 | taker 0.96
 - SOL: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.84 | taker 0.99
-- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.88 | taker 0.88
+- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.93 | taker 0.95
+- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.89 | taker 0.88
 - XRP: LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 0.96
-- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.87 | taker 0.98
-- SEI: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc -% | topPos 0.77 | taker 1.05
-- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.12% | topPos 1.11 | taker 1.05
+- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.87 | taker 0.97
+- SEI: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc -% | topPos 0.78 | taker 1.05
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -42,12 +40,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 15 | mean 6.6% (0.61R) | in profit 11 | older than 7d 11
-- worst: FLOKI -0.72R, LTC -0.18R, AR -0.16R | best: AERO 1.35R, 币安人生 1.51R, SENT 1.76R
+- open 15 | mean 7.1% (0.66R) | in profit 11 | older than 7d 11
+- worst: FLOKI -0.71R, LTC -0.15R, AR -0.08R | best: AERO 1.44R, 币安人生 1.54R, SENT 1.72R
 
 ## System
-- CoinGecko 9083/10000 used, month-end projection 10041 (100%), throttle level 2 | by script {'scan': 2954, 'check_liquidity': 462, 'breakout_check': 5542, 'counterfactual_check': 125}
+- CoinGecko 9085/10000 used, month-end projection 10043 (100%), throttle level 2 | by script {'scan': 2956, 'check_liquidity': 462, 'breakout_check': 5542, 'counterfactual_check': 125}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=397)
-- radar-flags.json scan age: 8m
+- radar-flags.json scan age: 11m
 - excluded from radar (pegged/tokenized equity): 51
