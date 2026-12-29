@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-29 15:42 UTC
+# Radar digest - 2026-12-29 16:08 UTC
 
 ## Market
-- BTC scenario **C** | price 48312 | wk close 49944 vs 82800 | 50W 70555 (-31.53%) | 1m old
+- BTC scenario **C** | price 48312 | wk close 49944 vs 82800 | 50W 70555 (-31.53%) | 27m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.43% | ETH/BTC 0.03203 | breadth7d -% | stables 30d -0.71%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.29pt | 7d 0.76pt | n=121
 - Gold: PAXG 1m -5.51% | real10y 2.87 (14bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -16,7 +16,7 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.31 | OI dd 60% | fund -0.0112 | hold False | inval 0.23720 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
-- KMNO: [B+C] 7d 21.1%
+- KMNO: [B+C] 7d 18.3%
 
 ## ETF pipeline (new this run)
 - zcash: other - Crypto Market Today: BTC Reclaims $49K, ETF Inflows Return, ZEC Leads Gains - The Crypto T
@@ -40,12 +40,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 17 | mean 4.9% (0.49R) | in profit 10 | older than 7d 11
-- worst: FLOKI -0.79R, KMNO -0.64R, AR -0.16R | best: TRX 1.34R, SENT 1.72R, 币安人生 2.74R
+- open 17 | mean 5.4% (0.55R) | in profit 11 | older than 7d 11
+- worst: FLOKI -0.79R, KMNO -0.66R, LTC -0.13R | best: TRX 1.39R, SENT 1.77R, 币安人生 2.80R
 
 ## System
-- CoinGecko 9259/10000 used, month-end projection 10027 (100%), throttle level 2 | by script {'scan': 3020, 'check_liquidity': 467, 'breakout_check': 5647, 'counterfactual_check': 125}
+- CoinGecko 9262/10000 used, month-end projection 10016 (100%), throttle level 2 | by script {'scan': 3022, 'check_liquidity': 468, 'breakout_check': 5647, 'counterfactual_check': 125}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=398)
-- radar-flags.json scan age: 12m
-- excluded from radar (pegged/tokenized equity): 52
+- radar-flags.json scan age: 8m
+- excluded from radar (pegged/tokenized equity): 51
