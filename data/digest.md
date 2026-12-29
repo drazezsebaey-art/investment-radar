@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-29 18:40 UTC
+# Radar digest - 2026-12-29 19:09 UTC
 
 ## Market
-- BTC scenario **C** | price 48212 | wk close 49944 vs 82800 | 50W 70555 (-31.67%) | 59m old
+- BTC scenario **C** | price 48212 | wk close 49944 vs 82800 | 50W 70555 (-31.67%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.43% | ETH/BTC 0.03203 | breadth7d -% | stables 30d -0.71%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.29pt | 7d 0.76pt | n=121
 - Gold: PAXG 1m -4.84% | real10y 2.87 (14bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -16,8 +16,8 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.32 | OI dd 59% | fund -0.0136 | hold False | inval 0.23720 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
-- PEARL: [C+E] 7d -5.1%
 - MWC: [C+E] 7d 5.9%
+- ALGO: [C+E] 7d 10.0%
 - KMNO: [B+C] 7d 20.2%
 
 ## ETF pipeline (new this run)
@@ -44,11 +44,11 @@
 
 ## Paper book (open trades, marked to last scan)
 - open 17 | mean 5.0% (0.47R) | in profit 9 | older than 7d 11
-- worst: FLOKI -0.81R, KMNO -0.63R, MET -0.22R | best: TRX 1.36R, SENT 1.80R, 币安人生 3.29R
+- worst: FLOKI -0.80R, KMNO -0.63R, MET -0.22R | best: TRX 1.42R, SENT 1.79R, 币安人生 3.28R
 
 ## System
-- CoinGecko 9332/10000 used, month-end projection 10062 (101%), throttle level 2 | by script {'scan': 3032, 'check_liquidity': 470, 'breakout_check': 5705, 'counterfactual_check': 125}
+- CoinGecko 9334/10000 used, month-end projection 10050 (100%), throttle level 2 | by script {'scan': 3034, 'check_liquidity': 470, 'breakout_check': 5705, 'counterfactual_check': 125}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=399)
-- radar-flags.json scan age: 10m
+- radar-flags.json scan age: 8m
 - excluded from radar (pegged/tokenized equity): 52
