@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-29 14:41 UTC
+# Radar digest - 2026-12-29 15:08 UTC
 
 ## Market
-- BTC scenario **C** | price 48147 | wk close 49944 vs 82800 | 50W 70555 (-31.76%) | 60m old
+- BTC scenario **C** | price 48147 | wk close 49944 vs 82800 | 50W 70555 (-31.76%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.48% | ETH/BTC 0.03207 | breadth7d -% | stables 30d -0.72%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.20pt | 7d 0.82pt | n=121
 - Gold: PAXG 1m -5.51% | real10y 2.87 (14bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -16,7 +16,7 @@
 - CC: **RESUMING** | +60% impulse, retr 0.10 | OI dd 17% | fund 0.0024 | hold False | inval 0.07926 | OB 0.08479-0.08846
 
 ## Pre-pump candidates
-- KMNO: [B+C] 7d 18.4%
+- KMNO: [B+C] 7d 21.1%
 
 ## ETF pipeline (new this run)
 - zcash: other - Key facts: Zcash committee votes to remove 50,000 coins; ETF sees $20.5 million inflows - 
@@ -43,12 +43,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 17 | mean 5.4% (0.54R) | in profit 10 | older than 7d 11
-- worst: FLOKI -0.72R, KMNO -0.62R, LTC -0.15R | best: TRX 1.41R, SENT 1.78R, 币安人生 2.74R
+- open 17 | mean 5.6% (0.56R) | in profit 10 | older than 7d 11
+- worst: FLOKI -0.75R, KMNO -0.53R, LTC -0.12R | best: TRX 1.41R, SENT 1.73R, 币安人生 2.83R
 
 ## System
-- CoinGecko 9255/10000 used, month-end projection 10037 (100%), throttle level 2 | by script {'scan': 3016, 'check_liquidity': 467, 'breakout_check': 5647, 'counterfactual_check': 125}
+- CoinGecko 9257/10000 used, month-end projection 10025 (100%), throttle level 2 | by script {'scan': 3018, 'check_liquidity': 467, 'breakout_check': 5647, 'counterfactual_check': 125}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=398)
-- radar-flags.json scan age: 11m
+- radar-flags.json scan age: 8m
 - excluded from radar (pegged/tokenized equity): 51
