@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-29 19:41 UTC
+# Radar digest - 2026-12-29 20:08 UTC
 
 ## Market
-- BTC scenario **C** | price 47798 | wk close 49944 vs 82800 | 50W 70555 (-32.25%) | 1m old
+- BTC scenario **C** | price 47798 | wk close 49944 vs 82800 | 50W 70555 (-32.25%) | 29m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.41% | ETH/BTC 0.03191 | breadth7d -% | stables 30d -0.72%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.35pt | 7d 0.85pt | n=121
 - Gold: PAXG 1m -4.84% | real10y 2.87 (14bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -16,10 +16,10 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.37 | OI dd 60% | fund -0.0377 | hold True | inval 0.23380 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
-- PEARL: [C+E] 7d -0.8%
-- MWC: [C+E] 7d 7.1%
-- ALGO: [C+E] 7d 8.2%
-- KMNO: [B+C] 7d 20.5%
+- PEARL: [C+E] 7d 1.4%
+- MWC: [C+E] 7d 5.6%
+- ALGO: [C+E] 7d 7.0%
+- KMNO: [B+C] 7d 18.3%
 
 ## ETF pipeline (new this run)
 - none
@@ -43,12 +43,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 17 | mean 4.4% (0.42R) | in profit 7 | older than 7d 11
-- worst: FLOKI -0.85R, KMNO -0.70R, PUMP -0.25R | best: TRX 1.39R, SENT 1.76R, 币安人生 3.27R
+- open 17 | mean 4.8% (0.46R) | in profit 9 | older than 7d 11
+- worst: FLOKI -0.79R, KMNO -0.66R, PUMP -0.20R | best: TRX 1.42R, SENT 1.76R, 币安人生 3.24R
 
 ## System
-- CoinGecko 9336/10000 used, month-end projection 10052 (100%), throttle level 2 | by script {'scan': 3036, 'check_liquidity': 470, 'breakout_check': 5705, 'counterfactual_check': 125}
+- CoinGecko 9338/10000 used, month-end projection 10040 (100%), throttle level 2 | by script {'scan': 3038, 'check_liquidity': 470, 'breakout_check': 5705, 'counterfactual_check': 125}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=399)
-- radar-flags.json scan age: 11m
-- excluded from radar (pegged/tokenized equity): 51
+- radar-flags.json scan age: 8m
+- excluded from radar (pegged/tokenized equity): 52
