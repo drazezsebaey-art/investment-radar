@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-29 22:41 UTC
+# Radar digest - 2026-12-29 23:09 UTC
 
 ## Market
 - BTC scenario **C** | price 48042 | wk close 49944 vs 82800 | 50W 70555 (-31.91%) | 1h old
@@ -16,7 +16,7 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.35 | OI dd 60% | fund -0.0607 | hold True | inval 0.23380 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
-- KMNO: [B+C] 7d 11.7%
+- ZEC: [A+C] 7d 18.7%
 
 ## ETF pipeline (new this run)
 - sui: filing - SUIS: Canary Staked SUIS ETF Shares of Beneficial Interest filed SEC Form 8-K: Other Event
@@ -43,12 +43,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 17 | mean 5.6% (0.54R) | in profit 11 | older than 7d 11
-- worst: KMNO -0.77R, FLOKI -0.74R, AAVE -0.17R | best: TRX 1.41R, SENT 1.67R, 币安人生 3.29R
+- open 17 | mean 4.8% (0.46R) | in profit 9 | older than 7d 11
+- worst: KMNO -0.83R, FLOKI -0.79R, AAVE -0.31R | best: TRX 1.35R, SENT 1.64R, 币安人生 3.15R
 
 ## System
-- CoinGecko 9349/10000 used, month-end projection 10023 (100%), throttle level 2 | by script {'scan': 3048, 'check_liquidity': 471, 'breakout_check': 5705, 'counterfactual_check': 125}
+- CoinGecko 9351/10000 used, month-end projection 10010 (100%), throttle level 2 | by script {'scan': 3050, 'check_liquidity': 471, 'breakout_check': 5705, 'counterfactual_check': 125}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=399)
-- radar-flags.json scan age: 10m
+- radar-flags.json scan age: 9m
 - excluded from radar (pegged/tokenized equity): 50
