@@ -1,12 +1,12 @@
-# Radar digest - 2026-12-29 22:09 UTC
+# Radar digest - 2026-12-29 22:41 UTC
 
 ## Market
-- BTC scenario **C** | price 48042 | wk close 49944 vs 82800 | 50W 70555 (-31.91%) | 29m old
+- BTC scenario **C** | price 48042 | wk close 49944 vs 82800 | 50W 70555 (-31.91%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.41% | ETH/BTC 0.03191 | breadth7d -% | stables 30d -0.72%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.35pt | 7d 0.85pt | n=121
-- Gold: PAXG 1m -4.84% | real10y 2.87 (14bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
-- 10y 1w: 5bp = real 1 + breakeven 3 -> **SMALL_MOVE**
-- 10y 1m: 19bp = real 14 + breakeven 2 -> **REAL_YIELD_DRIVEN**
+- Gold: PAXG 1m -5.17% | real10y 2.87 (8bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
+- 10y 1w: 6bp = real 3 + breakeven 3 -> **SMALL_MOVE**
+- 10y 1m: 10bp = real 8 + breakeven 3 -> **REAL_YIELD_DRIVEN**
 
 ## Coins in correction (entry_ready first)
 - ZEC: **BROKEN** | +48% impulse, retr 0.38 | OI dd 28% | fund 0.0100 | hold False | inval 766.58000 | OB 766.58000-797.31000
@@ -16,8 +16,7 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.35 | OI dd 60% | fund -0.0607 | hold True | inval 0.23380 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
-- KMNO: [B+C] 7d 15.4%
-- ZEC: [A+C] 7d 29.7%
+- KMNO: [B+C] 7d 11.7%
 
 ## ETF pipeline (new this run)
 - sui: filing - SUIS: Canary Staked SUIS ETF Shares of Beneficial Interest filed SEC Form 8-K: Other Event
@@ -26,14 +25,14 @@
 - sui: other - SUIS: Canary Staked SUI ETF to distribute staking income to holders - Quantisnow
 
 ## Derivatives flags (OKX)
-- BTC: LONG_FLUSH_24H | OI/mc -% | topPos 0.93 | taker 1.01
-- ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.97
+- BTC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.92 | taker 1.01
 - AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.88 | taker 0.95
-- XRP: LONG_FLUSH_24H | OI/mc -% | topPos 0.90 | taker 0.88
+- XRP: LONG_FLUSH_24H | OI/mc -% | topPos 0.90 | taker 0.89
 - SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.89 | taker 0.99
-- SEI: AGGRESSIVE_SELLING | OI/mc -% | topPos 0.82 | taker 0.85
-- TAO: LONG_FLUSH_24H | OI/mc -% | topPos 0.88 | taker 0.93
-- WLD: LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.95
+- SEI: AGGRESSIVE_SELLING | OI/mc -% | topPos 0.80 | taker 0.83
+- TAO: LONG_FLUSH_24H | OI/mc -% | topPos 0.88 | taker 0.92
+- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.11% | topPos 1.14 | taker 1.08
+- WLD: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.97
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -44,12 +43,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 17 | mean 4.9% (0.47R) | in profit 9 | older than 7d 11
-- worst: KMNO -0.81R, FLOKI -0.76R, AAVE -0.26R | best: TRX 1.39R, SENT 1.67R, 币安人生 3.19R
+- open 17 | mean 5.6% (0.54R) | in profit 11 | older than 7d 11
+- worst: KMNO -0.77R, FLOKI -0.74R, AAVE -0.17R | best: TRX 1.41R, SENT 1.67R, 币安人生 3.29R
 
 ## System
-- CoinGecko 9347/10000 used, month-end projection 10020 (100%), throttle level 2 | by script {'scan': 3046, 'check_liquidity': 471, 'breakout_check': 5705, 'counterfactual_check': 125}
+- CoinGecko 9349/10000 used, month-end projection 10023 (100%), throttle level 2 | by script {'scan': 3048, 'check_liquidity': 471, 'breakout_check': 5705, 'counterfactual_check': 125}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=399)
-- radar-flags.json scan age: 9m
+- radar-flags.json scan age: 10m
 - excluded from radar (pegged/tokenized equity): 50
