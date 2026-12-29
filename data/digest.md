@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-29 12:21 UTC
+# Radar digest - 2026-12-29 12:41 UTC
 
 ## Market
-- BTC scenario **C** | price 48318 | wk close 49944 vs 82800 | 50W 70555 (-31.52%) | 41m old
+- BTC scenario **C** | price 48318 | wk close 49944 vs 82800 | 50W 70555 (-31.52%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.48% | ETH/BTC 0.03207 | breadth7d -% | stables 30d -0.72%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.20pt | 7d 0.82pt | n=121
 - Gold: PAXG 1m -5.51% | real10y 2.87 (14bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -17,20 +17,21 @@
 
 ## Pre-pump candidates
 - CC: [B+C] 7d 14.1%
+- KMNO: [B+C] 7d 17.5%
 
 ## ETF pipeline (new this run)
 - near: other - Bitwise Near ETF (NRR-A) Insider Trade Summaries - The Globe and Mail
 - near: other - Bitwise Near ETF (NRR-A) Insider Trade Summaries - The Globe and Mail
 
 ## Derivatives flags (OKX)
-- BTC: LONG_FLUSH_24H | OI/mc -% | topPos 0.95 | taker 1.01
-- ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.90 | taker 0.95
+- BTC: LONG_FLUSH_24H | OI/mc -% | topPos 0.94 | taker 1.02
+- ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.89 | taker 0.96
 - NEAR: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.94 | taker 0.99
-- AVAX: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.88 | taker 0.95
+- AVAX: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.89 | taker 1.02
 - XRP: LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 0.93
 - SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.88 | taker 0.93
-- ZEC: LONG_FLUSH_24H | OI/mc 1.19% | topPos 1.17 | taker 1.07
-- ADA: LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 1.00
+- ADA: LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 1.01
+- XLM: LONG_FLUSH_24H | OI/mc -% | topPos 0.91 | taker 0.87
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -41,12 +42,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 17 | mean 5.3% (0.52R) | in profit 10 | older than 7d 11
-- worst: FLOKI -0.73R, KMNO -0.59R, LTC -0.15R | best: TRX 1.42R, SENT 1.83R, 币安人生 2.39R
+- open 17 | mean 4.8% (0.48R) | in profit 10 | older than 7d 11
+- worst: FLOKI -0.72R, KMNO -0.72R, MET -0.29R | best: TRX 1.38R, SENT 1.74R, 币安人生 2.49R
 
 ## System
-- CoinGecko 9245/10000 used, month-end projection 10056 (101%), throttle level 2 | by script {'scan': 3006, 'check_liquidity': 467, 'breakout_check': 5647, 'counterfactual_check': 125}
+- CoinGecko 9247/10000 used, month-end projection 10058 (101%), throttle level 2 | by script {'scan': 3008, 'check_liquidity': 467, 'breakout_check': 5647, 'counterfactual_check': 125}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=398)
-- radar-flags.json scan age: 21m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 11m
+- excluded from radar (pegged/tokenized equity): 51
