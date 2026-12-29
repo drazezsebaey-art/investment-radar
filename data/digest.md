@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-29 17:42 UTC
+# Radar digest - 2026-12-29 18:21 UTC
 
 ## Market
-- BTC scenario **C** | price 48212 | wk close 49944 vs 82800 | 50W 70555 (-31.67%) | 1m old
+- BTC scenario **C** | price 48212 | wk close 49944 vs 82800 | 50W 70555 (-31.67%) | 41m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.43% | ETH/BTC 0.03203 | breadth7d -% | stables 30d -0.71%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.29pt | 7d 0.76pt | n=121
 - Gold: PAXG 1m -4.84% | real10y 2.87 (14bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -16,10 +16,8 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.32 | OI dd 59% | fund -0.0136 | hold False | inval 0.23720 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
-- ALGO: [C+E] 7d 5.3%
 - MWC: [C+E] 7d 5.3%
-- NEAR: [C+E] 7d 7.5%
-- CC: [B+C] 7d 10.8%
+- NEAR: [C+E] 7d 10.0%
 - KMNO: [B+C] 7d 18.8%
 - VVV: [B+D] 7d 24.9%
 
@@ -46,12 +44,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 17 | mean 6.8% (0.67R) | in profit 13 | older than 7d 11
-- worst: FLOKI -0.74R, KMNO -0.64R, TAO -0.08R | best: TRX 1.42R, SENT 1.86R, 币安人生 3.33R
+- open 17 | mean 5.7% (0.54R) | in profit 10 | older than 7d 11
+- worst: FLOKI -0.76R, KMNO -0.64R, TAO -0.16R | best: TRX 1.43R, SENT 1.80R, 币安人生 3.26R
 
 ## System
-- CoinGecko 9269/10000 used, month-end projection 10009 (100%), throttle level 2 | by script {'scan': 3028, 'check_liquidity': 469, 'breakout_check': 5647, 'counterfactual_check': 125}
+- CoinGecko 9330/10000 used, month-end projection 10060 (101%), throttle level 2 | by script {'scan': 3030, 'check_liquidity': 470, 'breakout_check': 5705, 'counterfactual_check': 125}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=398)
-- radar-flags.json scan age: 12m
+- radar-flags.json scan age: 21m
 - excluded from radar (pegged/tokenized equity): 52
