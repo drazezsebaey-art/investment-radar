@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-29 12:41 UTC
+# Radar digest - 2026-12-29 13:09 UTC
 
 ## Market
 - BTC scenario **C** | price 48318 | wk close 49944 vs 82800 | 50W 70555 (-31.52%) | 1h old
@@ -17,7 +17,6 @@
 
 ## Pre-pump candidates
 - CC: [B+C] 7d 14.1%
-- KMNO: [B+C] 7d 17.5%
 
 ## ETF pipeline (new this run)
 - near: other - Bitwise Near ETF (NRR-A) Insider Trade Summaries - The Globe and Mail
@@ -42,12 +41,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 17 | mean 4.8% (0.48R) | in profit 10 | older than 7d 11
-- worst: FLOKI -0.72R, KMNO -0.72R, MET -0.29R | best: TRX 1.38R, SENT 1.74R, 币安人生 2.49R
+- open 17 | mean 5.0% (0.49R) | in profit 10 | older than 7d 11
+- worst: FLOKI -0.72R, KMNO -0.68R, MET -0.31R | best: TRX 1.34R, SENT 1.74R, 币安人生 2.50R
 
 ## System
-- CoinGecko 9247/10000 used, month-end projection 10058 (101%), throttle level 2 | by script {'scan': 3008, 'check_liquidity': 467, 'breakout_check': 5647, 'counterfactual_check': 125}
+- CoinGecko 9249/10000 used, month-end projection 10046 (100%), throttle level 2 | by script {'scan': 3010, 'check_liquidity': 467, 'breakout_check': 5647, 'counterfactual_check': 125}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=398)
-- radar-flags.json scan age: 11m
+- radar-flags.json scan age: 9m
 - excluded from radar (pegged/tokenized equity): 51
