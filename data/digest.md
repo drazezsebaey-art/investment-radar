@@ -1,10 +1,10 @@
-# Radar digest - 2026-12-30 04:09 UTC
+# Radar digest - 2026-12-30 04:40 UTC
 
 ## Market
-- BTC scenario **C** | price 48133 | wk close 49944 vs 82800 | 50W 70555 (-31.78%) | 28m old
+- BTC scenario **C** | price 48133 | wk close 49944 vs 82800 | 50W 70555 (-31.78%) | 60m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.43% | ETH/BTC 0.03209 | breadth7d 27% | stables 30d -0.62%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.26pt | 7d 0.32pt | n=121
-- Gold: PAXG 1m -5.17% | real10y 2.87 (8bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
+- Gold: PAXG 1m -5.09% | real10y 2.87 (8bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
 - 10y 1w: 6bp = real 3 + breakeven 3 -> **SMALL_MOVE**
 - 10y 1m: 10bp = real 8 + breakeven 3 -> **REAL_YIELD_DRIVEN**
 
@@ -17,19 +17,19 @@
 - CC: **RESUMING** | +60% impulse, retr 0.15 | OI dd 5% | fund -0.0074 | hold False | inval 0.07926 | OB 0.08479-0.08846
 
 ## Pre-pump candidates
-- none
+- WIF: [C+E] 7d 8.7%
 
 ## ETF pipeline (new this run)
 - sui: other - SUIS: Canary Staked SUI ETF to distribute staking income to holders - Quantisnow
 
 ## Derivatives flags (OKX)
-- BTC: LONG_FLUSH_24H | OI/mc 0.24% | topPos 0.92 | taker 0.99
+- BTC: LONG_FLUSH_24H | OI/mc 0.24% | topPos 0.92 | taker 0.98
 - SOL: LONG_FLUSH_24H | OI/mc 0.57% | topPos 0.84 | taker 0.98
-- AVAX: LONG_FLUSH_24H | OI/mc 0.35% | topPos 0.88 | taker 0.85
-- XRP: LONG_FLUSH_24H | OI/mc -% | topPos 0.90 | taker 0.88
-- SUI: LONG_FLUSH_24H | OI/mc 0.86% | topPos 0.88 | taker 0.95
-- SEI: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc -% | topPos 0.78 | taker 0.68
-- TAO: LONG_FLUSH_24H | OI/mc 0.73% | topPos 0.87 | taker 0.93
+- AVAX: LONG_FLUSH_24H | OI/mc 0.35% | topPos 0.88 | taker 0.89
+- XRP: LONG_FLUSH_24H | OI/mc -% | topPos 0.89 | taker 0.86
+- SUI: LONG_FLUSH_24H | OI/mc 0.86% | topPos 0.89 | taker 0.95
+- SEI: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc -% | topPos 0.79 | taker 0.67
+- TAO: LONG_FLUSH_24H | OI/mc 0.73% | topPos 0.86 | taker 0.92
 - ZEC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 1.16 | taker 1.07
 
 ## Revenue / buyback flags
@@ -41,12 +41,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 17 | mean 5.0% (0.45R) | in profit 10 | older than 7d 11
-- worst: FLOKI -0.81R, KMNO -0.59R, AAVE -0.45R | best: TRX 1.34R, SENT 1.76R, 币安人生 2.94R
+- open 17 | mean 5.5% (0.52R) | in profit 10 | older than 7d 11
+- worst: FLOKI -0.79R, KMNO -0.56R, AAVE -0.42R | best: TRX 1.32R, SENT 1.79R, 币安人生 3.91R
 
 ## System
-- CoinGecko 9431/10000 used, month-end projection 10024 (100%), throttle level 2 | by script {'scan': 3070, 'check_liquidity': 476, 'breakout_check': 5759, 'counterfactual_check': 126}
+- CoinGecko 9434/10000 used, month-end projection 10027 (100%), throttle level 2 | by script {'scan': 3072, 'check_liquidity': 477, 'breakout_check': 5759, 'counterfactual_check': 126}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=400)
-- radar-flags.json scan age: 9m
+- radar-flags.json scan age: 10m
 - excluded from radar (pegged/tokenized equity): 50
