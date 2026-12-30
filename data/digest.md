@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-30 11:41 UTC
+# Radar digest - 2026-12-30 12:22 UTC
 
 ## Market
-- BTC scenario **C** | price 48889 | wk close 49944 vs 82800 | 50W 70555 (-30.71%) | 1m old
+- BTC scenario **C** | price 48889 | wk close 49944 vs 82800 | 50W 70555 (-30.71%) | 42m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.47% | ETH/BTC 0.03243 | breadth7d 32% | stables 30d -0.61%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.25pt | 7d 0.31pt | n=121
 - Gold: PAXG 1m -5.08% | real10y 2.87 (8bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -16,7 +16,8 @@
 - ALGO: **RESUMING** | +103% impulse, retr 0.27 | OI dd 11% | fund -0.0058 | hold False | inval 0.10170 | OB 0.09448-0.09747
 
 ## Pre-pump candidates
-- none
+- TRUMP: [A+E] 7d -0.5%
+- BONK: [C+E] 7d 4.4%
 
 ## ETF pipeline (new this run)
 - tron NEW: filing - TRON (TRX) Price Prediction: ETF registration took effect as TRX holds $0.29 and tests a t
@@ -47,12 +48,12 @@
 - (9 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 15 | mean 8.6% (0.74R) | in profit 12 | older than 7d 10
-- worst: TAO -0.73R, FLOKI -0.65R, LTC -0.13R | best: ALGO 1.83R, ZEC 1.91R, SENT 2.05R
+- open 15 | mean 8.1% (0.70R) | in profit 12 | older than 7d 10
+- worst: TAO -0.86R, FLOKI -0.67R, LTC -0.14R | best: AERO 1.62R, ZEC 1.90R, SENT 2.07R
 
 ## System
-- CoinGecko 9481/10000 used, month-end projection 9977 (100%), throttle level 1 | by script {'scan': 3108, 'check_liquidity': 487, 'breakout_check': 5759, 'counterfactual_check': 127}
+- CoinGecko 9535/10000 used, month-end projection 10020 (100%), throttle level 2 | by script {'scan': 3110, 'check_liquidity': 488, 'breakout_check': 5810, 'counterfactual_check': 127}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=401)
-- radar-flags.json scan age: 10m
+- radar-flags.json scan age: 22m
 - excluded from radar (pegged/tokenized equity): 49
