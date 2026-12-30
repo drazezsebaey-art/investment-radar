@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-30 15:42 UTC
+# Radar digest - 2026-12-30 16:09 UTC
 
 ## Market
-- BTC scenario **C** | price 48939 | wk close 49944 vs 82800 | 50W 70555 (-30.64%) | 1m old
+- BTC scenario **C** | price 48939 | wk close 49944 vs 82800 | 50W 70555 (-30.64%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.51% | ETH/BTC 0.03229 | breadth7d 32% | stables 30d -0.61%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.34pt | 7d 0.54pt | n=121
 - Gold: PAXG 1m -5.08% | real10y 2.87 (8bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -16,7 +16,6 @@
 
 ## Pre-pump candidates
 - TRUMP: [A+E] 7d 1.3%
-- M: [C+E] 7d 3.9%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP News Today: Can Price React to Quantum Plan and ETF Lull? - CoinGabbar
@@ -42,12 +41,12 @@
 - (9 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 15 | mean 8.4% (0.74R) | in profit 11 | older than 7d 10
-- worst: TAO -0.73R, FLOKI -0.69R, LTC -0.13R | best: AERO 1.66R, ZEC 2.00R, SENT 2.09R
+- open 15 | mean 8.3% (0.72R) | in profit 11 | older than 7d 10
+- worst: TAO -0.75R, FLOKI -0.69R, LTC -0.15R | best: AERO 1.66R, ZEC 1.89R, SENT 2.13R
 
 ## System
-- CoinGecko 9551/10000 used, month-end projection 9994 (100%), throttle level 1 | by script {'scan': 3124, 'check_liquidity': 490, 'breakout_check': 5810, 'counterfactual_check': 127}
+- CoinGecko 9557/10000 used, month-end projection 9987 (100%), throttle level 1 | by script {'scan': 3126, 'check_liquidity': 491, 'breakout_check': 5810, 'counterfactual_check': 130}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=401)
-- radar-flags.json scan age: 12m
+- radar-flags.json scan age: 9m
 - excluded from radar (pegged/tokenized equity): 50
