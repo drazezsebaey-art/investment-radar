@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-30 01:41 UTC
+# Radar digest - 2026-12-30 02:08 UTC
 
 ## Market
-- BTC scenario **C** | price 48239 | wk close 49944 vs 82800 | 50W 70555 (-31.63%) | 1m old
+- BTC scenario **C** | price 48239 | wk close 49944 vs 82800 | 50W 70555 (-31.63%) | 29m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.45% | ETH/BTC 0.03198 | breadth7d -% | stables 30d -0.72%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.25pt | 7d 0.16pt | n=121
 - Gold: PAXG 1m -5.17% | real10y 2.87 (8bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -17,7 +17,6 @@
 
 ## Pre-pump candidates
 - STRK: [B+C] 7d 4.9%
-- KMNO: [B+C] 7d 10.1%
 
 ## ETF pipeline (new this run)
 - solana NEW: delay_or_rejection - 21Shares Solana Staking ETF Announced Transfer or Voluntary Withdrawal of Listing - Tradin
@@ -48,12 +47,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 17 | mean 5.5% (0.51R) | in profit 10 | older than 7d 11
-- worst: KMNO -0.77R, FLOKI -0.76R, MET -0.26R | best: TRX 1.32R, SENT 1.71R, 币安人生 3.32R
+- open 17 | mean 5.3% (0.49R) | in profit 10 | older than 7d 11
+- worst: FLOKI -0.79R, KMNO -0.74R, MET -0.32R | best: TRX 1.34R, SENT 1.72R, 币安人生 3.26R
 
 ## System
-- CoinGecko 9420/10000 used, month-end projection 10055 (101%), throttle level 2 | by script {'scan': 3060, 'check_liquidity': 475, 'breakout_check': 5759, 'counterfactual_check': 126}
+- CoinGecko 9422/10000 used, month-end projection 10043 (100%), throttle level 2 | by script {'scan': 3062, 'check_liquidity': 475, 'breakout_check': 5759, 'counterfactual_check': 126}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=399)
-- radar-flags.json scan age: 11m
+- radar-flags.json scan age: 8m
 - excluded from radar (pegged/tokenized equity): 50
