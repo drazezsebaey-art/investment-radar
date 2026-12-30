@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-30 21:42 UTC
+# Radar digest - 2026-12-30 22:09 UTC
 
 ## Market
-- BTC scenario **C** | price 48914 | wk close 49944 vs 82800 | 50W 70555 (-30.67%) | 1m old
+- BTC scenario **C** | price 48914 | wk close 49944 vs 82800 | 50W 70555 (-30.67%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.47% | ETH/BTC 0.03219 | breadth7d 25% | stables 30d -0.61%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.38pt | 7d 0.38pt | n=121
 - Gold: PAXG 1m -4.47% | real10y 2.87 (8bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -15,8 +15,8 @@
 - ALGO: **RESUMING** | +103% impulse, retr 0.35 | OI dd 19% | fund -0.0120 | hold False | inval 0.10170 | OB 0.09448-0.09747
 
 ## Pre-pump candidates
-- M: [C+E] 7d -1.8%
 - TRUMP: [A+E] 7d -1.8%
+- WIF: [C+E] 7d 2.1%
 
 ## ETF pipeline (new this run)
 - tron NEW: other - Canary Staked TRX ETF announces staking income distribution to shareholders By Investing.c
@@ -41,12 +41,12 @@
 - (9 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 15 | mean 6.7% (0.55R) | in profit 11 | older than 7d 10
-- worst: TAO -0.94R, FLOKI -0.77R, LTC -0.24R | best: AERO 1.48R, ZEC 1.98R, SENT 2.14R
+- open 15 | mean 7.2% (0.59R) | in profit 11 | older than 7d 10
+- worst: TAO -0.91R, FLOKI -0.75R, LTC -0.21R | best: AERO 1.49R, ZEC 2.06R, SENT 2.20R
 
 ## System
-- CoinGecko 9637/10000 used, month-end projection 10000 (100%), throttle level 1 | by script {'scan': 3148, 'check_liquidity': 494, 'breakout_check': 5865, 'counterfactual_check': 130}
+- CoinGecko 9640/10000 used, month-end projection 9989 (100%), throttle level 1 | by script {'scan': 3150, 'check_liquidity': 495, 'breakout_check': 5865, 'counterfactual_check': 130}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=403)
-- radar-flags.json scan age: 12m
+- radar-flags.json scan age: 9m
 - excluded from radar (pegged/tokenized equity): 50
