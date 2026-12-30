@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-30 20:41 UTC
+# Radar digest - 2026-12-30 21:09 UTC
 
 ## Market
 - BTC scenario **C** | price 48283 | wk close 49944 vs 82800 | 50W 70555 (-31.57%) | 1h old
@@ -16,9 +16,8 @@
 - ALGO: **RESUMING** | +103% impulse, retr 0.34 | OI dd 18% | fund -0.0139 | hold False | inval 0.10170 | OB 0.09448-0.09747
 
 ## Pre-pump candidates
-- TRUMP: [A+E] 7d -1.7%
-- M: [C+E] 7d -1.5%
-- WIF: [C+E] 7d 1.9%
+- TRUMP: [A+E] 7d -1.8%
+- WIF: [C+E] 7d 2.1%
 
 ## ETF pipeline (new this run)
 - ripple NEW: institutional_backing - XRPC: Canary XRP ETF to pay sponsor fee in cash or XRP from 2027 - Quantisnow
@@ -44,12 +43,12 @@
 - (9 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 15 | mean 6.7% (0.53R) | in profit 9 | older than 7d 10
-- worst: TAO -0.89R, FLOKI -0.78R, LTC -0.23R | best: ALGO 1.49R, ZEC 1.99R, SENT 2.09R
+- open 15 | mean 6.5% (0.51R) | in profit 9 | older than 7d 10
+- worst: TAO -0.88R, FLOKI -0.80R, LTC -0.25R | best: ALGO 1.50R, ZEC 2.00R, SENT 2.10R
 
 ## System
-- CoinGecko 9632/10000 used, month-end projection 10009 (100%), throttle level 2 | by script {'scan': 3144, 'check_liquidity': 493, 'breakout_check': 5865, 'counterfactual_check': 130}
+- CoinGecko 9635/10000 used, month-end projection 9998 (100%), throttle level 1 | by script {'scan': 3146, 'check_liquidity': 494, 'breakout_check': 5865, 'counterfactual_check': 130}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=403)
-- radar-flags.json scan age: 11m
+- radar-flags.json scan age: 9m
 - excluded from radar (pegged/tokenized equity): 50
