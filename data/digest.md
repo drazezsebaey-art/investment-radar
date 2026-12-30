@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-30 16:41 UTC
+# Radar digest - 2026-12-30 17:09 UTC
 
 ## Market
 - BTC scenario **C** | price 48939 | wk close 49944 vs 82800 | 50W 70555 (-30.64%) | 1h old
@@ -15,7 +15,8 @@
 - STRK: **RESUMING** | +203% impulse, retr 0.05 | OI dd 5% | fund 0.0022 | hold False | inval 0.05260 | OB 0.05260-0.05473
 
 ## Pre-pump candidates
-- TRUMP: [A+E] 7d 2.7%
+- TRUMP: [A+C+E] 7d 2.7%
+- WIF: [C+E] 7d 9.2%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP News Today: Can Price React to Quantum Plan and ETF Lull? - CoinGabbar
@@ -41,12 +42,12 @@
 - (9 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 15 | mean 7.9% (0.68R) | in profit 11 | older than 7d 10
-- worst: TAO -0.76R, FLOKI -0.70R, LTC -0.16R | best: ALGO 1.67R, ZEC 1.86R, SENT 2.09R
+- open 15 | mean 7.5% (0.63R) | in profit 11 | older than 7d 10
+- worst: TAO -0.81R, FLOKI -0.73R, LTC -0.19R | best: ALGO 1.60R, ZEC 1.89R, SENT 2.07R
 
 ## System
-- CoinGecko 9559/10000 used, month-end projection 9989 (100%), throttle level 1 | by script {'scan': 3128, 'check_liquidity': 491, 'breakout_check': 5810, 'counterfactual_check': 130}
+- CoinGecko 9561/10000 used, month-end projection 9977 (100%), throttle level 1 | by script {'scan': 3130, 'check_liquidity': 491, 'breakout_check': 5810, 'counterfactual_check': 130}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=401)
-- radar-flags.json scan age: 11m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 9m
+- excluded from radar (pegged/tokenized equity): 51
