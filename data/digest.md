@@ -1,35 +1,36 @@
-# Radar digest - 2026-12-30 23:09 UTC
+# Radar digest - 2026-12-30 23:43 UTC
 
 ## Market
-- BTC scenario **C** | price 48914 | wk close 49944 vs 82800 | 50W 70555 (-30.67%) | 1h old
-- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.47% | ETH/BTC 0.03219 | breadth7d 25% | stables 30d -0.61%
-- Alt risk (BTC.D): **NORMAL**  | 3d -0.38pt | 7d 0.38pt | n=121
+- BTC scenario **C** | price 49871 | wk close 49944 vs 82800 | 50W 70555 (-29.32%) | 1m old
+- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.97% | ETH/BTC 0.03185 | breadth7d 18% | stables 30d -0.61%
+- Alt risk (BTC.D): **NORMAL**  | 3d 0.23pt | 7d 0.95pt | n=121
 - Gold: PAXG 1m -4.32% | real10y 2.89 (11bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
 - 10y 1w: 5bp = real 2 + breakeven 0 -> **SMALL_MOVE**
 - 10y 1m: 14bp = real 11 + breakeven -2 -> **REAL_YIELD_DRIVEN**
 
 ## Coins in correction (entry_ready first)
-- ZEC: **BROKEN** | +48% impulse, retr 0.06 | OI dd 12% | fund 0.0100 | hold False | inval 766.58000 | OB 766.58000-797.31000
-- STRK: **ONGOING** | +206% impulse, retr 0.05 | OI dd 13% | fund 0.0050 | hold False | inval 0.05260 | OB 0.03628-0.03798
-- WLD: **ONGOING** | +61% impulse, retr 0.25 | OI dd 60% | fund 0.0094 | hold True | inval 0.23270 | OB 0.16960-0.21770
-- ALGO: **RESUMING** | +103% impulse, retr 0.35 | OI dd 19% | fund -0.0120 | hold False | inval 0.10170 | OB 0.09448-0.09747
+- STRK: **ONGOING** | +206% impulse, retr 0.03 | OI dd 13% | fund 0.0050 | hold False | inval 0.05260 | OB 0.03628-0.03798
+- VVV: **ONGOING** | +104% impulse, retr 0.12 | OI dd 14% | fund -0.0052 | hold False | inval 31.21000 | OB 31.21000-33.00000
+- ZEC: **ONGOING** | +69% impulse, retr 0.04 | OI dd 12% | fund 0.0100 | hold False | inval 766.58000 | OB 766.58000-797.31000
+- CC: **RESET_DONE** | +66% impulse, retr 0.12 | OI dd 11% | fund -0.0016 | hold False | inval 0.07926 | OB 0.08479-0.08846
+- WLD: **RESUMING** | +61% impulse, retr 0.16 | OI dd 60% | fund 0.0091 | hold True | inval 0.23270 | OB 0.23270-0.24170
 
 ## Pre-pump candidates
-- TRUMP: [A+E] 7d -0.6%
+- TRUMP: [A+E] 7d 0.8%
 
 ## ETF pipeline (new this run)
-- tron NEW: other - Canary Staked TRX ETF announces staking income distribution to shareholders By Investing.c
-- zcash: other - Zcash ETF Beats Bitcoin and Ethereum Funds: Can ZEC Reach $1,000? - Cryptonews.net
+- sui: other - 2x Sui ETF (SUIL) ETF Price and Holdings - Business Insider
+- ondo-finance: other - Invesco QQQ ETF (Ondo Tokenized ETF) - Blockworks
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_24H | OI/mc 0.23% | topPos 0.94 | taker 1.01
-- ETH: SHORT_SQUEEZE_24H | OI/mc 0.66% | topPos 0.91 | taker 1.06
+- BTC: SHORT_SQUEEZE_24H | OI/mc 0.23% | topPos 0.95 | taker 1.01
+- ETH: SHORT_SQUEEZE_24H | OI/mc 0.66% | topPos 0.91 | taker 1.05
 - SOL: SHORT_SQUEEZE_24H | OI/mc 0.55% | topPos 0.82 | taker 1.02
-- NEAR: SHORT_SQUEEZE_24H | OI/mc 1.06% | topPos 0.96 | taker 1.04
-- SUI: LONG_FLUSH_24H | OI/mc 0.84% | topPos 0.89 | taker 0.94
-- SEI: LONG_FLUSH_24H | OI/mc 0.69% | topPos 0.83 | taker 0.96
-- TAO: LONG_FLUSH_24H | OI/mc 0.77% | topPos 0.85 | taker 1.01
-- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.18% | topPos 1.18 | taker 1.07
+- NEAR: SHORT_SQUEEZE_24H | OI/mc 1.06% | topPos 0.95 | taker 1.05
+- SUI: LONG_FLUSH_24H | OI/mc 0.85% | topPos 0.88 | taker 0.94
+- SEI: AGGRESSIVE_BUYING, LONG_FLUSH_24H | OI/mc 0.68% | topPos 0.83 | taker 1.24
+- TAO: LONG_FLUSH_24H | OI/mc 0.77% | topPos 0.84 | taker 1.01
+- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.20% | topPos 1.18 | taker 1.07
 
 ## Revenue / buyback flags
 - collector-crypt: CHEAP_VS_REVENUE
@@ -40,12 +41,12 @@
 - (9 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 15 | mean 8.4% (0.72R) | in profit 11 | older than 7d 10
-- worst: TAO -0.77R, FLOKI -0.69R, LTC -0.18R | best: AERO 1.62R, ZEC 2.18R, SENT 2.24R
+- open 15 | mean 9.1% (0.79R) | in profit 11 | older than 7d 10
+- worst: TAO -0.76R, FLOKI -0.69R, LTC -0.17R | best: AERO 1.66R, ZEC 2.19R, SENT 2.24R
 
 ## System
-- CoinGecko 9646/10000 used, month-end projection 9981 (100%), throttle level 1 | by script {'scan': 3154, 'check_liquidity': 497, 'breakout_check': 5865, 'counterfactual_check': 130}
+- CoinGecko 9648/10000 used, month-end projection 9983 (100%), throttle level 1 | by script {'scan': 3156, 'check_liquidity': 497, 'breakout_check': 5865, 'counterfactual_check': 130}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=403)
-- radar-flags.json scan age: 9m
+- radar-flags.json scan age: 12m
 - excluded from radar (pegged/tokenized equity): 50
