@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-30 12:22 UTC
+# Radar digest - 2026-12-30 12:41 UTC
 
 ## Market
-- BTC scenario **C** | price 48889 | wk close 49944 vs 82800 | 50W 70555 (-30.71%) | 42m old
+- BTC scenario **C** | price 48889 | wk close 49944 vs 82800 | 50W 70555 (-30.71%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.47% | ETH/BTC 0.03243 | breadth7d 32% | stables 30d -0.61%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.25pt | 7d 0.31pt | n=121
 - Gold: PAXG 1m -5.08% | real10y 2.87 (8bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -17,7 +17,7 @@
 
 ## Pre-pump candidates
 - TRUMP: [A+E] 7d -0.5%
-- BONK: [C+E] 7d 4.4%
+- 币安人生: [C+E] 7d 9.9%
 
 ## ETF pipeline (new this run)
 - tron NEW: filing - TRON (TRX) Price Prediction: ETF registration took effect as TRX holds $0.29 and tests a t
@@ -30,14 +30,14 @@
 - tron NEW: other - Canary Staked TRX ETF to Distribute Net Staking Income - StockTitan
 
 ## Derivatives flags (OKX)
-- ETH: SHORT_SQUEEZE_24H | OI/mc 0.70% | topPos 0.92 | taker 1.05
-- SOL: SHORT_SQUEEZE_24H | OI/mc 0.59% | topPos 0.84 | taker 1.07
-- SUI: LONG_FLUSH_24H | OI/mc 0.89% | topPos 0.89 | taker 1.02
-- SEI: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.75% | topPos 0.82 | taker 0.74
-- TAO: LONG_FLUSH_24H | OI/mc 0.78% | topPos 0.85 | taker 1.00
-- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.28% | topPos 1.18 | taker 1.09
-- WLD: LONG_FLUSH_24H | OI/mc 1.98% | topPos 0.87 | taker 1.05
-- ADA: LONG_FLUSH_24H | OI/mc 0.53% | topPos 0.92 | taker 0.89
+- SOL: SHORT_SQUEEZE_24H | OI/mc 0.58% | topPos 0.84 | taker 1.05
+- AVAX: LONG_FLUSH_24H | OI/mc 0.35% | topPos 0.89 | taker 0.99
+- SUI: LONG_FLUSH_24H | OI/mc 0.89% | topPos 0.89 | taker 0.97
+- SEI: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.74% | topPos 0.82 | taker 0.76
+- TAO: LONG_FLUSH_24H | OI/mc 0.75% | topPos 0.84 | taker 1.02
+- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.29% | topPos 1.19 | taker 1.09
+- WLD: LONG_FLUSH_24H | OI/mc 1.99% | topPos 0.88 | taker 1.05
+- ADA: LONG_FLUSH_24H | OI/mc 0.53% | topPos 0.93 | taker 0.88
 
 ## Revenue / buyback flags
 - collector-crypt: CHEAP_VS_REVENUE
@@ -48,12 +48,12 @@
 - (9 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 15 | mean 8.1% (0.70R) | in profit 12 | older than 7d 10
-- worst: TAO -0.86R, FLOKI -0.67R, LTC -0.14R | best: AERO 1.62R, ZEC 1.90R, SENT 2.07R
+- open 15 | mean 8.7% (0.76R) | in profit 12 | older than 7d 10
+- worst: FLOKI -0.66R, TAO -0.63R, LTC -0.13R | best: AERO 1.65R, ZEC 1.92R, SENT 2.09R
 
 ## System
-- CoinGecko 9535/10000 used, month-end projection 10020 (100%), throttle level 2 | by script {'scan': 3110, 'check_liquidity': 488, 'breakout_check': 5810, 'counterfactual_check': 127}
+- CoinGecko 9537/10000 used, month-end projection 10022 (100%), throttle level 2 | by script {'scan': 3112, 'check_liquidity': 488, 'breakout_check': 5810, 'counterfactual_check': 127}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=401)
-- radar-flags.json scan age: 22m
+- radar-flags.json scan age: 11m
 - excluded from radar (pegged/tokenized equity): 49
