@@ -1,10 +1,10 @@
-# Radar digest - 2026-12-30 10:09 UTC
+# Radar digest - 2026-12-30 10:41 UTC
 
 ## Market
-- BTC scenario **C** | price 48709 | wk close 49944 vs 82800 | 50W 70555 (-30.96%) | 29m old
+- BTC scenario **C** | price 48709 | wk close 49944 vs 82800 | 50W 70555 (-30.96%) | 60m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.44% | ETH/BTC 0.03239 | breadth7d 26% | stables 30d -0.61%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.28pt | 7d 0.28pt | n=121
-- Gold: PAXG 1m -5.09% | real10y 2.87 (8bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
+- Gold: PAXG 1m -5.08% | real10y 2.87 (8bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
 - 10y 1w: 6bp = real 3 + breakeven 3 -> **SMALL_MOVE**
 - 10y 1m: 10bp = real 8 + breakeven 3 -> **REAL_YIELD_DRIVEN**
 
@@ -24,14 +24,14 @@
 - zcash: other - Zcash climbs back above $900 as Grayscale ETF draws $25.9 million in two sessions - PrimeX
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_24H | OI/mc 0.24% | topPos 0.94 | taker 1.00
-- ETH: SHORT_SQUEEZE_24H | OI/mc 0.69% | topPos 0.92 | taker 1.02
+- ETH: SHORT_SQUEEZE_24H | OI/mc 0.69% | topPos 0.92 | taker 1.03
 - SOL: SHORT_SQUEEZE_24H | OI/mc 0.58% | topPos 0.84 | taker 1.06
-- AVAX: LONG_FLUSH_24H | OI/mc 0.35% | topPos 0.88 | taker 0.98
-- SUI: LONG_FLUSH_24H | OI/mc 0.89% | topPos 0.88 | taker 1.01
-- SEI: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc -% | topPos 0.80 | taker 0.73
-- TAO: LONG_FLUSH_24H | OI/mc 0.75% | topPos 0.83 | taker 1.03
-- ZEC: LONG_FLUSH_24H | OI/mc 1.28% | topPos 1.20 | taker 1.11
+- AVAX: LONG_FLUSH_24H | OI/mc 0.35% | topPos 0.89 | taker 1.00
+- SUI: LONG_FLUSH_24H | OI/mc 0.89% | topPos 0.89 | taker 1.02
+- SEI: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.76% | topPos 0.81 | taker 0.74
+- TAO: LONG_FLUSH_24H | OI/mc 0.76% | topPos 0.81 | taker 1.00
+- WLD: LONG_FLUSH_24H | OI/mc 1.97% | topPos 0.88 | taker 1.07
+- ADA: LONG_FLUSH_24H | OI/mc 0.54% | topPos 0.92 | taker 0.89
 
 ## Revenue / buyback flags
 - collector-crypt: CHEAP_VS_REVENUE
@@ -42,12 +42,12 @@
 - (9 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 15 | mean 7.9% (0.66R) | in profit 11 | older than 7d 10
-- worst: FLOKI -0.67R, TAO -0.63R, LTC -0.17R | best: ALGO 1.73R, ZEC 1.79R, SENT 2.04R
+- open 15 | mean 8.2% (0.68R) | in profit 11 | older than 7d 10
+- worst: FLOKI -0.67R, TAO -0.66R, LTC -0.14R | best: ALGO 1.72R, ZEC 1.90R, SENT 2.02R
 
 ## System
-- CoinGecko 9473/10000 used, month-end projection 9983 (100%), throttle level 1 | by script {'scan': 3102, 'check_liquidity': 485, 'breakout_check': 5759, 'counterfactual_check': 127}
+- CoinGecko 9476/10000 used, month-end projection 9986 (100%), throttle level 1 | by script {'scan': 3104, 'check_liquidity': 486, 'breakout_check': 5759, 'counterfactual_check': 127}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=401)
-- radar-flags.json scan age: 9m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 10m
+- excluded from radar (pegged/tokenized equity): 49
