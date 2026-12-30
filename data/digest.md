@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-30 08:41 UTC
+# Radar digest - 2026-12-30 09:09 UTC
 
 ## Market
 - BTC scenario **C** | price 48664 | wk close 49944 vs 82800 | 50W 70555 (-31.03%) | 1h old
@@ -16,7 +16,7 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.25 | OI dd 61% | fund -0.0154 | hold True | inval 0.23380 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
-- BONK: [C+E] 7d 2.9%
+- none
 
 ## ETF pipeline (new this run)
 - solana NEW: other - 21Shares Expands US Crypto ETF Closures to Nine With ETH, SOL and DOGE Funds - Cryptonews.
@@ -41,12 +41,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 16 | mean 6.3% (0.51R) | in profit 11 | older than 7d 10
-- worst: KMNO -0.78R, FLOKI -0.66R, TAO -0.50R | best: ALGO 1.60R, ZEC 1.94R, SENT 1.99R
+- open 16 | mean 6.9% (0.56R) | in profit 11 | older than 7d 10
+- worst: KMNO -0.83R, FLOKI -0.66R, TAO -0.46R | best: ALGO 1.66R, SENT 2.01R, ZEC 2.01R
 
 ## System
-- CoinGecko 9465/10000 used, month-end projection 10003 (100%), throttle level 2 | by script {'scan': 3096, 'check_liquidity': 483, 'breakout_check': 5759, 'counterfactual_check': 127}
+- CoinGecko 9468/10000 used, month-end projection 9992 (100%), throttle level 1 | by script {'scan': 3098, 'check_liquidity': 484, 'breakout_check': 5759, 'counterfactual_check': 127}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=401)
-- radar-flags.json scan age: 11m
-- excluded from radar (pegged/tokenized equity): 49
+- radar-flags.json scan age: 9m
+- excluded from radar (pegged/tokenized equity): 50
