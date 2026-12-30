@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-30 00:41 UTC
+# Radar digest - 2026-12-30 01:08 UTC
 
 ## Market
 - BTC scenario **C** | price 48091 | wk close 49944 vs 82800 | 50W 70555 (-31.84%) | 1h old
@@ -15,7 +15,7 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.32 | OI dd 60% | fund -0.0604 | hold True | inval 0.23380 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
-- KMNO: [B+C] 7d 8.5%
+- KMNO: [B+C] 7d 10.1%
 
 ## ETF pipeline (new this run)
 - zcash: other - Zcash Price Prediction: ZEC Could Rally Past $1,000 as ETF Inflows Turn Positive - Yahoo! 
@@ -46,12 +46,12 @@
 - (7 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 17 | mean 5.2% (0.48R) | in profit 9 | older than 7d 11
-- worst: KMNO -0.76R, FLOKI -0.76R, AAVE -0.26R | best: ALGO 1.25R, SENT 1.70R, 币安人生 3.24R
+- open 17 | mean 5.3% (0.49R) | in profit 10 | older than 7d 11
+- worst: KMNO -0.79R, FLOKI -0.76R, LTC -0.24R | best: ZEC 1.26R, SENT 1.72R, 币安人生 3.22R
 
 ## System
-- CoinGecko 9416/10000 used, month-end projection 10065 (101%), throttle level 2 | by script {'scan': 3056, 'check_liquidity': 475, 'breakout_check': 5759, 'counterfactual_check': 126}
+- CoinGecko 9418/10000 used, month-end projection 10053 (100%), throttle level 2 | by script {'scan': 3058, 'check_liquidity': 475, 'breakout_check': 5759, 'counterfactual_check': 126}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=399)
-- radar-flags.json scan age: 11m
+- radar-flags.json scan age: 8m
 - excluded from radar (pegged/tokenized equity): 50
