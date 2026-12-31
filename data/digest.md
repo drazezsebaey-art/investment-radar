@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-31 18:08 UTC
+# Radar digest - 2026-12-31 18:40 UTC
 
 ## Market
-- BTC scenario **C** | price 49236 | wk close 49944 vs 82800 | 50W 70555 (-30.22%) | 28m old
+- BTC scenario **C** | price 49236 | wk close 49944 vs 82800 | 50W 70555 (-30.22%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.90% | ETH/BTC 0.03233 | breadth7d 14% | stables 30d -0.27%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.28pt | 7d 0.24pt | n=121
 - Gold: PAXG 1m -3.93% | real10y 2.89 (11bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -13,7 +13,7 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.48 | OI dd 63% | fund -0.0437 | hold True | inval 0.21880 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
-- DOGE: [A+E] 7d -9.5%
+- none
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - Morgan Stanley Discloses XRP ETF Holdings as Token Tumbles 70% From Peak - BigGo Finance
@@ -23,11 +23,11 @@
 - BTC: LONG_FLUSH_24H | OI/mc -% | topPos 0.94 | taker 1.04
 - ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.90 | taker 1.06
 - SOL: LONG_FLUSH_24H | OI/mc 0.60% | topPos 0.82 | taker 1.00
-- NEAR: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.97 | taker 0.97
-- XRP: LONG_FLUSH_24H | OI/mc 0.16% | topPos 0.90 | taker 0.92
-- SUI: LONG_FLUSH_24H | OI/mc 0.85% | topPos 0.84 | taker 1.00
-- TAO: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc -% | topPos 0.88 | taker 0.88
-- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.24% | topPos 1.15 | taker 1.04
+- NEAR: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.97 | taker 0.98
+- XRP: LONG_FLUSH_24H | OI/mc 0.16% | topPos 0.90 | taker 0.94
+- SUI: LONG_FLUSH_24H | OI/mc 0.85% | topPos 0.84 | taker 1.02
+- TAO: LONG_FLUSH_24H | OI/mc -% | topPos 0.88 | taker 0.88
+- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.23% | topPos 1.15 | taker 1.04
 
 ## Revenue / buyback flags
 - ethereum: REVENUE_ACCELERATING
@@ -39,12 +39,12 @@
 - (11 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 16 | mean 6.1% (0.49R) | in profit 9 | older than 7d 10
-- worst: TAO -0.78R, FLOKI -0.74R, AR -0.33R | best: AERO 1.67R, SENT 1.79R, ZEC 2.51R
+- open 16 | mean 6.2% (0.50R) | in profit 9 | older than 7d 10
+- worst: FLOKI -0.72R, TAO -0.72R, ZAMA -0.38R | best: AERO 1.67R, SENT 1.78R, ZEC 2.54R
 
 ## System
-- CoinGecko 9841/10000 used, month-end projection 9921 (99%), throttle level 2 | by script {'scan': 3238, 'check_liquidity': 499, 'breakout_check': 5972, 'counterfactual_check': 132}
+- CoinGecko 9843/10000 used, month-end projection 9923 (99%), throttle level 2 | by script {'scan': 3240, 'check_liquidity': 499, 'breakout_check': 5972, 'counterfactual_check': 132}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 NOT_SUPPORTED (n=407)
-- radar-flags.json scan age: 8m
-- excluded from radar (pegged/tokenized equity): 52
+- radar-flags.json scan age: 10m
+- excluded from radar (pegged/tokenized equity): 51
