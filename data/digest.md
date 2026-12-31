@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-31 16:40 UTC
+# Radar digest - 2026-12-31 17:08 UTC
 
 ## Market
 - BTC scenario **C** | price 50238 | wk close 49944 vs 82800 | 50W 70555 (-28.80%) | 1h old
@@ -14,7 +14,7 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.45 | OI dd 61% | fund -0.0090 | hold False | inval 0.21880 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
-- DOGE: [A+E] 7d -8.0%
+- DOGE: [A+E] 7d -9.5%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - Canary XRP ETF Fee Change: What Is Different for XRPC Holders? - Howl.Link
@@ -41,12 +41,12 @@
 - (11 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 17 | mean 5.7% (0.45R) | in profit 9 | older than 7d 10
-- worst: NIGHT -0.84R, FLOKI -0.76R, TAO -0.75R | best: SENT 1.79R, AERO 1.90R, ZEC 2.42R
+- open 16 | mean 6.2% (0.51R) | in profit 9 | older than 7d 10
+- worst: TAO -0.79R, FLOKI -0.78R, WLD -0.31R | best: SENT 1.79R, AERO 1.85R, ZEC 2.47R
 
 ## System
-- CoinGecko 9835/10000 used, month-end projection 9942 (99%), throttle level 2 | by script {'scan': 3232, 'check_liquidity': 499, 'breakout_check': 5972, 'counterfactual_check': 132}
+- CoinGecko 9837/10000 used, month-end projection 9930 (99%), throttle level 2 | by script {'scan': 3234, 'check_liquidity': 499, 'breakout_check': 5972, 'counterfactual_check': 132}
 - Trials guard: OK (0 untracked)
-- Hypotheses: H1 NOT_SUPPORTED (n=67), H2 NOT_SUPPORTED (n=406)
-- radar-flags.json scan age: 10m
+- Hypotheses: H1 NOT_SUPPORTED (n=67), H2 NOT_SUPPORTED (n=407)
+- radar-flags.json scan age: 8m
 - excluded from radar (pegged/tokenized equity): 51
