@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-31 01:42 UTC
+# Radar digest - 2026-12-31 02:09 UTC
 
 ## Market
-- BTC scenario **C** | price 50959 | wk close 49944 vs 82800 | 50W 70555 (-27.77%) | 1m old
+- BTC scenario **C** | price 50959 | wk close 49944 vs 82800 | 50W 70555 (-27.77%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.97% | ETH/BTC 0.03185 | breadth7d 18% | stables 30d -0.61%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.23pt | 7d 0.95pt | n=121
 - Gold: PAXG 1m -4.32% | real10y 2.89 (11bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -18,12 +18,12 @@
 ## Pre-pump candidates
 - DOGE: [A+E] 7d -3.9%
 - AVAX: [A+E] 7d -1.1%
-- XRP: [A+E] 7d -1.0%
+- XRP: [A+E] 7d -0.8%
 - HYPE: [A+E] 7d -0.8%
-- SUI: [A+E] 7d -0.6%
+- SUI: [A+E] 7d -0.5%
 - TRX: [A+E] 7d 0.8%
 - TRUMP: [A+E] 7d 1.5%
-- SOL: [A+E] 7d 3.9%
+- SOL: [A+E] 7d 3.6%
 
 ## ETF pipeline (new this run)
 - dogecoin NEW: delay_or_rejection - 21Shares Dogecoin ETF Announced Transfer or Voluntary Withdrawal of Listing - TradingView
@@ -54,12 +54,12 @@
 - (9 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 17 | mean 11.4% (1.06R) | in profit 15 | older than 7d 10
-- worst: TAO -0.64R, FLOKI -0.47R, LTC 0.08R | best: MET 2.29R, AERO 2.31R, ZEC 2.38R
+- open 17 | mean 10.3% (0.95R) | in profit 15 | older than 7d 10
+- worst: TAO -0.77R, FLOKI -0.52R, LTC 0.05R | best: AERO 2.12R, SENT 2.23R, ZEC 2.27R
 
 ## System
-- CoinGecko 9707/10000 used, month-end projection 10017 (100%), throttle level 2 | by script {'scan': 3164, 'check_liquidity': 499, 'breakout_check': 5912, 'counterfactual_check': 132}
+- CoinGecko 9709/10000 used, month-end projection 10005 (100%), throttle level 2 | by script {'scan': 3166, 'check_liquidity': 499, 'breakout_check': 5912, 'counterfactual_check': 132}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=404)
-- radar-flags.json scan age: 12m
+- radar-flags.json scan age: 9m
 - excluded from radar (pegged/tokenized equity): 49
