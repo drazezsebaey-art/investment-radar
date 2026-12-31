@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-31 02:41 UTC
+# Radar digest - 2026-12-31 03:09 UTC
 
 ## Market
 - BTC scenario **C** | price 50959 | wk close 49944 vs 82800 | 50W 70555 (-27.77%) | 1h old
@@ -17,13 +17,13 @@
 
 ## Pre-pump candidates
 - DOGE: [A+E] 7d -3.7%
-- AVAX: [A+E] 7d -1.1%
-- XRP: [A+E] 7d -0.8%
-- SUI: [A+E] 7d -0.5%
+- AVAX: [A+E] 7d -1.5%
+- XRP: [A+E] 7d -0.5%
 - HYPE: [A+E] 7d -0.1%
+- SUI: [A+E] 7d 0.1%
 - TRX: [A+E] 7d 0.8%
 - TRUMP: [A+E] 7d 2.0%
-- SOL: [A+E] 7d 3.6%
+- SOL: [A+E] 7d 4.1%
 
 ## ETF pipeline (new this run)
 - dogecoin NEW: delay_or_rejection - 21Shares Dogecoin ETF Announced Transfer or Voluntary Withdrawal of Listing - TradingView
@@ -54,12 +54,12 @@
 - (9 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 17 | mean 10.9% (1.00R) | in profit 15 | older than 7d 10
-- worst: TAO -0.72R, FLOKI -0.49R, LTC 0.04R | best: SENT 2.22R, ZEC 2.35R, MET 2.39R
+- open 17 | mean 11.0% (1.01R) | in profit 15 | older than 7d 10
+- worst: TAO -0.74R, FLOKI -0.48R, LTC 0.03R | best: AERO 2.28R, ZEC 2.34R, MET 2.39R
 
 ## System
-- CoinGecko 9711/10000 used, month-end projection 10007 (100%), throttle level 2 | by script {'scan': 3168, 'check_liquidity': 499, 'breakout_check': 5912, 'counterfactual_check': 132}
+- CoinGecko 9713/10000 used, month-end projection 9995 (100%), throttle level 2 | by script {'scan': 3170, 'check_liquidity': 499, 'breakout_check': 5912, 'counterfactual_check': 132}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=404)
-- radar-flags.json scan age: 11m
+- radar-flags.json scan age: 8m
 - excluded from radar (pegged/tokenized equity): 49
