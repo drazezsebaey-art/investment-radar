@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-31 22:39 UTC
+# Radar digest - 2026-12-31 23:08 UTC
 
 ## Market
-- BTC scenario **C** | price 49409 | wk close 49944 vs 82800 | 50W 70555 (-29.97%) | 59m old
+- BTC scenario **C** | price 49409 | wk close 49944 vs 82800 | 50W 70555 (-29.97%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.74% | ETH/BTC 0.03221 | breadth7d -% | stables 30d -0.26%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.07pt | 7d 0.21pt | n=121
 - Gold: PAXG 1m -3.99% | real10y 2.90 (2bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 24
@@ -16,7 +16,7 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.45 | OI dd 60% | fund -0.1101 | hold True | inval 0.21880 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
-- SOL: [A+B] 7d -0.5%
+- SOL: [A+B] 7d -0.4%
 
 ## ETF pipeline (new this run)
 - solana NEW: delay_or_rejection - 21Shares’ Solana Staking ETF Faces Staking Delays As Liquidation Approaches - TalkMarkets 
@@ -42,12 +42,12 @@
 - (11 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 16 | mean 6.8% (0.56R) | in profit 9 | older than 7d 10
-- worst: TAO -0.75R, FLOKI -0.73R, ZAMA -0.40R | best: SENT 1.64R, AERO 1.66R, ZEC 2.63R
+- open 16 | mean 6.5% (0.54R) | in profit 9 | older than 7d 10
+- worst: TAO -0.74R, FLOKI -0.74R, ZAMA -0.37R | best: SENT 1.54R, AERO 1.59R, ZEC 2.55R
 
 ## System
-- CoinGecko 9859/10000 used, month-end projection 9886 (99%), throttle level 2 | by script {'scan': 3256, 'check_liquidity': 499, 'breakout_check': 5972, 'counterfactual_check': 132}
+- CoinGecko 9861/10000 used, month-end projection 9874 (99%), throttle level 2 | by script {'scan': 3258, 'check_liquidity': 499, 'breakout_check': 5972, 'counterfactual_check': 132}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 NOT_SUPPORTED (n=407)
-- radar-flags.json scan age: 9m
-- excluded from radar (pegged/tokenized equity): 53
+- radar-flags.json scan age: 8m
+- excluded from radar (pegged/tokenized equity): 54
