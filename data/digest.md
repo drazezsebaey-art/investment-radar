@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-31 13:41 UTC
+# Radar digest - 2026-12-31 14:09 UTC
 
 ## Market
-- BTC scenario **C** | price 50876 | wk close 49944 vs 82800 | 50W 70555 (-27.89%) | 1m old
+- BTC scenario **C** | price 50876 | wk close 49944 vs 82800 | 50W 70555 (-27.89%) | 28m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 53.10% | ETH/BTC 0.03213 | breadth7d 17% | stables 30d -0.27%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.48pt | 7d 0.79pt | n=121
 - Gold: PAXG 1m -3.87% | real10y 2.89 (11bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -17,12 +17,12 @@
 ## Pre-pump candidates
 - TAO: [B+E] 7d -7.2%
 - XLM: [B+E] 7d -6.1%
-- AVAX: [A+E] 7d -4.4%
-- XRP: [A+E] 7d -3.5%
-- SUI: [A+E] 7d -1.2%
+- AVAX: [A+E] 7d -4.1%
+- XRP: [A+E] 7d -3.6%
+- SUI: [A+E] 7d -1.3%
 - TRX: [A+E] 7d 0.1%
-- SOL: [A+E] 7d 3.1%
-- ETH: [D+E] 7d 4.8%
+- SOL: [A+E] 7d 3.4%
+- ETH: [D+E] 7d 4.5%
 
 ## ETF pipeline (new this run)
 - solana NEW: other - Canary Marinade Solana ETF to distribute staking income to shareholders - Investing.com
@@ -50,12 +50,12 @@
 - (11 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 17 | mean 10.6% (0.89R) | in profit 15 | older than 7d 10
-- worst: TAO -0.76R, FLOKI -0.57R, NIGHT 0.08R | best: SENT 2.02R, AERO 2.77R, ZEC 2.88R
+- open 17 | mean 10.7% (0.90R) | in profit 15 | older than 7d 10
+- worst: TAO -0.73R, FLOKI -0.56R, NIGHT 0.07R | best: SENT 2.03R, AERO 2.80R, ZEC 2.90R
 
 ## System
-- CoinGecko 9823/10000 used, month-end projection 9970 (100%), throttle level 2 | by script {'scan': 3220, 'check_liquidity': 499, 'breakout_check': 5972, 'counterfactual_check': 132}
+- CoinGecko 9825/10000 used, month-end projection 9959 (100%), throttle level 2 | by script {'scan': 3222, 'check_liquidity': 499, 'breakout_check': 5972, 'counterfactual_check': 132}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 NOT_SUPPORTED (n=405)
-- radar-flags.json scan age: 11m
+- radar-flags.json scan age: 8m
 - excluded from radar (pegged/tokenized equity): 50
