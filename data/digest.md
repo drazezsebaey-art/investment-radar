@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-31 18:40 UTC
+# Radar digest - 2026-12-31 19:08 UTC
 
 ## Market
 - BTC scenario **C** | price 49236 | wk close 49944 vs 82800 | 50W 70555 (-30.22%) | 1h old
@@ -13,7 +13,7 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.48 | OI dd 63% | fund -0.0437 | hold True | inval 0.21880 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
-- none
+- DOGE: [A+E] 7d -9.6%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - Morgan Stanley Discloses XRP ETF Holdings as Token Tumbles 70% From Peak - BigGo Finance
@@ -40,11 +40,11 @@
 
 ## Paper book (open trades, marked to last scan)
 - open 16 | mean 6.2% (0.50R) | in profit 9 | older than 7d 10
-- worst: FLOKI -0.72R, TAO -0.72R, ZAMA -0.38R | best: AERO 1.67R, SENT 1.78R, ZEC 2.54R
+- worst: FLOKI -0.76R, TAO -0.75R, ZAMA -0.50R | best: AERO 1.65R, SENT 1.72R, ZEC 2.64R
 
 ## System
-- CoinGecko 9843/10000 used, month-end projection 9923 (99%), throttle level 2 | by script {'scan': 3240, 'check_liquidity': 499, 'breakout_check': 5972, 'counterfactual_check': 132}
+- CoinGecko 9845/10000 used, month-end projection 9912 (99%), throttle level 2 | by script {'scan': 3242, 'check_liquidity': 499, 'breakout_check': 5972, 'counterfactual_check': 132}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 NOT_SUPPORTED (n=407)
-- radar-flags.json scan age: 10m
+- radar-flags.json scan age: 8m
 - excluded from radar (pegged/tokenized equity): 51
