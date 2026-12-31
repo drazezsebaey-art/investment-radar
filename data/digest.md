@@ -1,10 +1,10 @@
-# Radar digest - 2026-12-31 04:08 UTC
+# Radar digest - 2026-12-31 04:40 UTC
 
 ## Market
-- BTC scenario **C** | price 51053 | wk close 49944 vs 82800 | 50W 70555 (-27.64%) | 29m old
+- BTC scenario **C** | price 51053 | wk close 49944 vs 82800 | 50W 70555 (-27.64%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 53.01% | ETH/BTC 0.03227 | breadth7d 13% | stables 30d -0.25%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.27pt | 7d 1.01pt | n=121
-- Gold: PAXG 1m -4.32% | real10y 2.89 (11bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
+- Gold: PAXG 1m -3.20% | real10y 2.89 (11bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
 - 10y 1w: 5bp = real 2 + breakeven 0 -> **SMALL_MOVE**
 - 10y 1m: 14bp = real 11 + breakeven -2 -> **REAL_YIELD_DRIVEN**
 
@@ -19,9 +19,9 @@
 ## Pre-pump candidates
 - AVAX: [A+E] 7d -1.8%
 - XRP: [A+E] 7d -0.8%
-- HYPE: [A+E] 7d 0.6%
+- TRX: [A+E] 7d 0.6%
 - SUI: [A+E] 7d 0.8%
-- TRX: [A+E] 7d 0.8%
+- HYPE: [A+E] 7d 1.9%
 - SOL: [A+E] 7d 3.6%
 
 ## ETF pipeline (new this run)
@@ -33,13 +33,13 @@
 - chainlink: other - Virtune Chainlink ETP (VRTL.DE) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Ca
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_24H | OI/mc 0.24% | topPos 0.98 | taker 1.04
-- NEAR: SHORT_SQUEEZE_24H | OI/mc 1.01% | topPos 0.96 | taker 1.08
-- AVAX: SHORT_SQUEEZE_24H | OI/mc 0.34% | topPos 0.88 | taker 1.09
-- SUI: LONG_FLUSH_24H | OI/mc 0.83% | topPos 0.89 | taker 0.96
-- SEI: AGGRESSIVE_BUYING, LONG_FLUSH_24H | OI/mc 0.69% | topPos 0.84 | taker 1.27
-- TAO: LONG_FLUSH_24H | OI/mc 0.79% | topPos 0.87 | taker 0.99
-- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.22% | topPos 1.14 | taker 1.07
+- BTC: SHORT_SQUEEZE_24H | OI/mc 0.24% | topPos 0.99 | taker 1.05
+- NEAR: SHORT_SQUEEZE_24H | OI/mc 1.01% | topPos 0.96 | taker 1.07
+- AVAX: SHORT_SQUEEZE_24H | OI/mc 0.34% | topPos 0.87 | taker 1.06
+- SUI: LONG_FLUSH_24H | OI/mc 0.83% | topPos 0.89 | taker 0.97
+- SEI: AGGRESSIVE_BUYING, LONG_FLUSH_24H | OI/mc 0.69% | topPos 0.84 | taker 1.25
+- TAO: LONG_FLUSH_24H | OI/mc 0.80% | topPos 0.88 | taker 1.00
+- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.22% | topPos 1.16 | taker 1.07
 - WLD: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.87 | taker 0.97
 
 ## Revenue / buyback flags
@@ -51,12 +51,12 @@
 - (9 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 17 | mean 10.9% (1.03R) | in profit 15 | older than 7d 10
-- worst: TAO -0.79R, FLOKI -0.46R, LTC 0.02R | best: AERO 2.25R, ZEC 2.37R, MET 2.68R
+- open 17 | mean 10.8% (1.00R) | in profit 15 | older than 7d 10
+- worst: TAO -0.84R, FLOKI -0.47R, LTC 0.06R | best: AERO 2.32R, ZEC 2.33R, MET 2.62R
 
 ## System
-- CoinGecko 9717/10000 used, month-end projection 9985 (100%), throttle level 2 | by script {'scan': 3174, 'check_liquidity': 499, 'breakout_check': 5912, 'counterfactual_check': 132}
+- CoinGecko 9727/10000 used, month-end projection 9996 (100%), throttle level 2 | by script {'scan': 3184, 'check_liquidity': 499, 'breakout_check': 5912, 'counterfactual_check': 132}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=404)
-- radar-flags.json scan age: 8m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 10m
+- excluded from radar (pegged/tokenized equity): 49
