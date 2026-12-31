@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-31 20:40 UTC
+# Radar digest - 2026-12-31 21:08 UTC
 
 ## Market
-- BTC scenario **C** | price 49383 | wk close 49944 vs 82800 | 50W 70555 (-30.01%) | 59m old
+- BTC scenario **C** | price 49383 | wk close 49944 vs 82800 | 50W 70555 (-30.01%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.74% | ETH/BTC 0.03221 | breadth7d -% | stables 30d -0.26%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.07pt | 7d 0.21pt | n=121
 - Gold: PAXG 1m -3.93% | real10y 2.89 (11bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -13,8 +13,8 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.42 | OI dd 61% | fund -0.0758 | hold True | inval 0.22850 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
-- DOGE: [A+E] 7d -7.4%
-- SOL: [A+B] 7d -1.2%
+- DOGE: [A+E] 7d -6.9%
+- SOL: [A+B] 7d -0.6%
 
 ## ETF pipeline (new this run)
 - zcash: other - Zcash Price Surges Above $1,000 as ETF Demand Fuels Bullish 2027 Outlook - CryptoRank
@@ -40,12 +40,12 @@
 - (11 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 16 | mean 6.4% (0.53R) | in profit 9 | older than 7d 10
-- worst: TAO -0.79R, FLOKI -0.78R, ZAMA -0.49R | best: AERO 1.62R, SENT 1.73R, ZEC 2.62R
+- open 16 | mean 6.2% (0.51R) | in profit 9 | older than 7d 10
+- worst: TAO -0.81R, FLOKI -0.81R, ZAMA -0.44R | best: HYPE 1.61R, SENT 1.72R, ZEC 2.63R
 
 ## System
-- CoinGecko 9851/10000 used, month-end projection 9904 (99%), throttle level 2 | by script {'scan': 3248, 'check_liquidity': 499, 'breakout_check': 5972, 'counterfactual_check': 132}
+- CoinGecko 9853/10000 used, month-end projection 9893 (99%), throttle level 2 | by script {'scan': 3250, 'check_liquidity': 499, 'breakout_check': 5972, 'counterfactual_check': 132}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 NOT_SUPPORTED (n=407)
-- radar-flags.json scan age: 9m
-- excluded from radar (pegged/tokenized equity): 51
+- radar-flags.json scan age: 7m
+- excluded from radar (pegged/tokenized equity): 52
