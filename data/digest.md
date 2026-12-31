@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-31 03:41 UTC
+# Radar digest - 2026-12-31 04:08 UTC
 
 ## Market
-- BTC scenario **C** | price 51053 | wk close 49944 vs 82800 | 50W 70555 (-27.64%) | 1m old
+- BTC scenario **C** | price 51053 | wk close 49944 vs 82800 | 50W 70555 (-27.64%) | 29m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 53.01% | ETH/BTC 0.03227 | breadth7d 13% | stables 30d -0.25%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.27pt | 7d 1.01pt | n=121
 - Gold: PAXG 1m -4.32% | real10y 2.89 (11bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -17,14 +17,12 @@
 - WLD: **RESUMING** | +61% impulse, retr 0.12 | OI dd 59% | fund 0.0100 | hold False | inval 0.23270 | OB 0.23270-0.24170
 
 ## Pre-pump candidates
-- DOGE: [A+E] 7d -3.6%
-- AVAX: [A+E] 7d -1.5%
-- XRP: [A+E] 7d -0.5%
-- SUI: [A+E] 7d 0.1%
+- AVAX: [A+E] 7d -1.8%
+- XRP: [A+E] 7d -0.8%
 - HYPE: [A+E] 7d 0.6%
+- SUI: [A+E] 7d 0.8%
 - TRX: [A+E] 7d 0.8%
-- TRUMP: [A+E] 7d 2.4%
-- SOL: [A+E] 7d 4.1%
+- SOL: [A+E] 7d 3.6%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP ETF Tracker: Holdings and Daily Flows - Howl.Link
@@ -53,12 +51,12 @@
 - (9 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 17 | mean 10.4% (0.98R) | in profit 15 | older than 7d 10
-- worst: TAO -0.79R, FLOKI -0.47R, LTC 0.01R | best: AERO 2.22R, ZEC 2.28R, MET 2.44R
+- open 17 | mean 10.9% (1.03R) | in profit 15 | older than 7d 10
+- worst: TAO -0.79R, FLOKI -0.46R, LTC 0.02R | best: AERO 2.25R, ZEC 2.37R, MET 2.68R
 
 ## System
-- CoinGecko 9715/10000 used, month-end projection 9997 (100%), throttle level 2 | by script {'scan': 3172, 'check_liquidity': 499, 'breakout_check': 5912, 'counterfactual_check': 132}
+- CoinGecko 9717/10000 used, month-end projection 9985 (100%), throttle level 2 | by script {'scan': 3174, 'check_liquidity': 499, 'breakout_check': 5912, 'counterfactual_check': 132}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=404)
-- radar-flags.json scan age: 11m
-- excluded from radar (pegged/tokenized equity): 49
+- radar-flags.json scan age: 8m
+- excluded from radar (pegged/tokenized equity): 50
