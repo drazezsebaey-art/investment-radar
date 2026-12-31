@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-31 14:41 UTC
+# Radar digest - 2026-12-31 15:08 UTC
 
 ## Market
 - BTC scenario **C** | price 50876 | wk close 49944 vs 82800 | 50W 70555 (-27.89%) | 1h old
@@ -17,12 +17,12 @@
 ## Pre-pump candidates
 - TAO: [B+E] 7d -7.2%
 - XLM: [B+E] 7d -6.3%
-- AVAX: [A+E] 7d -4.1%
-- XRP: [A+E] 7d -3.6%
-- SUI: [A+E] 7d -1.3%
+- AVAX: [A+E] 7d -6.1%
+- XRP: [A+E] 7d -5.5%
+- SUI: [A+E] 7d -3.2%
 - TRX: [A+E] 7d 0.2%
+- SOL: [A+E] 7d 1.6%
 - HYPE: [A+E] 7d 2.7%
-- SOL: [A+E] 7d 3.4%
 
 ## ETF pipeline (new this run)
 - solana NEW: other - Canary Marinade Solana ETF to distribute staking income to shareholders - Investing.com
@@ -50,12 +50,12 @@
 - (11 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 17 | mean 10.0% (0.84R) | in profit 14 | older than 7d 10
-- worst: TAO -0.72R, FLOKI -0.60R, NIGHT -0.00R | best: SENT 2.00R, AERO 2.63R, ZEC 2.86R
+- open 17 | mean 8.7% (0.73R) | in profit 14 | older than 7d 10
+- worst: TAO -0.75R, FLOKI -0.67R, NIGHT -0.12R | best: SENT 1.96R, AERO 2.50R, ZEC 2.61R
 
 ## System
-- CoinGecko 9827/10000 used, month-end projection 9961 (100%), throttle level 2 | by script {'scan': 3224, 'check_liquidity': 499, 'breakout_check': 5972, 'counterfactual_check': 132}
+- CoinGecko 9829/10000 used, month-end projection 9949 (100%), throttle level 2 | by script {'scan': 3226, 'check_liquidity': 499, 'breakout_check': 5972, 'counterfactual_check': 132}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 NOT_SUPPORTED (n=405)
-- radar-flags.json scan age: 10m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 8m
+- excluded from radar (pegged/tokenized equity): 51
