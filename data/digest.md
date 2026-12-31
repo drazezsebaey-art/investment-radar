@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-31 08:41 UTC
+# Radar digest - 2026-12-31 09:08 UTC
 
 ## Market
 - BTC scenario **C** | price 51258 | wk close 49944 vs 82800 | 50W 70555 (-27.35%) | 1h old
@@ -16,13 +16,13 @@
 - WLD: **RESUMING** | +61% impulse, retr 0.16 | OI dd 58% | fund 0.0100 | hold False | inval 0.23270 | OB 0.23270-0.24170
 
 ## Pre-pump candidates
-- TAO: [B+E] 7d -8.7%
-- XRP: [A+E] 7d -2.3%
-- AVAX: [A+E] 7d -2.0%
-- SUI: [A+E] 7d -0.1%
+- TAO: [B+E] 7d -9.7%
+- AVAX: [A+E] 7d -3.6%
+- XRP: [A+E] 7d -3.4%
+- SUI: [A+E] 7d -1.6%
 - TRX: [A+E] 7d 0.2%
-- HYPE: [A+E] 7d 1.0%
-- SOL: [A+E] 7d 2.6%
+- HYPE: [A+E] 7d 0.3%
+- SOL: [A+E] 7d 1.7%
 
 ## ETF pipeline (new this run)
 - chainlink: other - Chainlink (LINK) Price Prediction: $7.75 price tests $7.67 pivot as ETF inflows cool and f
@@ -46,12 +46,12 @@
 - (9 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 16 | mean 10.8% (0.91R) | in profit 14 | older than 7d 10
-- worst: TAO -0.82R, FLOKI -0.51R, LTC 0.15R | best: SENT 2.08R, AERO 2.57R, ZEC 2.77R
+- open 16 | mean 10.4% (0.87R) | in profit 14 | older than 7d 10
+- worst: TAO -0.85R, FLOKI -0.51R, LTC 0.14R | best: SENT 1.97R, AERO 2.43R, ZEC 2.73R
 
 ## System
-- CoinGecko 9743/10000 used, month-end projection 9957 (100%), throttle level 2 | by script {'scan': 3200, 'check_liquidity': 499, 'breakout_check': 5912, 'counterfactual_check': 132}
+- CoinGecko 9745/10000 used, month-end projection 9946 (100%), throttle level 2 | by script {'scan': 3202, 'check_liquidity': 499, 'breakout_check': 5912, 'counterfactual_check': 132}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 NOT_SUPPORTED (n=405)
-- radar-flags.json scan age: 11m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 8m
+- excluded from radar (pegged/tokenized equity): 51
