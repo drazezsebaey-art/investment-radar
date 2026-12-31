@@ -1,4 +1,4 @@
-# Radar digest - 2026-12-31 10:41 UTC
+# Radar digest - 2026-12-31 11:08 UTC
 
 ## Market
 - BTC scenario **C** | price 50907 | wk close 49944 vs 82800 | 50W 70555 (-27.85%) | 1h old
@@ -16,13 +16,12 @@
 
 ## Pre-pump candidates
 - TAO: [B+E] 7d -8.8%
-- AVAX: [A+E] 7d -4.1%
-- XRP: [A+E] 7d -3.9%
-- SUI: [A+E] 7d -2.9%
-- HYPE: [A+E] 7d 0.2%
+- AVAX: [A+E] 7d -4.9%
+- XRP: [A+E] 7d -4.3%
+- SUI: [A+E] 7d -3.2%
 - TRX: [A+E] 7d 0.2%
-- SOL: [A+E] 7d 0.7%
-- ETH: [D+E] 7d 4.3%
+- SOL: [A+E] 7d 0.5%
+- ETH: [D+E] 7d 3.8%
 
 ## ETF pipeline (new this run)
 - hedera-hashgraph NEW: other - Hedera (HBAR) Price Prediction: ETF flows flatline as $0.05 keeps capping the rebound - Bl
@@ -51,12 +50,12 @@
 - (11 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 16 | mean 10.6% (0.90R) | in profit 14 | older than 7d 10
-- worst: TAO -0.76R, FLOKI -0.54R, LTC 0.09R | best: SENT 1.93R, AERO 2.73R, ZEC 2.80R
+- open 16 | mean 10.8% (0.92R) | in profit 14 | older than 7d 10
+- worst: TAO -0.75R, FLOKI -0.57R, LTC 0.08R | best: SENT 1.94R, ZEC 2.81R, AERO 2.98R
 
 ## System
-- CoinGecko 9751/10000 used, month-end projection 9938 (99%), throttle level 2 | by script {'scan': 3208, 'check_liquidity': 499, 'breakout_check': 5912, 'counterfactual_check': 132}
+- CoinGecko 9753/10000 used, month-end projection 9926 (99%), throttle level 2 | by script {'scan': 3210, 'check_liquidity': 499, 'breakout_check': 5912, 'counterfactual_check': 132}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 NOT_SUPPORTED (n=405)
-- radar-flags.json scan age: 10m
+- radar-flags.json scan age: 7m
 - excluded from radar (pegged/tokenized equity): 51
