@@ -1,10 +1,10 @@
-# Radar digest - 2026-12-31 10:09 UTC
+# Radar digest - 2026-12-31 10:41 UTC
 
 ## Market
-- BTC scenario **C** | price 50907 | wk close 49944 vs 82800 | 50W 70555 (-27.85%) | 29m old
+- BTC scenario **C** | price 50907 | wk close 49944 vs 82800 | 50W 70555 (-27.85%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 53.12% | ETH/BTC 0.03214 | breadth7d 14% | stables 30d -0.26%
 - Alt risk (BTC.D): **ELEVATED** ['BTC_DOM_RISING_3D'] | 3d 0.60pt | 7d 0.95pt | n=121
-- Gold: PAXG 1m -3.20% | real10y 2.89 (11bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
+- Gold: PAXG 1m -3.87% | real10y 2.89 (11bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
 - 10y 1w: 5bp = real 2 + breakeven 0 -> **SMALL_MOVE**
 - 10y 1m: 14bp = real 11 + breakeven -2 -> **REAL_YIELD_DRIVEN**
 
@@ -15,11 +15,11 @@
 - WLD: **RESUMING** | +61% impulse, retr 0.18 | OI dd 59% | fund 0.0052 | hold False | inval 0.23270 | OB 0.23270-0.24170
 
 ## Pre-pump candidates
-- TAO: [B+E] 7d -9.7%
-- XLM: [B+E] 7d -6.3%
+- TAO: [B+E] 7d -8.8%
 - AVAX: [A+E] 7d -4.1%
 - XRP: [A+E] 7d -3.9%
 - SUI: [A+E] 7d -2.9%
+- HYPE: [A+E] 7d 0.2%
 - TRX: [A+E] 7d 0.2%
 - SOL: [A+E] 7d 0.7%
 - ETH: [D+E] 7d 4.3%
@@ -32,14 +32,14 @@
 - near: other - Bitwise NEAR ETF (NRR) Stock Price, News, Quote & History - Yahoo! Finance Canada
 
 ## Derivatives flags (OKX)
-- BTC: LONG_FLUSH_24H | OI/mc 0.25% | topPos 0.99 | taker 1.03
-- ETH: LONG_FLUSH_24H | OI/mc 0.70% | topPos 0.96 | taker 1.07
-- SOL: LONG_FLUSH_24H | OI/mc 0.59% | topPos 0.84 | taker 0.98
-- NEAR: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.95 | taker 1.05
-- XRP: SHORT_SQUEEZE_24H | OI/mc 0.16% | topPos 0.90 | taker 0.94
+- BTC: LONG_FLUSH_24H | OI/mc 0.25% | topPos 0.99 | taker 1.04
+- ETH: LONG_FLUSH_24H | OI/mc 0.69% | topPos 0.96 | taker 1.07
+- SOL: LONG_FLUSH_24H | OI/mc 0.59% | topPos 0.84 | taker 0.97
+- NEAR: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.95 | taker 1.04
+- XRP: SHORT_SQUEEZE_24H | OI/mc 0.16% | topPos 0.90 | taker 0.95
 - SUI: LONG_FLUSH_24H | OI/mc 0.82% | topPos 0.87 | taker 0.97
-- SEI: AGGRESSIVE_BUYING | OI/mc 0.69% | topPos 0.88 | taker 1.24
-- TAO: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc 0.87% | topPos 0.87 | taker 0.95
+- SEI: AGGRESSIVE_BUYING | OI/mc 0.69% | topPos 0.89 | taker 1.25
+- TAO: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc 0.86% | topPos 0.86 | taker 0.96
 
 ## Revenue / buyback flags
 - ethereum: REVENUE_ACCELERATING
@@ -52,11 +52,11 @@
 
 ## Paper book (open trades, marked to last scan)
 - open 16 | mean 10.6% (0.90R) | in profit 14 | older than 7d 10
-- worst: TAO -0.81R, FLOKI -0.52R, LTC 0.12R | best: SENT 1.94R, AERO 2.61R, ZEC 2.79R
+- worst: TAO -0.76R, FLOKI -0.54R, LTC 0.09R | best: SENT 1.93R, AERO 2.73R, ZEC 2.80R
 
 ## System
-- CoinGecko 9749/10000 used, month-end projection 9936 (99%), throttle level 2 | by script {'scan': 3206, 'check_liquidity': 499, 'breakout_check': 5912, 'counterfactual_check': 132}
+- CoinGecko 9751/10000 used, month-end projection 9938 (99%), throttle level 2 | by script {'scan': 3208, 'check_liquidity': 499, 'breakout_check': 5912, 'counterfactual_check': 132}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 NOT_SUPPORTED (n=405)
-- radar-flags.json scan age: 9m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 10m
+- excluded from radar (pegged/tokenized equity): 51
