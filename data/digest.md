@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-31 05:42 UTC
+# Radar digest - 2026-12-31 06:08 UTC
 
 ## Market
-- BTC scenario **C** | price 51276 | wk close 49944 vs 82800 | 50W 70555 (-27.32%) | 1m old
+- BTC scenario **C** | price 51276 | wk close 49944 vs 82800 | 50W 70555 (-27.32%) | 27m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 53.01% | ETH/BTC 0.03227 | breadth7d 13% | stables 30d -0.25%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.27pt | 7d 1.01pt | n=121
 - Gold: PAXG 1m -3.20% | real10y 2.89 (11bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 26
@@ -17,12 +17,14 @@
 - WLD: **RESUMING** | +61% impulse, retr 0.16 | OI dd 59% | fund 0.0100 | hold False | inval 0.23270 | OB 0.23270-0.24170
 
 ## Pre-pump candidates
-- XRP: [A+E] 7d -1.1%
+- DOGE: [A+E] 7d -3.5%
+- XRP: [A+E] 7d -1.6%
 - AVAX: [A+E] 7d -1.0%
-- TRX: [A+E] 7d 0.4%
-- SUI: [A+E] 7d 1.0%
-- HYPE: [A+E] 7d 2.5%
-- SOL: [A+E] 7d 4.0%
+- SUI: [A+E] 7d 0.2%
+- TRX: [A+E] 7d 0.3%
+- HYPE: [A+E] 7d 2.0%
+- TRUMP: [A+E] 7d 2.1%
+- SOL: [A+E] 7d 3.7%
 
 ## ETF pipeline (new this run)
 - solana NEW: other - "21Shares to liquidate Solana Staking ETF after outflows" - Forex Crunch
@@ -48,12 +50,12 @@
 - (9 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 17 | mean 11.7% (1.09R) | in profit 15 | older than 7d 10
-- worst: TAO -0.76R, FLOKI -0.47R, LTC 0.11R | best: AERO 2.47R, ZEC 2.72R, MET 2.85R
+- open 17 | mean 11.5% (1.08R) | in profit 15 | older than 7d 10
+- worst: TAO -0.80R, FLOKI -0.46R, LTC 0.12R | best: AERO 2.55R, ZEC 2.71R, MET 2.97R
 
 ## System
-- CoinGecko 9731/10000 used, month-end projection 9986 (100%), throttle level 2 | by script {'scan': 3188, 'check_liquidity': 499, 'breakout_check': 5912, 'counterfactual_check': 132}
+- CoinGecko 9733/10000 used, month-end projection 9974 (100%), throttle level 2 | by script {'scan': 3190, 'check_liquidity': 499, 'breakout_check': 5912, 'counterfactual_check': 132}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 SUPPORTED (n=404)
-- radar-flags.json scan age: 11m
+- radar-flags.json scan age: 7m
 - excluded from radar (pegged/tokenized equity): 50
