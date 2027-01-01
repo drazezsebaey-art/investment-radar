@@ -1,7 +1,7 @@
-# Radar digest - 2027-01-01 18:22 UTC
+# Radar digest - 2027-01-01 18:40 UTC
 
 ## Market
-- BTC scenario **C** | price 49282 | wk close 49944 vs 82800 | 50W 70555 (-30.15%) | 41m old
+- BTC scenario **C** | price 49282 | wk close 49944 vs 82800 | 50W 70555 (-30.15%) | 59m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.34% | ETH/BTC 0.03297 | breadth7d -% | stables 30d -0.86%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.14pt | 7d -0.37pt | n=121
 - Gold: PAXG 1m -4.13% | real10y 2.90 (2bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 24
@@ -15,7 +15,7 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.40 | OI dd 56% | fund -0.0329 | hold False | inval 0.22130 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
-- DOGE: [A+E] 7d -7.7%
+- DOGE: [A+E] 7d -7.5%
 
 ## ETF pipeline (new this run)
 - dogecoin NEW: other - 21Shares plans to close Dogecoin ETF with only $1.2 million in assets left, offering a les
@@ -23,14 +23,14 @@
 - kucoin-shares NEW: other - Grayscale XRP ETF Holders Lose 40 XRP Per 1,000 Shares Due to Fee Dilution - KuCoin
 
 ## Derivatives flags (OKX)
-- BTC: SHORT_SQUEEZE_24H | OI/mc 0.25% | topPos 0.93 | taker 0.96
-- ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.93 | taker 1.06
-- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.87 | taker 0.96
-- SUI: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.85 | taker 0.91
-- SEI: SHORT_SQUEEZE_FUEL, AGGRESSIVE_SELLING, SHORT_SQUEEZE_24H | OI/mc 0.79% | topPos 0.83 | taker 0.67
-- TAO: LONG_FLUSH_24H | OI/mc 0.85% | topPos 0.86 | taker 0.94
-- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.27% | topPos 1.15 | taker 1.05
-- WLD: SHORT_SQUEEZE_FUEL | OI/mc -% | topPos 0.82 | taker 1.04
+- BTC: SHORT_SQUEEZE_24H | OI/mc 0.25% | topPos 0.93 | taker 0.95
+- ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.93 | taker 1.05
+- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.87 | taker 0.94
+- SUI: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.85 | taker 0.89
+- SEI: SHORT_SQUEEZE_FUEL, AGGRESSIVE_SELLING, SHORT_SQUEEZE_24H | OI/mc 0.79% | topPos 0.83 | taker 0.69
+- TAO: LONG_FLUSH_24H | OI/mc 0.85% | topPos 0.86 | taker 0.96
+- WLD: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc -% | topPos 0.83 | taker 1.01
+- XLM: LONG_FLUSH_24H | OI/mc -% | topPos 0.87 | taker 0.89
 
 ## Revenue / buyback flags
 - cow-protocol: REVENUE_ACCELERATING
@@ -41,12 +41,12 @@
 - (12 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 17 | mean 7.4% (0.65R) | in profit 11 | older than 7d 13
-- worst: TAO -0.86R, FLOKI -0.71R, ZAMA -0.60R | best: AERO 1.80R, HYPE 2.08R, ZEC 2.72R
+- open 17 | mean 7.0% (0.61R) | in profit 11 | older than 7d 13
+- worst: TAO -0.86R, FLOKI -0.73R, ZAMA -0.61R | best: AERO 1.73R, HYPE 2.06R, ZEC 2.69R
 
 ## System
-- CoinGecko 449/10000 used, month-end projection 4640 (46%), throttle level 0 | by script {'scan': 82, 'check_liquidity': 20, 'breakout_check': 329, 'counterfactual_check': 18}
+- CoinGecko 451/10000 used, month-end projection 4660 (47%), throttle level 0 | by script {'scan': 84, 'check_liquidity': 20, 'breakout_check': 329, 'counterfactual_check': 18}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=68), H2 NOT_SUPPORTED (n=409)
-- radar-flags.json scan age: 22m
+- radar-flags.json scan age: 9m
 - excluded from radar (pegged/tokenized equity): 50
