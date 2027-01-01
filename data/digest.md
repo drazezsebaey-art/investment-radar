@@ -1,7 +1,7 @@
-# Radar digest - 2027-01-01 09:41 UTC
+# Radar digest - 2027-01-01 10:08 UTC
 
 ## Market
-- BTC scenario **C** | price 49529 | wk close 49944 vs 82800 | 50W 70555 (-29.80%) | 1m old
+- BTC scenario **C** | price 49529 | wk close 49944 vs 82800 | 50W 70555 (-29.80%) | 29m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.67% | ETH/BTC 0.03236 | breadth7d -% | stables 30d -0.85%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.07pt | 7d -0.07pt | n=121
 - Gold: PAXG 1m -4.06% | real10y 2.90 (2bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 24
@@ -14,7 +14,7 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.36 | OI dd 54% | fund -0.0414 | hold True | inval 0.21880 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
-- DOGE: [A+E] 7d -8.5%
+- DOGE: [A+E] 7d -8.4%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP ETF investors face a cost that even a doubling in price cannot erase - CryptoSlate
@@ -39,12 +39,12 @@
 - (12 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 16 | mean 6.5% (0.57R) | in profit 10 | older than 7d 13
-- worst: TAO -0.80R, FLOKI -0.77R, ZAMA -0.22R | best: TRX 1.53R, AERO 1.57R, ZEC 2.58R
+- open 16 | mean 6.7% (0.58R) | in profit 10 | older than 7d 13
+- worst: TAO -0.78R, FLOKI -0.76R, ZAMA -0.42R | best: HYPE 1.60R, AERO 1.68R, ZEC 2.60R
 
 ## System
-- CoinGecko 257/10000 used, month-end projection 2656 (27%), throttle level 0 | by script {'scan': 48, 'check_liquidity': 15, 'breakout_check': 184, 'counterfactual_check': 10}
+- CoinGecko 259/10000 used, month-end projection 2676 (27%), throttle level 0 | by script {'scan': 50, 'check_liquidity': 15, 'breakout_check': 184, 'counterfactual_check': 10}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=68), H2 NOT_SUPPORTED (n=409)
-- radar-flags.json scan age: 11m
-- excluded from radar (pegged/tokenized equity): 51
+- radar-flags.json scan age: 8m
+- excluded from radar (pegged/tokenized equity): 50
