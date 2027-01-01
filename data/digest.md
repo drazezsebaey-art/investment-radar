@@ -1,7 +1,7 @@
-# Radar digest - 2027-01-01 17:08 UTC
+# Radar digest - 2027-01-01 17:42 UTC
 
 ## Market
-- BTC scenario **C** | price 48976 | wk close 49944 vs 82800 | 50W 70555 (-30.58%) | 1h old
+- BTC scenario **C** | price 49282 | wk close 49944 vs 82800 | 50W 70555 (-30.15%) | 1m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.34% | ETH/BTC 0.03297 | breadth7d -% | stables 30d -0.86%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.14pt | 7d -0.37pt | n=121
 - Gold: PAXG 1m -4.13% | real10y 2.90 (2bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 24
@@ -9,28 +9,28 @@
 - 10y 1m: 0bp = real 2 + breakeven 4 -> **SMALL_MOVE**
 
 ## Coins in correction (entry_ready first)
-- PUMP: **ONGOING** | +99% impulse, retr 0.07 | OI dd 61% | fund 0.0100 | hold False | inval 0.00353 | OB 0.00332-0.00344
-- ZEC: **ONGOING** | +83% impulse, retr 0.11 | OI dd 3% | fund 0.0100 | hold False | inval 766.58000 | OB 592.11000-635.72000
-- CC: **ONGOING** | +81% impulse, retr 0.18 | OI dd 0% | fund -0.0092 | hold False | inval 0.07926 | OB 0.08479-0.08846
-- WLD: **RESET_DONE** | +61% impulse, retr 0.38 | OI dd 56% | fund -0.0290 | hold True | inval 0.22130 | OB 0.16960-0.21770
+- VVV: **ONGOING** | +110% impulse, retr 0.05 | OI dd 4% | fund 0.0050 | hold False | inval 33.92000 | OB 33.92000-35.07000
+- ZEC: **ONGOING** | +83% impulse, retr 0.06 | OI dd 0% | fund 0.0100 | hold False | inval 766.58000 | OB 592.11000-635.72000
+- CC: **ONGOING** | +81% impulse, retr 0.20 | OI dd 3% | fund -0.0206 | hold False | inval 0.07926 | OB 0.08479-0.08846
+- WLD: **RESET_DONE** | +61% impulse, retr 0.40 | OI dd 56% | fund -0.0329 | hold False | inval 0.22130 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
 - DOGE: [A+E] 7d -7.7%
 
 ## ETF pipeline (new this run)
-- zcash: other - Yesterday, the U.S. Zcash Spot ETF Saw a Net Outflow of $500,000, and the HYPE Spot ETF Sa
-- zcash: other - Zcash Price Surges Above $1,000 as ETF Demand Fuels Bullish 2027 Outlook - CryptoRank
-- sui: other - 21Shares 2x Long Sui ETF (TXXS) ETF Price and Holdings - Business Insider
+- dogecoin NEW: other - 21Shares plans to close Dogecoin ETF with only $1.2 million in assets left, offering a les
+- kucoin-shares NEW: other - Wall Street Expands Crypto ETF Lineup as 2026 Flows Turn Negative - KuCoin
+- kucoin-shares NEW: other - Grayscale XRP ETF Holders Lose 40 XRP Per 1,000 Shares Due to Fee Dilution - KuCoin
 
 ## Derivatives flags (OKX)
 - BTC: SHORT_SQUEEZE_24H | OI/mc 0.25% | topPos 0.93 | taker 0.96
-- ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.93 | taker 1.04
-- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.87 | taker 0.95
-- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.85 | taker 0.93
-- SEI: SHORT_SQUEEZE_FUEL, AGGRESSIVE_SELLING, SHORT_SQUEEZE_24H | OI/mc 0.78% | topPos 0.81 | taker 0.67
-- TAO: LONG_FLUSH_24H | OI/mc 0.87% | topPos 0.87 | taker 0.89
-- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.27% | topPos 1.15 | taker 1.03
-- WLD: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc -% | topPos 0.82 | taker 1.05
+- ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.93 | taker 1.06
+- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.87 | taker 0.96
+- SUI: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.85 | taker 0.91
+- SEI: SHORT_SQUEEZE_FUEL, AGGRESSIVE_SELLING, SHORT_SQUEEZE_24H | OI/mc 0.79% | topPos 0.83 | taker 0.67
+- TAO: LONG_FLUSH_24H | OI/mc 0.85% | topPos 0.86 | taker 0.94
+- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.27% | topPos 1.15 | taker 1.05
+- WLD: SHORT_SQUEEZE_FUEL | OI/mc -% | topPos 0.82 | taker 1.04
 
 ## Revenue / buyback flags
 - cow-protocol: REVENUE_ACCELERATING
@@ -41,12 +41,12 @@
 - (12 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 17 | mean 6.8% (0.60R) | in profit 10 | older than 7d 13
-- worst: TAO -0.87R, FLOKI -0.74R, ZAMA -0.66R | best: AERO 1.80R, HYPE 1.94R, ZEC 2.65R
+- open 17 | mean 7.7% (0.69R) | in profit 12 | older than 7d 13
+- worst: TAO -0.86R, FLOKI -0.69R, ZAMA -0.56R | best: AERO 1.88R, HYPE 2.16R, ZEC 2.72R
 
 ## System
-- CoinGecko 397/10000 used, month-end projection 4102 (41%), throttle level 0 | by script {'scan': 78, 'check_liquidity': 20, 'breakout_check': 281, 'counterfactual_check': 18}
+- CoinGecko 399/10000 used, month-end projection 4123 (41%), throttle level 0 | by script {'scan': 80, 'check_liquidity': 20, 'breakout_check': 281, 'counterfactual_check': 18}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=68), H2 NOT_SUPPORTED (n=409)
-- radar-flags.json scan age: 8m
-- excluded from radar (pegged/tokenized equity): 51
+- radar-flags.json scan age: 12m
+- excluded from radar (pegged/tokenized equity): 50
