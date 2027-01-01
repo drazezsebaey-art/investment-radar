@@ -1,7 +1,7 @@
-# Radar digest - 2027-01-01 15:42 UTC
+# Radar digest - 2027-01-01 16:09 UTC
 
 ## Market
-- BTC scenario **C** | price 48976 | wk close 49944 vs 82800 | 50W 70555 (-30.58%) | 1m old
+- BTC scenario **C** | price 48976 | wk close 49944 vs 82800 | 50W 70555 (-30.58%) | 29m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.34% | ETH/BTC 0.03297 | breadth7d -% | stables 30d -0.86%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.14pt | 7d -0.37pt | n=121
 - Gold: PAXG 1m -4.08% | real10y 2.90 (2bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 24
@@ -15,8 +15,8 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.38 | OI dd 56% | fund -0.0290 | hold True | inval 0.22130 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
-- DOGE: [A+E] 7d -8.4%
-- ZEC: [A+C] 7d 25.5%
+- DOGE: [A+E] 7d -7.9%
+- VVV: [C+D] 7d 16.7%
 
 ## ETF pipeline (new this run)
 - zcash: other - Yesterday, the U.S. Zcash Spot ETF Saw a Net Outflow of $500,000, and the HYPE Spot ETF Sa
@@ -42,12 +42,12 @@
 - (12 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 17 | mean 6.6% (0.57R) | in profit 10 | older than 7d 13
-- worst: TAO -0.85R, FLOKI -0.75R, ZAMA -0.41R | best: AERO 1.79R, HYPE 1.89R, ZEC 2.56R
+- open 17 | mean 6.3% (0.56R) | in profit 10 | older than 7d 13
+- worst: TAO -0.85R, FLOKI -0.75R, ZAMA -0.45R | best: AERO 1.72R, HYPE 1.85R, ZEC 2.55R
 
 ## System
-- CoinGecko 385/10000 used, month-end projection 3978 (40%), throttle level 0 | by script {'scan': 72, 'check_liquidity': 18, 'breakout_check': 281, 'counterfactual_check': 14}
+- CoinGecko 392/10000 used, month-end projection 4051 (40%), throttle level 0 | by script {'scan': 74, 'check_liquidity': 19, 'breakout_check': 281, 'counterfactual_check': 18}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=68), H2 NOT_SUPPORTED (n=409)
-- radar-flags.json scan age: 11m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 9m
+- excluded from radar (pegged/tokenized equity): 51
