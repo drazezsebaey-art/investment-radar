@@ -1,7 +1,7 @@
-# Radar digest - 2027-01-01 14:40 UTC
+# Radar digest - 2027-01-01 15:21 UTC
 
 ## Market
-- BTC scenario **C** | price 49571 | wk close 49944 vs 82800 | 50W 70555 (-29.74%) | 1h old
+- BTC scenario **C** | price 49571 | wk close 49944 vs 82800 | 50W 70555 (-29.74%) | 2h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.61% | ETH/BTC 0.03261 | breadth7d -% | stables 30d -0.86%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.01pt | 7d -0.13pt | n=121
 - Gold: PAXG 1m -4.08% | real10y 2.90 (2bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 24
@@ -14,7 +14,7 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.35 | OI dd 53% | fund -0.0275 | hold True | inval 0.22130 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
-- DOGE: [A+E] 7d -8.3%
+- DOGE: [A+E] 7d -8.4%
 
 ## ETF pipeline (new this run)
 - pepe NEW: other - Can PEPE Reach $0.00001 if Wall Street Gets Its First Meme Coin ETF? - Coinpaper
@@ -40,12 +40,12 @@
 - (12 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 16 | mean 7.4% (0.65R) | in profit 10 | older than 7d 13
-- worst: TAO -0.84R, FLOKI -0.72R, ZAMA -0.18R | best: AERO 1.86R, HYPE 1.88R, ZEC 2.53R
+- open 17 | mean 6.1% (0.54R) | in profit 9 | older than 7d 13
+- worst: TAO -0.87R, FLOKI -0.75R, ZAMA -0.35R | best: AERO 1.72R, HYPE 1.75R, ZEC 2.49R
 
 ## System
-- CoinGecko 338/10000 used, month-end projection 3493 (35%), throttle level 0 | by script {'scan': 68, 'check_liquidity': 18, 'breakout_check': 238, 'counterfactual_check': 14}
+- CoinGecko 383/10000 used, month-end projection 3958 (40%), throttle level 0 | by script {'scan': 70, 'check_liquidity': 18, 'breakout_check': 281, 'counterfactual_check': 14}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=68), H2 NOT_SUPPORTED (n=409)
-- radar-flags.json scan age: 10m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 21m
+- excluded from radar (pegged/tokenized equity): 51
