@@ -1,10 +1,10 @@
-# Radar digest - 2027-01-01 22:08 UTC
+# Radar digest - 2027-01-01 22:41 UTC
 
 ## Market
-- BTC scenario **C** | price 47482 | wk close 49944 vs 82800 | 50W 70555 (-32.70%) | 28m old
+- BTC scenario **C** | price 47482 | wk close 49944 vs 82800 | 50W 70555 (-32.70%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.40% | ETH/BTC 0.03286 | breadth7d 43% | stables 30d -0.86%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.01pt | 7d -0.31pt | n=121
-- Gold: PAXG 1m -4.13% | real10y 2.90 (2bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 24
+- Gold: PAXG 1m -4.20% | real10y 2.90 (2bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 24
 - 10y 1w: 4bp = real 4 + breakeven 3 -> **SMALL_MOVE**
 - 10y 1m: 0bp = real 2 + breakeven 4 -> **SMALL_MOVE**
 
@@ -17,8 +17,8 @@
 - CC: **ONGOING** | +81% impulse, retr 0.21 | OI dd 4% | fund -0.0213 | hold False | inval 0.07926 | OB 0.08479-0.08846
 
 ## Pre-pump candidates
-- DOGE: [A+E] 7d -8.4%
-- VVV: [C+D] 7d 17.5%
+- DOGE: [A+E] 7d -10.7%
+- VVV: [C+D] 7d 15.2%
 
 ## ETF pipeline (new this run)
 - solana NEW: other - Spot ETF Flows: Bitcoin, Ether Out; Solana In - Briefs Finance
@@ -28,14 +28,14 @@
 - cardano: other - 2x Cardano ETF (CRDX) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada
 
 ## Derivatives flags (OKX)
-- BTC: LONG_FLUSH_24H | OI/mc -% | topPos 0.93 | taker 0.87
-- ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.91 | taker 0.96
-- SOL: LONG_FLUSH_24H | OI/mc 0.59% | topPos 0.84 | taker 0.93
-- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.89 | taker 0.91
-- XRP: LONG_FLUSH_24H | OI/mc 0.16% | topPos 0.91 | taker 0.89
-- SUI: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.83
-- SEI: SHORT_SQUEEZE_FUEL, AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.78% | topPos 0.83 | taker 0.74
-- TAO: LONG_FLUSH_24H | OI/mc -% | topPos 0.85 | taker 0.89
+- BTC: LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 0.85
+- ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.90 | taker 0.95
+- SOL: LONG_FLUSH_24H | OI/mc 0.59% | topPos 0.84 | taker 0.94
+- AVAX: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc -% | topPos 0.89 | taker 0.85
+- XRP: LONG_FLUSH_24H | OI/mc 0.15% | topPos 0.91 | taker 0.88
+- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.85 | taker 0.86
+- SEI: SHORT_SQUEEZE_FUEL, AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.79% | topPos 0.84 | taker 0.74
+- TAO: LONG_FLUSH_24H | OI/mc -% | topPos 0.85 | taker 0.86
 
 ## Revenue / buyback flags
 - cow-protocol: REVENUE_ACCELERATING
@@ -46,12 +46,12 @@
 - (12 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 16 | mean 5.0% (0.40R) | in profit 9 | older than 7d 12
-- worst: FLOKI -0.93R, ZAMA -0.83R, AR -0.65R | best: AERO 1.39R, HYPE 1.65R, ZEC 2.38R
+- open 16 | mean 5.1% (0.41R) | in profit 9 | older than 7d 12
+- worst: FLOKI -0.91R, ZAMA -0.81R, AR -0.65R | best: AERO 1.41R, HYPE 1.66R, ZEC 2.36R
 
 ## System
-- CoinGecko 526/10000 used, month-end projection 5435 (54%), throttle level 0 | by script {'scan': 106, 'check_liquidity': 22, 'breakout_check': 374, 'counterfactual_check': 24}
+- CoinGecko 528/10000 used, month-end projection 5456 (55%), throttle level 0 | by script {'scan': 108, 'check_liquidity': 22, 'breakout_check': 374, 'counterfactual_check': 24}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=69), H2 NOT_SUPPORTED (n=412)
-- radar-flags.json scan age: 8m
-- excluded from radar (pegged/tokenized equity): 51
+- radar-flags.json scan age: 11m
+- excluded from radar (pegged/tokenized equity): 52
