@@ -1,7 +1,7 @@
-# Radar digest - 2027-01-01 08:40 UTC
+# Radar digest - 2027-01-01 09:22 UTC
 
 ## Market
-- BTC scenario **C** | price 49364 | wk close 49944 vs 82800 | 50W 70555 (-30.04%) | 1h old
+- BTC scenario **C** | price 49364 | wk close 49944 vs 82800 | 50W 70555 (-30.04%) | 2h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.67% | ETH/BTC 0.03236 | breadth7d -% | stables 30d -0.85%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.07pt | 7d -0.07pt | n=121
 - Gold: PAXG 1m -4.06% | real10y 2.90 (2bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 24
@@ -15,7 +15,6 @@
 
 ## Pre-pump candidates
 - DOGE: [A+E] 7d -8.0%
-- ZEC: [A+C] 7d 25.0%
 
 ## ETF pipeline (new this run)
 - dogecoin NEW: other - Dogecoin (DOGE) Price Prediction: $0.05 holds as Binance positioning builds ahead of 21Sha
@@ -42,12 +41,12 @@
 - (11 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 16 | mean 6.1% (0.52R) | in profit 10 | older than 7d 13
-- worst: TAO -0.81R, FLOKI -0.76R, ZAMA -0.32R | best: HYPE 1.44R, AERO 1.55R, ZEC 2.57R
+- open 16 | mean 6.0% (0.52R) | in profit 9 | older than 7d 13
+- worst: TAO -0.82R, FLOKI -0.77R, LTC -0.18R | best: HYPE 1.46R, AERO 1.52R, ZEC 2.54R
 
 ## System
-- CoinGecko 210/10000 used, month-end projection 2170 (22%), throttle level 0 | by script {'scan': 44, 'check_liquidity': 15, 'breakout_check': 141, 'counterfactual_check': 10}
+- CoinGecko 255/10000 used, month-end projection 2635 (26%), throttle level 0 | by script {'scan': 46, 'check_liquidity': 15, 'breakout_check': 184, 'counterfactual_check': 10}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 NOT_SUPPORTED (n=408)
-- radar-flags.json scan age: 10m
+- radar-flags.json scan age: 22m
 - excluded from radar (pegged/tokenized equity): 51
