@@ -1,7 +1,7 @@
-# Radar digest - 2027-01-01 16:40 UTC
+# Radar digest - 2027-01-01 17:08 UTC
 
 ## Market
-- BTC scenario **C** | price 48976 | wk close 49944 vs 82800 | 50W 70555 (-30.58%) | 59m old
+- BTC scenario **C** | price 48976 | wk close 49944 vs 82800 | 50W 70555 (-30.58%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.34% | ETH/BTC 0.03297 | breadth7d -% | stables 30d -0.86%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.14pt | 7d -0.37pt | n=121
 - Gold: PAXG 1m -4.13% | real10y 2.90 (2bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 24
@@ -15,8 +15,7 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.38 | OI dd 56% | fund -0.0290 | hold True | inval 0.22130 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
-- DOGE: [A+E] 7d -7.9%
-- CC: [B+C] 7d 20.5%
+- DOGE: [A+E] 7d -7.7%
 
 ## ETF pipeline (new this run)
 - zcash: other - Yesterday, the U.S. Zcash Spot ETF Saw a Net Outflow of $500,000, and the HYPE Spot ETF Sa
@@ -42,12 +41,12 @@
 - (12 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 17 | mean 7.7% (0.68R) | in profit 12 | older than 7d 13
-- worst: TAO -0.84R, FLOKI -0.70R, ZAMA -0.44R | best: AERO 1.86R, HYPE 1.92R, ZEC 2.70R
+- open 17 | mean 6.8% (0.60R) | in profit 10 | older than 7d 13
+- worst: TAO -0.87R, FLOKI -0.74R, ZAMA -0.66R | best: AERO 1.80R, HYPE 1.94R, ZEC 2.65R
 
 ## System
-- CoinGecko 395/10000 used, month-end projection 4082 (41%), throttle level 0 | by script {'scan': 76, 'check_liquidity': 20, 'breakout_check': 281, 'counterfactual_check': 18}
+- CoinGecko 397/10000 used, month-end projection 4102 (41%), throttle level 0 | by script {'scan': 78, 'check_liquidity': 20, 'breakout_check': 281, 'counterfactual_check': 18}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=68), H2 NOT_SUPPORTED (n=409)
-- radar-flags.json scan age: 10m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 8m
+- excluded from radar (pegged/tokenized equity): 51
