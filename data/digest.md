@@ -1,4 +1,4 @@
-# Radar digest - 2027-01-01 22:41 UTC
+# Radar digest - 2027-01-01 23:08 UTC
 
 ## Market
 - BTC scenario **C** | price 47482 | wk close 49944 vs 82800 | 50W 70555 (-32.70%) | 1h old
@@ -17,8 +17,8 @@
 - CC: **ONGOING** | +81% impulse, retr 0.21 | OI dd 4% | fund -0.0213 | hold False | inval 0.07926 | OB 0.08479-0.08846
 
 ## Pre-pump candidates
-- DOGE: [A+E] 7d -10.7%
-- VVV: [C+D] 7d 15.2%
+- DOGE: [A+E] 7d -12.7%
+- ZEC: [A+C] 7d 21.9%
 
 ## ETF pipeline (new this run)
 - solana NEW: other - Spot ETF Flows: Bitcoin, Ether Out; Solana In - Briefs Finance
@@ -46,12 +46,12 @@
 - (12 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 16 | mean 5.1% (0.41R) | in profit 9 | older than 7d 12
-- worst: FLOKI -0.91R, ZAMA -0.81R, AR -0.65R | best: AERO 1.41R, HYPE 1.66R, ZEC 2.36R
+- open 15 | mean 5.0% (0.40R) | in profit 8 | older than 7d 11
+- worst: ZAMA -0.82R, AR -0.81R, WLD -0.66R | best: AERO 1.35R, HYPE 1.60R, ZEC 2.34R
 
 ## System
-- CoinGecko 528/10000 used, month-end projection 5456 (55%), throttle level 0 | by script {'scan': 108, 'check_liquidity': 22, 'breakout_check': 374, 'counterfactual_check': 24}
+- CoinGecko 531/10000 used, month-end projection 5487 (55%), throttle level 0 | by script {'scan': 110, 'check_liquidity': 23, 'breakout_check': 374, 'counterfactual_check': 24}
 - Trials guard: OK (0 untracked)
-- Hypotheses: H1 NOT_SUPPORTED (n=69), H2 NOT_SUPPORTED (n=412)
-- radar-flags.json scan age: 11m
+- Hypotheses: H1 NOT_SUPPORTED (n=69), H2 NOT_SUPPORTED (n=413)
+- radar-flags.json scan age: 8m
 - excluded from radar (pegged/tokenized equity): 52
