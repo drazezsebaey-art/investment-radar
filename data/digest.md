@@ -1,7 +1,7 @@
-# Radar digest - 2027-01-01 20:39 UTC
+# Radar digest - 2027-01-01 21:23 UTC
 
 ## Market
-- BTC scenario **C** | price 49138 | wk close 49944 vs 82800 | 50W 70555 (-30.36%) | 59m old
+- BTC scenario **C** | price 49138 | wk close 49944 vs 82800 | 50W 70555 (-30.36%) | 2h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.40% | ETH/BTC 0.03286 | breadth7d 43% | stables 30d -0.86%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.01pt | 7d -0.31pt | n=121
 - Gold: PAXG 1m -4.13% | real10y 2.90 (2bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 24
@@ -15,7 +15,7 @@
 
 ## Pre-pump candidates
 - DOGE: [A+E] 7d -7.7%
-- ZEC: [A+C] 7d 28.2%
+- VVV: [C+D] 7d 18.9%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP ETF Fees: How Much XRP Does Your Fund Use Up Each Year? - Howl.Link
@@ -42,12 +42,12 @@
 - (12 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 17 | mean 6.4% (0.56R) | in profit 10 | older than 7d 13
-- worst: TAO -0.91R, FLOKI -0.77R, ZAMA -0.66R | best: AERO 1.67R, HYPE 1.95R, ZEC 2.57R
+- open 16 | mean 7.3% (0.61R) | in profit 9 | older than 7d 12
+- worst: FLOKI -0.79R, ZAMA -0.66R, AR -0.24R | best: AERO 1.62R, HYPE 1.90R, ZEC 2.55R
 
 ## System
-- CoinGecko 466/10000 used, month-end projection 4815 (48%), throttle level 0 | by script {'scan': 92, 'check_liquidity': 21, 'breakout_check': 329, 'counterfactual_check': 24}
+- CoinGecko 521/10000 used, month-end projection 5384 (54%), throttle level 0 | by script {'scan': 102, 'check_liquidity': 21, 'breakout_check': 374, 'counterfactual_check': 24}
 - Trials guard: OK (0 untracked)
-- Hypotheses: H1 NOT_SUPPORTED (n=68), H2 NOT_SUPPORTED (n=409)
-- radar-flags.json scan age: 9m
-- excluded from radar (pegged/tokenized equity): 50
+- Hypotheses: H1 NOT_SUPPORTED (n=69), H2 NOT_SUPPORTED (n=410)
+- radar-flags.json scan age: 22m
+- excluded from radar (pegged/tokenized equity): 51
