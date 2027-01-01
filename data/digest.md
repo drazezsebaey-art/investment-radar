@@ -1,7 +1,7 @@
-# Radar digest - 2027-01-01 08:08 UTC
+# Radar digest - 2027-01-01 08:40 UTC
 
 ## Market
-- BTC scenario **C** | price 49364 | wk close 49944 vs 82800 | 50W 70555 (-30.04%) | 28m old
+- BTC scenario **C** | price 49364 | wk close 49944 vs 82800 | 50W 70555 (-30.04%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.67% | ETH/BTC 0.03236 | breadth7d -% | stables 30d -0.85%
 - Alt risk (BTC.D): **NORMAL**  | 3d 0.07pt | 7d -0.07pt | n=121
 - Gold: PAXG 1m -4.06% | real10y 2.90 (2bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 24
@@ -14,7 +14,8 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.32 | OI dd 55% | fund -0.0769 | hold True | inval 0.21880 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
-- none
+- DOGE: [A+E] 7d -8.0%
+- ZEC: [A+C] 7d 25.0%
 
 ## ETF pipeline (new this run)
 - dogecoin NEW: other - Dogecoin (DOGE) Price Prediction: $0.05 holds as Binance positioning builds ahead of 21Sha
@@ -23,13 +24,13 @@
 
 ## Derivatives flags (OKX)
 - BTC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.93 | taker 0.99
-- ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.88 | taker 1.02
-- AVAX: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.36% | topPos 0.85 | taker 0.85
-- XRP: LONG_FLUSH_24H | OI/mc 0.15% | topPos 0.89 | taker 0.87
-- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.83 | taker 0.98
-- SEI: SHORT_SQUEEZE_FUEL, AGGRESSIVE_SELLING | OI/mc 0.74% | topPos 0.84 | taker 0.81
-- TAO: LONG_FLUSH_24H | OI/mc 0.87% | topPos 0.91 | taker 0.91
-- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.27% | topPos 1.13 | taker 0.99
+- ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.89 | taker 1.02
+- AVAX: LONG_FLUSH_24H | OI/mc 0.36% | topPos 0.86 | taker 0.85
+- XRP: LONG_FLUSH_24H | OI/mc 0.16% | topPos 0.89 | taker 0.88
+- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.83 | taker 0.99
+- SEI: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.74% | topPos 0.84 | taker 0.79
+- TAO: LONG_FLUSH_24H | OI/mc 0.87% | topPos 0.90 | taker 0.90
+- ZEC: SHORT_SQUEEZE_24H | OI/mc 1.27% | topPos 1.13 | taker 1.00
 
 ## Revenue / buyback flags
 - ethereum: REVENUE_ACCELERATING
@@ -41,12 +42,12 @@
 - (11 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 16 | mean 5.8% (0.50R) | in profit 10 | older than 7d 13
-- worst: TAO -0.82R, FLOKI -0.75R, ZAMA -0.41R | best: HYPE 1.42R, AERO 1.55R, ZEC 2.52R
+- open 16 | mean 6.1% (0.52R) | in profit 10 | older than 7d 13
+- worst: TAO -0.81R, FLOKI -0.76R, ZAMA -0.32R | best: HYPE 1.44R, AERO 1.55R, ZEC 2.57R
 
 ## System
-- CoinGecko 208/10000 used, month-end projection 2149 (22%), throttle level 0 | by script {'scan': 42, 'check_liquidity': 15, 'breakout_check': 141, 'counterfactual_check': 10}
+- CoinGecko 210/10000 used, month-end projection 2170 (22%), throttle level 0 | by script {'scan': 44, 'check_liquidity': 15, 'breakout_check': 141, 'counterfactual_check': 10}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 NOT_SUPPORTED (n=408)
-- radar-flags.json scan age: 8m
-- excluded from radar (pegged/tokenized equity): 50
+- radar-flags.json scan age: 10m
+- excluded from radar (pegged/tokenized equity): 51
