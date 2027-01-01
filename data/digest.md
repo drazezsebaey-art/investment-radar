@@ -1,7 +1,7 @@
-# Radar digest - 2026-12-31 23:42 UTC
+# Radar digest - 2027-01-01 00:22 UTC
 
 ## Market
-- BTC scenario **C** | price 49242 | wk close 49944 vs 82800 | 50W 70555 (-30.21%) | 1m old
+- BTC scenario **C** | price 49242 | wk close 49944 vs 82800 | 50W 70555 (-30.21%) | 41m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.65% | ETH/BTC 0.03242 | breadth7d -% | stables 30d -0.27%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.04pt | 7d 0.03pt | n=121
 - Gold: PAXG 1m -3.99% | real10y 2.90 (2bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 24
@@ -15,7 +15,7 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.45 | OI dd 59% | fund -0.1216 | hold True | inval 0.21880 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
-- SOL: [A+B] 7d -0.4%
+- SOL: [A+B] 7d -1.9%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP ETF Price Analysis — Bitwise XRP at $8.35 Eyes $9.77 USD Target as XRPI's 1-for-10 Spl
@@ -42,12 +42,13 @@
 - (11 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 16 | mean 5.8% (0.48R) | in profit 9 | older than 7d 10
-- worst: TAO -0.78R, FLOKI -0.78R, ZAMA -0.43R | best: SENT 1.40R, AERO 1.49R, ZEC 2.46R
+- open 16 | mean 5.9% (0.49R) | in profit 9 | older than 7d 13
+- worst: FLOKI -0.78R, TAO -0.77R, ZAMA -0.38R | best: SENT 1.51R, AERO 1.53R, ZEC 2.45R
 
 ## System
-- CoinGecko 9863/10000 used, month-end projection 9876 (99%), throttle level 2 | by script {'scan': 3260, 'check_liquidity': 499, 'breakout_check': 5972, 'counterfactual_check': 132}
+- CoinGecko 60/10000 used, month-end projection 620 (6%), throttle level 0 | by script {'scan': 2, 'check_liquidity': 4, 'breakout_check': 51, 'counterfactual_check': 3}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 NOT_SUPPORTED (n=408)
-- radar-flags.json scan age: 11m
-- excluded from radar (pegged/tokenized equity): 52
+- radar-flags.json scan age: 21m
+- score streaks reset 2027-01-01T00:01:31.550246+00:00 after 12.0h gap (10 cleared)
+- excluded from radar (pegged/tokenized equity): 51
