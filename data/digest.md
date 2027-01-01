@@ -1,7 +1,7 @@
-# Radar digest - 2027-01-01 20:09 UTC
+# Radar digest - 2027-01-01 20:39 UTC
 
 ## Market
-- BTC scenario **C** | price 49138 | wk close 49944 vs 82800 | 50W 70555 (-30.36%) | 29m old
+- BTC scenario **C** | price 49138 | wk close 49944 vs 82800 | 50W 70555 (-30.36%) | 59m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.40% | ETH/BTC 0.03286 | breadth7d 43% | stables 30d -0.86%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.01pt | 7d -0.31pt | n=121
 - Gold: PAXG 1m -4.13% | real10y 2.90 (2bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 24
@@ -14,7 +14,8 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.43 | OI dd 56% | fund -0.0301 | hold False | inval 0.22130 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
-- DOGE: [A+E] 7d -7.4%
+- DOGE: [A+E] 7d -7.7%
+- ZEC: [A+C] 7d 28.2%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP ETF Fees: How Much XRP Does Your Fund Use Up Each Year? - Howl.Link
@@ -23,14 +24,14 @@
 - solana NEW: other - Solana Leads XRP in Yearly ETF Flow - TradingView
 
 ## Derivatives flags (OKX)
-- NEAR: SHORT_SQUEEZE_FUEL | OI/mc 1.04% | topPos 0.98 | taker 1.06
-- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.88 | taker 0.93
+- BTC: LONG_FLUSH_24H | OI/mc 0.25% | topPos 0.93 | taker 0.94
+- ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.93 | taker 1.02
+- NEAR: SHORT_SQUEEZE_FUEL | OI/mc 1.04% | topPos 0.98 | taker 1.05
+- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.88 | taker 0.94
 - SUI: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.86 | taker 0.88
-- SEI: SHORT_SQUEEZE_FUEL, AGGRESSIVE_SELLING, SHORT_SQUEEZE_24H | OI/mc 0.79% | topPos 0.83 | taker 0.69
-- TAO: LONG_FLUSH_24H | OI/mc 0.87% | topPos 0.87 | taker 0.94
-- ZEC: LONG_FLUSH_24H | OI/mc 1.29% | topPos 1.14 | taker 1.04
-- WLD: SHORT_SQUEEZE_FUEL, LONG_FLUSH_24H | OI/mc -% | topPos 0.83 | taker 0.99
-- XLM: LONG_FLUSH_24H | OI/mc -% | topPos 0.88 | taker 0.89
+- SEI: SHORT_SQUEEZE_FUEL, AGGRESSIVE_SELLING, SHORT_SQUEEZE_24H | OI/mc 0.79% | topPos 0.83 | taker 0.73
+- TAO: LONG_FLUSH_24H | OI/mc 0.87% | topPos 0.87 | taker 0.93
+- ZEC: LONG_FLUSH_24H | OI/mc 1.28% | topPos 1.14 | taker 1.03
 
 ## Revenue / buyback flags
 - cow-protocol: REVENUE_ACCELERATING
@@ -41,11 +42,11 @@
 - (12 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 17 | mean 7.0% (0.61R) | in profit 11 | older than 7d 13
-- worst: TAO -0.88R, FLOKI -0.75R, ZAMA -0.70R | best: AERO 1.75R, HYPE 2.05R, ZEC 2.62R
+- open 17 | mean 6.4% (0.56R) | in profit 10 | older than 7d 13
+- worst: TAO -0.91R, FLOKI -0.77R, ZAMA -0.66R | best: AERO 1.67R, HYPE 1.95R, ZEC 2.57R
 
 ## System
-- CoinGecko 464/10000 used, month-end projection 4795 (48%), throttle level 0 | by script {'scan': 90, 'check_liquidity': 21, 'breakout_check': 329, 'counterfactual_check': 24}
+- CoinGecko 466/10000 used, month-end projection 4815 (48%), throttle level 0 | by script {'scan': 92, 'check_liquidity': 21, 'breakout_check': 329, 'counterfactual_check': 24}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=68), H2 NOT_SUPPORTED (n=409)
 - radar-flags.json scan age: 9m
