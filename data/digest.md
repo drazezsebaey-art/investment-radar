@@ -1,4 +1,4 @@
-# Radar digest - 2027-01-01 04:40 UTC
+# Radar digest - 2027-01-01 05:08 UTC
 
 ## Market
 - BTC scenario **C** | price 49286 | wk close 49944 vs 82800 | 50W 70555 (-30.14%) | 1h old
@@ -13,7 +13,7 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.42 | OI dd 57% | fund -0.1175 | hold True | inval 0.21880 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
-- DOGE: [A+E] 7d -7.9%
+- none
 
 ## ETF pipeline (new this run)
 - zcash: other - Zcash climbs back above $900 as Grayscale ETF draws $25.9 million in two sessions - PrimeX
@@ -38,12 +38,12 @@
 - (11 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 16 | mean 5.6% (0.48R) | in profit 9 | older than 7d 13
-- worst: TAO -0.84R, FLOKI -0.79R, AR -0.24R | best: HYPE 1.42R, AERO 1.50R, ZEC 2.43R
+- open 16 | mean 5.5% (0.46R) | in profit 9 | older than 7d 13
+- worst: TAO -0.86R, FLOKI -0.81R, AR -0.33R | best: HYPE 1.41R, AERO 1.43R, ZEC 2.44R
 
 ## System
-- CoinGecko 139/10000 used, month-end projection 1436 (14%), throttle level 0 | by script {'scan': 28, 'check_liquidity': 12, 'breakout_check': 93, 'counterfactual_check': 6}
+- CoinGecko 141/10000 used, month-end projection 1457 (15%), throttle level 0 | by script {'scan': 30, 'check_liquidity': 12, 'breakout_check': 93, 'counterfactual_check': 6}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=67), H2 NOT_SUPPORTED (n=408)
-- radar-flags.json scan age: 10m
+- radar-flags.json scan age: 7m
 - excluded from radar (pegged/tokenized equity): 51
