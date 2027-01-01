@@ -1,41 +1,40 @@
-# Radar digest - 2027-01-01 23:08 UTC
+# Radar digest - 2027-01-01 23:41 UTC
 
 ## Market
-- BTC scenario **C** | price 47482 | wk close 49944 vs 82800 | 50W 70555 (-32.70%) | 1h old
-- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.40% | ETH/BTC 0.03286 | breadth7d 43% | stables 30d -0.86%
-- Alt risk (BTC.D): **NORMAL**  | 3d -0.01pt | 7d -0.31pt | n=121
+- BTC scenario **C** | price 47232 | wk close 49944 vs 82800 | 50W 70555 (-33.06%) | 1m old
+- Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 51.97% | ETH/BTC 0.03268 | breadth7d -% | stables 30d -0.86%
+- Alt risk (BTC.D): **NORMAL**  | 3d -0.44pt | 7d -0.85pt | n=121
 - Gold: PAXG 1m -4.20% | real10y 2.90 (2bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 24
 - 10y 1w: 4bp = real 4 + breakeven 3 -> **SMALL_MOVE**
 - 10y 1m: 0bp = real 2 + breakeven 4 -> **SMALL_MOVE**
 
 ## Coins in correction (entry_ready first)
-- WLD: **RESET_DONE** ENTRY_READY | +61% impulse, retr 0.53 | OI dd 60% | fund -0.0293 | hold True | inval 0.21880 | OB 0.16960-0.21770
-- STRK: **ONGOING** | +249% impulse, retr 0.15 | OI dd 18% | fund 0.0036 | hold False | inval 0.07379 | OB 0.03628-0.03798
-- VVV: **ONGOING** | +110% impulse, retr 0.14 | OI dd 8% | fund 0.0050 | hold False | inval 33.92000 | OB 31.21000-33.00000
-- PUMP: **ONGOING** | +102% impulse, retr 0.18 | OI dd 64% | fund 0.0080 | hold False | inval 0.00353 | OB 0.00332-0.00344
-- ZEC: **ONGOING** | +83% impulse, retr 0.16 | OI dd 4% | fund 0.0100 | hold False | inval 978.60000 | OB 592.11000-635.72000
-- CC: **ONGOING** | +81% impulse, retr 0.21 | OI dd 4% | fund -0.0213 | hold False | inval 0.07926 | OB 0.08479-0.08846
+- PUMP: **ONGOING** | +102% impulse, retr 0.21 | OI dd 66% | fund 0.0039 | hold True | inval 0.00353 | OB 0.00332-0.00344
+- ZEC: **ONGOING** | +83% impulse, retr 0.17 | OI dd 8% | fund 0.0100 | hold False | inval 978.60000 | OB 592.11000-635.72000
+- CC: **ONGOING** | +81% impulse, retr 0.22 | OI dd 5% | fund -0.0274 | hold False | inval 0.07926 | OB 0.08479-0.08846
+- WLD: **RESET_DONE** | +61% impulse, retr 0.55 | OI dd 61% | fund -0.0332 | hold False | inval 0.18230 | OB 0.18370-0.19090
 
 ## Pre-pump candidates
 - DOGE: [A+E] 7d -12.7%
+- HYPE: [A+C] 7d 1.6%
 - ZEC: [A+C] 7d 21.9%
 
 ## ETF pipeline (new this run)
-- solana NEW: other - Spot ETF Flows: Bitcoin, Ether Out; Solana In - Briefs Finance
-- injective-protocol NEW: other - Injective 2026 Review: $2B in RWAs, ETF and Institutional Growth - CoinGabbar
-- injective-protocol NEW: other - Injective in 2026: From ETF Bell to $2B RWAs - TradingView
-- ripple NEW: other - XRP ETF Draws Fresh Cash as Token’s Bearish Streak Deepens - TipRanks
-- cardano: other - 2x Cardano ETF (CRDX) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada
+- ripple NEW: other - XRP ETF Price Forecast — XRP ($8.26), XRPR ($6.05), XRPI ($38.94) $9.31 Upside Target on $
+- hyperliquid NEW: other - Bitwise Hyperliquid ETF (BHYP) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Can
+- dogecoin NEW: other - 21Shares to liquidate Ethereum and Solana staking ETFs along with Dogecoin ETF in the US -
+- solana NEW: other - 21Shares to liquidate Ethereum and Solana staking ETFs along with Dogecoin ETF in the US -
+- sui: other - Form 8K Canary Staked SUI ETF For: 29 December By Investing.com - Investing.com Nigeria
 
 ## Derivatives flags (OKX)
-- BTC: LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 0.85
-- ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.90 | taker 0.95
-- SOL: LONG_FLUSH_24H | OI/mc 0.59% | topPos 0.84 | taker 0.94
-- AVAX: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc -% | topPos 0.89 | taker 0.85
-- XRP: LONG_FLUSH_24H | OI/mc 0.15% | topPos 0.91 | taker 0.88
+- BTC: AGGRESSIVE_SELLING | OI/mc -% | topPos 0.92 | taker 0.84
+- SOL: LONG_FLUSH_24H | OI/mc 0.59% | topPos 0.84 | taker 0.93
+- AVAX: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc -% | topPos 0.90 | taker 0.85
+- XRP: LONG_FLUSH_24H | OI/mc 0.15% | topPos 0.91 | taker 0.86
 - SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.85 | taker 0.86
-- SEI: SHORT_SQUEEZE_FUEL, AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.79% | topPos 0.84 | taker 0.74
-- TAO: LONG_FLUSH_24H | OI/mc -% | topPos 0.85 | taker 0.86
+- SEI: SHORT_SQUEEZE_FUEL, AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.79% | topPos 0.84 | taker 0.76
+- TAO: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.84
+- WLD: LONG_FLUSH_24H | OI/mc -% | topPos 0.85 | taker 0.89
 
 ## Revenue / buyback flags
 - cow-protocol: REVENUE_ACCELERATING
@@ -46,12 +45,12 @@
 - (12 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 15 | mean 5.0% (0.40R) | in profit 8 | older than 7d 11
-- worst: ZAMA -0.82R, AR -0.81R, WLD -0.66R | best: AERO 1.35R, HYPE 1.60R, ZEC 2.34R
+- open 15 | mean 4.6% (0.36R) | in profit 8 | older than 7d 11
+- worst: AR -0.89R, ZAMA -0.88R, WLD -0.66R | best: TRX 1.25R, HYPE 1.49R, ZEC 2.29R
 
 ## System
-- CoinGecko 531/10000 used, month-end projection 5487 (55%), throttle level 0 | by script {'scan': 110, 'check_liquidity': 23, 'breakout_check': 374, 'counterfactual_check': 24}
+- CoinGecko 534/10000 used, month-end projection 5518 (55%), throttle level 0 | by script {'scan': 112, 'check_liquidity': 24, 'breakout_check': 374, 'counterfactual_check': 24}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=69), H2 NOT_SUPPORTED (n=413)
-- radar-flags.json scan age: 8m
-- excluded from radar (pegged/tokenized equity): 52
+- radar-flags.json scan age: 10m
+- excluded from radar (pegged/tokenized equity): 51
