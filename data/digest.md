@@ -1,7 +1,7 @@
-# Radar digest - 2027-01-02 00:21 UTC
+# Radar digest - 2027-01-02 00:39 UTC
 
 ## Market
-- BTC scenario **C** | price 47232 | wk close 49944 vs 82800 | 50W 70555 (-33.06%) | 42m old
+- BTC scenario **C** | price 47232 | wk close 49944 vs 82800 | 50W 70555 (-33.06%) | 60m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 51.97% | ETH/BTC 0.03268 | breadth7d -% | stables 30d -0.86%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.44pt | 7d -0.85pt | n=121
 - Gold: PAXG 1m -4.20% | real10y 2.90 (2bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 24
@@ -15,9 +15,11 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.55 | OI dd 61% | fund -0.0332 | hold False | inval 0.18230 | OB 0.18370-0.19090
 
 ## Pre-pump candidates
-- DOGE: [A+E] 7d -12.7%
-- HYPE: [A+C] 7d 1.6%
-- ZEC: [A+C] 7d 21.9%
+- DOGE: [A+E] 7d -12.3%
+- TRX: [A+C] 7d -0.4%
+- HYPE: [A+C] 7d -0.1%
+- VVV: [C+D] 7d 12.3%
+- ZEC: [A+C] 7d 22.0%
 
 ## ETF pipeline (new this run)
 - ripple NEW: other - XRP ETF Price Forecast — XRP ($8.26), XRPR ($6.05), XRPI ($38.94) $9.31 Upside Target on $
@@ -27,14 +29,14 @@
 - sui: other - Form 8K Canary Staked SUI ETF For: 29 December By Investing.com - Investing.com Nigeria
 
 ## Derivatives flags (OKX)
-- BTC: AGGRESSIVE_SELLING | OI/mc -% | topPos 0.92 | taker 0.84
-- SOL: LONG_FLUSH_24H | OI/mc 0.59% | topPos 0.84 | taker 0.93
-- AVAX: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc -% | topPos 0.90 | taker 0.85
-- XRP: LONG_FLUSH_24H | OI/mc 0.15% | topPos 0.91 | taker 0.86
-- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.85 | taker 0.86
-- SEI: SHORT_SQUEEZE_FUEL, AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.79% | topPos 0.84 | taker 0.76
-- TAO: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.84
-- WLD: LONG_FLUSH_24H | OI/mc -% | topPos 0.85 | taker 0.89
+- BTC: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 0.85
+- ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.88 | taker 0.95
+- SOL: LONG_FLUSH_24H | OI/mc 0.59% | topPos 0.84 | taker 0.91
+- AVAX: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc -% | topPos 0.89 | taker 0.83
+- XRP: LONG_FLUSH_24H | OI/mc 0.15% | topPos 0.91 | taker 0.85
+- SUI: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc -% | topPos 0.82 | taker 0.83
+- SEI: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.79% | topPos 0.83 | taker 0.74
+- TAO: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.83
 
 ## Revenue / buyback flags
 - cow-protocol: REVENUE_ACCELERATING
@@ -45,12 +47,12 @@
 - (12 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 14 | mean 5.5% (0.46R) | in profit 8 | older than 7d 10
-- worst: ZAMA -0.88R, WLD -0.63R, DASH -0.36R | best: AERO 1.25R, HYPE 1.38R, ZEC 2.32R
+- open 14 | mean 4.2% (0.33R) | in profit 8 | older than 7d 10
+- worst: ZAMA -0.82R, WLD -0.70R, NEAR -0.54R | best: HYPE 1.16R, TRX 1.21R, ZEC 2.27R
 
 ## System
-- CoinGecko 585/10000 used, month-end projection 6045 (60%), throttle level 0 | by script {'scan': 114, 'check_liquidity': 24, 'breakout_check': 419, 'counterfactual_check': 28}
+- CoinGecko 591/10000 used, month-end projection 6107 (61%), throttle level 0 | by script {'scan': 116, 'check_liquidity': 28, 'breakout_check': 419, 'counterfactual_check': 28}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=69), H2 NOT_SUPPORTED (n=415)
-- radar-flags.json scan age: 21m
-- excluded from radar (pegged/tokenized equity): 51
+- radar-flags.json scan age: 9m
+- excluded from radar (pegged/tokenized equity): 52
