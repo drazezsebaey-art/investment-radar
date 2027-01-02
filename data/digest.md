@@ -1,4 +1,4 @@
-# Radar digest - 2027-01-02 06:39 UTC
+# Radar digest - 2027-01-02 07:07 UTC
 
 ## Market
 - BTC scenario **C** | price 46807 | wk close 49944 vs 82800 | 50W 70555 (-33.66%) | 1h old
@@ -14,9 +14,9 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.57 | OI dd 61% | fund -0.0919 | hold False | inval 0.18230 | OB 0.18370-0.19090
 
 ## Pre-pump candidates
+- M: [C+E] 7d -17.3%
 - DOGE: [A+E] 7d -11.2%
 - TRX: [A+C] 7d -1.4%
-- VVV: [C+D] 7d 10.6%
 
 ## ETF pipeline (new this run)
 - litecoin NEW: other - Canary's Litecoin ETF holdings rose 143.4% in 2... - Pluang
@@ -42,12 +42,12 @@
 - (12 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 12 | mean 4.5% (0.37R) | in profit 8 | older than 7d 10
-- worst: WLD -0.69R, DASH -0.57R, LTC -0.39R | best: AERO 0.90R, HYPE 1.04R, ZEC 1.58R
+- open 12 | mean 3.8% (0.32R) | in profit 8 | older than 7d 10
+- worst: WLD -0.75R, DASH -0.60R, LTC -0.41R | best: TRX 0.93R, HYPE 1.02R, ZEC 1.55R
 
 ## System
-- CoinGecko 731/10000 used, month-end projection 7554 (76%), throttle level 0 | by script {'scan': 140, 'check_liquidity': 36, 'breakout_check': 524, 'counterfactual_check': 31}
+- CoinGecko 734/10000 used, month-end projection 7585 (76%), throttle level 0 | by script {'scan': 142, 'check_liquidity': 37, 'breakout_check': 524, 'counterfactual_check': 31}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=69), H2 SUPPORTED (n=415)
-- radar-flags.json scan age: 9m
-- excluded from radar (pegged/tokenized equity): 54
+- radar-flags.json scan age: 7m
+- excluded from radar (pegged/tokenized equity): 53
