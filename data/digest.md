@@ -1,7 +1,7 @@
-# Radar digest - 2027-01-02 10:39 UTC
+# Radar digest - 2027-01-02 11:07 UTC
 
 ## Market
-- BTC scenario **C** | price 47003 | wk close 49944 vs 82800 | 50W 70555 (-33.38%) | 60m old
+- BTC scenario **C** | price 47003 | wk close 49944 vs 82800 | 50W 70555 (-33.38%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.08% | ETH/BTC 0.03253 | breadth7d 57% | stables 30d -0.67%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.35pt | 7d -0.64pt | n=121
 - Gold: PAXG 1m -4.66% | real10y 2.90 (2bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 24
@@ -15,7 +15,7 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.55 | OI dd 61% | fund -0.0646 | hold False | inval 0.18230 | OB 0.18370-0.19090
 
 ## Pre-pump candidates
-- PUMP: [C+D] 7d 15.7%
+- TRX: [A+C] 7d -1.3%
 
 ## ETF pipeline (new this run)
 - solana NEW: other - 21Shares closes ETF for Dogecoin, Ether, and SOL in the US - CoinSpot.io
@@ -40,12 +40,12 @@
 - (10 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 12 | mean 3.9% (0.32R) | in profit 7 | older than 7d 10
-- worst: WLD -0.60R, DASH -0.52R, LTC -0.40R | best: HYPE 0.84R, TRX 1.01R, ZEC 1.60R
+- open 12 | mean 4.0% (0.32R) | in profit 7 | older than 7d 10
+- worst: WLD -0.58R, DASH -0.50R, LTC -0.40R | best: HYPE 0.86R, TRX 0.96R, ZEC 1.55R
 
 ## System
-- CoinGecko 799/10000 used, month-end projection 8256 (83%), throttle level 0 | by script {'scan': 156, 'check_liquidity': 39, 'breakout_check': 571, 'counterfactual_check': 33}
+- CoinGecko 801/10000 used, month-end projection 8277 (83%), throttle level 0 | by script {'scan': 158, 'check_liquidity': 39, 'breakout_check': 571, 'counterfactual_check': 33}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=69), H2 NOT_SUPPORTED (n=418)
-- radar-flags.json scan age: 8m
+- radar-flags.json scan age: 6m
 - excluded from radar (pegged/tokenized equity): 52
