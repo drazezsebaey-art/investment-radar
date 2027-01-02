@@ -1,7 +1,7 @@
-# Radar digest - 2027-01-02 16:38 UTC
+# Radar digest - 2027-01-02 17:07 UTC
 
 ## Market
-- BTC scenario **C** | price 46257 | wk close 49944 vs 82800 | 50W 70555 (-34.44%) | 60m old
+- BTC scenario **C** | price 46257 | wk close 49944 vs 82800 | 50W 70555 (-34.44%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.11% | ETH/BTC 0.03196 | breadth7d 63% | stables 30d -0.67%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.36pt | 7d -0.57pt | n=121
 - Gold: PAXG 1m -3.41% | real10y 2.90 (2bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 24
@@ -17,7 +17,6 @@
 ## Pre-pump candidates
 - DOGE: [A+E] 7d -11.8%
 - 币安人生: [C+E] 7d 5.5%
-- VVV: [C+D] 7d 5.9%
 
 ## ETF pipeline (new this run)
 - none
@@ -42,12 +41,12 @@
 - (10 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 12 | mean 5.2% (0.41R) | in profit 7 | older than 7d 10
-- worst: AAVE -0.54R, WLD -0.54R, LTC -0.31R | best: TRX 1.08R, HYPE 1.12R, ZEC 1.60R
+- open 12 | mean 4.5% (0.36R) | in profit 6 | older than 7d 10
+- worst: WLD -0.57R, AAVE -0.54R, LTC -0.34R | best: TRX 1.06R, HYPE 1.09R, ZEC 1.53R
 
 ## System
-- CoinGecko 881/10000 used, month-end projection 9104 (91%), throttle level 1 | by script {'scan': 180, 'check_liquidity': 43, 'breakout_check': 621, 'counterfactual_check': 37}
+- CoinGecko 891/10000 used, month-end projection 9207 (92%), throttle level 1 | by script {'scan': 190, 'check_liquidity': 43, 'breakout_check': 621, 'counterfactual_check': 37}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=69), H2 NOT_SUPPORTED (n=418)
-- radar-flags.json scan age: 8m
+- radar-flags.json scan age: 6m
 - excluded from radar (pegged/tokenized equity): 52
