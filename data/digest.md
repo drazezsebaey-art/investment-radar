@@ -1,10 +1,10 @@
-# Radar digest - 2027-01-02 10:07 UTC
+# Radar digest - 2027-01-02 10:39 UTC
 
 ## Market
-- BTC scenario **C** | price 47003 | wk close 49944 vs 82800 | 50W 70555 (-33.38%) | 28m old
+- BTC scenario **C** | price 47003 | wk close 49944 vs 82800 | 50W 70555 (-33.38%) | 60m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.08% | ETH/BTC 0.03253 | breadth7d 57% | stables 30d -0.67%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.35pt | 7d -0.64pt | n=121
-- Gold: PAXG 1m -4.61% | real10y 2.90 (2bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 24
+- Gold: PAXG 1m -4.66% | real10y 2.90 (2bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 24
 - 10y 1w: 4bp = real 4 + breakeven 3 -> **SMALL_MOVE**
 - 10y 1m: 0bp = real 2 + breakeven 4 -> **SMALL_MOVE**
 
@@ -15,21 +15,20 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.55 | OI dd 61% | fund -0.0646 | hold False | inval 0.18230 | OB 0.18370-0.19090
 
 ## Pre-pump candidates
-- TRX: [A+C] 7d -1.3%
-- PUMP: [C+D] 7d 14.6%
+- PUMP: [C+D] 7d 15.7%
 
 ## ETF pipeline (new this run)
 - solana NEW: other - 21Shares closes ETF for Dogecoin, Ether, and SOL in the US - CoinSpot.io
 
 ## Derivatives flags (OKX)
-- BTC: LONG_FLUSH_24H | OI/mc 0.24% | topPos 0.91 | taker 0.90
-- ETH: LONG_FLUSH_24H | OI/mc 0.69% | topPos 0.84 | taker 0.94
-- SOL: LONG_FLUSH_24H | OI/mc 0.63% | topPos 0.82 | taker 0.91
-- NEAR: LONG_FLUSH_24H | OI/mc 1.00% | topPos 0.96 | taker 0.94
-- AVAX: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.36% | topPos 0.86 | taker 0.84
+- BTC: SHORT_SQUEEZE_24H | OI/mc 0.24% | topPos 0.91 | taker 0.91
+- SOL: LONG_FLUSH_24H | OI/mc 0.63% | topPos 0.82 | taker 0.92
+- NEAR: LONG_FLUSH_24H | OI/mc 0.99% | topPos 0.97 | taker 0.93
+- AVAX: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.36% | topPos 0.86 | taker 0.82
 - XRP: LONG_FLUSH_24H | OI/mc 0.15% | topPos 0.90 | taker 0.85
-- SUI: LONG_FLUSH_24H | OI/mc 0.90% | topPos 0.83 | taker 0.86
-- SEI: LONG_FLUSH_24H | OI/mc 0.78% | topPos 0.82 | taker 0.87
+- SUI: LONG_FLUSH_24H | OI/mc 0.91% | topPos 0.83 | taker 0.87
+- SEI: AGGRESSIVE_BUYING, LONG_FLUSH_24H | OI/mc 0.78% | topPos 0.83 | taker 1.18
+- TAO: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.87% | topPos 0.87 | taker 0.81
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -41,12 +40,12 @@
 - (10 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 12 | mean 3.5% (0.28R) | in profit 7 | older than 7d 10
-- worst: WLD -0.64R, DASH -0.58R, LTC -0.42R | best: HYPE 0.77R, TRX 0.89R, ZEC 1.51R
+- open 12 | mean 3.9% (0.32R) | in profit 7 | older than 7d 10
+- worst: WLD -0.60R, DASH -0.52R, LTC -0.40R | best: HYPE 0.84R, TRX 1.01R, ZEC 1.60R
 
 ## System
-- CoinGecko 797/10000 used, month-end projection 8236 (82%), throttle level 0 | by script {'scan': 154, 'check_liquidity': 39, 'breakout_check': 571, 'counterfactual_check': 33}
+- CoinGecko 799/10000 used, month-end projection 8256 (83%), throttle level 0 | by script {'scan': 156, 'check_liquidity': 39, 'breakout_check': 571, 'counterfactual_check': 33}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=69), H2 NOT_SUPPORTED (n=418)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 8m
 - excluded from radar (pegged/tokenized equity): 52
