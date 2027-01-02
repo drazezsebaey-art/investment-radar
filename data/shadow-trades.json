@@ -28763,10 +28763,7 @@
       },
       "rejected_reason": "confidence_score 10 < AUTO_TRADE_MIN_SCORE 40",
       "last_check_source": "price_history_snapshots",
-      "sector_tags": [
-        "decentralized-exchange",
-        "yield-farming"
-      ]
+      "sector_tags": []
     },
     {
       "id": "strk-shadow-20261213T001417",
@@ -30225,9 +30222,7 @@
       },
       "rejected_reason": "confidence_score 25 < AUTO_TRADE_MIN_SCORE 40",
       "last_check_source": "okx_candles",
-      "sector_tags": [
-        "decentralized-exchange"
-      ],
+      "sector_tags": [],
       "coverage_gap": true
     },
     {
@@ -36472,6 +36467,94 @@
       ],
       "exit_price": 0.03972229,
       "date_closed": "2027-01-02T15:35:58.441739+00:00"
+    },
+    {
+      "id": "night-shadow-20270102T181345",
+      "asset_id": "midnight-3",
+      "symbol": "NIGHT",
+      "type": "paper",
+      "auto": true,
+      "triggered_by": "priority_review:cluster_rotation_lag+relative_strength_consolidation+double_bottom",
+      "entry_archetype": "proactive_confluence",
+      "engine_version": "auto_paper_trade-v62",
+      "decay_state_at_entry": "fresh",
+      "hours_since_flagged_at_entry": 11.5,
+      "funnel_stage_at_entry": "agent_room_priority",
+      "date_opened": "2027-01-02",
+      "status": "open",
+      "entry": 0.04124155,
+      "stop": 0.03970422,
+      "used_trend_following_stop": false,
+      "targets": [
+        0.04354755,
+        0.04508488,
+        0.04739087
+      ],
+      "created_at": "2027-01-02T18:13:45.903916+00:00",
+      "filled_at": "2027-01-02T18:00:43.319002+00:00",
+      "price_observed_at": "2027-01-02T18:00:43.319002+00:00",
+      "actual_entry": 0.04124155,
+      "targets_hit": [],
+      "confidence_score_at_entry": 20,
+      "signal_quality_at_entry": "beta_driven_or_cluster",
+      "market_regime_at_entry": {
+        "risk_state": "risk_off",
+        "volatility_state": "normal",
+        "btc_trend_recent_pct": -4.38,
+        "btc_trend_full_window_pct": -10.64,
+        "btc_volatility_now": 1.117,
+        "btc_volatility_baseline_avg": 1.196,
+        "breadth_pct_green": 15.3
+      },
+      "rejected_reason": "confidence_score 20 < AUTO_TRADE_MIN_SCORE 40",
+      "last_check_source": "okx_candles",
+      "sector_tags": [
+        "layer-1"
+      ]
+    },
+    {
+      "id": "qnt-shadow-20270102T181345",
+      "asset_id": "quant-network",
+      "symbol": "QNT",
+      "type": "paper",
+      "auto": true,
+      "triggered_by": "priority_review:relative_strength_consolidation+double_bottom",
+      "entry_archetype": "proactive_confluence",
+      "engine_version": "auto_paper_trade-v62",
+      "decay_state_at_entry": "developing",
+      "hours_since_flagged_at_entry": 5.5,
+      "funnel_stage_at_entry": "shortlist_10",
+      "date_opened": "2027-01-02",
+      "status": "open",
+      "entry": 120.33,
+      "stop": 114.77559892,
+      "used_trend_following_stop": false,
+      "targets": [
+        128.66160162,
+        134.2160027,
+        142.54760432
+      ],
+      "created_at": "2027-01-02T18:13:45.903916+00:00",
+      "filled_at": "2027-01-02T18:00:43.319002+00:00",
+      "price_observed_at": "2027-01-02T18:00:43.319002+00:00",
+      "actual_entry": 120.33,
+      "targets_hit": [],
+      "confidence_score_at_entry": 10,
+      "signal_quality_at_entry": "beta_driven_or_cluster",
+      "market_regime_at_entry": {
+        "risk_state": "risk_off",
+        "volatility_state": "normal",
+        "btc_trend_recent_pct": -4.38,
+        "btc_trend_full_window_pct": -10.64,
+        "btc_volatility_now": 1.117,
+        "btc_volatility_baseline_avg": 1.196,
+        "breadth_pct_green": 15.3
+      },
+      "rejected_reason": "confidence_score 10 < AUTO_TRADE_MIN_SCORE 40",
+      "last_check_source": "current_spot_fallback",
+      "sector_tags": [
+        "real-world-assets-rwa"
+      ]
     }
   ]
 }
