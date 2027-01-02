@@ -1,7 +1,7 @@
-# Radar digest - 2027-01-02 18:38 UTC
+# Radar digest - 2027-01-02 19:07 UTC
 
 ## Market
-- BTC scenario **C** | price 47093 | wk close 49944 vs 82800 | 50W 70555 (-33.25%) | 60m old
+- BTC scenario **C** | price 47093 | wk close 49944 vs 82800 | 50W 70555 (-33.25%) | 1h old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.11% | ETH/BTC 0.03196 | breadth7d 63% | stables 30d -0.67%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.36pt | 7d -0.57pt | n=121
 - Gold: PAXG 1m -3.41% | real10y 2.90 (2bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 24
@@ -14,7 +14,7 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.51 | OI dd 60% | fund -0.0441 | hold False | inval 0.18230 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
-- none
+- M: [C+E] 7d -35.7%
 
 ## ETF pipeline (new this run)
 - dogecoin NEW: other - Grayscale's Dogecoin ETF records its first net inflow since October - PrimeXBT
@@ -42,12 +42,12 @@
 - (10 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 12 | mean 7.1% (0.58R) | in profit 9 | older than 7d 10
-- worst: WLD -0.30R, AAVE -0.20R, LTC -0.18R | best: TRX 1.17R, HYPE 1.47R, ZEC 1.77R
+- open 12 | mean 6.5% (0.53R) | in profit 9 | older than 7d 10
+- worst: WLD -0.44R, AAVE -0.27R, LTC -0.21R | best: TRX 1.14R, HYPE 1.35R, ZEC 1.71R
 
 ## System
-- CoinGecko 949/10000 used, month-end projection 9806 (98%), throttle level 1 | by script {'scan': 196, 'check_liquidity': 44, 'breakout_check': 672, 'counterfactual_check': 37}
+- CoinGecko 951/10000 used, month-end projection 9827 (98%), throttle level 1 | by script {'scan': 198, 'check_liquidity': 44, 'breakout_check': 672, 'counterfactual_check': 37}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=69), H2 NOT_SUPPORTED (n=418)
-- radar-flags.json scan age: 8m
-- excluded from radar (pegged/tokenized equity): 52
+- radar-flags.json scan age: 7m
+- excluded from radar (pegged/tokenized equity): 51
