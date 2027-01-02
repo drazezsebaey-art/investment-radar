@@ -1,7 +1,7 @@
-# Radar digest - 2027-01-02 01:07 UTC
+# Radar digest - 2027-01-02 01:40 UTC
 
 ## Market
-- BTC scenario **C** | price 47232 | wk close 49944 vs 82800 | 50W 70555 (-33.06%) | 1h old
+- BTC scenario **C** | price 47266 | wk close 49944 vs 82800 | 50W 70555 (-33.01%) | 1m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 51.97% | ETH/BTC 0.03268 | breadth7d -% | stables 30d -0.86%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.44pt | 7d -0.85pt | n=121
 - Gold: PAXG 1m -4.20% | real10y 2.90 (2bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 24
@@ -9,33 +9,30 @@
 - 10y 1m: 0bp = real 2 + breakeven 4 -> **SMALL_MOVE**
 
 ## Coins in correction (entry_ready first)
-- PUMP: **ONGOING** | +102% impulse, retr 0.21 | OI dd 66% | fund 0.0039 | hold True | inval 0.00353 | OB 0.00332-0.00344
-- ZEC: **ONGOING** | +83% impulse, retr 0.17 | OI dd 8% | fund 0.0100 | hold False | inval 978.60000 | OB 592.11000-635.72000
-- CC: **ONGOING** | +81% impulse, retr 0.22 | OI dd 5% | fund -0.0274 | hold False | inval 0.07926 | OB 0.08479-0.08846
-- WLD: **RESET_DONE** | +61% impulse, retr 0.55 | OI dd 61% | fund -0.0332 | hold False | inval 0.18230 | OB 0.18370-0.19090
+- ZEC: **ONGOING** | +83% impulse, retr 0.19 | OI dd 8% | fund 0.0100 | hold True | inval 978.60000 | OB 592.11000-635.72000
+- WLD: **RESET_DONE** | +61% impulse, retr 0.56 | OI dd 60% | fund -0.0706 | hold False | inval 0.18230 | OB 0.18370-0.19090
 
 ## Pre-pump candidates
-- DOGE: [A+E] 7d -12.3%
-- TRX: [A+C] 7d -0.4%
-- HYPE: [A+C] 7d -0.1%
-- ZEC: [A+C] 7d 22.0%
+- DOGE: [A+E] 7d -13.5%
+- COCO: [C+E] 7d -2.3%
+- HYPE: [A+C] 7d -1.3%
+- TRX: [A+C] 7d -0.5%
+- ZEC: [A+C] 7d 21.5%
 
 ## ETF pipeline (new this run)
-- ripple NEW: other - XRP ETF Price Forecast — XRP ($8.26), XRPR ($6.05), XRPI ($38.94) $9.31 Upside Target on $
-- hyperliquid NEW: other - Bitwise Hyperliquid ETF (BHYP) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Can
-- dogecoin NEW: other - 21Shares to liquidate Ethereum and Solana staking ETFs along with Dogecoin ETF in the US -
-- solana NEW: other - 21Shares to liquidate Ethereum and Solana staking ETFs along with Dogecoin ETF in the US -
-- sui: other - Form 8K Canary Staked SUI ETF For: 29 December By Investing.com - Investing.com Nigeria
+- near: other - NEAR Protocol (NEAR) ETF Pulls In $118M, Now Holds 1 in 50 NEAR - Cryptonews.net
+- sui: other - 2x Sui ETF (SUIL) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada
+- near: other - NEAR Protocol (NEAR) ETF Pulls In $118M, Now Holds 1 in 50 NEAR - Cryptonews.net
 
 ## Derivatives flags (OKX)
-- BTC: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc -% | topPos 0.92 | taker 0.85
-- ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.88 | taker 0.95
-- SOL: LONG_FLUSH_24H | OI/mc 0.59% | topPos 0.84 | taker 0.91
-- AVAX: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc -% | topPos 0.89 | taker 0.83
-- XRP: LONG_FLUSH_24H | OI/mc 0.15% | topPos 0.91 | taker 0.85
-- SUI: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc -% | topPos 0.82 | taker 0.83
-- SEI: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.79% | topPos 0.83 | taker 0.74
-- TAO: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.83
+- BTC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.91 | taker 0.87
+- ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.87 | taker 0.98
+- SOL: LONG_FLUSH_24H | OI/mc 0.61% | topPos 0.84 | taker 0.93
+- AVAX: LONG_FLUSH_24H | OI/mc -% | topPos 0.88 | taker 0.86
+- XRP: LONG_FLUSH_24H | OI/mc 0.15% | topPos 0.90 | taker 0.88
+- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.83 | taker 0.85
+- SEI: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.79% | topPos 0.82 | taker 0.75
+- TAO: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.85
 
 ## Revenue / buyback flags
 - cow-protocol: REVENUE_ACCELERATING
@@ -46,12 +43,12 @@
 - (12 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 14 | mean 4.0% (0.32R) | in profit 7 | older than 7d 10
-- worst: ZAMA -0.70R, WLD -0.69R, DASH -0.49R | best: HYPE 1.12R, TRX 1.19R, ZEC 2.24R
+- open 14 | mean 4.2% (0.35R) | in profit 7 | older than 7d 10
+- worst: ZAMA -0.73R, WLD -0.69R, DASH -0.51R | best: TRX 1.19R, HYPE 1.20R, ZEC 2.19R
 
 ## System
-- CoinGecko 594/10000 used, month-end projection 6138 (61%), throttle level 0 | by script {'scan': 118, 'check_liquidity': 29, 'breakout_check': 419, 'counterfactual_check': 28}
+- CoinGecko 597/10000 used, month-end projection 6169 (62%), throttle level 0 | by script {'scan': 120, 'check_liquidity': 30, 'breakout_check': 419, 'counterfactual_check': 28}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=69), H2 NOT_SUPPORTED (n=415)
-- radar-flags.json scan age: 6m
-- excluded from radar (pegged/tokenized equity): 51
+- radar-flags.json scan age: 10m
+- excluded from radar (pegged/tokenized equity): 52
