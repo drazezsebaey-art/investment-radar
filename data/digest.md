@@ -1,7 +1,7 @@
-# Radar digest - 2027-01-02 20:06 UTC
+# Radar digest - 2027-01-02 20:38 UTC
 
 ## Market
-- BTC scenario **C** | price 47249 | wk close 49944 vs 82800 | 50W 70555 (-33.03%) | 28m old
+- BTC scenario **C** | price 47249 | wk close 49944 vs 82800 | 50W 70555 (-33.03%) | 60m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.33% | ETH/BTC 0.03181 | breadth7d -% | stables 30d -0.66%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.18pt | 7d -0.39pt | n=121
 - Gold: PAXG 1m -3.41% | real10y 2.90 (2bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 24
@@ -16,20 +16,20 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.50 | OI dd 59% | fund -0.0311 | hold False | inval 0.18230 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
-- none
+- M: [C+E] 7d -31.6%
 
 ## ETF pipeline (new this run)
 - none
 
 ## Derivatives flags (OKX)
-- ETH: LONG_FLUSH_24H | OI/mc -% | topPos 0.84 | taker 0.93
+- BTC: LONG_FLUSH_24H | OI/mc 0.24% | topPos 0.91 | taker 0.94
+- ETH: LONG_FLUSH_24H | OI/mc 0.67% | topPos 0.84 | taker 0.94
 - SOL: LONG_FLUSH_24H | OI/mc 0.61% | topPos 0.82 | taker 0.89
-- AVAX: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc -% | topPos 0.87 | taker 0.84
+- AVAX: LONG_FLUSH_24H | OI/mc 0.36% | topPos 0.87 | taker 0.85
 - XRP: LONG_FLUSH_24H | OI/mc 0.15% | topPos 0.91 | taker 0.86
-- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.84 | taker 0.88
-- SEI: LONG_FLUSH_24H | OI/mc 0.77% | topPos 0.83 | taker 1.14
-- TAO: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.89% | topPos 0.88 | taker 0.80
-- ZEC: LONG_FLUSH_24H | OI/mc 1.27% | topPos 1.05 | taker 0.96
+- SUI: LONG_FLUSH_24H | OI/mc 0.92% | topPos 0.84 | taker 0.88
+- SEI: LONG_FLUSH_24H | OI/mc 0.77% | topPos 0.84 | taker 1.15
+- TAO: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.90% | topPos 0.88 | taker 0.79
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -41,12 +41,12 @@
 - (10 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 12 | mean 6.1% (0.49R) | in profit 8 | older than 7d 10
-- worst: WLD -0.44R, AAVE -0.35R, LTC -0.24R | best: SENT 1.13R, HYPE 1.29R, ZEC 1.62R
+- open 12 | mean 5.8% (0.48R) | in profit 7 | older than 7d 10
+- worst: WLD -0.49R, AAVE -0.36R, LTC -0.27R | best: TRX 1.11R, HYPE 1.38R, ZEC 1.62R
 
 ## System
-- CoinGecko 955/10000 used, month-end projection 9868 (99%), throttle level 1 | by script {'scan': 202, 'check_liquidity': 44, 'breakout_check': 672, 'counterfactual_check': 37}
+- CoinGecko 957/10000 used, month-end projection 9889 (99%), throttle level 1 | by script {'scan': 204, 'check_liquidity': 44, 'breakout_check': 672, 'counterfactual_check': 37}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=69), H2 NOT_SUPPORTED (n=418)
-- radar-flags.json scan age: 6m
+- radar-flags.json scan age: 8m
 - excluded from radar (pegged/tokenized equity): 52
