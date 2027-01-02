@@ -1,7 +1,7 @@
-# Radar digest - 2027-01-02 18:20 UTC
+# Radar digest - 2027-01-02 18:38 UTC
 
 ## Market
-- BTC scenario **C** | price 47093 | wk close 49944 vs 82800 | 50W 70555 (-33.25%) | 41m old
+- BTC scenario **C** | price 47093 | wk close 49944 vs 82800 | 50W 70555 (-33.25%) | 60m old
 - Alts: **BTC_LED** [BTC_DOM_BELOW_55] | BTC.D 52.11% | ETH/BTC 0.03196 | breadth7d 63% | stables 30d -0.67%
 - Alt risk (BTC.D): **NORMAL**  | 3d -0.36pt | 7d -0.57pt | n=121
 - Gold: PAXG 1m -3.41% | real10y 2.90 (2bp 1m) | USD 1m 1.02% | pillar6 **CONSISTENT_OR_NEUTRAL**  | COT pctl 24
@@ -14,7 +14,7 @@
 - WLD: **RESET_DONE** | +61% impulse, retr 0.51 | OI dd 60% | fund -0.0441 | hold False | inval 0.18230 | OB 0.16960-0.21770
 
 ## Pre-pump candidates
-- DOGE: [A+E] 7d -12.6%
+- none
 
 ## ETF pipeline (new this run)
 - dogecoin NEW: other - Grayscale's Dogecoin ETF records its first net inflow since October - PrimeXBT
@@ -23,14 +23,14 @@
 - ripple NEW: other - Solana Leads XRP in Yearly ETF Flow - U.Today
 
 ## Derivatives flags (OKX)
-- SOL: LONG_FLUSH_24H | OI/mc 0.61% | topPos 0.82 | taker 0.88
-- NEAR: LONG_FLUSH_24H | OI/mc -% | topPos 0.96 | taker 0.96
-- AVAX: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.36% | topPos 0.86 | taker 0.82
-- XRP: LONG_FLUSH_24H | OI/mc 0.15% | topPos 0.91 | taker 0.85
-- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.84 | taker 0.87
-- SEI: AGGRESSIVE_BUYING, LONG_FLUSH_24H | OI/mc 0.78% | topPos 0.83 | taker 1.20
-- TAO: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.90% | topPos 0.87 | taker 0.78
-- WLD: LONG_FLUSH_24H | OI/mc -% | topPos 0.80 | taker 0.94
+- BTC: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.91 | taker 0.94
+- ETH: SHORT_SQUEEZE_24H | OI/mc -% | topPos 0.84 | taker 0.94
+- SOL: LONG_FLUSH_24H | OI/mc 0.61% | topPos 0.82 | taker 0.90
+- AVAX: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc -% | topPos 0.86 | taker 0.84
+- XRP: LONG_FLUSH_24H | OI/mc 0.15% | topPos 0.91 | taker 0.86
+- SUI: LONG_FLUSH_24H | OI/mc -% | topPos 0.84 | taker 0.90
+- SEI: AGGRESSIVE_BUYING, LONG_FLUSH_24H | OI/mc 0.77% | topPos 0.84 | taker 1.18
+- TAO: AGGRESSIVE_SELLING, LONG_FLUSH_24H | OI/mc 0.90% | topPos 0.88 | taker 0.79
 
 ## Revenue / buyback flags
 - pump-fun: HIGH_HOLDER_YIELD, CHEAP_VS_REVENUE
@@ -42,12 +42,12 @@
 - (10 flagged protocol(s) without a tradeable token hidden)
 
 ## Paper book (open trades, marked to last scan)
-- open 12 | mean 6.5% (0.52R) | in profit 9 | older than 7d 10
-- worst: WLD -0.51R, AAVE -0.30R, LTC -0.24R | best: TRX 1.11R, HYPE 1.28R, ZEC 1.73R
+- open 12 | mean 7.1% (0.58R) | in profit 9 | older than 7d 10
+- worst: WLD -0.30R, AAVE -0.20R, LTC -0.18R | best: TRX 1.17R, HYPE 1.47R, ZEC 1.77R
 
 ## System
-- CoinGecko 946/10000 used, month-end projection 9775 (98%), throttle level 1 | by script {'scan': 194, 'check_liquidity': 43, 'breakout_check': 672, 'counterfactual_check': 37}
+- CoinGecko 949/10000 used, month-end projection 9806 (98%), throttle level 1 | by script {'scan': 196, 'check_liquidity': 44, 'breakout_check': 672, 'counterfactual_check': 37}
 - Trials guard: OK (0 untracked)
 - Hypotheses: H1 NOT_SUPPORTED (n=69), H2 NOT_SUPPORTED (n=418)
-- radar-flags.json scan age: 19m
+- radar-flags.json scan age: 8m
 - excluded from radar (pegged/tokenized equity): 52
